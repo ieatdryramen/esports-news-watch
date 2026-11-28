@@ -1,45 +1,94 @@
 {
-  "generatedAt": "2026-11-28T12:56:29.547Z",
+  "generatedAt": "2026-11-28T20:50:01.844Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 13,
+      "storyCount": 15,
       "stories": [
         {
-          "title": "Natus Vincere (NAVI): CS2 Roster, Results and Trophies",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43MWtJdXhmNjlMSnZBd3ZIb1lCbEN5QVo5b3I4SHl5aUpCSl9tZTVnVk1SYjNaSmtZU1dJckZ5VVp3TDFEd0RqaVJtYzRVRHViUmhpeXRnQ0tId2xYeU5aVFBB?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-11-28T03:54:26.000Z",
-          "score": 7,
-          "level": "breaking",
+          "title": "Astralis defeat NAVI to enter 2-0 pool",
+          "url": "https://www.hltv.org/news/46087/astralis-defeat-navi-to-enter-2-0-pool",
+          "source": "HLTV news",
+          "published": "2026-11-28T13:43:00.000Z",
+          "score": 6.5,
+          "level": "possible",
           "why": [
-            "roster",
+            "comeback*",
             "navi",
-            "natus vincere"
+            "astralis"
           ]
         },
         {
-          "title": "FaZe Clan: CS2 Roster, Results and Trophies",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qbHN3RS1zVjVzWG5ITEpkdW4zRnZqMmxJN2JXYnJQa2lLTlo4V012YkdCcFQzdlRybllNNUdEYllOSnpQc2FTaUpLZGt3NGI5WVhmVEJnUWZ2V2J2?oc=5",
+          "title": "PGL Major Stage 2 round 3 matchups set",
+          "url": "https://www.hltv.org/news/46090/pgl-major-stage-2-round-3-matchups-set",
+          "source": "HLTV news",
+          "published": "2026-11-28T15:12:00.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "natus vincere*",
+            "g2*",
+            "liquid*",
+            "pgl"
+          ]
+        },
+        {
+          "title": "Cologne Major 2026 Results: Falcons Sweep FURIA for NiKo",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CYTFKT21LV0U0dkx5MHhHVTFFMWxhaXZtSHBRMUFUeWlra0pIWElvVG84UGZPLVpheGVMQ1V0Qm9CeGFKOWFNaVdxNFUxU2hiR1lDbVRyM0FpQWxqWFcydlF1R1ZWMUl2MWk2bXBadGhBQkpoN3c?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-11-28T03:55:27.000Z",
+          "published": "2026-11-28T05:24:31.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "niko",
+            "furia",
+            "cologne major"
+          ]
+        },
+        {
+          "title": "FURIA: CS2 Roster, Results and Trophies",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KcWFEaTFSdjdiOEJWdWNuUW13dTVISXU1WGxJVHVMSGpZa1JKRWtIcUUyOFp4VjQzSWtJdHJLNXJOWjJSYm80VUVweDlDcnJOcFZPOVNFNA?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-11-28T03:55:25.000Z",
           "score": 5,
           "level": "possible",
           "why": [
             "roster",
-            "faze"
+            "furia"
           ]
         },
         {
-          "title": "Stage 1 kicked off CS2 Singapore Major 2026: Results from the early Swiss clashes",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNamRjZk5ZR3QzbHlvLTdqT1hGU2ZCWGJLak5xaWZRcnN3YUhFWjdTdVIycFRWeVVsWm5iTDVjbHJPLWlzb1A3RXZpb3BHN0lMX0N2TVM0Z19rS3QtamhoaWxhbEJBM3NKdmV2Tm5MMGZzYlVLajFwM0xRRVJkVGpEYjBCcWljZGFlUERaRkU0MEhvUDFBSXBwcFdiZw?oc=5",
-          "source": "Google News: CS2 (Esports.gg)",
-          "published": "2026-11-27T19:17:23.000Z",
-          "score": 5,
-          "level": "possible",
+          "title": "On the ground at PGL Major Singapore Stage 2",
+          "url": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2",
+          "source": "HLTV news",
+          "published": "2026-11-28T20:31:00.000Z",
+          "score": 3,
+          "level": null,
           "why": [
-            "kicked"
+            "pgl"
+          ]
+        },
+        {
+          "title": "HeavyGod on G2 lacking a pure entry: \"We are just trying to give, everyone, 5% more on this\"",
+          "url": "https://www.hltv.org/news/46084/heavygod-on-g2-lacking-a-pure-entry-we-are-just-trying-to-give-everyone-5-more-on-this",
+          "source": "HLTV news",
+          "published": "2026-11-28T19:00:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "g2"
+          ]
+        },
+        {
+          "title": "Krabeni: \"Everyone in the team wants to play so much, the same as FURIA\"",
+          "url": "https://www.hltv.org/news/46086/krabeni-everyone-in-the-team-wants-to-play-so-much-the-same-as-furia",
+          "source": "HLTV news",
+          "published": "2026-11-28T17:00:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "furia"
           ]
         },
         {
@@ -54,83 +103,43 @@
           ]
         },
         {
-          "title": "PGL Major Kraków 2017: Gambit Stun Immortals",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FblB6b253VnJtY3lqNXRyMTVlQ29nR0RUUDBGUWpDWWp4OVN3M01sRjNFZlNvd2czaWtMVmdXaml4UkRiYU8wdnVNUjlUcXZFVFpydGdmTFB2bm12Vy1peFdtd3g0c2pzbGVqc0VoVG8xZ3Zp?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-11-28T05:17:10.000Z",
-          "score": 3,
+          "title": "NEO on finding a fifth for Singapore: \"Full chaos\"",
+          "url": "https://www.hltv.org/news/46088/neo-on-finding-a-fifth-for-singapore-full-chaos",
+          "source": "HLTV news",
+          "published": "2026-11-28T20:00:00.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "pgl"
+            "astralis*"
           ]
         },
         {
-          "title": "Team Spirit: CS2 and Dota 2 Rosters, Results and Trophies",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sVXd4OFdrc0o5V3NWY01ZMGJaTmNDc1g2Y2lsYktGZE82TjZQWlAwU21MY3pTc2M2OW11VmFRaGl2OVRfdmtXRVI2cFcxUXZwdWJHNFRFWS1jR2ljWGUw?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-11-28T03:54:09.000Z",
-          "score": 3,
+          "title": "fame: \"It's been very hard preparation, we were at bootcamp for two-and-a-half weeks\"",
+          "url": "https://www.hltv.org/news/46085/fame-its-been-very-hard-preparation-we-were-at-bootcamp-for-two-and-a-half-weeks",
+          "source": "HLTV news",
+          "published": "2026-11-28T16:00:00.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "spirit"
+            "record*"
           ]
         },
         {
-          "title": "IEM Cologne: Every Winner at the Cathedral of CS",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FeXU1Nk1DdkdGVk9nVmVJNVBxOUV4NEdHR182QjFlcE5TY1gwZGFtdmlzN1pHV3B1RnUzbGZGcWp0aGhnbTVfMUpJa1VSSFBEM2lkMWV4TVVhMGxpVU10X19qTTRZMEJwTFYw?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-11-28T03:35:54.000Z",
-          "score": 3,
+          "title": "FlyQuest send PARIVISION to the elimination zone in Singapore",
+          "url": "https://www.hltv.org/news/46089/flyquest-send-parivision-to-the-elimination-zone-in-singapore",
+          "source": "HLTV news",
+          "published": "2026-11-28T14:59:00.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "iem"
+            "pgl*"
           ]
         },
         {
-          "title": "PGL Singapore Major 2026 Stage 1 Day 4 Recap",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0k1d0lPNmRDXzRWek1ZZkNGUEg3MklfVTZVNWZIV3liRDYzTHkzRV9XaTFWTW1FcFNNT2RCeHIyMEhyY3Z2MFRWbEo2ekJFNTJkelJKM0IxMUxvQXVsQldNczlfdlQ3clhITUZRcnd6M3NKOE03YTYyXzBaUGVQcUxybw?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-11-27T15:37:15.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
-          ]
-        },
-        {
-          "title": "CS2 Drama: kassad Calls s1mple “Washed, Overpaid and Entitled”",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZWJxOGVBMldfeWZHOU5NbWp4cUZGUE0wckdzUEttaWhobWxwUGtCVDdvb3N5YVV2MHUxS3JtVkJiMFFoSjZ6cDdUSnMtbVRlU3NoeWo3bFA3Q0JjWjlMdWcwN3Zvb3pIMW5QSFJ0VHFGeVFXanM5QlhrUUVoZFdqQkJSeE9SQQ?oc=5",
-          "source": "Google News: CS2 (GameRiv)",
-          "published": "2026-11-27T14:50:27.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "s1mple"
-          ]
-        },
-        {
-          "title": "Stage 2 at the Singapore Major: Glimpses of elite Counter-Strike, results, and recaps",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IN0tWOU4tTXpiYjdnbDh1Q1I4QnJkYnRNMVFaaEwycDdWeXpSVXEzME8xVFk0aEk4NFh5cWZNeU9KTm5DWkZBdGNGemRCbzJFWG9KX0tQajZFdlBWVjJrUHlYRmMzMDN5YVd4QzZNNVJ1djNPdUpGZ3UySmhpTEk?oc=5",
-          "source": "Google News: CS2 (Esports.gg)",
-          "published": "2026-11-28T11:29:49.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Aurora Gaming: CS2 and Dota 2 Rosters and Results",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Db3B5b3VvbUlDc3pqRmluSHJLX3lvUE5Ba09qalkxYmpXbVZJeHBnZGk5cFZicjlua3kyWlpVbXBkejNQVE4wZW5FaDBmUXlsTHpOZGdTWi0waU5OR0JJcjln?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-11-28T03:55:34.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "FalleN Wants a Dota 2 Style Compendium for CS2 Majors, With Team Voice Lines and Exclusive Skins",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNDJXUTFFd2FFM0dDb256ejBNaTU2czY2LWhZdnRTY0phcnprbDlqS1YxN2VBbzdEY2Ftck1fZWFjbGlsM1VEUmxXNkpQOXpYc3Vya2lldF9kXzRRYzBZVkhaRFV5SU1vZE5RRkhiN25ydEhEZ21xMGZqVGFheUJNQW54X2dadnQtLTN1b0w4aHRFQQ?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-11-27T15:15:07.000Z",
+          "title": "HLTV Awards: Women's categories paused for upcoming edition",
+          "url": "https://www.hltv.org/news/46075/hltv-awards-womens-categories-paused-for-upcoming-edition",
+          "source": "HLTV news",
+          "published": "2026-11-28T18:00:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -176,6 +185,17 @@
           ]
         },
         {
+          "title": "TI 2024 Results: Team Liquid Sweep GG to Win TI13",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16UlhKYklYbmx3LXFnYlpaQ2lDQnpOSnN5YlJOZ01wb0JUZ282QjNzUnJrbllOdy1kYm41VG45OUNiNmJ5Wkx4b0JtaEdUbVE1SzFjcmNWdnZxTWd5VmhFWkduazRzYXR3N3ZnY044MA?oc=5",
+          "source": "Google News: Dota (TalkEsport)",
+          "published": "2026-11-28T05:16:22.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "team liquid"
+          ]
+        },
+        {
           "title": "Team Spirit: CS2 and Dota 2 Rosters, Results and Trophies",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sVXd4OFdrc0o5V3NWY01ZMGJaTmNDc1g2Y2lsYktGZE82TjZQWlAwU21MY3pTc2M2OW11VmFRaGl2OVRfdmtXRVI2cFcxUXZwdWJHNFRFWS1jR2ljWGUw?oc=5",
           "source": "Google News: Dota (TalkEsport)",
@@ -212,34 +232,6 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "TY - Liquid, November 28, 2026 - match stream, live broadcast - BLAST Slam #9 - Dota 2",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRVFZTTcyekJLRVo4Q3NON1Y3TkRDbThwa3pnVzRxTWZGNUpyRU9WbjY2d3hFdXlQbVp2OGh0eWF4WTlZVGVQVkRyVnRCdXYycmpQa2tCdFNTWjc4RHNiQWxOMHF5X1M5QWNQc0xSNkhLakN4S1Q0d0MtOFhqNUIwWHhHNEZxLXZmZkE?oc=5",
-          "source": "Google News: Dota (escorenews.com)",
-          "published": "2026-11-27T14:03:55.000Z",
-          "score": 0,
-          "level": null,
-          "why": [
-            "-stream"
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "Street Fighter",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Street Fighter 6 at EWC26 Champion",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NYTIydFA1S0ZIZEZNWGRrWXJCZ1hOV2hFWE1BRjNab3lXTFRRcGxQODZwd21YNDhDa3gxLXQySUprWWxGZzZISVhTeWRhY3FndWIxQUk3ME9vUGhsWmpXWTlKVC1rVFNUdEpzOWoxMW9Gdw?oc=5",
-          "source": "Google News: Street Fighter (Esports World Cup)",
-          "published": "2026-11-27T13:53:54.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "champion"
-          ]
         }
       ]
     },
@@ -268,7 +260,7 @@
           "title": "SNK World Championship 2026 Finals stream, early results ft Laggia, Xiaohai, Go1, Lauyagami, Kaiser666, Dany 'El Maza', Mi2ha4, Score, Madkof and more",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbUpyd2NucWp6c3lnR3R4N0s0a3Mwd1hvVDgtVUFSaDJYSEdSd0Z3aTgwNjJLLUwtb3A3MXJ5MlVrUzlrcHdLNE1Fd0lYQ1VkbHVMQktsVGZTd05mTU52Ty11WjRMcXZTV3c1SFUzYjd1RDFlY2dDazU5ajBVR1RLWkxWZnB0UQ?oc=5",
           "source": "Google News: Legacy FGC (EventHubs)",
-          "published": "2026-11-28T08:57:46.000Z",
+          "published": "2026-11-28T08:57:47.000Z",
           "score": 2,
           "level": null,
           "why": [
@@ -278,14 +270,12 @@
         },
         {
           "title": "SNK World Finals 2026: $4M+ event overview, FATAL FURY and KOF XV results",
-          "url": "https://esports.gg/news/fgc/snk-world-championship-2026-finals-results/",
-          "source": "esports.gg",
-          "published": "2026-11-27T13:49:10.000Z",
-          "score": 1.5,
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XS1pTclZ4TjN4ckxnSkVPQ2htQUViNnZGdEtZZ3ZORWg5cmc2ODBtMmpiRnAtY0tpd0FBOUttWnJmeGlFcHdNekFKTklyNHBwTFNmSFhFNFFmV2Z3dGxaMVRyTzl4Qm4zeFpFSjJCVzJhSDhweWtoSzhyQQ?oc=5",
+          "source": "Google News: Legacy FGC (Esports.gg)",
+          "published": "2026-11-28T09:53:26.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "official*"
-          ]
+          "why": []
         }
       ]
     },
@@ -334,6 +324,7 @@
     "Brood War",
     "Trackmania",
     "Warcraft III",
+    "Street Fighter",
     "CoD",
     "Quake",
     "Halo"

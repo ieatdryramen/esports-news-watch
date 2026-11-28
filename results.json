@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:56:21.087Z",
+  "generatedAt": "2026-11-28T20:49:54.566Z",
   "source": "start.gg",
   "completed": [
     {
@@ -97,22 +97,22 @@
       ]
     }
   ],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
-      "eventId": "1607681",
-      "scene": "streetfighter",
-      "game": "Street Fighter 6",
-      "tournament": "World Warrior 2026 - Japan 5",
-      "event": "Street Fighter 6",
-      "entrants": 1355,
-      "online": true,
-      "major": true,
-      "startAt": "2026-11-28T15:00:00.000Z",
-      "endAt": "2026-11-29T14:59:00.000Z",
-      "url": "https://www.start.gg/tournament/world-warrior-2026-japan-5/event/street-fighter-6"
+      "eventId": "1670560",
+      "scene": "melee",
+      "game": "Super Smash Bros. Melee",
+      "tournament": "Coin Cup 5",
+      "event": "Melee Singles",
+      "entrants": 72,
+      "online": false,
+      "major": false,
+      "startAt": "2026-11-28T11:30:00.000Z",
+      "endAt": "2026-11-28T19:00:00.000Z",
+      "url": "https://www.start.gg/tournament/coin-cup-5-1/event/melee-singles"
     }
   ],
+  "upcoming": [],
   "games": {
     "Super Smash Bros. Melee": [
       {
