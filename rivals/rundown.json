@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:56:35.898Z",
+  "generatedAt": "2026-11-28T20:50:04.702Z",
   "windowHours": 24,
   "scenes": [
     {
@@ -32,24 +32,13 @@
         },
         {
           "title": "ATEEZ x Marvel Rivals: K-pop group announces a new single collaboration, arriving on THIS date",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcndhaENWRFNzRXRVLW5UMURGWXJqWC1MQ0dvWGl5NGQyMmlTTDJZRzl4NGhZY0JIV1hpY2FKd1pWaWc2Z1QwdGlDS0xlZHdJTnNWMnZHZHB6OUZ4dEtnRGh0TWVIUmE0bmVjTVZncGwtR1pnMW1XcVAtazZVRDVSdUdTdk9UZi1xMlRWLVZ0OTNyVWZrRFBwbkU3ZzN1SzNzNTVXcmw3N1JfbE44bmFNLVREN3JQblpldFJ3a01HRW5keGNKWlZtbFZlZEozYnhlMjJldjlCWUlxLS13dUgxekFQOGxaUXItVFlYZFd3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZUs1VnlQc1JrNkVQcjM0cU1tS3p2YlZ3enJjSHY2SEExc0VXb01waGFObWtzQW5Vb3hRYW9fdTNsT1BvZE44a2J1ejRuYmdDN0p1Z0MxZnBjUmxodmdBUHQtZlh5ZUdpMWpydXhKbERBOWlOQzl3amhWeGRXOVdjNzhSWEVqV2JaQUlvTHIzWS15cEVSeUx1VlZhcG0tRFZSNS1Xd0dadW4tRnA0NDJ4RmtNMXQwdlcxd2NySkNkcWZRbHdCN3Jkcm13aUdpUE42anVWM3hacjRJQWlNODBuN3pOWmxYSUVX?oc=5",
           "source": "Google News: Rivals patches (Business Upturn)",
           "published": "2026-11-28T06:24:56.000Z",
           "score": 3,
           "level": null,
           "why": [
             "announces"
-          ]
-        },
-        {
-          "title": "Marvel Rivals Leak Shows a Surprise Character on a New Map Loading Screen",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTER2S29xZURmX1dhWUhFU2tmSnQ0R2NxNFBXckxsRTQyRTVtNTBoS0RRczVIaDBpVHpMTkJrNzJYd0Y4TVo1elZBZVN0a3N5VXFtZDVYZDNUMjU2ZmVWYVNuZnJDUFhUdzdoZzZnRFFBRHZuZEdaQTdzU3JYWUxVQnBiMGtFTDRiQ3dBcTQ4Yw?oc=5",
-          "source": "Google News: Rivals rosters (Happy Gamer)",
-          "published": "2026-11-27T15:01:42.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "leak"
           ]
         },
         {
@@ -62,6 +51,24 @@
           "why": [
             "season"
           ]
+        },
+        {
+          "title": "Marvel Rivals teams up with ATEEZ for K-pop collaboration",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YZ3JCTjJHSjVpMHUtWDY1a1lRTUNhX3VWQ1R0bzdIdlBMNldlNUFOUEJiWTZsTnZtLUtWX0d5eDFZOEs5MXdvdWpmSGljNG9jZ1BfOTBROWRMUGI3U0gyMHg0cll3N0U?oc=5",
+          "source": "Google News: Rivals esports (games.gg)",
+          "published": "2026-11-28T19:57:07.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals And ATEEZ Team Up On A New Collab Single, \"Doomsday,\" Arriving December 4",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd3BBUG1oY0xjV2ZRcHFmNHA5ejltakhZVU1NNU5XWGV5SmgyU3llcVE1QmppOF91UXRVazJHUG1VTW9KeGJFWTlFUGJfLWtSelVRSUxIYTdUWVBBcnBja0toYjc4VWJLWUkxeEduY1djT0lYQkwtbkM4RjRwVEMxU1JmVkQ5MS1jQVdncGFJU1AxTWNZRWU0OS1JQ3pLLVRrdmJRSktfQ0NPVFMwdm15N09iT3JXUzZXazZVU3I1UklVZktYWVFhNHEzeVVoVC12M0JJY3pTeUcwZw?oc=5",
+          "source": "Google News: Rivals esports (GameFragger.com)",
+          "published": "2026-11-28T19:15:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "Marvel Rivals: Best Character Face-Off",
@@ -77,15 +84,6 @@
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ2Rpemhzc3hxR21ZRDFlWl9YOTVmdHcxLWprUVdwNDdSeVVkYTN6bDh1R1hKZnA5VVF1bGtlWXR6emlrcmM5aExrVjUzREhZM2FrdmIzYkZTMXUwN05Kd284QzVyQ3ByUVZPSTN6VjV0VDBZSWNzVE5ManRxMDhmc2swMjF2ZUd5M0dlWmlHTk1IOF9jaHRhS1NEUXVtQ05oNFJhdkdJWl9MbnM2dXFqaUtaZlNSamJBWDNuSWVwbDQ3VVB2b09hckFScGNHdmt0bEd0V0N3VGo4YzdaTUctejUwX2YtMmRjYzdTbQ?oc=5",
           "source": "Google News: Rivals esports (The N'West Iowa REVIEW)",
           "published": "2026-11-27T21:00:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "LEGO Makes a Splash with New Marvel Rivals Jeff the Land Shark",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNlExbVlRMnVtQmZrUVZHcklNVTY5dTZKVGdiWTB2U19UR3VUS2o0cEhtVC1vQXd1WDJLSGFZMy14REs0YzBfZHRYRlppX0tkTUt1ZTNOZVp0WmdFYmJCRzdkeXRSbU5rS2NJQ0xJYnhDU1dNd2lacTRPN2NodF82NHN1RzNjUF8weEJCcmJMMmNkWWExOTVvNUE4Z2EtVG52bVNJ?oc=5",
-          "source": "Google News: Rivals patches (Bleeding Cool News)",
-          "published": "2026-11-27T17:52:08.000Z",
           "score": 1,
           "level": null,
           "why": []

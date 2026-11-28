@@ -1,23 +1,9 @@
 {
-  "generatedAt": "2026-11-28T12:56:36.344Z",
+  "generatedAt": "2026-11-28T20:50:05.212Z",
   "source": "start.gg",
   "completed": [],
   "live": [],
-  "upcoming": [
-    {
-      "eventId": "1727786",
-      "scene": "tokon",
-      "game": "Fighting Souls",
-      "tournament": "Torneos ConPue",
-      "event": "Marvel Tokon ConPue 26",
-      "entrants": 65,
-      "online": false,
-      "major": false,
-      "startAt": "2026-11-28T19:00:00.000Z",
-      "endAt": "2026-11-30T00:00:00.000Z",
-      "url": "https://www.start.gg/tournament/torneos-conpue/event/marvel-tokon-conpue-26"
-    }
-  ],
+  "upcoming": [],
   "games": {
     "Fighting Souls": [
       {
