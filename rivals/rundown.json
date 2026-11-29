@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T20:50:04.702Z",
+  "generatedAt": "2026-11-29T01:45:37.396Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 8,
+      "storyCount": 7,
       "stories": [
         {
           "title": "Marvel Rivals Ignite Grand Finals 2026 enters DreamHack Stockholm",
@@ -31,14 +31,15 @@
           ]
         },
         {
-          "title": "ATEEZ x Marvel Rivals: K-pop group announces a new single collaboration, arriving on THIS date",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZUs1VnlQc1JrNkVQcjM0cU1tS3p2YlZ3enJjSHY2SEExc0VXb01waGFObWtzQW5Vb3hRYW9fdTNsT1BvZE44a2J1ejRuYmdDN0p1Z0MxZnBjUmxodmdBUHQtZlh5ZUdpMWpydXhKbERBOWlOQzl3amhWeGRXOVdjNzhSWEVqV2JaQUlvTHIzWS15cEVSeUx1VlZhcG0tRFZSNS1Xd0dadW4tRnA0NDJ4RmtNMXQwdlcxd2NySkNkcWZRbHdCN3Jkcm13aUdpUE42anVWM3hacjRJQWlNODBuN3pOWmxYSUVX?oc=5",
-          "source": "Google News: Rivals patches (Business Upturn)",
-          "published": "2026-11-28T06:24:56.000Z",
-          "score": 3,
+          "title": "Marvel Rivals Announces ATEEZ K-Pop Collab for ‘Doomsday’ Single",
+          "url": "https://insider-gaming.com/marvel-rivals-ateez-collab-season-11/",
+          "source": "Insider Gaming",
+          "published": "2026-11-28T21:44:55.000Z",
+          "score": 3.5,
           "level": null,
           "why": [
-            "announces"
+            "announces",
+            "season*"
           ]
         },
         {
@@ -53,6 +54,15 @@
           ]
         },
         {
+          "title": "GamesRadar+: Marvel Rivals’ ATEEZ collab puts Doomsday on the playlist",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBnSl9aUjh6aGUwWlBic1RpbEVwc3JRZ0Q2UFlKZF91VDBEV3BUTmd5ZUdPRGhlTlZubVZfMk8zVl9DamN5V0hV?oc=5",
+          "source": "Google News: Rivals patches (Digg)",
+          "published": "2026-11-28T22:20:54.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
           "title": "Marvel Rivals teams up with ATEEZ for K-pop collaboration",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YZ3JCTjJHSjVpMHUtWDY1a1lRTUNhX3VWQ1R0bzdIdlBMNldlNUFOUEJiWTZsTnZtLUtWX0d5eDFZOEs5MXdvdWpmSGljNG9jZ1BfOTBROWRMUGI3U0gyMHg0cll3N0U?oc=5",
           "source": "Google News: Rivals esports (games.gg)",
@@ -62,28 +72,10 @@
           "why": []
         },
         {
-          "title": "Marvel Rivals And ATEEZ Team Up On A New Collab Single, \"Doomsday,\" Arriving December 4",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd3BBUG1oY0xjV2ZRcHFmNHA5ejltakhZVU1NNU5XWGV5SmgyU3llcVE1QmppOF91UXRVazJHUG1VTW9KeGJFWTlFUGJfLWtSelVRSUxIYTdUWVBBcnBja0toYjc4VWJLWUkxeEduY1djT0lYQkwtbkM4RjRwVEMxU1JmVkQ5MS1jQVdncGFJU1AxTWNZRWU0OS1JQ3pLLVRrdmJRSktfQ0NPVFMwdm15N09iT3JXUzZXazZVU3I1UklVZktYWVFhNHEzeVVoVC12M0JJY3pTeUcwZw?oc=5",
-          "source": "Google News: Rivals esports (GameFragger.com)",
-          "published": "2026-11-28T19:15:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
           "title": "Marvel Rivals: Best Character Face-Off",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MSmREdldXT3hkdVl6Z1E1UFBhS1d1eWQyOGI4OU05dXotWDNBVGRGMGk3ejE3TWxKNmNJUnhzZ3hCSi02UER6WFpWYk5ld04wdlE5Q05IcDZrVThITzNHR0tkM3hFMnJyenhzUWU3RVV6YXd5TzFTWk43TUlrTFE?oc=5",
           "source": "Google News: Rivals patches (IGN)",
           "published": "2026-11-28T03:31:21.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Sheldon esports makes state for Marvel Rivals, Super Smash Bros. Ultimate",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ2Rpemhzc3hxR21ZRDFlWl9YOTVmdHcxLWprUVdwNDdSeVVkYTN6bDh1R1hKZnA5VVF1bGtlWXR6emlrcmM5aExrVjUzREhZM2FrdmIzYkZTMXUwN05Kd284QzVyQ3ByUVZPSTN6VjV0VDBZSWNzVE5ManRxMDhmc2swMjF2ZUd5M0dlWmlHTk1IOF9jaHRhS1NEUXVtQ05oNFJhdkdJWl9MbnM2dXFqaUtaZlNSamJBWDNuSWVwbDQ3VVB2b09hckFScGNHdmt0bEd0V0N3VGo4YzdaTUctejUwX2YtMmRjYzdTbQ?oc=5",
-          "source": "Google News: Rivals esports (The N'West Iowa REVIEW)",
-          "published": "2026-11-27T21:00:00.000Z",
           "score": 1,
           "level": null,
           "why": []

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T20:50:06.427Z",
+  "generatedAt": "2026-11-29T01:45:39.738Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Tokon",
-      "storyCount": 1,
+      "storyCount": 2,
       "stories": [
         {
           "title": "Marvel Tokon: Fighting Souls Unveils ‘Phoenix Cyclops’ as the First Year 1 DLC!",
@@ -16,6 +16,15 @@
           "why": [
             "dlc"
           ]
+        },
+        {
+          "title": "Marvel Tokon stories",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kRkRTVENhOXcta2dkQ01uN2cwN1ZFN0xoQS0wTGdQUDNtcVJjeDc5cFJPVzMwYVozQ3ZVRXFuSmFZcjNubHN5cWFjOUQ4SWFDTHlxeFBhc3h3NW9LQVdmbHAwbkE?oc=5",
+          "source": "Google News: EventHubs/Dot/Dashfight (EventHubs)",
+          "published": "2026-11-28T21:13:50.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     }
