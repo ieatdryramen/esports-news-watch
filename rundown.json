@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T20:50:01.844Z",
+  "generatedAt": "2026-11-29T01:45:34.476Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 15,
+      "storyCount": 12,
       "stories": [
         {
           "title": "Astralis defeat NAVI to enter 2-0 pool",
@@ -31,19 +31,6 @@
             "g2*",
             "liquid*",
             "pgl"
-          ]
-        },
-        {
-          "title": "Cologne Major 2026 Results: Falcons Sweep FURIA for NiKo",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CYTFKT21LV0U0dkx5MHhHVTFFMWxhaXZtSHBRMUFUeWlra0pIWElvVG84UGZPLVpheGVMQ1V0Qm9CeGFKOWFNaVdxNFUxU2hiR1lDbVRyM0FpQWxqWFcydlF1R1ZWMUl2MWk2bXBadGhBQkpoN3c?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-11-28T05:24:31.000Z",
-          "score": 5,
-          "level": null,
-          "why": [
-            "niko",
-            "furia",
-            "cologne major"
           ]
         },
         {
@@ -92,17 +79,6 @@
           ]
         },
         {
-          "title": "Budapest Major 2025 Results: Vitality Go Back-to-Back",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzbVcyY0JMTG1RVDZiR19ycXgxQlgtaTZZcjkyT0E4aXc1NGNEX2NWZVM5RW84enp6LTJ2N2xpZFotR2U5emU4S050RzlMZFpNZjBwVU4ybWZzM29jakJQZmY5VHNDdktuYzdkcEwySkdEZ1E2T1FB?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-11-28T05:26:06.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "vitality"
-          ]
-        },
-        {
           "title": "NEO on finding a fifth for Singapore: \"Full chaos\"",
           "url": "https://www.hltv.org/news/46088/neo-on-finding-a-fifth-for-singapore-full-chaos",
           "source": "HLTV news",
@@ -143,12 +119,30 @@
           "score": 1,
           "level": null,
           "why": []
+        },
+        {
+          "title": "Stage 2 at the Singapore Major: Glimpses of elite Counter-Strike, results, and recaps",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IN0tWOU4tTXpiYjdnbDh1Q1I4QnJkYnRNMVFaaEwycDdWeXpSVXEzME8xVFk0aEk4NFh5cWZNeU9KTm5DWkZBdGNGemRCbzJFWG9KX0tQajZFdlBWVjJrUHlYRmMzMDN5YVd4QzZNNVJ1djNPdUpGZ3UySmhpTEk?oc=5",
+          "source": "Google News: CS2 (Esports.gg)",
+          "published": "2026-11-28T15:53:10.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "PARIVISION: Dota 2 and CS2 Rosters, Results and Trophies",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91WDhvQVJyUDhPUm1TTGRvQkN2RkFxOXNnSnlQQUxycHFMbG9Lb1ZXMDdKR0tyeGZTVVFHZXFiRDdINkNDck1Sa2hmZ2x6eXRqdFNoZUg1RWMxRzl2RlE?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-11-28T03:54:21.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     },
     {
       "scene": "Dota",
-      "storyCount": 8,
+      "storyCount": 7,
       "stories": [
         {
           "title": "EWC 2025 Dota 2 Results: Team Spirit Sweep Falcons",
@@ -182,17 +176,6 @@
           "level": null,
           "why": [
             "gaimin gladiators"
-          ]
-        },
-        {
-          "title": "TI 2024 Results: Team Liquid Sweep GG to Win TI13",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16UlhKYklYbmx3LXFnYlpaQ2lDQnpOSnN5YlJOZ01wb0JUZ282QjNzUnJrbllOdy1kYm41VG45OUNiNmJ5Wkx4b0JtaEdUbVE1SzFjcmNWdnZxTWd5VmhFWkduazRzYXR3N3ZnY044MA?oc=5",
-          "source": "Google News: Dota (TalkEsport)",
-          "published": "2026-11-28T05:16:22.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "team liquid"
           ]
         },
         {
@@ -260,7 +243,7 @@
           "title": "SNK World Championship 2026 Finals stream, early results ft Laggia, Xiaohai, Go1, Lauyagami, Kaiser666, Dany 'El Maza', Mi2ha4, Score, Madkof and more",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbUpyd2NucWp6c3lnR3R4N0s0a3Mwd1hvVDgtVUFSaDJYSEdSd0Z3aTgwNjJLLUwtb3A3MXJ5MlVrUzlrcHdLNE1Fd0lYQ1VkbHVMQktsVGZTd05mTU52Ty11WjRMcXZTV3c1SFUzYjd1RDFlY2dDazU5ajBVR1RLWkxWZnB0UQ?oc=5",
           "source": "Google News: Legacy FGC (EventHubs)",
-          "published": "2026-11-28T08:57:47.000Z",
+          "published": "2026-11-28T21:51:24.000Z",
           "score": 2,
           "level": null,
           "why": [
@@ -281,7 +264,7 @@
     },
     {
       "scene": "Tekken",
-      "storyCount": 2,
+      "storyCount": 1,
       "stories": [
         {
           "title": "A 103-year-old grandmother from Japan is set to compete in a Tekken 8 tournament",
@@ -291,36 +274,13 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "A 103-year-old is going to compete in Tekken 8 next month... and you thought 30 was old in eSports?",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOQ3AzT29OaGRaSFlqdFlGUklOUW0tYWdSMjlZREdwMlI1MkRHZ3RjVkFuNGhDQ29TaWhUcHQzNzU2d1UyTGwwZGk0T0lvOTBDVlhzUE5veHpFZEVtN2lsM2k1VEZRTlVHTFlQMVJ3dFRqekRLMnUyNjRwRQ?oc=5",
-          "source": "Google News: Tekken (EventHubs)",
-          "published": "2026-11-27T21:21:40.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Classic Tetris",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "2026 CTWC Brazil Regional: Timestamps",
-          "url": "https://tetrisinterest.com/2026-ctwc-brazil-regional-timestamps/",
-          "source": "Tetris Interest",
-          "published": "2026-11-27T23:13:40.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     }
   ],
   "quiet": [
     "AoE2",
+    "Classic Tetris",
     "Brood War",
     "Trackmania",
     "Warcraft III",

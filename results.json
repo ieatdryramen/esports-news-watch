@@ -1,103 +1,7 @@
 {
-  "generatedAt": "2026-11-28T20:49:54.566Z",
+  "generatedAt": "2026-11-29T01:45:27.356Z",
   "source": "start.gg",
   "completed": [
-    {
-      "eventId": "1760867",
-      "scene": "melee",
-      "game": "Super Smash Bros. Melee",
-      "tournament": "The Cashbox #49: Blitzbox Edition",
-      "event": "Melee Singles",
-      "entrants": 201,
-      "online": true,
-      "major": false,
-      "startAt": "2026-11-25T23:00:00.000Z",
-      "endAt": "2026-11-26T05:00:00.000Z",
-      "url": "https://www.start.gg/tournament/the-cashbox-49-blitzbox-edition/event/melee-singles",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "MF | KoDoRiN"
-        },
-        {
-          "placement": 2,
-          "name": "parry.gg | Ultra"
-        },
-        {
-          "placement": 3,
-          "name": "Brotherhood | Aklo"
-        },
-        {
-          "placement": 4,
-          "name": "BLE | Chem"
-        },
-        {
-          "placement": 5,
-          "name": "SDJ"
-        },
-        {
-          "placement": 5,
-          "name": "404Cray"
-        },
-        {
-          "placement": 7,
-          "name": "UMF | Agent"
-        },
-        {
-          "placement": 7,
-          "name": "Ginger"
-        }
-      ]
-    },
-    {
-      "eventId": "1759466",
-      "scene": "streetfighter",
-      "game": "Street Fighter 6",
-      "tournament": "TNS Street Fighter 6 #174",
-      "event": "Street Fighter 6",
-      "entrants": 138,
-      "online": true,
-      "major": false,
-      "startAt": "2026-11-26T01:00:00.000Z",
-      "endAt": "2026-11-26T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/tns-street-fighter-6-174/event/street-fighter-6",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "NoahTheProdigy"
-        },
-        {
-          "placement": 2,
-          "name": "Shine"
-        },
-        {
-          "placement": 3,
-          "name": "RobTV"
-        },
-        {
-          "placement": 4,
-          "name": "FightRise | Lazyboredom"
-        },
-        {
-          "placement": 5,
-          "name": "Squall"
-        },
-        {
-          "placement": 5,
-          "name": "STG | Dyloch"
-        },
-        {
-          "placement": 7,
-          "name": "ECHT | Young_matt_teen"
-        },
-        {
-          "placement": 7,
-          "name": "Elryonsof"
-        }
-      ]
-    }
-  ],
-  "live": [
     {
       "eventId": "1670560",
       "scene": "melee",
@@ -109,10 +13,59 @@
       "major": false,
       "startAt": "2026-11-28T11:30:00.000Z",
       "endAt": "2026-11-28T19:00:00.000Z",
-      "url": "https://www.start.gg/tournament/coin-cup-5-1/event/melee-singles"
+      "url": "https://www.start.gg/tournament/coin-cup-5-1/event/melee-singles",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "upgamer | Nicki"
+        },
+        {
+          "placement": 2,
+          "name": "skullbro"
+        },
+        {
+          "placement": 3,
+          "name": "Kellner"
+        },
+        {
+          "placement": 4,
+          "name": "Xin"
+        },
+        {
+          "placement": 5,
+          "name": "maxono"
+        },
+        {
+          "placement": 5,
+          "name": "alwaysairways"
+        },
+        {
+          "placement": 7,
+          "name": "Smash Hannover | Paul"
+        },
+        {
+          "placement": 7,
+          "name": "DeaconBlues"
+        }
+      ]
     }
   ],
-  "upcoming": [],
+  "live": [],
+  "upcoming": [
+    {
+      "eventId": "1625248",
+      "scene": "legacyfgc",
+      "game": "Virtua Fighter 5",
+      "tournament": "Drowning Pools 2026",
+      "event": "Virtua Fighter 5 R.E.V.O. World Stage - Hosted by Blessy",
+      "entrants": 21,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-05T13:30:00.000Z",
+      "endAt": "2026-12-05T22:00:00.000Z",
+      "url": "https://www.start.gg/tournament/drowning-pools-2026/event/virtua-fighter-5-r-e-v-o-world-stage-hosted-by-blessy"
+    }
+  ],
   "games": {
     "Super Smash Bros. Melee": [
       {
