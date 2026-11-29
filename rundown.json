@@ -1,24 +1,11 @@
 {
-  "generatedAt": "2026-11-29T01:45:34.476Z",
+  "generatedAt": "2026-11-29T09:30:57.608Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
       "storyCount": 12,
       "stories": [
-        {
-          "title": "Astralis defeat NAVI to enter 2-0 pool",
-          "url": "https://www.hltv.org/news/46087/astralis-defeat-navi-to-enter-2-0-pool",
-          "source": "HLTV news",
-          "published": "2026-11-28T13:43:00.000Z",
-          "score": 6.5,
-          "level": "possible",
-          "why": [
-            "comeback*",
-            "navi",
-            "astralis"
-          ]
-        },
         {
           "title": "PGL Major Stage 2 round 3 matchups set",
           "url": "https://www.hltv.org/news/46090/pgl-major-stage-2-round-3-matchups-set",
@@ -34,15 +21,25 @@
           ]
         },
         {
-          "title": "FURIA: CS2 Roster, Results and Trophies",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KcWFEaTFSdjdiOEJWdWNuUW13dTVISXU1WGxJVHVMSGpZa1JKRWtIcUUyOFp4VjQzSWtJdHJLNXJOWjJSYm80VUVweDlDcnJOcFZPOVNFNA?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-11-28T03:55:25.000Z",
-          "score": 5,
-          "level": "possible",
+          "title": "NAVI go 2-1 as BO1s conclude in Singapore",
+          "url": "https://www.hltv.org/news/46093/navi-go-2-1-as-bo1s-conclude-in-singapore",
+          "source": "HLTV news",
+          "published": "2026-11-29T08:03:00.000Z",
+          "score": 3,
+          "level": null,
           "why": [
-            "roster",
-            "furia"
+            "navi"
+          ]
+        },
+        {
+          "title": "Nemiga inch past 100 Thieves into 2-1 pool despite device masterclass",
+          "url": "https://www.hltv.org/news/46091/nemiga-inch-past-100-thieves-into-2-1-pool-despite-device-masterclass",
+          "source": "HLTV news",
+          "published": "2026-11-29T07:08:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "device"
           ]
         },
         {
@@ -101,15 +98,13 @@
           ]
         },
         {
-          "title": "FlyQuest send PARIVISION to the elimination zone in Singapore",
-          "url": "https://www.hltv.org/news/46089/flyquest-send-parivision-to-the-elimination-zone-in-singapore",
+          "title": "cobrazera on his second chance in MongolZ: \"I think I'm kind of lucky\"",
+          "url": "https://www.hltv.org/news/46094/cobrazera-on-his-second-chance-in-mongolz-i-think-im-kind-of-lucky",
           "source": "HLTV news",
-          "published": "2026-11-28T14:59:00.000Z",
-          "score": 2,
+          "published": "2026-11-29T08:27:00.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "pgl*"
-          ]
+          "why": []
         },
         {
           "title": "HLTV Awards: Women's categories paused for upcoming edition",
@@ -130,10 +125,10 @@
           "why": []
         },
         {
-          "title": "PARIVISION: Dota 2 and CS2 Rosters, Results and Trophies",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91WDhvQVJyUDhPUm1TTGRvQkN2RkFxOXNnSnlQQUxycHFMbG9Lb1ZXMDdKR0tyeGZTVVFHZXFiRDdINkNDck1Sa2hmZ2x6eXRqdFNoZUg1RWMxRzl2RlE?oc=5",
+          "title": "PUBG Gets Its Own Counter-Strike: 5v5 Demolition Mode Arrives on 2 December",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbGd4TTNKbkpTc0Q4Y3liejM1dEFOM3BObVNWSWw0WWpyZWQzVXV2VmlNeUlmbkZkZnNpdWg3TF9ybzJzdGJJMG9Ic0YxQWlvNFpkT2lFOUdMMEJuNHVOUDNoM3VxMzdJY01tZVRUQ3Ftb2h5QmJUZEc4OXVmMWdlMFduazFfeDZt?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-11-28T03:54:21.000Z",
+          "published": "2026-11-28T13:17:46.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -141,80 +136,19 @@
       ]
     },
     {
-      "scene": "Dota",
-      "storyCount": 7,
+      "scene": "Tekken",
+      "storyCount": 1,
       "stories": [
         {
-          "title": "EWC 2025 Dota 2 Results: Team Spirit Sweep Falcons",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWdTNUWTFGRWFnSkxCam5iNzI5MUJZeThEdmFtd21hcjVvM1hrY09BRy04ODFTZWYzSkRqakM4ejVBbnBzMXUtVnAxQnQtQ3V2TU4tQzRTbmczLThsYjUwV3FObzVBYzUwT19wZXNtTQ?oc=5",
-          "source": "Google News: Dota (TalkEsport)",
-          "published": "2026-11-28T05:24:23.000Z",
-          "score": 5,
-          "level": null,
-          "why": [
-            "team spirit",
-            "falcons"
-          ]
-        },
-        {
-          "title": "WESG: Every World Final, CS:GO and Dota 2 Champion",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rQ1lVbW1KUm4yX2tZc2M5OVRnQ2RVaEZGOU4xRnhRa2l6cEY0Y1lGQ25WQVNveVFOaTgwWjNvdVRWQU9ZUjlyUkNDXy1CZw?oc=5",
-          "source": "Google News: Dota (TalkEsport)",
-          "published": "2026-11-28T05:21:27.000Z",
+          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
+          "source": "Google News: Tekken (TechJuice)",
+          "published": "2026-11-28T12:27:27.000Z",
           "score": 4,
           "level": null,
           "why": [
-            "champion"
+            "wins"
           ]
-        },
-        {
-          "title": "EWC 2024 Dota 2 Results: Gaimin Gladiators Sweep Liquid",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEMUx3Mm9jUExsSWtjaEQwcUVxUmcxRFF3Wjk2eDdLR0s2N0dBd2x2cW9sT1U3YlZvYktlci1iSTRJQVlTaGlRTWlrVWhjbnBCRmpkN2htTlU1QlY0RXF2bW53cnEyZG5OQkNVNVZCUQ?oc=5",
-          "source": "Google News: Dota (TalkEsport)",
-          "published": "2026-11-28T05:16:56.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "gaimin gladiators"
-          ]
-        },
-        {
-          "title": "Team Spirit: CS2 and Dota 2 Rosters, Results and Trophies",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sVXd4OFdrc0o5V3NWY01ZMGJaTmNDc1g2Y2lsYktGZE82TjZQWlAwU21MY3pTc2M2OW11VmFRaGl2OVRfdmtXRVI2cFcxUXZwdWJHNFRFWS1jR2ljWGUw?oc=5",
-          "source": "Google News: Dota (TalkEsport)",
-          "published": "2026-11-28T03:54:09.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "team spirit"
-          ]
-        },
-        {
-          "title": "EWC 2026 Dota 2 Results: PARIVISION Win in Paris",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jREN6YzdidE9XVkozb285RUVxeFZ6VnhqcTVZVW95aklqOGJUXzhqem9Kd0FGWHdCcGh1ekRRb3FacndmTi1Da05HMlZfREhMR2pUck81RElQeVpFc1lPSy1aSUxndTMxb09KWlBRYw?oc=5",
-          "source": "Google News: Dota (TalkEsport)",
-          "published": "2026-11-28T05:24:20.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Aurora Gaming: CS2 and Dota 2 Rosters and Results",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Db3B5b3VvbUlDc3pqRmluSHJLX3lvUE5Ba09qalkxYmpXbVZJeHBnZGk5cFZicjlua3kyWlpVbXBkejNQVE4wZW5FaDBmUXlsTHpOZGdTWi0waU5OR0JJcjln?oc=5",
-          "source": "Google News: Dota (TalkEsport)",
-          "published": "2026-11-28T03:55:34.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "PARIVISION eliminates Aurora Gaming to stay alive at Dota 2 BLAST Slam 9",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS2hNYmszUEdxSEphMnhEU0IzZkdiekJPMS1CSmUwVXFUdXBSOFFwekFjc0w4RWhsVWZYOTBGYVRHUUFCaTVqd1VvZ1JTX3VIeUxMT1Q4TDJob0luYXh0ZlVFN2txUGc0RHhtLXZWek5IZnIwWnI3NGJYTHNocmY4X2l0SElVdkNoSkhuUUNOYw?oc=5",
-          "source": "Google News: Dota (Esports.gg)",
-          "published": "2026-11-28T02:42:59.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
@@ -236,6 +170,23 @@
       ]
     },
     {
+      "scene": "Dota",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Team Liquid earn berth in BLAST Slam IX’s upper-bracket final",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZFB0NktfYnp4ZDNLYzU1ZE5FQzlwU29kMGZuWFk3N3V1Mlk4bDNXTF9FMklMNE5pcjZ4emVmaFVpVlA5NXRvVllObmZMeGRsR2t1UVAycU5mMlBIMVJ1ZjZqNFhhcmxVN3cyRU5sMXhyaGQ5X29mb3ItWTJNZ2dOLWcweG5XWjF1Z3lDMER5TFFlRnNCWUdBT2VYMnQ5QQ?oc=5",
+          "source": "Google News: Dota (Field Level Media)",
+          "published": "2026-11-28T11:28:21.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "team liquid"
+          ]
+        }
+      ]
+    },
+    {
       "scene": "Legacy FGC",
       "storyCount": 2,
       "stories": [
@@ -243,7 +194,7 @@
           "title": "SNK World Championship 2026 Finals stream, early results ft Laggia, Xiaohai, Go1, Lauyagami, Kaiser666, Dany 'El Maza', Mi2ha4, Score, Madkof and more",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbUpyd2NucWp6c3lnR3R4N0s0a3Mwd1hvVDgtVUFSaDJYSEdSd0Z3aTgwNjJLLUwtb3A3MXJ5MlVrUzlrcHdLNE1Fd0lYQ1VkbHVMQktsVGZTd05mTU52Ty11WjRMcXZTV3c1SFUzYjd1RDFlY2dDazU5ajBVR1RLWkxWZnB0UQ?oc=5",
           "source": "Google News: Legacy FGC (EventHubs)",
-          "published": "2026-11-28T21:51:24.000Z",
+          "published": "2026-11-28T21:51:11.000Z",
           "score": 2,
           "level": null,
           "why": [
@@ -263,14 +214,14 @@
       ]
     },
     {
-      "scene": "Tekken",
+      "scene": "Classic Tetris",
       "storyCount": 1,
       "stories": [
         {
-          "title": "A 103-year-old grandmother from Japan is set to compete in a Tekken 8 tournament",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3JPZ21ZdHJ5Znd6Y2pMVXJRalB6Mk5oTWdkT2lEckVUZEdMVGFlbGpZX2FZdkRjUlhUcDRJUzlVeGROTHh2N3hUM3ZCdFhlV3pCbWZpVnhCVVFKcTEwcHFBOW1rVUowZ05nZktjLS1JSmx6TmN5elVQTmUxcjdwVGJVMWgtQ1k2cC1NeGZuNTI0MjFmTXc?oc=5",
-          "source": "Google News: Tekken (UkrMedia News)",
-          "published": "2026-11-28T07:14:22.000Z",
+          "title": "Classic Tetris World Championship: Format, Rules And Winners",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56RWswUjYwcFBUbGtMOTdiMGpabTIySHJpYnJvdzBkcXlRbDNlbUc3akxtTkROM1pVNkc1RXNlRzNjT2dlejVHTEVtcndkcFVkY2xIR0x5aU5IYmdnbHZ0bmZ1bUI3cVpvdVM5OEphTVo1V0t5VkRVaWJSQdIBgAFBVV95cUxOeEp5c1BwUUNfLWVwSlZReEV4MWl2am1QM2txY2VUcUdCOTIxdURMdVR5akxzbGN3Z1djSGJJcDd3M3B6NkR0YWozU3k1OVhLWm9oVUVId1lOdjJNXzgxOHdVbDdVREZCMlVCYVpRUXZnYXVqQ1Z0dUdiMl9LUTlsSg?oc=5",
+          "source": "Google News: Tetris (Sports Digest)",
+          "published": "2026-11-29T01:30:09.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -280,7 +231,6 @@
   ],
   "quiet": [
     "AoE2",
-    "Classic Tetris",
     "Brood War",
     "Trackmania",
     "Warcraft III",

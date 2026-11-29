@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:45:27.356Z",
+  "generatedAt": "2026-11-29T09:30:46.615Z",
   "source": "start.gg",
   "completed": [
     {
@@ -64,6 +64,19 @@
       "startAt": "2026-12-05T13:30:00.000Z",
       "endAt": "2026-12-05T22:00:00.000Z",
       "url": "https://www.start.gg/tournament/drowning-pools-2026/event/virtua-fighter-5-r-e-v-o-world-stage-hosted-by-blessy"
+    },
+    {
+      "eventId": "1663101",
+      "scene": "melee",
+      "game": "Super Smash Bros. Melee",
+      "tournament": "Cross Counter",
+      "event": "Singles",
+      "entrants": 127,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-05T18:00:00.000Z",
+      "endAt": "2026-12-06T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/cross-counter/event/singles"
     }
   ],
   "games": {
