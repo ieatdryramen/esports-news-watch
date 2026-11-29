@@ -1,22 +1,22 @@
 {
   "alerts": [
     {
-      "alertedAt": "2026-11-27T12:50:16.533Z",
-      "level": "possible",
-      "scene": "CS2",
-      "title": "Lynn Vision sweep Heroic to reach three wins in PGL Major Singapore Stage 1",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3MtSkhPVk1xT1o2eFVyN1Y1ODgyb2tfNEtGMC11Y3F2dno0UWlCRmNsZW1vdzR3VU1semlnZWk5ekY3WEFrR3hxR0llZGh4Zm80dXFKODdpVmZaYlFRU1kzWnBMejBYb25PYy1yN1VwOTc5cHRvLVFiNUlSMEk0ZEZFLUhfRkJoblJCUmU3N0dYbjJkak5URHdUZzJzT2lZN3ZMSEJwRW1GQXk1ZVFCalpTLW0?oc=5",
-      "source": "Google News: CS2 (Esports News UK)",
+      "alertedAt": "2026-11-29T18:13:56.357Z",
+      "level": "breaking",
+      "scene": "Street Fighter",
+      "title": "広島TEAM iXA | inaba wins World Warrior 2026 - Japan 5 (Street Fighter 6, 1355 entrants)",
+      "url": "https://www.start.gg/tournament/world-warrior-2026-japan-5/event/street-fighter-6",
+      "source": "start.gg",
       "outlets": [
-        "Esports News UK"
+        "start.gg"
       ],
-      "score": 6,
+      "score": 10,
       "why": [
-        "wins",
-        "pgl"
+        "tournament result",
+        "1355 entrants"
       ],
-      "summary": "",
-      "published": "2026-11-27T11:10:12.000Z"
+      "summary": "1. 広島TEAM iXA | inaba · 2. RIDDLE ORDER | Hikaru · 3. ZETA | Momochi · 4. REJECT | ひなお/Hinao · 5. backn · 5. VARREL | Wabiichi · 7. Red Bull | CR | Bonchan · 7. SBI | Hibiki",
+      "published": "2026-11-29T18:13:56.357Z"
     }
   ]
 }

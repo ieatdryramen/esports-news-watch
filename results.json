@@ -1,7 +1,101 @@
 {
-  "generatedAt": "2026-11-29T09:30:46.615Z",
+  "generatedAt": "2026-11-29T18:13:56.357Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1607681",
+      "scene": "streetfighter",
+      "game": "Street Fighter 6",
+      "tournament": "World Warrior 2026 - Japan 5",
+      "event": "Street Fighter 6",
+      "entrants": 1355,
+      "online": true,
+      "major": true,
+      "startAt": "2026-11-28T15:00:00.000Z",
+      "endAt": "2026-11-29T14:59:00.000Z",
+      "url": "https://www.start.gg/tournament/world-warrior-2026-japan-5/event/street-fighter-6",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "広島TEAM iXA | inaba"
+        },
+        {
+          "placement": 2,
+          "name": "RIDDLE ORDER | Hikaru"
+        },
+        {
+          "placement": 3,
+          "name": "ZETA | Momochi"
+        },
+        {
+          "placement": 4,
+          "name": "REJECT | ひなお/Hinao"
+        },
+        {
+          "placement": 5,
+          "name": "backn"
+        },
+        {
+          "placement": 5,
+          "name": "VARREL | Wabiichi"
+        },
+        {
+          "placement": 7,
+          "name": "Red Bull | CR | Bonchan"
+        },
+        {
+          "placement": 7,
+          "name": "SBI | Hibiki"
+        }
+      ]
+    },
+    {
+      "eventId": "1725698",
+      "scene": "tekken",
+      "game": "Tekken 8",
+      "tournament": "Pixel Tekken #250",
+      "event": "Singles",
+      "entrants": 68,
+      "online": false,
+      "major": false,
+      "startAt": "2026-11-29T04:30:00.000Z",
+      "endAt": "2026-11-29T12:00:00.000Z",
+      "url": "https://www.start.gg/tournament/pixel-tekken-250/event/singles",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "BFG | Chand_NY"
+        },
+        {
+          "placement": 2,
+          "name": "Yagami"
+        },
+        {
+          "placement": 3,
+          "name": "jojoscar63"
+        },
+        {
+          "placement": 4,
+          "name": "FAMILY | The Hangman Kid"
+        },
+        {
+          "placement": 5,
+          "name": "SIK | x_Brvno"
+        },
+        {
+          "placement": 5,
+          "name": "GRMA | xtramint"
+        },
+        {
+          "placement": 7,
+          "name": "DDD | CCC"
+        },
+        {
+          "placement": 7,
+          "name": "lol? | Mosman"
+        }
+      ]
+    },
     {
       "eventId": "1670560",
       "scene": "melee",
@@ -50,8 +144,35 @@
       ]
     }
   ],
-  "live": [],
+  "live": [
+    {
+      "eventId": "1764180",
+      "scene": "tekken",
+      "game": "Tekken 8",
+      "tournament": "GG & 5FM @ rAge 2026",
+      "event": "GG & 5FM @ rAge 2026 - Tekken 8",
+      "entrants": 64,
+      "online": false,
+      "major": false,
+      "startAt": "2026-11-29T10:00:00.000Z",
+      "endAt": "2026-11-29T16:00:00.000Z",
+      "url": "https://www.start.gg/tournament/gg-5fm-rage-2026/event/gg-5fm-rage-2026-tekken-8"
+    }
+  ],
   "upcoming": [
+    {
+      "eventId": "1754148",
+      "scene": "tekken",
+      "game": "Tekken 8",
+      "tournament": "PAKISTAN TEKKEN LEAGUE 2026 FINALE",
+      "event": "LAST CHANCE QUALIFIER (PLAYER CAP 128)",
+      "entrants": 124,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-05T08:00:00.000Z",
+      "endAt": "2026-12-06T15:00:00.000Z",
+      "url": "https://www.start.gg/tournament/pakistan-tekken-league-2026-finale/event/last-chance-qualifier-player-cap-128"
+    },
     {
       "eventId": "1625248",
       "scene": "legacyfgc",
