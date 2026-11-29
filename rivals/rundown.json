@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T09:31:00.813Z",
+  "generatedAt": "2026-11-29T18:14:10.466Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 9,
+      "storyCount": 7,
       "stories": [
         {
           "title": "100 Thieves Bow Out of the Marvel Rivals Ignite Grand Finals",
@@ -20,6 +20,18 @@
           ]
         },
         {
+          "title": "Marvel Rivals Ignite 2026: Grand Finals — revenge match against FlyQuest",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lNEozdzVuRURTZUFPTW5CMk11M2p5YkZSTUR1WW1rOFczbi1IWjhSZk54VFpZSjVyM3dLcjZtT1FvWUZyVXFRTGxJdndNR2Q5bUYwWEhhOTRDWTVJRHpZU1hoV3hULXdIOWJXZFNn?oc=5",
+          "source": "Google News: Rivals esports (Natus Vincere)",
+          "published": "2026-11-29T12:00:00.000Z",
+          "score": 6,
+          "level": "possible",
+          "why": [
+            "grand finals",
+            "grand finals"
+          ]
+        },
+        {
           "title": "Marvel Rivals Ignite Grand Finals 2026: Schedule, teams, results, and where to watch",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZnlnSHVGZ0NZQllNSXIyNHdaTWlvSEZYNFhpX0RVZkxSZFpjV2M1amw0a3JKeHVxczFLRDhkWHFRbUd4bHlLUm1pZ0tTdGl1ZTlUWjA0cWxyOFkyRTZLWVpmb25EN2M5LWhXQWhPdXR5bEdjLUlyNnNMd25DZW1XRlBaT0dOVHdWSHM4NkJTVzhyMmRDMktJWVpBRG9ETk1RMzVSRzFWQVFLX0g5?oc=5",
           "source": "Google News: Rivals esports (Esports.gg)",
@@ -32,25 +44,15 @@
           ]
         },
         {
-          "title": "Marvel Rivals Incursion Point: 18v18 Map, Arcade Event, Patch Notes – Esports News Network",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTGhLSW85R3lIeXR0d2xIUlVpQXpybE5CTUJXUE9kc0lvaE5KaVBZVWk2Y29fWWhpYjNLQ1FsSFExVnA1V19uanl1MXIyZVRySjc2MXVCZEdpd05JS1B5bHk3emE4RU5jOUsyM1pIRDd2bUdNMG5DMDNIY3l4VlVadG1UMA?oc=5",
-          "source": "Google News: Rivals patches (ESTNN)",
-          "published": "2026-11-28T14:41:00.000Z",
+          "title": "Marvel Rivals announces ATEEZ K-pop collaboration for Season 11",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDdFYi1IU2hjeXBvNFg3TF9IM0Zka043SWFhb2lTaTN2WHFtRzVQY0FEajh2UHJYX2ZmeGFpNEhlODMyOXlURG5oeUwtaDRqUVRyckozaUFRZE15MHdvVnJVR1hIY0N2WmFvTXNXM2Z6TDV0a0YxUjlYak5SbmNZYkhpQ0I4R08tZEQ3cjA3RQ?oc=5",
+          "source": "Google News: Rivals patches (Khel Now)",
+          "published": "2026-11-29T11:45:00.000Z",
           "score": 4,
           "level": null,
           "why": [
-            "patch notes"
-          ]
-        },
-        {
-          "title": "Marvel Rivals November 26 patch notes: Incursion Point and 18v18 mode unavailable on PS4",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Oc0pnbDlkYlNmbkprZ3Z0bFZzbFd1T1FNc2MwaU1IMGNuR25ZZXUyX2x1amVWVC1uSExHR2tOMmEyU25qamVrWjN3YlRqNkJtOGVUODhCOGxJRmlLbGx4N1RlZWgxaF8tN183UjJRZVdGTHVD?oc=5",
-          "source": "Google News: Rivals patches (jeu.video)",
-          "published": "2026-11-28T12:30:56.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "patch notes"
+            "announces",
+            "season"
           ]
         },
         {
@@ -77,30 +79,10 @@
           ]
         },
         {
-          "title": "Marvel Rivals takes another page from Overwatch's playbook, this time with a K-pop collab promoting its Avengers: Doomsday season",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOOUgyeFBsZ2VnekM3U3BHMXZiSXpsWlJNMDRGSUI3ZGhlUnVEMWRaMXBEUXFwNlllb0RIeFgyNWMtU19OX082LTlGMDJvd0xEODJwMFh1dW5HY09yMnlNZjRfNXJiME8xVklyb21ReHJlSW1qYXRpRkNPV0ZtZVFobkxpOGJZa3ZVR2ZMVGdRX252aHlhRXU2ZW5jQkhYUHBHdkhYa3NCY2ZiQXNqNHR6MlRGTGZFVTlLSkFjcWtycFMyMEdsN1d3b2R0bGVOdTNCSGVZdUxaeWFlaGVKTGtBcUx0THViajNKZHFCRHU1R0l5NnFuOGstSW5XZ3hRbGwxNXR0MHNXdjFSdDJqSXc?oc=5",
-          "source": "Google News: Rivals patches (GamesRadar+)",
-          "published": "2026-11-28T12:17:03.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "season"
-          ]
-        },
-        {
-          "title": "GamesRadar+: Marvel Rivals’ ATEEZ collab puts Doomsday on the playlist",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBnSl9aUjh6aGUwWlBic1RpbEVwc3JRZ0Q2UFlKZF91VDBEV3BUTmd5ZUdPRGhlTlZubVZfMk8zVl9DamN5V0hV?oc=5",
-          "source": "Google News: Rivals patches (Digg)",
-          "published": "2026-11-28T22:20:54.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals teams up with ATEEZ for K-pop collaboration",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YZ3JCTjJHSjVpMHUtWDY1a1lRTUNhX3VWQ1R0bzdIdlBMNldlNUFOUEJiWTZsTnZtLUtWX0d5eDFZOEs5MXdvdWpmSGljNG9jZ1BfOTBROWRMUGI3U0gyMHg0cll3N0U?oc=5",
-          "source": "Google News: Rivals esports (games.gg)",
-          "published": "2026-11-28T19:57:07.000Z",
+          "title": "Marvel Rivals Teams Up With ATEEZ for Doomsday Single on December 4",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNl9tbXYzS2hHcHJuWnltYzVfNGJTZXhoWXlRRlFOSEZGWWhxU0F1aFBiNGFtTDZUWUhXTGhFZHR6TzN1QUY3VjJTUWVheUJTZlRMNm10U0hvb2lMcHR1c3NpeFFRVjlibi1pa1VGX0czQjFwbEFqMUJNYzdBTDk4RlZUc2lDZ0N6bmRsVkRZWGdNZ192OFozeUM5Z25oZThZQ1RKcFo4R2lublMw?oc=5",
+          "source": "Google News: Rivals patches (KeenGamer)",
+          "published": "2026-11-29T17:55:36.000Z",
           "score": 1,
           "level": null,
           "why": []
