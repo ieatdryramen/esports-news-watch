@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:14:06.362Z",
+  "generatedAt": "2026-11-30T00:27:01.691Z",
   "windowHours": 24,
   "scenes": [
     {
@@ -73,7 +73,7 @@
     },
     {
       "scene": "CS2",
-      "storyCount": 10,
+      "storyCount": 11,
       "stories": [
         {
           "title": "On the ground at PGL Major Singapore Stage 2",
@@ -88,7 +88,7 @@
         },
         {
           "title": "PGL Singapore Major 2026 Stage 2 Day 2 Recap, Standings, and More",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzYmtINm43RDRyeEppNGNtd1F5R2l6NU1BWFo4Y0pyc0d4cThRZWRxajFubm4xUC1IWU1RWHl3R2JTLUVVeG82RHA1S0RTN2VrRUNvRmNxS21rdDB4QzJtamNNTlQ2aEJSRnI4SktrQmt1LXplYTBWVWpGb0NBbW8?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSGRVWlBhMm9tTmJVSlk1cFVSUTduQmg4dUFpUW5GWFRWREg4RE1TQUdvb0t5dTl2Q3VoQ0R5TUpnN1JDQlFOaU5XZXk5ME1GblFjdWhzQU9xakxXMEtVSmdQWV8tZ29WOWF5M0dfUWszckZoWjgya051NUVYbEQ2bQ?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
           "published": "2026-11-29T14:28:35.000Z",
           "score": 3,
@@ -120,17 +120,6 @@
           ]
         },
         {
-          "title": "Revitalized G2 march past 1win into Stage 3",
-          "url": "https://www.hltv.org/news/46097/revitalized-g2-march-past-1win-into-stage-3",
-          "source": "HLTV news",
-          "published": "2026-11-29T10:12:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "g2"
-          ]
-        },
-        {
           "title": "PARIVISION survive Imperial scare to live on in Singapore",
           "url": "https://www.hltv.org/news/46102/parivision-survive-imperial-scare-to-live-on-in-singapore",
           "source": "HLTV news",
@@ -140,6 +129,15 @@
           "why": [
             "record*"
           ]
+        },
+        {
+          "title": "VINI on inexperience: \"When the time started ticking down, they got really nervous\"",
+          "url": "https://www.hltv.org/news/46101/vini-on-inexperience-when-the-time-started-ticking-down-they-got-really-nervous",
+          "source": "HLTV news",
+          "published": "2026-11-29T18:30:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "stavn: \"adamb doesn't need a lot of resources, and you can always rely on him\"",
@@ -176,24 +174,15 @@
           "score": 1,
           "level": null,
           "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Legacy FGC",
-      "storyCount": 1,
-      "stories": [
+        },
         {
-          "title": "SNK World Championship 2026 Finals stream, early results ft Laggia, Xiaohai, Go1, Lauyagami, Kaiser666, Dany 'El Maza', Mi2ha4, Score, Madkof and more",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbUpyd2NucWp6c3lnR3R4N0s0a3Mwd1hvVDgtVUFSaDJYSEdSd0Z3aTgwNjJLLUwtb3A3MXJ5MlVrUzlrcHdLNE1Fd0lYQ1VkbHVMQktsVGZTd05mTU52Ty11WjRMcXZTV3c1SFUzYjd1RDFlY2dDazU5ajBVR1RLWkxWZnB0UQ?oc=5",
-          "source": "Google News: Legacy FGC (EventHubs)",
-          "published": "2026-11-29T09:00:54.000Z",
-          "score": 2,
+          "title": "Stage 2 at the Singapore Major: Glimpses of elite Counter-Strike, results, and recaps",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IN0tWOU4tTXpiYjdnbDh1Q1I4QnJkYnRNMVFaaEwycDdWeXpSVXEzME8xVFk0aEk4NFh5cWZNeU9KTm5DWkZBdGNGemRCbzJFWG9KX0tQajZFdlBWVjJrUHlYRmMzMDN5YVd4QzZNNVJ1djNPdUpGZ3UySmhpTEk?oc=5",
+          "source": "Google News: CS2 (Esports.gg)",
+          "published": "2026-11-29T14:14:03.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "xiaohai",
-            "-stream"
-          ]
+          "why": []
         }
       ]
     },
@@ -221,6 +210,7 @@
     "Warcraft III",
     "Street Fighter",
     "Tekken",
+    "Legacy FGC",
     "Quake",
     "Halo"
   ]
