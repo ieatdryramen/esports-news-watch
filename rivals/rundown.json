@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:27:07.329Z",
+  "generatedAt": "2026-11-30T08:55:03.771Z",
   "windowHours": 24,
   "scenes": [
     {
@@ -7,16 +7,40 @@
       "storyCount": 8,
       "stories": [
         {
-          "title": "100 Thieves Bow Out of the Marvel Rivals Ignite Grand Finals",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWWlBaWIxTXV5TUk3QVYtZnd0dnloUVVObUtsMWpvRGZRRUZkdG50YUFZTFN4NUFaTkhJRnFvZTdULVQ3UnI5MDI4VUttbmNYVWNlbFl4SmRjY3FaTFcyN1FMakdDOG0teWxUdGhPVWN3T0dWbG5xUDRudWF0bGxFdDNB?oc=5",
-          "source": "Google News: Rivals esports (Happy Gamer)",
-          "published": "2026-11-29T08:51:48.000Z",
-          "score": 8,
+          "title": "Marvel Rivals Season 11 Balance Changes: All Hero Buffs & Nerfs Explained",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NbGNySmczUXI0c09FRVE1bzBRc1Rqa0paUjFtWGdMYVdLSThXQ0MzWG9IMWNfTGtoT1hNdF9OTDJjV20takJGN1phUnNva2pWUEE?oc=5",
+          "source": "Google News: Rivals rosters (IMDb)",
+          "published": "2026-11-29T14:20:35.000Z",
+          "score": 7,
           "level": "breaking",
           "why": [
+            "balance",
+            "balance changes",
+            "season"
+          ]
+        },
+        {
+          "title": "Swamp Gaming Beat FlyQuest in Seven Maps to Win Marvel Rivals Ignite 2026 Grand Finals in Stockholm",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZXprbDlCUjZJN09rS3k2QVM4Q2JzaXR0bTcwSHNSTFhPZnlidGxRLXlSNGs5LVl1aTVtSjNXUVBSSzZRNERVdGxwb3BMODFmc29BSzY5bEZfZkJKZTJjRTJmUEVBcTA2b29VOWxhWWh6LXhRTEg5WXJDOV9UaVJ6MFd0ZFFJUGkwcUhYSm5xN3RuY3JXWG1udDBkM2hRM0RNdmlYR096eWEzM1d1a3pxWVN5RVEtRFNRR1FWclJpcVpKVVVCZFotdXJVVFUtbDQ?oc=5",
+          "source": "Google News: Rivals esports (The Daily Scrum News)",
+          "published": "2026-11-30T07:17:04.000Z",
+          "score": 6,
+          "level": "possible",
+          "why": [
             "grand finals",
+            "grand finals"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Ignite Grand Finals 2026: Schedule, teams, results, and where to watch",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZnlnSHVGZ0NZQllNSXIyNHdaTWlvSEZYNFhpX0RVZkxSZFpjV2M1amw0a3JKeHVxczFLRDhkWHFRbUd4bHlLUm1pZ0tTdGl1ZTlUWjA0cWxyOFkyRTZLWVpmb25EN2M5LWhXQWhPdXR5bEdjLUlyNnNMd25DZW1XRlBaT0dOVHdWSHM4NkJTVzhyMmRDMktJWVpBRG9ETk1RMzVSRzFWQVFLX0g5?oc=5",
+          "source": "Google News: Rivals esports (Esports.gg)",
+          "published": "2026-11-30T05:10:41.000Z",
+          "score": 6,
+          "level": "possible",
+          "why": [
             "grand finals",
-            "100 thieves"
+            "grand finals"
           ]
         },
         {
@@ -32,38 +56,14 @@
           ]
         },
         {
-          "title": "Marvel Rivals Ignite Grand Finals 2026: Schedule, teams, results, and where to watch",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZnlnSHVGZ0NZQllNSXIyNHdaTWlvSEZYNFhpX0RVZkxSZFpjV2M1amw0a3JKeHVxczFLRDhkWHFRbUd4bHlLUm1pZ0tTdGl1ZTlUWjA0cWxyOFkyRTZLWVpmb25EN2M5LWhXQWhPdXR5bEdjLUlyNnNMd25DZW1XRlBaT0dOVHdWSHM4NkJTVzhyMmRDMktJWVpBRG9ETk1RMzVSRzFWQVFLX0g5?oc=5",
-          "source": "Google News: Rivals esports (Esports.gg)",
-          "published": "2026-11-29T01:17:27.000Z",
-          "score": 6,
-          "level": "possible",
-          "why": [
-            "grand finals",
-            "grand finals"
-          ]
-        },
-        {
-          "title": "Marvel Rivals announces ATEEZ K-pop collaboration for Season 11",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDdFYi1IU2hjeXBvNFg3TF9IM0Zka043SWFhb2lTaTN2WHFtRzVQY0FEajh2UHJYX2ZmeGFpNEhlODMyOXlURG5oeUwtaDRqUVRyckozaUFRZE15MHdvVnJVR1hIY0N2WmFvTXNXM2Z6TDV0a0YxUjlYak5SbmNZYkhpQ0I4R08tZEQ3cjA3RQ?oc=5",
-          "source": "Google News: Rivals patches (Khel Now)",
-          "published": "2026-11-29T11:45:00.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "announces",
-            "season"
-          ]
-        },
-        {
-          "title": "Swamp Gaming Sweep FlyQuest 3-0, Reach Marvel Rivals IGNITE Grand Final",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMEFmWkpoMWFvVTRvQmg2NE1MamwwRjBYb2tmMUtWRmJvZmdpVDU4aXpSQUdxLWd2bk5vd2U4OFJVT2luUTJ4V3h3Tmg1cjFQWjJTUUxRVlpEUTBRb1U5cFo1ak9GNk00VGlVclZJNk50U0RBWG5taXFsQnFjNkVrOVBkd3BDS3BHX3NBeUFSUlBNUQ?oc=5",
-          "source": "Google News: Rivals esports (RG.org)",
-          "published": "2026-11-29T07:32:01.000Z",
+          "title": "Marvel Rivals Leak Lists New Magik, Storm and Human Torch Skins",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRUFfeXk2SDdLa0RHdklEZFFLbmlMN293d2x3X295R2M5YTJVQmtxcVRXbjNLUFItbHVjTzhjT3pOTDI3NXIyUDZwc0JXYzNudUhoM2hNWjhpNEN3ay1pd09NU0JuLWl2OUNENGtxYm5aQXdpZWg3eG5aM2NGemdUN0FhMzdqR1FGQ2pQX3FrWkRhZw?oc=5",
+          "source": "Google News: Rivals esports (Happy Gamer)",
+          "published": "2026-11-30T01:10:23.000Z",
           "score": 3,
           "level": null,
           "why": [
-            "grand final"
+            "leak"
           ]
         },
         {
@@ -87,7 +87,7 @@
         {
           "title": "Marvel Rivals Teams Up With ATEEZ for Doomsday Single on December 4",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNl9tbXYzS2hHcHJuWnltYzVfNGJTZXhoWXlRRlFOSEZGWWhxU0F1aFBiNGFtTDZUWUhXTGhFZHR6TzN1QUY3VjJTUWVheUJTZlRMNm10U0hvb2lMcHR1c3NpeFFRVjlibi1pa1VGX0czQjFwbEFqMUJNYzdBTDk4RlZUc2lDZ0N6bmRsVkRZWGdNZ192OFozeUM5Z25oZThZQ1RKcFo4R2lublMw?oc=5",
-          "source": "Google News: Rivals patches (KeenGamer)",
+          "source": "Google News: Rivals rosters (KeenGamer)",
           "published": "2026-11-29T17:55:36.000Z",
           "score": 1,
           "level": null,

@@ -1,6 +1,24 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-11-30T08:55:03.533Z",
+      "level": "possible",
+      "scene": "Marvel Rivals",
+      "title": "Swamp Gaming Beat FlyQuest in Seven Maps to Win Marvel Rivals Ignite 2026 Grand Finals in Stockholm",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZXprbDlCUjZJN09rS3k2QVM4Q2JzaXR0bTcwSHNSTFhPZnlidGxRLXlSNGs5LVl1aTVtSjNXUVBSSzZRNERVdGxwb3BMODFmc29BSzY5bEZfZkJKZTJjRTJmUEVBcTA2b29VOWxhWWh6LXhRTEg5WXJDOV9UaVJ6MFd0ZFFJUGkwcUhYSm5xN3RuY3JXWG1udDBkM2hRM0RNdmlYR096eWEzM1d1a3pxWVN5RVEtRFNRR1FWclJpcVpKVVVCZFotdXJVVFUtbDQ?oc=5",
+      "source": "Google News: Rivals esports (The Daily Scrum News)",
+      "outlets": [
+        "The Daily Scrum News"
+      ],
+      "score": 6,
+      "why": [
+        "grand finals",
+        "grand finals"
+      ],
+      "summary": "",
+      "published": "2026-11-30T07:17:04.000Z"
+    },
+    {
       "alertedAt": "2026-11-29T09:31:00.513Z",
       "level": "breaking",
       "scene": "Marvel Rivals",
@@ -18,27 +36,6 @@
       ],
       "summary": "",
       "published": "2026-11-29T08:51:48.000Z"
-    },
-    {
-      "alertedAt": "2026-11-28T04:06:00.143Z",
-      "level": "breaking",
-      "scene": "Marvel Rivals",
-      "title": "Marvel Rivals Ignite Grand Finals 2026 enters DreamHack Stockholm",
-      "url": "https://esports.gg/news/marvel-rivals/marvel-rivals-ignite-grand-finals-2026-dreamhack-stockholm/",
-      "source": "esports.gg",
-      "outlets": [
-        "esports.gg",
-        "Esports.gg",
-        "Natus Vincere"
-      ],
-      "score": 7,
-      "why": [
-        "grand finals",
-        "history*",
-        "grand finals"
-      ],
-      "summary": "The best Marvel Rivals teams in the world are duking it out to make esports history at DreamHack Stockholm 2026.",
-      "published": "2026-11-28T02:17:51.000Z"
     }
   ]
 }
