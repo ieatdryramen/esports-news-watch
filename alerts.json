@@ -1,6 +1,24 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-11-30T22:08:56.356Z",
+      "level": "possible",
+      "scene": "Dota",
+      "title": "Team Liquid beat Team Yandex 3-2 to win BLAST Slam Season 9 grand final",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGgwQnM5ZVdRa1o0dFNuYldZb09OSThTV2pOdFpFajRUYndEdkl1aHd2YllDYXEtZ1JpZnRuS3UxckFWdWFoV1YxdzFBVTExRExndXNnV3g2V3g3ejNwWGZQd05RWnFqV0lqSW1tMzNUbXdHckFMMWNHUnJXYlZ0S0Qyek9ZcU5zdTQ0SDRYbURPQWwyaWJudEdVWklYZ3NwNkptRHdwUEJCenNfRkFr?oc=5",
+      "source": "Google News: Dota (Esports News UK)",
+      "outlets": [
+        "Esports News UK"
+      ],
+      "score": 5,
+      "why": [
+        "grand final",
+        "team liquid"
+      ],
+      "summary": "",
+      "published": "2026-11-30T17:57:54.000Z"
+    },
+    {
       "alertedAt": "2026-11-29T18:13:56.357Z",
       "level": "breaking",
       "scene": "Street Fighter",

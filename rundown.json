@@ -1,58 +1,103 @@
 {
-  "generatedAt": "2026-11-30T08:54:59.605Z",
+  "generatedAt": "2026-11-30T22:09:06.465Z",
   "windowHours": 24,
   "scenes": [
     {
-      "scene": "CoD",
-      "storyCount": 3,
+      "scene": "CS2",
+      "storyCount": 15,
       "stories": [
         {
-          "title": "DreamHack announces 2027 tour: two CDL Majors, Anaheim return and Orlando debut",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52RzlHWXNQelBnVnNZRlJvdkFqZmtBdmp3QWVkVEhXN1ZsT3owVmZ6MXllcV9pYkpIWGZ2VVFxMUNpcHNxOVJEWWpDODBRUF9OeTkwaHhSNVNLdG1pbmc1WnNHblpHTmgwanR4X3MxTTluX250XzA5Qg?oc=5",
-          "source": "Google News: CoD (GINX TV)",
-          "published": "2026-11-30T08:07:18.000Z",
+          "title": "Liquid Knocked Out of PGL Major Singapore by MIBR",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRHFsQXNWSEMtUHZpZm5yUUZISzdjQ056ZnVDRVh3Nm81MDNuVXN4QXlsS3piZU83S1B3MllYbHA0dXZZOFNXNjAycGdYZnVQejI1dXB6bk5aNGdjeGtUTUF4WDNyOHRCc0RibFB1SHM3dnFLNVBOd2JKUkZtZUNVN1IzS1NqWk10bzlCY0lB?oc=5",
+          "source": "Google News: CS2 (EsportsBets.com)",
+          "published": "2026-11-30T08:14:27.000Z",
+          "score": 8,
+          "level": "breaking",
+          "why": [
+            "knocked out",
+            "liquid",
+            "pgl"
+          ]
+        },
+        {
+          "title": "The One, Astralis, Ninjas Advance at PGL Major",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRW52XzlNM1JJVm1NbWRHODN3dFRXUGNfbWt0NHhoeUQwYXd6OUFlemMyWWNnTGNHcGEwMlZ0LUl3R0RLcmtsVlhkai16TUt5MDdQekk5T2l5bjdRM0hQU3ZrZEtMaWtwV2FtZ3NHbVVBMTRQeld3b0FLS01fRzhXbXVVYXFwNFVjU1U5bnZBMA?oc=5",
+          "source": "Google News: CS2 (Wisevoter)",
+          "published": "2026-11-30T17:29:27.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "astralis",
+            "pgl"
+          ]
+        },
+        {
+          "title": "G2 lock Stage 3 at PGL Major Singapore with a 3-0 sweep led by NertZ’s 38 kills",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xVF9jUmo3X0s5YkV4ejZQYk9CSE9jQVk2MGVJMjVSc0txa3htLUVHOXVZcXg2YTJ0Q1NPanBUM0pOQV9FVUpzSUNULXJPOWhFc3NVUzZBNWtmZXhaWU94Wm9uTS1NR1lSM3JndUZoNDN6ZG5XejAyWWFNc2g?oc=5",
+          "source": "Google News: CS2 (Esports.gg)",
+          "published": "2026-11-30T13:16:33.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "g2",
+            "pgl"
+          ]
+        },
+        {
+          "title": "PGL Major Stage 2 round 5 matchups set",
+          "url": "https://www.hltv.org/news/46114/pgl-major-stage-2-round-5-matchups-set",
+          "source": "HLTV news",
+          "published": "2026-11-30T16:00:00.000Z",
           "score": 4,
           "level": null,
           "why": [
-            "return",
-            "announces"
+            "navi*",
+            "pgl"
           ]
         },
         {
-          "title": "DreamHack 2027 Tour Brings Two Call of Duty League Majors, a West Coast Return and a New Home in Orlando",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWVZPNHNkV2tMVWVNLU0yZEM2c1R4OGlzRUVoOWduZGVEUFphV1JNRXhxdDgwcXdIVnBZd1YtY1ROT214eWh2c0ZWZXNnNlFpLXNBNW9ZOTd1REEtb2szbEUzRndGWkwxVEFPTk5vOUVOUlJvNU14OWN6WXZnNW1VXy0xdktWTlJISkJpLVhWUW5hQzF1SEJoUg?oc=5",
-          "source": "Google News: CoD (TalkEsport)",
-          "published": "2026-11-29T15:13:04.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "return"
-          ]
-        },
-        {
-          "title": "Call of Duty League 2027: 8 Web3 Sportsbooks With CDL Markets",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb3FXQmhTVlh1bVJWRk16Z0NxNVFrSHJ2V28wRVlfU1hQSFNJYzU0QXpReGk3Ym52U0o3ZnBHRjhEdXVyUGJXSFFUOThQclh0cDRiM0RSWUdVVUZabEI1TW9TUkFHSXRGZkdGVGJOVzc2VWNwUTJUZmxDSlQ0Nk5ZdkE4ODRueGt6STFQbmF6UldWVGZheHRCQnhn?oc=5",
-          "source": "Google News: CoD (CryptoDaily)",
-          "published": "2026-11-29T20:20:10.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "CS2",
-      "storyCount": 11,
-      "stories": [
-        {
-          "title": "MIBR defeat Liquid to stay alive in Singapore",
-          "url": "https://www.hltv.org/news/46103/mibr-defeat-liquid-to-stay-alive-in-singapore",
+          "title": "siuhy: \"Now I'm able to lead the team in a way where I know that I can be very effective\"",
+          "url": "https://www.hltv.org/news/46112/siuhy-now-im-able-to-lead-the-team-in-a-way-where-i-know-that-i-can-be-very-effective",
           "source": "HLTV news",
-          "published": "2026-11-30T08:09:00.000Z",
+          "published": "2026-11-30T20:55:00.000Z",
           "score": 3,
           "level": null,
           "why": [
-            "liquid"
+            "astralis*",
+            "liquid*"
+          ]
+        },
+        {
+          "title": "On the ground at PGL Major Singapore Stage 2",
+          "url": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2",
+          "source": "HLTV news",
+          "published": "2026-11-30T20:30:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "pgl"
+          ]
+        },
+        {
+          "title": "syph0: \"We don't have pressure at the Major like we didn't have pressure at PGL Masters\"",
+          "url": "https://www.hltv.org/news/46105/syph0-we-dont-have-pressure-at-the-major-like-we-didnt-have-pressure-at-pgl-masters",
+          "source": "HLTV news",
+          "published": "2026-11-30T19:10:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "pgl"
+          ]
+        },
+        {
+          "title": "FalleN to continue playing after 2026",
+          "url": "https://www.hltv.org/news/46118/fallen-to-continue-playing-after-2026",
+          "source": "HLTV news",
+          "published": "2026-11-30T18:04:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "cancelled*"
           ]
         },
         {
@@ -67,88 +112,32 @@
           ]
         },
         {
-          "title": "On the ground at PGL Major Singapore Stage 2",
-          "url": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2",
+          "title": "Jame: \"We still haven't fully formed our vision of how we should play\"",
+          "url": "https://www.hltv.org/news/46113/jame-we-still-havent-fully-formed-our-vision-of-how-we-should-play",
           "source": "HLTV news",
-          "published": "2026-11-29T16:58:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
-          ]
-        },
-        {
-          "title": "PGL Major Stage 2 round 4 matchups set",
-          "url": "https://www.hltv.org/news/46099/pgl-major-stage-2-round-4-matchups-set",
-          "source": "HLTV news",
-          "published": "2026-11-29T13:56:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
-          ]
-        },
-        {
-          "title": "PARIVISION survive Imperial scare to live on in Singapore",
-          "url": "https://www.hltv.org/news/46102/parivision-survive-imperial-scare-to-live-on-in-singapore",
-          "source": "HLTV news",
-          "published": "2026-11-29T13:43:00.000Z",
+          "published": "2026-11-30T21:31:00.000Z",
           "score": 2,
           "level": null,
           "why": [
-            "record*"
+            "roster*"
           ]
         },
         {
-          "title": "VINI on inexperience: \"When the time started ticking down, they got really nervous\"",
-          "url": "https://www.hltv.org/news/46101/vini-on-inexperience-when-the-time-started-ticking-down-they-got-really-nervous",
+          "title": "JT: \"We have higher aspirations\"",
+          "url": "https://www.hltv.org/news/46104/jt-we-have-higher-aspirations",
           "source": "HLTV news",
-          "published": "2026-11-29T18:30:00.000Z",
-          "score": 1,
+          "published": "2026-11-30T17:26:00.000Z",
+          "score": 2,
           "level": null,
-          "why": []
+          "why": [
+            "liquid*"
+          ]
         },
         {
-          "title": "stavn: \"adamb doesn't need a lot of resources, and you can always rely on him\"",
-          "url": "https://www.hltv.org/news/46092/stavn-adamb-doesnt-need-a-lot-of-resources-and-you-can-always-rely-on-him",
+          "title": "sjuush: \"We always felt like we had the level of the tier-one teams\"",
+          "url": "https://www.hltv.org/news/46115/sjuush-we-always-felt-like-we-had-the-level-of-the-tier-one-teams",
           "source": "HLTV news",
-          "published": "2026-11-29T17:15:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Short news: Week 46",
-          "url": "https://www.hltv.org/news/46029/short-news-week-46",
-          "source": "HLTV news",
-          "published": "2026-11-29T16:52:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Lynn Vision CEO on pulling support for the team: \"They haven't fulfilled their potential\"",
-          "url": "https://www.hltv.org/news/46100/lynn-vision-ceo-on-pulling-support-for-the-team-they-havent-fulfilled-their-potential",
-          "source": "HLTV news",
-          "published": "2026-11-29T16:02:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "GUM: \"The pressure is from the expectation for better results, not from the org disbanding\"",
-          "url": "https://www.hltv.org/news/46096/gum-the-pressure-is-from-the-expectation-for-better-results-not-from-the-org-disbanding",
-          "source": "HLTV news",
-          "published": "2026-11-29T14:59:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Stage 2 at the Singapore Major: Glimpses of elite Counter-Strike, results, and recaps",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IN0tWOU4tTXpiYjdnbDh1Q1I4QnJkYnRNMVFaaEwycDdWeXpSVXEzME8xVFk0aEk4NFh5cWZNeU9KTm5DWkZBdGNGemRCbzJFWG9KX0tQajZFdlBWVjJrUHlYRmMzMDN5YVd4QzZNNVJ1djNPdUpGZ3UySmhpTEk?oc=5",
-          "source": "Google News: CS2 (Esports.gg)",
-          "published": "2026-11-29T14:14:03.000Z",
+          "published": "2026-11-30T22:06:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -157,8 +146,42 @@
     },
     {
       "scene": "Dota",
-      "storyCount": 4,
+      "storyCount": 8,
       "stories": [
+        {
+          "title": "Team Liquid beat Team Yandex 3-2 to win BLAST Slam Season 9 grand final",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGgwQnM5ZVdRa1o0dFNuYldZb09OSThTV2pOdFpFajRUYndEdkl1aHd2YllDYXEtZ1JpZnRuS3UxckFWdWFoV1YxdzFBVTExRExndXNnV3g2V3g3ejNwWGZQd05RWnFqV0lqSW1tMzNUbXdHckFMMWNHUnJXYlZ0S0Qyek9ZcU5zdTQ0SDRYbURPQWwyaWJudEdVWklYZ3NwNkptRHdwUEJCenNfRkFr?oc=5",
+          "source": "Google News: Dota (Esports News UK)",
+          "published": "2026-11-30T17:57:54.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "grand final",
+            "team liquid"
+          ]
+        },
+        {
+          "title": "Friendly Fire Teams Up with Esports Giant Team Liquid to Create Global Gaming Café Powerhouse",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOXAxTTJaajVHQ3JVRmlQQTk0cE50RTNmVS1DQTdyaUdEUW1CZmo2MjJqMVl3b19CN0c2TE5sWGFuY1VkVTA5ZVhaRmhoNVdrV0htNDB4UmlNekZvV21qTnAwbExfSjhrOE92cUE5X1pta1F4UmhJcUxHaXEzNjZjam0yNzZzZlBZZ0dlQ3o1SGtMWHlxUkw3OHdKTDBINDNCZkNIbVVuM2ZUeHlmVDhNcjJBMFNrT0x0cW5sejg0NnFEeHlZ0gHEAUFVX3lxTE45cDFNMlpqNUdDclVGaVBBOTRwTnRFM2ZVLUNBN3JpR0RRbUJmajYyMmoxWXdvX0I3RzZMTmxYYW5jVWRVMDllWFpGaGg1V2tXSG00MHhSaU16Rm9XbWpOcDBsTF9KOGs4T3ZxQTlfWm1rUXhSaElxTEdpcTM2NmNqbTI3NnNmUFlnR2VDejVIa0xYeXFSTDc4d0pMMEg0M0JmQ0htVW4zZlR4eWZUOE1yMkEwU2tPTHRxbmx6ODQ2cUR4eVk?oc=5",
+          "source": "Google News: Dota (Franchising.com)",
+          "published": "2026-11-30T16:39:24.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "team liquid"
+          ]
+        },
+        {
+          "title": "Team Liquid outlast Yandex for BLAST Slam IX crown",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX0otR01aVGVNWFZGcUltajhLLUMyLTVjbHpaYmhPdHVCdjZwTDZDODlwNlFjQUpXR3ppZE11YWJxVkxsQTgtRFB6WHlsRWQ0RGVsR1p0aENaclpiUWZDMllHUHYyOWdkeDVEVlp1dTBadndRUDcwUWZidFNrLWREUzc2eUtMRU05S05PdVJwMW8?oc=5",
+          "source": "Google News: Dota (Field Level Media)",
+          "published": "2026-11-30T09:25:49.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "team liquid"
+          ]
+        },
         {
           "title": "Team Liquid triumphs over Team Yandex to lift BLAST Slam 9 trophy",
           "url": "https://esports.gg/news/dota-2/team-liquid-wins-dota-2-blast-slam-9-trophy/",
@@ -171,15 +194,31 @@
           ]
         },
         {
-          "title": "1w Team knock PARIVISION out of BLAST Slam Season 9 with lower bracket sweep",
-          "url": "https://esports-news.co.uk/2026/11/29/1w-team-knock-parivision-out-of-blast-slam-season-9-with-lower-bracket-sweep/",
-          "source": "Esports News UK",
-          "published": "2026-11-29T11:06:54.000Z",
-          "score": 3,
+          "title": "Dota 2 BLAST SLAM IX Review",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaWF3X1lIVTgxMzRoREhlQ1ZPVGI3LTFHbFF3VWtHNGltYklXUXVYRmxEcEl3X1RobXdpcWtlZDA5dVM4WV9McVA3ZWc0RlMwT2NibzE2dTlTY19fWWZCRnYzWTdrVndlX2NWdXRTSUdkbnhtOWU5XzVzXzg0VzRUZ0JmV1NkRk9RTVdKYUJoOEhJV0RS?oc=5",
+          "source": "Google News: Dota (EGamersWorld)",
+          "published": "2026-11-30T17:34:24.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "upset*"
-          ]
+          "why": []
+        },
+        {
+          "title": "BLAST SLAM Dota 2 2027: Lockout Rule, $3M, Malta Finals",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUEg3Mk92Y3BybE5pNGZqMlNYNnFPd3MyRURRejQ0Si1kZi1JWWRodnRrc2gzUVZLdlU0QjJJbjJhYk04djJJbWZ4OGc4QlI0ejVycVNpN0FGNkNNVG81LWQ3bkxQT3drRjYwdUNHMktranh4NkZ2cllWclM4ZEp2bmJ2eUpjRGMz?oc=5",
+          "source": "Google News: Dota (destroy all fanboys!)",
+          "published": "2026-11-30T13:54:22.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "BLAST Shakes Up Competitive Dota 2 With Lockout Draft Format",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Pb1NGMjRNa0ZKdnAza05PWGYzdnlzN2w2OEduaHhvaFNRVFJWOU55MndGV2tYcy1neExrdlVrR2ladWlILUxselFSbTU4NHZsT0NvRnBXeEVsdDhUekRkMHU1TTRvVHRIREY0UWRPU2hnX3VfZ0Y5LTNEWXk?oc=5",
+          "source": "Google News: Dota (TalkEsport)",
+          "published": "2026-11-30T10:57:59.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "BLAST’s new Dota 2 Lockout Draft could take 48 heroes off the table by Game 3",
@@ -189,17 +228,59 @@
           "score": 1,
           "level": null,
           "why": []
-        },
+        }
+      ]
+    },
+    {
+      "scene": "Tekken",
+      "storyCount": 2,
+      "stories": [
         {
-          "title": "Liquid - TY, November 29, 2026 - match stream, live broadcast - BLAST Slam #9 - Dota 2",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeUl2aDEtVElxbmJxa3F0ZnVWLWJUMHExMGp1WGRQeUUyencybGxxY29HTnBHb3ZvV2llRkY5aWZLUnozQ0RVUmZIYVRBUVB1YVF4WjBHTThjcWJocnc1MUR2b0NTZWZxZjYzOXAtWGRzR2lWQWowZkw3RTByUVJCYTFuVW1YX2lodXc?oc=5",
-          "source": "Google News: Dota (escorenews.com)",
-          "published": "2026-11-29T14:33:13.000Z",
-          "score": 0,
+          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
+          "source": "Google News: Tekken (TechJuice)",
+          "published": "2026-11-30T06:53:44.000Z",
+          "score": 4,
           "level": null,
           "why": [
-            "-stream"
+            "wins"
           ]
+        },
+        {
+          "title": "103-year-old Japanese granny training for Tekken fighting video game tournament [Video]",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZUo5a2Qxc2tPbERjdkpLMk9Va2lNby1jQUd5U0FRVlRvNFRqQVJUWUVpWmVUWEYyNXpKd2xuQURSUng2MzhPcWFnNF9FOVFVb1lhRWdRX21leTJCQlpIZWpWWmZ1Z2VlSklYdUpGdWJRX0FGR2VvTndzSzZ3V0pXVkVpeGRUSVdNdzNsY2YtVzIxdEx4MDE3M2NRZ3lDQ1lEbzR6eklENnRpVTVINDIta3c1dDhHRTNmazRVWNIBwgFBVV95cUxQcU0ydzg4MVhHQ3ZDRVNnWG0tV2NhdVpSYkpRQks4RFJfdW5jQWdVdjBiMU5BdXdzSzE0bldzZ25wdERJS0h0WEF4RFB1RWpmQWZ1M0t6eUhsQzZXdkVJRVhOSVYtYU9EZndrVzhqdHVkUm5DTXRtVF9HLWUwWVljR3R4Unh3RjJwWWtKSE91TmthZktjdFl3NXN6VUpScDdycjl2RTlleEFEUk9kQkRCM3M2b0ZQeXltX1VEYWRrZWY3Zw?oc=5",
+          "source": "Google News: Tekken (SoraNews24)",
+          "published": "2026-11-30T01:00:28.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
+    },
+    {
+      "scene": "CoD",
+      "storyCount": 2,
+      "stories": [
+        {
+          "title": "DreamHack announces 2027 tour: two CDL Majors, Anaheim return and Orlando debut",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52RzlHWXNQelBnVnNZRlJvdkFqZmtBdmp3QWVkVEhXN1ZsT3owVmZ6MXllcV9pYkpIWGZ2VVFxMUNpcHNxOVJEWWpDODBRUF9OeTkwaHhSNVNLdG1pbmc1WnNHblpHTmgwanR4X3MxTTluX250XzA5Qg?oc=5",
+          "source": "Google News: CoD (GINX TV)",
+          "published": "2026-11-30T08:07:18.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "return",
+            "announces"
+          ]
+        },
+        {
+          "title": "DreamHack Unveils Four Stop 2027 Tour With Two Call of Duty League Majors and Orlando Debut",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHlWdmx4Q3dzUElLcmZuMHlOZEdxenZvdmcya2JvaXFKMTg4VWNZQjNBN2tlSEc5SUd5cmZmd2paWkRMMk5oaW5DVmMtWkdNRU5EbVY1R0otbktCUl9UY2ZrN0p4Y3Q2M2hrYnE1ZHRsSm9wNkp2YnI3NUkwLXhrRGRwRk9pQkFaamZzcEh5MklXOHYwSUx2S0NfLUJiUVliaU5uUU1Ib1V5dVRhMkhfRXRFQUgxTVN3dUJuTlV2SnBpcmxv?oc=5",
+          "source": "Google News: CoD (The Daily Scrum News)",
+          "published": "2026-11-30T16:08:36.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     },
@@ -212,21 +293,6 @@
           "url": "https://tetrisinterest.com/2026-ctwc-colombia-regional-timestamps/",
           "source": "Tetris Interest",
           "published": "2026-11-30T05:42:39.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Tekken",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "103-year-old Japanese granny training for Tekken fighting video game tournament [Video]",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZUo5a2Qxc2tPbERjdkpLMk9Va2lNby1jQUd5U0FRVlRvNFRqQVJUWUVpWmVUWEYyNXpKd2xuQURSUng2MzhPcWFnNF9FOVFVb1lhRWdRX21leTJCQlpIZWpWWmZ1Z2VlSklYdUpGdWJRX0FGR2VvTndzSzZ3V0pXVkVpeGRUSVdNdzNsY2YtVzIxdEx4MDE3M2NRZ3lDQ1lEbzR6eklENnRpVTVINDIta3c1dDhHRTNmazRVWNIBwgFBVV95cUxQcU0ydzg4MVhHQ3ZDRVNnWG0tV2NhdVpSYkpRQks4RFJfdW5jQWdVdjBiMU5BdXdzSzE0bldzZ25wdERJS0h0WEF4RFB1RWpmQWZ1M0t6eUhsQzZXdkVJRVhOSVYtYU9EZndrVzhqdHVkUm5DTXRtVF9HLWUwWVljR3R4Unh3RjJwWWtKSE91TmthZktjdFl3NXN6VUpScDdycjl2RTlleEFEUk9kQkRCM3M2b0ZQeXltX1VEYWRrZWY3Zw?oc=5",
-          "source": "Google News: Tekken (SoraNews24)",
-          "published": "2026-11-30T01:00:28.000Z",
           "score": 1,
           "level": null,
           "why": []
