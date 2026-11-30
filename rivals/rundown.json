@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T18:14:10.466Z",
+  "generatedAt": "2026-11-30T00:27:07.329Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 7,
+      "storyCount": 8,
       "stories": [
         {
           "title": "100 Thieves Bow Out of the Marvel Rivals Ignite Grand Finals",
@@ -56,18 +56,6 @@
           ]
         },
         {
-          "title": "Marvel Rivals Announces ATEEZ K-Pop Collab for ‘Doomsday’ Single",
-          "url": "https://insider-gaming.com/marvel-rivals-ateez-collab-season-11/",
-          "source": "Insider Gaming",
-          "published": "2026-11-28T21:44:55.000Z",
-          "score": 3.5,
-          "level": null,
-          "why": [
-            "announces",
-            "season*"
-          ]
-        },
-        {
           "title": "Swamp Gaming Sweep FlyQuest 3-0, Reach Marvel Rivals IGNITE Grand Final",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMEFmWkpoMWFvVTRvQmg2NE1MamwwRjBYb2tmMUtWRmJvZmdpVDU4aXpSQUdxLWd2bk5vd2U4OFJVT2luUTJ4V3h3Tmg1cjFQWjJTUUxRVlpEUTBRb1U5cFo1ak9GNk00VGlVclZJNk50U0RBWG5taXFsQnFjNkVrOVBkd3BDS3BHX3NBeUFSUlBNUQ?oc=5",
           "source": "Google News: Rivals esports (RG.org)",
@@ -77,6 +65,24 @@
           "why": [
             "grand final"
           ]
+        },
+        {
+          "title": "Marvel Rivals Ranks in Order: Full Rank System Explained",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaGh0dkNpVVVFcXF3X0twVy1HMEo0cHpseUVaZzBzSms1ZzR3SVFudU40SEJwQkpOOTdVRHIxTjdaOUlScFpYU3luOC1WMmg3alNFRk0zRHBPNFcxS2Z0OVdONDM3X2psOFF4Mk50aWdiTzF1TzlNc3YyUDFscDJVaWpLRnRrNzRNTmtWbC14dTJTMms?oc=5",
+          "source": "Google News: Rivals esports (games.gg)",
+          "published": "2026-11-29T22:41:10.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals New Characters: All 55 Heroes by Role",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDhJZlo5Zi1RRmlSUVZjdjRrTUFWNVRqOWxjMVJTbkkxRVVWeW1RRWxfUllmWElzZnhjSGRHU2VjZE5YbzZwSXhNTlpFSWlDLVZXSjh5RGk2T2UxTWhaODJ2RnZscHFOMGdFZ3JfWGVVVThJeGZnbEF3RVdocTNIdk03UENicHdx?oc=5",
+          "source": "Google News: Rivals esports (games.gg)",
+          "published": "2026-11-29T22:28:10.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "Marvel Rivals Teams Up With ATEEZ for Doomsday Single on December 4",

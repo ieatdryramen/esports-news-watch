@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:14:12.889Z",
+  "generatedAt": "2026-11-30T00:27:11.152Z",
   "windowHours": 24,
   "scenes": [
     {
@@ -7,13 +7,17 @@
       "storyCount": 1,
       "stories": [
         {
-          "title": "Marvel Tokon stories",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kRkRTVENhOXcta2dkQ01uN2cwN1ZFN0xoQS0wTGdQUDNtcVJjeDc5cFJPVzMwYVozQ3ZVRXFuSmFZcjNubHN5cWFjOUQ4SWFDTHlxeFBhc3h3NW9LQVdmbHAwbkE?oc=5",
-          "source": "Google News: EventHubs/Dot/Dashfight (EventHubs)",
-          "published": "2026-11-28T21:13:50.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
+          "title": "Evo Japan 2027 confirms its lineup with seven games and Marvel Tokon as debutant",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMmZXVFV6bmh5cG1OMmhuQnM0RnN5SzExd0RwajB6dlFBM24wUXhzODVsVmo4YVhnTmlDc3hNV0VxSjhMSDQ0MTdsTHFKZnJmSXJ1c3lWb1l3M2Ntb0lhcGxGUlJSQzg4LWxYOFVTdU52ZXJQUXh2Vy1xUEZqRUFUT1cxNTQ0QVFGc1J3blFPM0NTV1JDTHFwd0dHeGJCdFZobHdBa2VaUWxjN0dHak1PTzR3?oc=5",
+          "source": "Google News: Tokon (Foro3D)",
+          "published": "2026-11-29T16:30:42.000Z",
+          "score": 7,
+          "level": "breaking",
+          "why": [
+            "evo",
+            "evo",
+            "evo japan"
+          ]
         }
       ]
     }
