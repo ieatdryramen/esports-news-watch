@@ -1,21 +1,28 @@
 {
-  "generatedAt": "2026-12-01T10:56:19.409Z",
+  "generatedAt": "2026-12-02T08:40:27.764Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Tokon",
-      "storyCount": 1,
+      "storyCount": 2,
       "stories": [
         {
-          "title": "Marvel Tokon: Fighting Souls Unveils ‘Phoenix Cyclops’ as the First Year 1 DLC!",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU1FZa3I4WkFTMjAycEZ6YzFZWThkOWlyUllxOXh0Uzc4RjMtSGFUQ3lpaEFXUmRJX1FWbTNrVVFvdTllTWdTYUx3S3IydWI1WTJQV0Q2WnlvbFA2UGIwOHZjeFBfUVpMRi15N2ZBUjNlNnN5VGdPS0FFV1VrcVZWQ0pTZVI1alkwMmdWLUc5WUtLQjN3N2ZGTFFNQ1pKRmNkcWZN?oc=5",
-          "source": "Google News: Tokon (TechJuice)",
-          "published": "2026-11-30T17:30:06.000Z",
-          "score": 4,
+          "title": "Marvel Tōkon: Fighting Souls, Guilty Gear: Strive producer Takeshi Yamanaka to lead Arc System Works' new Studio Takumi",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdjItUnBvczlkXzBVbHBkUHBwYTR6SElic2FQNTAtcll2RUdMU2R0Uk8zR2dfSVFvNjh0ZWFzTEpQQXk3YUtpZHdkYWtpZ3RESFVBVUM2d2lyRUREM0gxZnRIZ1VrdlRxU0lqNUpOZUhWRGtSeFpQUXRlU2MzaF9LZFd1bXVlN3JXRGVhYlV4NldnUUxtejI2UXJzNDZuQmtCVUROOXN4S2N6WVotbklnaDJNaHRnaS1YbzAtZGdRazVGNEIxN1ZhcVdxbGh3Q2laSGVQNDFIS2o1dkpTY2hYak56OTduVm8?oc=5",
+          "source": "Google News: Tokon (AUTOMATON)",
+          "published": "2026-12-02T03:43:25.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "dlc"
-          ]
+          "why": []
+        },
+        {
+          "title": "The Marvel Tokon: Fighting Souls player count on PS5 is very likely a lot lower than previously expected",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcUh3U2JudU1jaDl5MVlkNUMyUFhUSlRWRXYwSElsNnFPSHg4Q1FBcVBnNnhmbVRtZktXMWhwQmM4Y3g1OE15LU1nVUhONGh5UWxtLWRzSTNEMVdrRzBUYTJJeElPeEtOTlBXVWJhbzh2QmV3Qm5yQmc0OFpTU2o0TlFtUUtvS00?oc=5",
+          "source": "Google News: Tokon (EventHubs)",
+          "published": "2026-12-01T20:53:03.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     }

@@ -1,40 +1,29 @@
 {
-  "generatedAt": "2026-12-01T10:56:16.949Z",
+  "generatedAt": "2026-12-02T08:40:24.499Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 3,
+      "storyCount": 2,
       "stories": [
         {
-          "title": "Fluxo W7M Win FFWS Global Finals 2026, NAVI Finishes Third at Marvel Rivals Ignite 2026 Grand Finals, Todd Howard: Most of Bethesda Is Working on The Elder Scrolls VI — News Digest for November 30",
-          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOWTZ3WWFHZ1ZEV2U3T1NPYTVXUnVNaU5EQ0UtLWpueEFMVHJZZzVOS0w1Z0l3cWdUbkFGWlBsb0lSVEZUUjdJalBnMnB6TWJ4SkZ1czY3TjV3Smt3aW5CTFZvajJnRkM0Z1NSSEZZaURGTE5WSmNsSzNIeVl2RzRfd2dtRDliZnpsTmlSUVJfT1dTMzlPT1g1elNoM3poSVJCeTlNVFRKMEdaS2M1Y3FJbmV0OW1xanF1Q2g2aXpHS05sWDA3VFpZZlVaTFIxalpIVnk4WTNGankwTUZKR00yTExtcGhMV2hncHZodFV3MXpBTU11RUstT0N1YVlCNjE1N3FkZE5ubERXMlJKZ2dzNVM5RTNTOGxEMXZXQUtLa1IyRWkzTk91UG4tcGFJalVlRkVqbW4zbVM0YmNWRWlQSmt5R2ZqYVY3WEtNTzhR0gHOAkFVX3lxTE5ZNndZYUdnVkRXZTdPU09hNVdSdU1pTkRDRS0tam54QUxUcllnNU5LTDVnSXdxZ1RuQUZaUGxvSVJURlRSN0lqUGcycHpNYnhKRnVzNjdONXdKa3dpbkJMVm9qMmdGQzRnU1JIRllpREZMTlZKY2xLM0h5WXZHNF93Z21EOWJmemxOaVJRUl9PV1MzOU9PWDV6U2gzemhJUkJ5OU1UVEowR1pLYzVjcUluZXQ5bXFqcXVDaDZpekdLTmxYMDdUWllmVVpMUjFqWkhWeThZM0ZqeTBNRkpHTTJMTG1waExXaGdwdmh0VXcxekFNTXVFSy1PQ3VhWUI2MTU3cWRkTm5sRFcyUkpnZ3M1UzlFM1M4bEQxdldBS0trUjJFaTNOT3VQbi1wYUlqVWVGRWptbjNtUzRiY1ZFaVBKa3lHZmphVjdYS01POFE?oc=5",
-          "source": "Google News: Rivals esports (Players)",
-          "published": "2026-12-01T03:31:00.000Z",
+          "title": "Marvel Rivals Ignite 2026 Grand Finals hits record 104,302 PV",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TOGtCa1IxS3o2MDhZdVBxTlhZNmtRa05xdlljQzBPek9uOW9FR3lqTmMwcXZNZEVQUXI2eHlTNjJGQjlUYndaTmd3QkdsMGtHVFFGTm1fby1ub3FLUkFqdS10U0hSdUR4a1BmU3RvSTFzOGtMc3NYd3h3?oc=5",
+          "source": "Google News: Rivals esports (Esports Charts)",
+          "published": "2026-12-01T17:45:48.000Z",
           "score": 8,
           "level": "breaking",
           "why": [
             "grand finals",
-            "grand finals",
-            "navi"
+            "record",
+            "grand finals"
           ]
         },
         {
-          "title": "Marvel Rivals Leak Points to a Possible Doomstadt Map",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RYkRraGRKamktRUpkNDJMb0w1cUd0Wmc0XzlJdXRDZkxOWEc0UFRRSzI3M3lPdDlqT0R2dzFOV1o0WnJ1WXZWSXFac0JBUVh5emFUU1h6a2RQZzZkTTNHV3Q2bEJGVW5LaGxRb0xSRXg?oc=5",
-          "source": "Google News: Rivals esports (Happy Gamer)",
-          "published": "2026-11-30T18:51:53.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "leak"
-          ]
-        },
-        {
-          "title": "Marvel Rivals Is Reportedly Easing Some Ghost Works Arcade Challenges",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1V1oyaEpta3Rjdm1Ob2JublhuUDNBMTR4QktvcDNRUHpUaVlYWGhOVlVwRmlhX2JzUlk0N2JjZUhFSEhQZ0ludG5ZSUEzZnRZZDVxdFZqbDUzblJMSUotamVwVDZHNHdrbHFtYWgxemZoYlhscjc3ZUUyZlZsLU0?oc=5",
-          "source": "Google News: Rivals esports (Happy Gamer)",
-          "published": "2026-11-30T19:18:33.000Z",
+          "title": "Marvel Rivals Assemble Code: How to Use It and Get Rewards",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNWZXU2tBeHRUY1prRV85OHFwREF6eTlBMUxLWUtSZWF6Q3EtaEdjN3dMQnFyQTdfaW5sRVdTNTVLc0VNY2U4TlJlekVhSklsT0d1WUtJeW5IZ053QU90Skx4WmpfQ0M3Q01INW96ZVNBT283ckltS0I2Wi1HWUZCVm9YRzJpRjAxUURhb05GNy1nUQ?oc=5",
+          "source": "Google News: Rivals patches (games.gg)",
+          "published": "2026-12-01T19:23:21.000Z",
           "score": 1,
           "level": null,
           "why": []
