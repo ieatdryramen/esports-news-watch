@@ -1,6 +1,44 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-02T08:40:11.316Z",
+      "level": "breaking",
+      "scene": "CS2",
+      "title": "karrigan: \"I have no intention of retiring\"",
+      "url": "https://www.hltv.org/news/46138/karrigan-i-have-no-intention-of-retiring",
+      "source": "HLTV news",
+      "outlets": [
+        "HLTV news"
+      ],
+      "score": 7,
+      "why": [
+        "retiring",
+        "karrigan"
+      ],
+      "summary": "\"I'm still hungry to compete and motivated to win,\" the Danish captain added.",
+      "published": "2026-12-02T07:41:00.000Z"
+    },
+    {
+      "alertedAt": "2026-12-02T08:40:11.316Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "Falcons begin Major title defense with victory over 100 Thieves",
+      "url": "https://www.hltv.org/news/46136/falcons-begin-major-title-defense-with-victory-over-100-thieves",
+      "source": "HLTV news",
+      "outlets": [
+        "HLTV news"
+      ],
+      "score": 5.5,
+      "why": [
+        "won*",
+        "champions*",
+        "iem*",
+        "cologne major*"
+      ],
+      "summary": "The IEM Cologne Major champions won their first-ever Cache game.",
+      "published": "2026-12-02T07:04:00.000Z"
+    },
+    {
       "alertedAt": "2026-11-30T22:08:56.356Z",
       "level": "possible",
       "scene": "Dota",
@@ -17,24 +55,6 @@
       ],
       "summary": "",
       "published": "2026-11-30T17:57:54.000Z"
-    },
-    {
-      "alertedAt": "2026-11-29T18:13:56.357Z",
-      "level": "breaking",
-      "scene": "Street Fighter",
-      "title": "広島TEAM iXA | inaba wins World Warrior 2026 - Japan 5 (Street Fighter 6, 1355 entrants)",
-      "url": "https://www.start.gg/tournament/world-warrior-2026-japan-5/event/street-fighter-6",
-      "source": "start.gg",
-      "outlets": [
-        "start.gg"
-      ],
-      "score": 10,
-      "why": [
-        "tournament result",
-        "1355 entrants"
-      ],
-      "summary": "1. 広島TEAM iXA | inaba · 2. RIDDLE ORDER | Hikaru · 3. ZETA | Momochi · 4. REJECT | ひなお/Hinao · 5. backn · 5. VARREL | Wabiichi · 7. Red Bull | CR | Bonchan · 7. SBI | Hibiki",
-      "published": "2026-11-29T18:13:56.357Z"
     }
   ]
 }

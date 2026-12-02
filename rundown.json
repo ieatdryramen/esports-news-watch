@@ -1,132 +1,143 @@
 {
-  "generatedAt": "2026-12-01T10:56:12.923Z",
+  "generatedAt": "2026-12-02T08:40:20.006Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 16,
+      "storyCount": 17,
       "stories": [
         {
-          "title": "The One, Astralis, Ninjas Advance at PGL Major",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRW52XzlNM1JJVm1NbWRHODN3dFRXUGNfbWt0NHhoeUQwYXd6OUFlemMyWWNnTGNHcGEwMlZ0LUl3R0RLcmtsVlhkai16TUt5MDdQekk5T2l5bjdRM0hQU3ZrZEtMaWtwV2FtZ3NHbVVBMTRQeld3b0FLS01fRzhXbXVVYXFwNFVjU1U5bnZBMA?oc=5",
+          "title": "karrigan: \"I have no intention of retiring\"",
+          "url": "https://www.hltv.org/news/46138/karrigan-i-have-no-intention-of-retiring",
+          "source": "HLTV news",
+          "published": "2026-12-02T07:41:00.000Z",
+          "score": 7,
+          "level": "breaking",
+          "why": [
+            "retiring",
+            "karrigan"
+          ]
+        },
+        {
+          "title": "Falcons begin Major title defense with victory over 100 Thieves",
+          "url": "https://www.hltv.org/news/46136/falcons-begin-major-title-defense-with-victory-over-100-thieves",
+          "source": "HLTV news",
+          "published": "2026-12-02T07:04:00.000Z",
+          "score": 5.5,
+          "level": "possible",
+          "why": [
+            "won*",
+            "champions*",
+            "iem*",
+            "cologne major*"
+          ]
+        },
+        {
+          "title": "A new chapter: Vavada becomes MOUZ’s official partner for Counter-Strike",
+          "url": "https://www.dexerto.com/sponsored/a-new-chapter-vavada-becomes-mouzs-official-partner-for-counter-strike-3432174/",
+          "source": "Dexerto",
+          "published": "2026-12-01T16:30:01.000Z",
+          "score": 5.5,
+          "level": "possible",
+          "why": [
+            "signed*",
+            "official",
+            "mouz"
+          ]
+        },
+        {
+          "title": "OG CS2 Roster Released as Organization Pauses Operations: Reports",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQXZRa2hodW5FdEtoLXp2ODlCTXdTeFhsUkhQZzhIdm80NWdpMF9sQU5XOENzbERXRU5DSDVtTzdFeWM2TS10bW9XQVd1RHcwbTZDZHM4dVRZSjU1ZjZfOTdxTHZQRGotRjlxOXFYRWZpX0pyYWZ3cGxzbDZIVFJ6NDBfdw?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-01T13:13:53.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "roster",
+            "released"
+          ]
+        },
+        {
+          "title": "Beyond Film and TV: the CS2 Major in Singapore That’s Turning Everyone’s Heads",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc2lIb3R0eFBWVUpzOHFYZmM2NTlkYzhRbTlUNjVta3NGSEZzWVEySG9jUjV6OWRoWEFwODhzbjkzZGFvbzNMMS1ONmNJYjgwZTc0NTJDS0lwS1pENlUzUjM1R0FjR3Zwank1alNYcE9aLVpIdllsOVBOV1pEazNkaG9kU3hESGpfNU92WnVtbVRWTUJ6aklfZ0RoWTRvem1PRVdMdHZhaw?oc=5",
+          "source": "Google News: CS2 (Comic Basics)",
+          "published": "2026-12-02T05:16:53.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "cs2 major"
+          ]
+        },
+        {
+          "title": "On the ground at PGL Major Singapore Stage 3",
+          "url": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
+          "source": "HLTV news",
+          "published": "2026-12-02T04:47:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "pgl"
+          ]
+        },
+        {
+          "title": "CS2: FUT Esports, G2 Esports lead the eight teams heading to Singapore Major Stage 3",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLWVBUFJsY3FabEliSHBGTk9RWGVqWXBhMFN5MXBpUWRjN3FRZEkyNmhTR1d6WWdNVGphZWpQcTl1M0Jqdy1vYzFvYWNiTC1wOGt4NFdxdkV0YUtjVmwzd0VBMFVzTzk5cWlLcE9XWmpGbThUbkh0ZDg0bTBmZG1Qck9mNFNJQ3F0SmVvbXhxNHI0bVZnTTBvbUwtTjBqdWZsRHViOURDNjRiei1Dei1KUFl0aUpoYjN4UjlKMXJhNzUtZzUwMDZkMm4wSnVESGc?oc=5",
+          "source": "Google News: CS2 (GosuGamers)",
+          "published": "2026-12-01T15:23:58.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "g2"
+          ]
+        },
+        {
+          "title": "OG Terminates Counter-Strike Roster, Pauses CS Ops",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXYtaGI5WS1paTZIS0lEc05RNm5HUTV3c254OEY0U244Y3FXUXUzOXVPVlN3MGdYTEhFMlgyS01ZcU9XVjFaM3lXc2sxTUVpZFRPa0hXdlBQbGhHZ05pMFE1dWlyR0RESFN0X0pCUWtMMzc3TUF4bVBreHY2ZDJaUVF6MkhWazFUTHBlaHVwZ05LMG1ocjRJ?oc=5",
           "source": "Google News: CS2 (Wisevoter)",
-          "published": "2026-11-30T17:29:27.000Z",
-          "score": 5,
+          "published": "2026-12-01T14:00:18.000Z",
+          "score": 3,
           "level": null,
           "why": [
-            "astralis",
-            "pgl"
+            "roster"
           ]
         },
         {
-          "title": "G2 lock Stage 3 at PGL Major Singapore with a 3-0 sweep led by NertZ’s 38 kills",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xVF9jUmo3X0s5YkV4ejZQYk9CSE9jQVk2MGVJMjVSc0txa3htLUVHOXVZcXg2YTJ0Q1NPanBUM0pOQV9FVUpzSUNULXJPOWhFc3NVUzZBNWtmZXhaWU94Wm9uTS1NR1lSM3JndUZoNDN6ZG5XejAyWWFNc2g?oc=5",
+          "title": "Stage 3 unleashes the “true” CS2 Major in Singapore: Stream, matchups, bracket results",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQckVXbmZkWjE3MVRHNUFXelJJVjF0bWhnODNVaUxjQUg4X2UtSmU2VG9HNW51VVE2ZG5uNXRubzVldnhsVm9rRThaYnVTM0tOTG54NldLSnIySnhOcDBZdzM2dXB4aVlsaVE2OUJwUjdwSVRJeDlHNzJIM0lwTm5hb3FqdTJlczBSbk9seENPcw?oc=5",
           "source": "Google News: CS2 (Esports.gg)",
-          "published": "2026-11-30T13:16:33.000Z",
-          "score": 5,
-          "level": null,
-          "why": [
-            "g2",
-            "pgl"
-          ]
-        },
-        {
-          "title": "siuhy: \"Now I'm able to lead the team in a way where I know that I can be very effective\"",
-          "url": "https://www.hltv.org/news/46112/siuhy-now-im-able-to-lead-the-team-in-a-way-where-i-know-that-i-can-be-very-effective",
-          "source": "HLTV news",
-          "published": "2026-11-30T20:55:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "astralis*",
-            "liquid*"
-          ]
-        },
-        {
-          "title": "On the ground at PGL Major Singapore Stage 2",
-          "url": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2",
-          "source": "HLTV news",
-          "published": "2026-11-30T20:30:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
-          ]
-        },
-        {
-          "title": "syph0: \"We don't have pressure at the Major like we didn't have pressure at PGL Masters\"",
-          "url": "https://www.hltv.org/news/46105/syph0-we-dont-have-pressure-at-the-major-like-we-didnt-have-pressure-at-pgl-masters",
-          "source": "HLTV news",
-          "published": "2026-11-30T19:10:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
-          ]
-        },
-        {
-          "title": "FalleN to continue playing after 2026",
-          "url": "https://www.hltv.org/news/46118/fallen-to-continue-playing-after-2026",
-          "source": "HLTV news",
-          "published": "2026-11-30T18:04:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "cancelled*"
-          ]
-        },
-        {
-          "title": "Jame: \"We still haven't fully formed our vision of how we should play\"",
-          "url": "https://www.hltv.org/news/46113/jame-we-still-havent-fully-formed-our-vision-of-how-we-should-play",
-          "source": "HLTV news",
-          "published": "2026-11-30T21:31:00.000Z",
+          "published": "2026-12-02T06:23:34.000Z",
           "score": 2,
           "level": null,
           "why": [
-            "roster*"
+            "cs2 major",
+            "-stream"
           ]
         },
         {
-          "title": "Short news: Week 47",
-          "url": "https://www.hltv.org/news/46117/short-news-week-47",
+          "title": "B1ad3: \"Nowadays mentality and mindset is one of the most crucial aspects in the game because all teams are equal in a lot of stuff\"",
+          "url": "https://www.hltv.org/news/46131/b1ad3-nowadays-mentality-and-mindset-is-one-of-the-most-crucial-aspects-in-the-game-because-all-teams-are-equal-in-a-lot-of-stuff",
           "source": "HLTV news",
-          "published": "2026-12-01T10:20:00.000Z",
+          "published": "2026-12-01T21:01:00.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "navi*"
+          ]
+        },
+        {
+          "title": "OG Terminates CS2 Contracts and Pauses Counter Strike Division",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15WUJRVHAtX3E3SmdZMGt6N0dDVERnMlV6YjZpZGswUkR4UTZka0E4RmM3dzJyS3VfX1d5bWd5VU1OZ3VDOE9Pb3JNWGEtODhHa01heXlWTnZxQmtfRHNMRExoeF9LQQ?oc=5",
+          "source": "Google News: CS2 (Demokratis.co.id)",
+          "published": "2026-12-02T07:35:04.000Z",
           "score": 1,
           "level": null,
           "why": []
         },
         {
-          "title": "Sources: OG set to release team",
-          "url": "https://www.hltv.org/news/46122/sources-og-set-to-release-team",
+          "title": "Nemiga fight back to defeat BETBOOM in Stage 3 opener",
+          "url": "https://www.hltv.org/news/46137/nemiga-fight-back-to-defeat-betboom-in-stage-3-opener",
           "source": "HLTV news",
-          "published": "2026-12-01T09:55:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Nemiga come back from 0-7 to secure Stage 3 spot over MIBR",
-          "url": "https://www.hltv.org/news/46120/nemiga-come-back-from-0-7-to-secure-stage-3-spot-over-mibr",
-          "source": "HLTV news",
-          "published": "2026-12-01T08:15:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "From Counter-Strike to Brawl Stars, Asia can fill arenas. Where do the next pros come from?",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQejQxaFRYT1NmS1RCTjF1RE8zVjR3aEg2d0xyam9uNVlYMEF4ZUhLMlhFSUtWSUN1RVNtV0w2LUNyYndLZmRXM0hFV3RLeGd3RVQtTjF1Sk1iWUpZZGlaeVhOWG5KTUVfamowUzRDRC0zSzZ0ZmZaZ3RLOFBoWlJ3QkZFaG50VVJNV2xpRTN4ZUMwZ2Z5NnpTNzVBaDFPRHYzdW02MkZrQ2Y4NzJDZTdiTmd2a2RTRlFEMXZMdk5B?oc=5",
-          "source": "Google News: CS2 (HardwareZone)",
-          "published": "2026-12-01T06:14:44.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "The Romanian Company Behind Counter-Strike’s Singapore Major",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBONWRsLU9EakVPdU5jRTBpREtBQkR0elMtV1NZd0diWU1jM01HS2ZudGMwVTVkYVd0bDVQS3NQOVdKbnZCbHRZQlRJWGowZVFZYkRtM1o4MWxJZXZTNGF6YWdXY2dUUzFQMXBmRDhadnp2dzdRNUE?oc=5",
-          "source": "Google News: CS2 (Grit Daily News)",
-          "published": "2026-12-01T02:41:27.000Z",
+          "published": "2026-12-02T07:12:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -135,36 +146,73 @@
     },
     {
       "scene": "Dota",
-      "storyCount": 6,
+      "storyCount": 5,
       "stories": [
         {
-          "title": "Team Liquid beat Team Yandex 3-2 to win BLAST Slam Season 9 grand final",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGgwQnM5ZVdRa1o0dFNuYldZb09OSThTV2pOdFpFajRUYndEdkl1aHd2YllDYXEtZ1JpZnRuS3UxckFWdWFoV1YxdzFBVTExRExndXNnV3g2V3g3ejNwWGZQd05RWnFqV0lqSW1tMzNUbXdHckFMMWNHUnJXYlZ0S0Qyek9ZcU5zdTQ0SDRYbURPQWwyaWJudEdVWklYZ3NwNkptRHdwUEJCenNfRkFr?oc=5",
+          "title": "100 Thieves down FlyQuest in three maps to set up Falcons clash at PGL Major",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOEdCTldLQjhadExJbmhIeXNyS1FnSmxoMHJoYjVoRGVzc05ENXV1RUoycjRJa2pxeHpWVGFLYks4dVBSMzVfcjdGcFRpUUdUeFJoUVNNS1dxS2ZoekJEV2tHMnpNOFJfUVV1Y2JhanpPUzRxSDB6WXJyTkVvNFMwLTdxaXJpVFBYZkZFMHhlTGI4X1ZsY1hpX2stR2FHb3ZXSWw0M255Zm5TUXVKeF9NanBzVURYZw?oc=5",
           "source": "Google News: Dota (Esports News UK)",
-          "published": "2026-11-30T17:57:54.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "grand final",
-            "team liquid"
-          ]
-        },
-        {
-          "title": "Team Liquid beats Yandex 3-2 to win BLAST SLAM IX after Last Chance escape",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRExiSVpuM3l1dEtlZFdhbU9URWxMTXZJWE1fbUR1RU1LTkpHcEVBTGp5ZVJBVzhmMWJDM0I2U2g2T1Z0VW50Y0tzRGtSbDVVcnVFWWhlRFdWS1JTXzM4TDltSUctMWxyeGt2U0RXaU1TaEotLXptcnl6MUNDUUFfTHM5N1l6eE9JN2lYRVVIOTZ2Zm81dGhlVzYyenVnZDlvTXBrLVpsc0JGUWt3R295Ng?oc=5",
-          "source": "Google News: Dota (Esports.net)",
-          "published": "2026-12-01T07:27:56.000Z",
+          "published": "2026-12-01T17:31:47.000Z",
           "score": 3,
           "level": null,
           "why": [
-            "team liquid"
+            "falcons"
           ]
         },
         {
-          "title": "BLAST Announces Four Dota 2 Tournaments for 2027 and Unveils New Lockout Draft Format",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY0VqT1YxUTdLNTZaalQ4SFNDa2dwZHJHSkIwbVptNjMxdEp5RzRwSXg3UUgzVkMwbTFoMXlJMnpraHA2WjIxWG16ZlNqa0hhS0lMbXYyVEU4a1Q3U1lPOE5XMTNJaFpNbktGOXJmMlY1N3hzUGRsWF81MlBJZGRLQ2lqQ09hd0hiVC1MbTItUjM0Q3BONlNaNXVVUlRjMkV1aGNWZ0d3ZnY0M0hrMFA3TkR6NGQzcWFWUDlNZVN5M3nSAcABQVVfeXFMUGNFak9WMVE3SzU2WmpUOEhTQ2tncGRyR0pCMG1abTYzMXRKeUc0cEl4N1FIM1ZDMG0xaDF5STJ6a2hwNloyMVhtemZTamtIYUtJTG12MlRFOGtUN1NZTzhOVzEzSWhaTW5LRjlyZjJWNTd4c1BkbFhfNTJQSWRkS0NpakNPYXdIYlQtTG0yLVIzNENwTjZTWjV1VVJUYzJFdWhjVmdHd2Z2NDNIazBQN05EejRkM3FhVlA5TWVTeTN5?oc=5",
+          "title": "Is The “Big Three” Reign Over? - DreamLeague Season 30 Power Rankings",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWXcwbGlxUlQzRWRIN3FFSGxBRTIzQ2xNdHFrNnVoU0hKSlpWSjQxam51Z2dkYnlieHFGRl9Nd0dfUnM4MWQxN1Bxd2lDQ2V5QWl1OHVuYVY0U196cTNlNElqcE5SekNMWVluWnhfODlwTFd1UUtsaGJ2WDIxa0JnT3NIY2gxd193NnNSSl9XUEpCTUp5VHVYVnRKMGw2WnlsN3c?oc=5",
+          "source": "Google News: Dota (Hotspawn)",
+          "published": "2026-12-01T17:19:33.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "dreamleague"
+          ]
+        },
+        {
+          "title": "NAVI, Team Lynx, and IC x Insanity to Compete at DreamLeague Season 30: Tournament Preview",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc19mc3ltWmdGUHVoMzNMZVZoSVhHbkhPMU4wZDRPYWsyczA5NzY3YzBIVXg1VmZPdXB4Z1BGRTNrOTJCdHpVbFFGVFJXZUR4eE1BTldGQ2RPUUJNQ1B2dXZCdnBKRFAxRUl5OWJJUFczU1ZPdFlZR1hxNGtiSHlGcmRKYnRqZ0tWaXVmb1pwTFBKWTF1WjNSdUFYUzR5YkdkdTNrZE9vXzVlUFNERDBBYTVTR3c0UWYtV0FV0gHDAUFVX3lxTE1wX0Y0eHp5VzlJYldMNGFlQVI2eC1YZmpHekk4dUNoODY4N2lFVG5rbDZZdFdCSEdYb1Fhb3lMWUVhaW9HYUQ1LVF0dWxPU3pMLWVNdE15MG94MjRnZ1pjSFRMakp0VmtNQVlydVhqZzRISDFrb0RVS1RNMWhHb0FxbUFXNFhUNmE3akgyMVZkY1R6bXhxQnNxMEFobWJ2YVd0TzJkZU1WTUFMSXZtRk5zN00yOUtjMHo3MGNnU0lFNEF6MA?oc=5",
           "source": "Google News: Dota (Players)",
-          "published": "2026-12-01T04:31:00.000Z",
+          "published": "2026-12-01T15:07:44.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "dreamleague"
+          ]
+        },
+        {
+          "title": "Dota 2 Tournament Final Packed the Arena and Ended in a Thrilling Battle",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRzZRZVBIU2VjWjJ5dkNCN2wzY000SWZFQWN6T0JqYW5ZVjh3Tm5MT01JR2NNaENEbktFajZINnJ0eFUtWUNLQTcxQVIzSm9HX0s5QW5uS3VLeU1nYk9oVEV0am9pbmpTNlhvbFZ1R25OMG9JZ0huVUZfUk1fVGppb0phOVhWaUpqSmdGWF9BdVBnQXZVeXY0UFZ4LS1paTA1U1o5NEtn?oc=5",
+          "source": "Google News: Dota (Белорусский национальный технический университет)",
+          "published": "2026-12-01T13:29:23.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "DreamLeague Season 30: Schedule, Format, Teams, and Predictions",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN1JHcjlKbHYtTGVibUdEa0FNeFl5VGZpV0lDdjJ2a0ZpNF9wLWd6bnFHRW9IV0s2Um1CbVJIUC1wNVd3SlZ4NURhSXF5UjFIb2dWMnJaWXc0a08tWlgwQzdDMmYxbkhBdjlnbzV6OTNSbUxHY1R1Q05xZml5cHlVLWhWOXIwWHYzSWUwMkVtNF9aZUpWNmhaNy1JblRlQi1makVTN3BtMnh1UGVJVXFkWGI5OVlXcUdXUkQ1V3FZUy02bzBBUV9MZg?oc=5",
+          "source": "Google News: Dota (GosuGamers)",
+          "published": "2026-12-01T09:13:47.000Z",
+          "score": 1,
+          "level": null,
+          "why": [
+            "dreamleague",
+            "-schedule"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "CoD",
+      "storyCount": 2,
+      "stories": [
+        {
+          "title": "Call of Duty League announces start of its 2027 season",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqM2NiWHBMeXZIa2VPaFAzcXVXbTBqVEtOZXlpVUhQRk50ZG85U0ZCLUVlbkNqZWtFMW1hWDk2X3BybllBbjc4?oc=5",
+          "source": "Google News: CoD (Digg)",
+          "published": "2026-12-01T09:46:23.000Z",
           "score": 3,
           "level": null,
           "why": [
@@ -172,87 +220,32 @@
           ]
         },
         {
-          "title": "Lockout Format (Fearless Draft) to debut at BLAST SLAM X Dota event",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kRXR4THltWkVCRk40dmhwZ2FTR0wzOTdCYzU0ZEs5bnkycXM5UU9GeUNZRzM4UjlUTFVFNEtSaXhsbml1YTFMMENYbmZDY3hoSlVqek1BdVdSRTUz?oc=5",
-          "source": "Google News: Dota (WIN.GG)",
-          "published": "2026-12-01T01:10:49.000Z",
-          "score": 1,
+          "title": "Call of Duty League 2027 Pick'Ems return, CDL Moshpit sneaks into Season 1 Reloaded",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTEw3dVNBU0p2XzZ5YVYxNzVZV1BmU3IxV2xVMEpSZmpkbG9MQmtWZlZhRmJYYWxyenZxN1E5Y3V4UFN4cTByU3VzSUxYUXB5XzF2dUc3Yzl3WTh4clpvbXcyU2VXelJJUW1HYzdZSEY3eExGR0xJRHBocTRKMzBuNlJRV3c3RTlOUllmV3h0UDdERXE1RjBkS1MzTDZ2Q2k1ckp2djhPMndJUE0xSWNtcg?oc=5",
+          "source": "Google News: CoD (GamingTrend)",
+          "published": "2026-12-01T19:33:36.000Z",
+          "score": 2,
           "level": null,
-          "why": []
-        },
-        {
-          "title": "Dota 2 BLAST SLAM IX Review",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaWF3X1lIVTgxMzRoREhlQ1ZPVGI3LTFHbFF3VWtHNGltYklXUXVYRmxEcEl3X1RobXdpcWtlZDA5dVM4WV9McVA3ZWc0RlMwT2NibzE2dTlTY19fWWZCRnYzWTdrVndlX2NWdXRTSUdkbnhtOWU5XzVzXzg0VzRUZ0JmV1NkRk9RTVdKYUJoOEhJV0RS?oc=5",
-          "source": "Google News: Dota (EGamersWorld)",
-          "published": "2026-11-30T17:34:24.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "BLAST SLAM Dota 2 2027: Lockout Rule, $3M, Malta Finals",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUEg3Mk92Y3BybE5pNGZqMlNYNnFPd3MyRURRejQ0Si1kZi1JWWRodnRrc2gzUVZLdlU0QjJJbjJhYk04djJJbWZ4OGc4QlI0ejVycVNpN0FGNkNNVG81LWQ3bkxQT3drRjYwdUNHMktranh4NkZ2cllWclM4ZEp2bmJ2eUpjRGMz?oc=5",
-          "source": "Google News: Dota (destroy all fanboys!)",
-          "published": "2026-11-30T13:54:22.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
+          "why": [
+            "return"
+          ]
         }
       ]
     },
     {
       "scene": "Street Fighter",
-      "storyCount": 2,
+      "storyCount": 1,
       "stories": [
         {
-          "title": "Details Announced for the “Tokyo eSports Festa 2027”! Six competitive tournaments—including “Street Fighter VI”—and a game development contest will be held",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UNU1zNC1uaWhaRllPNm00SmptMWFYbk04a0VtdTZHX1VRSVR5NEU3SXk0QUh3bVpzV3dwdXdZNTVyTTU4Wmh5ZVl5Z2wtYUZZcjBTTG9GZHBra0ZidVQxTWNpajF0ZzFrcjQ3bzhYZkp0WFBoVDJobVgyTmnSAXxBVV95cUxPVDVNczQtbmloWkZZTzZtNEpqbTFhWG5NOGtFbXU2R19VUUlUeTRFN0l5NEFId21ac1d3cHV3WTU1ck01OFpoeWVZeWdsLWFGWXIwU0xvRmRwa2tGYnVUMU1jaWoxdGcxa3I0N284WGZKdFhQaFQyaG1YMk5p?oc=5",
-          "source": "Google News: Street Fighter (Saiga NAK)",
-          "published": "2026-12-01T03:00:49.000Z",
-          "score": 3,
+          "title": "Street Fighter 6 - Official Ed & Lily Outfit 4 Trailer",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZkYtZHQzRWd4MzdSaWJxOTBxZ1pKdHdDUFU5dTRaRy1haE9HVWVrSVpNZktGUzhnS3gwQklMRTh6TnV5VFlnYVhkTDR3MWNsYXlXM3M5aHVCOE9PNnN6aWluNEZZaGQwaXZDLU1UREYwRndPbkFhU0g4WjVqem13eGNPTQ?oc=5",
+          "source": "Google News: Street Fighter (IGN)",
+          "published": "2026-12-01T11:33:00.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "announced"
+            "official"
           ]
-        },
-        {
-          "title": "Street Fighter Lands on Digital After Disappointing Box Office Run",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRWY5Umd0dG1Ldm9hZ2Q5N0t3Y3NEZFpiSVJjajVBcVJvek1VdTlkcGJmaXItRXBrM3VVYW9SRUpWWlFWM0ZzNjQzRHBoTmUwYmtmT1E2cGRtQTNjamJhaTFJaVBmckU3MlE2dVh4b3BQTDhEaTJSTmpBQXY4MXhYdGRhRmwzdXY3dHNiRUZYeFQ4ZkpibHF0Q3plTUgxdmF3QVgxMjFEeTV1U01vR2FuMHlrSQ?oc=5",
-          "source": "Google News: Street Fighter (IGN Southeast Asia)",
-          "published": "2026-12-01T06:00:27.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Tekken",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Arslan to participate, SOOP Tekken League 2026 STL Season 2 kicks off",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iUENUQnI4WUFhaDVWSHF1cHZ1OGgyOExfNmxUQVpWMmJfU2JWVTJqRnhsVmxVQWJxTmxDWGc0RWZ5am1tbmJWOXZOX1JPNWdBdXJfRmp2TEtKamdS?oc=5",
-          "source": "Google News: Tekken (게임메카)",
-          "published": "2026-12-01T02:25:19.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "CoD",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "DreamHack Unveils Four Stop 2027 Tour With Two Call of Duty League Majors and Orlando Debut",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHlWdmx4Q3dzUElLcmZuMHlOZEdxenZvdmcya2JvaXFKMTg4VWNZQjNBN2tlSEc5SUd5cmZmd2paWkRMMk5oaW5DVmMtWkdNRU5EbVY1R0otbktCUl9UY2ZrN0p4Y3Q2M2hrYnE1ZHRsSm9wNkp2YnI3NUkwLXhrRGRwRk9pQkFaamZzcEh5MklXOHYwSUx2S0NfLUJiUVliaU5uUU1Ib1V5dVRhMkhfRXRFQUgxTVN3dUJuTlV2SnBpcmxv?oc=5",
-          "source": "Google News: CoD (The Daily Scrum News)",
-          "published": "2026-11-30T16:08:36.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     }
@@ -264,6 +257,7 @@
     "Brood War",
     "Trackmania",
     "Warcraft III",
+    "Tekken",
     "Legacy FGC",
     "Quake",
     "Halo"
