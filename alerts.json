@@ -1,6 +1,24 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-03T10:42:20.676Z",
+      "level": "possible",
+      "scene": "Dota",
+      "title": "PARIVISION Sweeps Lynx in DreamLeague Season 30",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaGQ2TDBPTU03N01LQ2pFRDlyOXdVTUgzb1ZCMXRkVXZqUUZDeUJsb0xJTW1HM0ptTVhrcVE3ZUhZMGt0MUVjTWkycFllY0FwVXBTdmV1MExwaE9FYjNvTjZjdUlRX2ZEZ1A4UTJXQWk1dmhNS1ZVVjBqM3J0UzF0a2lqMEVzaUNudFBz?oc=5",
+      "source": "Google News: Dota (Wisevoter)",
+      "outlets": [
+        "Wisevoter"
+      ],
+      "score": 6,
+      "why": [
+        "sweeps",
+        "dreamleague"
+      ],
+      "summary": "",
+      "published": "2026-12-03T09:49:45.000Z"
+    },
+    {
       "alertedAt": "2026-12-02T08:40:11.316Z",
       "level": "breaking",
       "scene": "CS2",
@@ -37,24 +55,6 @@
       ],
       "summary": "The IEM Cologne Major champions won their first-ever Cache game.",
       "published": "2026-12-02T07:04:00.000Z"
-    },
-    {
-      "alertedAt": "2026-11-30T22:08:56.356Z",
-      "level": "possible",
-      "scene": "Dota",
-      "title": "Team Liquid beat Team Yandex 3-2 to win BLAST Slam Season 9 grand final",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGgwQnM5ZVdRa1o0dFNuYldZb09OSThTV2pOdFpFajRUYndEdkl1aHd2YllDYXEtZ1JpZnRuS3UxckFWdWFoV1YxdzFBVTExRExndXNnV3g2V3g3ejNwWGZQd05RWnFqV0lqSW1tMzNUbXdHckFMMWNHUnJXYlZ0S0Qyek9ZcU5zdTQ0SDRYbURPQWwyaWJudEdVWklYZ3NwNkptRHdwUEJCenNfRkFr?oc=5",
-      "source": "Google News: Dota (Esports News UK)",
-      "outlets": [
-        "Esports News UK"
-      ],
-      "score": 5,
-      "why": [
-        "grand final",
-        "team liquid"
-      ],
-      "summary": "",
-      "published": "2026-11-30T17:57:54.000Z"
     }
   ]
 }
