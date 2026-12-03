@@ -1,29 +1,39 @@
 {
-  "generatedAt": "2026-12-02T08:40:24.499Z",
+  "generatedAt": "2026-12-03T10:42:39.634Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 2,
+      "storyCount": 3,
       "stories": [
         {
-          "title": "Marvel Rivals Ignite 2026 Grand Finals hits record 104,302 PV",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TOGtCa1IxS3o2MDhZdVBxTlhZNmtRa05xdlljQzBPek9uOW9FR3lqTmMwcXZNZEVQUXI2eHlTNjJGQjlUYndaTmd3QkdsMGtHVFFGTm1fby1ub3FLUkFqdS10U0hSdUR4a1BmU3RvSTFzOGtMc3NYd3h3?oc=5",
-          "source": "Google News: Rivals esports (Esports Charts)",
-          "published": "2026-12-01T17:45:48.000Z",
-          "score": 8,
-          "level": "breaking",
+          "title": "Marvel Rivals Update: Latest Patch Notes and Update Time",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORE5fVUNyRHJYWFRlM0VrZVhWWWZ4LWxaZFlDZ3h0RW1iRUJNZURfYkFMYXhqUlBPbEtQZTNxd1JuTGRnNkNrMzc5dk5aLXNLWGJrYUlhc1I3dE1obEI3Zmg5dkw4bUdEY0xUNkhxZkoyeHhfVllzSlpVMnRsdjh3NU84YlpnZjFZYW1LMFl4Wm5TNHRR?oc=5",
+          "source": "Google News: Rivals esports (games.gg)",
+          "published": "2026-12-02T20:04:39.000Z",
+          "score": 5,
+          "level": "possible",
           "why": [
-            "grand finals",
-            "record",
-            "grand finals"
+            "update",
+            "patch notes"
           ]
         },
         {
-          "title": "Marvel Rivals Assemble Code: How to Use It and Get Rewards",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNWZXU2tBeHRUY1prRV85OHFwREF6eTlBMUxLWUtSZWF6Q3EtaEdjN3dMQnFyQTdfaW5sRVdTNTVLc0VNY2U4TlJlekVhSklsT0d1WUtJeW5IZ053QU90Skx4WmpfQ0M3Q01INW96ZVNBT283ckltS0I2Wi1HWUZCVm9YRzJpRjAxUURhb05GNy1nUQ?oc=5",
-          "source": "Google News: Rivals patches (games.gg)",
-          "published": "2026-12-01T19:23:21.000Z",
+          "title": "Marvel Rivals Version 20261203 Patch Notes",
+          "url": "https://store.steampowered.com/news/app/2767030/view/703286737531568682",
+          "source": "Steam: Marvel Rivals (official news + patch notes)",
+          "published": "2026-12-03T08:22:58.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "patch notes"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Festive Throwback Brings 5 Past Events Back December 4",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb2VrNUZNZWNWOFVCRFRsc2JJQmQtdUpfZ3NjLU10a3Z4Z0ptZ0VMZW1YR3RLNUE1X3dtVXVnNlQ4NlFTNWh4RUI0RF9YYmF0U1ZnRDRMR3hUSmswN1pKMU0yZTlOWnBfVUUyZ0poMmNuc0d5VFFtY3pxZXFQdTJGSzZtam1xand2TjdUVFNn?oc=5",
+          "source": "Google News: Rivals rosters (Happy Gamer)",
+          "published": "2026-12-03T04:34:47.000Z",
           "score": 1,
           "level": null,
           "why": []
