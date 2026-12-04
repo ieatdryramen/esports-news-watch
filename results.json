@@ -1,7 +1,101 @@
 {
-  "generatedAt": "2026-12-03T10:42:20.676Z",
+  "generatedAt": "2026-12-04T07:16:00.484Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1751461",
+      "scene": "streetfighter",
+      "game": "Street Fighter III: 3rd Strike",
+      "tournament": "Toronto 3rd Strike - TDOT x MTL",
+      "event": "3rd Strike Singles",
+      "entrants": 18,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-08T01:30:00.000Z",
+      "endAt": "2026-12-08T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/toronto-3rd-strike-tdot-x-mtl/event/3rd-strike-singles",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Samir"
+        },
+        {
+          "placement": 2,
+          "name": "Chi-Rithy"
+        },
+        {
+          "placement": 3,
+          "name": "Italdan"
+        },
+        {
+          "placement": 4,
+          "name": "Queege"
+        },
+        {
+          "placement": 5,
+          "name": "Infamous647"
+        },
+        {
+          "placement": 5,
+          "name": "Zed"
+        },
+        {
+          "placement": 7,
+          "name": "Best Akuma HK"
+        },
+        {
+          "placement": 7,
+          "name": "Tomatt"
+        }
+      ]
+    },
+    {
+      "eventId": "1766246",
+      "scene": "melee",
+      "game": "Super Smash Bros. Melee",
+      "tournament": "NYCMelee's Stock Exchange #76",
+      "event": "Melee Singles",
+      "entrants": 66,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-10T00:00:00.000Z",
+      "endAt": "2026-12-03T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/nycmelee-s-stock-exchange-76/event/melee-singles",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Aklo"
+        },
+        {
+          "placement": 2,
+          "name": "ge | Zanya"
+        },
+        {
+          "placement": 3,
+          "name": "Freezus"
+        },
+        {
+          "placement": 4,
+          "name": "the secret | mayo"
+        },
+        {
+          "placement": 5,
+          "name": "K8A"
+        },
+        {
+          "placement": 5,
+          "name": "SoJu"
+        },
+        {
+          "placement": 7,
+          "name": "SRG | YokaiNels"
+        },
+        {
+          "placement": 7,
+          "name": "KingNut"
+        }
+      ]
+    },
     {
       "eventId": "1760372",
       "scene": "streetfighter",
@@ -236,53 +330,6 @@
           "name": "DXCorp | PhiDX"
         }
       ]
-    },
-    {
-      "eventId": "1763062",
-      "scene": "legacyfgc",
-      "game": "Guilty Gear -Strive-",
-      "tournament": "TNS Guilty Gear Strive #233",
-      "event": "Guilty Gear Strive (Crossplay)",
-      "entrants": 111,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-09T01:00:00.000Z",
-      "endAt": "2026-12-01T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/tns-guilty-gear-strive-233/event/guilty-gear-strive-crossplay",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "SQ"
-        },
-        {
-          "placement": 2,
-          "name": "ONi | Peluna"
-        },
-        {
-          "placement": 3,
-          "name": "39 | *Insert*"
-        },
-        {
-          "placement": 4,
-          "name": "UMISHO"
-        },
-        {
-          "placement": 5,
-          "name": "ONi | RedIAmNot"
-        },
-        {
-          "placement": 5,
-          "name": "Gamer Supps | FubukiVr"
-        },
-        {
-          "placement": 7,
-          "name": "NoLs"
-        },
-        {
-          "placement": 7,
-          "name": "OMG | Cloned"
-        }
-      ]
     }
   ],
   "live": [],
@@ -293,7 +340,7 @@
       "game": "Tekken 8",
       "tournament": "THE NEXT LEVEL PLAY 2026  - LCQ",
       "event": "TEKKEN 8 Next Level Play Round LCQ - 2026",
-      "entrants": 97,
+      "entrants": 108,
       "online": false,
       "major": false,
       "startAt": "2026-12-05T06:00:00.000Z",
@@ -312,19 +359,6 @@
       "startAt": "2026-12-05T08:00:00.000Z",
       "endAt": "2026-12-06T15:00:00.000Z",
       "url": "https://www.start.gg/tournament/pakistan-tekken-league-2026-finale/event/last-chance-qualifier-player-cap-128"
-    },
-    {
-      "eventId": "1669156",
-      "scene": "melee",
-      "game": "Super Smash Bros. Melee",
-      "tournament": "PGH Smash Presents: \"VIPs Only\" - A Smash Formal",
-      "event": "Melee Singles",
-      "entrants": 64,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-05T14:00:00.000Z",
-      "endAt": "2026-12-06T03:00:00.000Z",
-      "url": "https://www.start.gg/tournament/pgh-smash-presents-vips-only-a-smash-formal-2/event/melee-singles"
     },
     {
       "eventId": "1625248",
@@ -353,12 +387,25 @@
       "url": "https://www.start.gg/tournament/cross-counter/event/singles"
     },
     {
+      "eventId": "1669156",
+      "scene": "melee",
+      "game": "Super Smash Bros. Melee",
+      "tournament": "PGH Smash Presents: \"VIPs Only\" - A Smash Formal",
+      "event": "Melee Singles",
+      "entrants": 66,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-05T19:00:00.000Z",
+      "endAt": "2026-12-06T03:00:00.000Z",
+      "url": "https://www.start.gg/tournament/pgh-smash-presents-vips-only-a-smash-formal-2/event/melee-singles"
+    },
+    {
       "eventId": "1763572",
       "scene": "legacyfgc",
       "game": "Guilty Gear -Strive-",
       "tournament": "Wallbreaker - AWT26/27 South America Online Silver Event",
       "event": "Guilty Gear -Strive- (AWT Silver)",
-      "entrants": 74,
+      "entrants": 98,
       "online": true,
       "major": false,
       "startAt": "2026-12-05T22:00:00.000Z",
@@ -384,25 +431,12 @@
       "game": "Virtua Fighter 5",
       "tournament": "Saturday Trials 8 ($500+ Pot Bonus!)",
       "event": "Virtua Fighter 5 R.E.V.O.",
-      "entrants": 17,
+      "entrants": 20,
       "online": false,
       "major": false,
       "startAt": "2026-12-06T21:00:00.000Z",
       "endAt": "2026-12-07T04:59:00.000Z",
       "url": "https://www.start.gg/tournament/saturday-trials-8-500-pot-bonus/event/virtua-fighter-5-r-e-v-o"
-    },
-    {
-      "eventId": "1766246",
-      "scene": "melee",
-      "game": "Super Smash Bros. Melee",
-      "tournament": "NYCMelee's Stock Exchange #76",
-      "event": "Melee Singles",
-      "entrants": 66,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-10T00:00:00.000Z",
-      "endAt": "2026-12-03T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/nycmelee-s-stock-exchange-76/event/melee-singles"
     }
   ],
   "games": {
