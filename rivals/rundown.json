@@ -1,28 +1,16 @@
 {
-  "generatedAt": "2026-12-03T10:42:39.634Z",
+  "generatedAt": "2026-12-04T07:16:14.158Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 3,
+      "storyCount": 6,
       "stories": [
         {
-          "title": "Marvel Rivals Update: Latest Patch Notes and Update Time",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORE5fVUNyRHJYWFRlM0VrZVhWWWZ4LWxaZFlDZ3h0RW1iRUJNZURfYkFMYXhqUlBPbEtQZTNxd1JuTGRnNkNrMzc5dk5aLXNLWGJrYUlhc1I3dE1obEI3Zmg5dkw4bUdEY0xUNkhxZkoyeHhfVllzSlpVMnRsdjh3NU84YlpnZjFZYW1LMFl4Wm5TNHRR?oc=5",
-          "source": "Google News: Rivals esports (games.gg)",
-          "published": "2026-12-02T20:04:39.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "update",
-            "patch notes"
-          ]
-        },
-        {
-          "title": "Marvel Rivals Version 20261203 Patch Notes",
-          "url": "https://store.steampowered.com/news/app/2767030/view/703286737531568682",
-          "source": "Steam: Marvel Rivals (official news + patch notes)",
-          "published": "2026-12-03T08:22:58.000Z",
+          "title": "Marvel Rivals December 3 2026 Patch Notes",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdXBkOHJDZ0Y5OWZDWFM4bGRqV25Qcjctc1hlbkJvWE9qdlFGeHVwTUdVa3paSHRReVFmcU81aW1xWlhwOG10ZWpJSC1ub0dIY00wVG5QQ0VkVU5XOGphbmhsOUtfQWVXeFNnUE1kanhtS29HVkZZY0JNUGtJU25weW5feHdQQzdv?oc=5",
+          "source": "Google News: Rivals patches (IGN)",
+          "published": "2026-12-03T10:49:03.000Z",
           "score": 4,
           "level": null,
           "why": [
@@ -30,10 +18,48 @@
           ]
         },
         {
-          "title": "Marvel Rivals Festive Throwback Brings 5 Past Events Back December 4",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb2VrNUZNZWNWOFVCRFRsc2JJQmQtdUpfZ3NjLU10a3Z4Z0ptZ0VMZW1YR3RLNUE1X3dtVXVnNlQ4NlFTNWh4RUI0RF9YYmF0U1ZnRDRMR3hUSmswN1pKMU0yZTlOWnBfVUUyZ0poMmNuc0d5VFFtY3pxZXFQdTJGSzZtam1xand2TjdUVFNn?oc=5",
-          "source": "Google News: Rivals rosters (Happy Gamer)",
-          "published": "2026-12-03T04:34:47.000Z",
+          "title": "Marvel Rivals December 3 Update Adds Combo Deals, Returning Events, and Hero Fixes",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XdDVjbzZqZDY0VVp2QjZQTFhRZUxSd0NKWElpRnZTWmIxR1F2LWV1bHBpUkR1ZGFRWDF6bnZYNlY4UFBuM3JIZldXckxyWFgteW1INERSeVRQamVob3RZZnVZR2dSOFRXNzJuOS1XendCTnRRVkc0ajBB?oc=5",
+          "source": "Google News: Rivals patches (TwistedVoxel)",
+          "published": "2026-12-03T13:04:13.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "update"
+          ]
+        },
+        {
+          "title": "Subway launches promotion tied to Marvel Rivals video game",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcDdLMENaa1ZtSUNRTzVqdzNXUzVXenViSUdWSlF0cEM3ZjFjZ2EtamoxQkFHWllhVFpWZ3Q1UG1YS3c4WjVoaGJoYzVzcl9oUU1IRWtLNFlXUEFiLURPZmFRc1A1bEFaTU5rQUNZT2RpTjlHTE52ZU1zSDFUS3BjNzY2Z2dOQTYzZDdjbExwTzh4cjNDalFGV1I0Ykl6dw?oc=5",
+          "source": "Google News: Rivals patches (Yahoo)",
+          "published": "2026-12-03T21:37:51.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Subway Brings Its Colors to Marvel Rivals Costumes",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSTRjSkdYeExWWnM1RVFESmpvMGs5ZUZNSnZPOUwzOTl3ZzVUTFRoeHlVU2JqOFRBbnFJTzVFSDJxWDRPMzc2QnJtaklHMVNqME9xZUR5Mlg0N2J2Vi11dG9PY3Q5cDJNdG8wbGg5Y29pV1pyckhPUGZhOWgwenY3Y3FmNDIyOWJYaHlvNExWeDdaem84NTFhS1picTFzcHZJczVJNWxkSFJFWERsUTczRWtMWkducFlqVTFhNE5B?oc=5",
+          "source": "Google News: Rivals patches (NewsBreak: Local News & Alerts)",
+          "published": "2026-12-03T18:25:51.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals Puts past events back in play on December 4",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12Z0xvby1QZE04MXM5SkRlNkRsT001MVRhdTJ4SUhxSXcyaWtDd21tZVAzdTY1b2FCQjI1dVNOdEhLSmx0LUp3V2tnQ1B0UkViMHEwcTBONjY3ZmxGODl4R0dBWQ?oc=5",
+          "source": "Google News: Rivals patches (games.gg)",
+          "published": "2026-12-03T16:36:10.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Subway and Marvel Rivals Team Up for Exclusive In-Game Costumes",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNblhkbEQ4SjEtTGJiY01oRHUwa3pybDJJTjE5Y0plY1FjaFVvRThILXRFVkJOUmFPR201SXF3Ql9Lb3BGenVycmx1Q01vQjVBM2xZaUU0VVNYNEpqNFBpY2RhMXJfRERWeWZuOHJLRURydTJOOVNpYS1IekozSW10WFp6WHhVMk5ubV9BRko3M0Q1Tmc?oc=5",
+          "source": "Google News: Rivals patches (LaughingPlace.com)",
+          "published": "2026-12-03T16:14:56.000Z",
           "score": 1,
           "level": null,
           "why": []

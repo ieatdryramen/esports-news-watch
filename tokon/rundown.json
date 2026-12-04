@@ -1,31 +1,8 @@
 {
-  "generatedAt": "2026-12-03T10:42:42.661Z",
+  "generatedAt": "2026-12-04T07:16:16.150Z",
   "windowHours": 24,
-  "scenes": [
-    {
-      "scene": "Marvel Tokon",
-      "storyCount": 2,
-      "stories": [
-        {
-          "title": "Marvel Tōkon Producer Takeshi Yamanaka Now Leads Arc System Works' New Tokyo Studio",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc01ha01QVGFmcDlGcG9icmNNQ1pfV3I5a1RrMnV0M0pMRjRFV3RDdUdvY3RtNXoydVU0Wk1uLWJiLTdTQWxDVXRmUEFVQkg5Q2trWGtaa0U0RHhhVllRM2xUYmUyNHNjUnctVm1Mczk1ZVlwam5PTml1YWU5V3c1N1hkdFIwaUZXZlJPMzZYRThCbFg4bWx1Z2Rmb1ZqcTY0VnBTOFJWRHpjZ2lfc29uNw?oc=5",
-          "source": "Google News: Tokon (GamerBraves)",
-          "published": "2026-12-03T08:58:09.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Tokon stories",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50WlpRSE50LTNPYzZidVNrZUxON1ZITmg0ZzJkZmJoaHkzdjVGRGxyV3lXWm1zQy1YTnRCb1VFcDR4M1Z5c1dtSmNNWTJWTjlfbklHdjAxcXRXVFpZX3RXSFZ2RkU?oc=5",
-          "source": "Google News: EventHubs/Dot/Dashfight (EventHubs)",
-          "published": "2026-12-03T00:18:03.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    }
-  ],
-  "quiet": []
+  "scenes": [],
+  "quiet": [
+    "Marvel Tokon"
+  ]
 }
