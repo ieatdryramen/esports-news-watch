@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:16:14.158Z",
+  "generatedAt": "2026-12-04T16:06:40.951Z",
   "windowHours": 24,
   "scenes": [
     {
@@ -7,26 +7,13 @@
       "storyCount": 6,
       "stories": [
         {
-          "title": "Marvel Rivals December 3 2026 Patch Notes",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdXBkOHJDZ0Y5OWZDWFM4bGRqV25Qcjctc1hlbkJvWE9qdlFGeHVwTUdVa3paSHRReVFmcU81aW1xWlhwOG10ZWpJSC1ub0dIY00wVG5QQ0VkVU5XOGphbmhsOUtfQWVXeFNnUE1kanhtS29HVkZZY0JNUGtJU25weW5feHdQQzdv?oc=5",
-          "source": "Google News: Rivals patches (IGN)",
-          "published": "2026-12-03T10:49:03.000Z",
-          "score": 4,
+          "title": "Marvel Rivals adds exclusive Subway costume recolors",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xeDhSWmJDZTJKWTdSNGxiRHFKUnR4Ml9XWXJrU1FKcF9wSFR2cnlUVDVEYzRHbUFVdTVlNVdTLTk0b1lmYjVNWnk3d3pHWVpHNHZOc1ljczB6WVJHQWN5VVNaVXVmYlFaTHZGSQ?oc=5",
+          "source": "Google News: Rivals patches (games.gg)",
+          "published": "2026-12-04T15:51:10.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "patch notes"
-          ]
-        },
-        {
-          "title": "Marvel Rivals December 3 Update Adds Combo Deals, Returning Events, and Hero Fixes",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XdDVjbzZqZDY0VVp2QjZQTFhRZUxSd0NKWElpRnZTWmIxR1F2LWV1bHBpUkR1ZGFRWDF6bnZYNlY4UFBuM3JIZldXckxyWFgteW1INERSeVRQamVob3RZZnVZR2dSOFRXNzJuOS1XendCTnRRVkc0ajBB?oc=5",
-          "source": "Google News: Rivals patches (TwistedVoxel)",
-          "published": "2026-12-03T13:04:13.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "update"
-          ]
+          "why": []
         },
         {
           "title": "Subway launches promotion tied to Marvel Rivals video game",
@@ -63,6 +50,17 @@
           "score": 1,
           "level": null,
           "why": []
+        },
+        {
+          "title": "Deadpool Gets a Top Hat, Tux and Half Mask in Marvel Rivals’ Second Anniversary Skin",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWUtnUmpCLXhfaUU5MHQ1Q0NxVHR4ZlBGc0x2clItbER2R1pNMHNWRzRJSHV2SXJIQzhWVEtMSHR5U0hkdENucllFMk9rbzYxTmh4Z3k2VEM0TGEtcWM2V29pQmRPVHdZcnp5OVdGVjhydktxY0RCZlBFWVFHZ3FWM3g2YlFEZnBzbHBDV3pfWjFfQ0NYak5jNjlkZndldFhJQk5BZg?oc=5",
+          "source": "Google News: Rivals patches (eGamers.io)",
+          "published": "2026-12-04T10:27:08.000Z",
+          "score": 0,
+          "level": null,
+          "why": [
+            "-skin"
+          ]
         }
       ]
     }
