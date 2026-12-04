@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:16:00.484Z",
+  "generatedAt": "2026-12-04T16:06:22.594Z",
   "source": "start.gg",
   "completed": [
     {
@@ -46,6 +46,53 @@
         {
           "placement": 7,
           "name": "Tomatt"
+        }
+      ]
+    },
+    {
+      "eventId": "1758061",
+      "scene": "streetfighter",
+      "game": "Street Fighter III: 3rd Strike",
+      "tournament": "1UP Arcade's Fight Club: 3rd Strike + SF EX2 PLUS - DEC 2026",
+      "event": "Street Fighter III: Third Strike Head to Head Exhibition",
+      "entrants": 21,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-04T08:00:00.000Z",
+      "endAt": "2026-12-04T13:00:00.000Z",
+      "url": "https://www.start.gg/tournament/1up-arcade-s-fight-club-3rd-strike-sf-ex2-plus-dec-2026/event/street-fighter-iii-third-strike-head-to-head-exhibition",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "poontangxd"
+        },
+        {
+          "placement": 2,
+          "name": "baffeleo"
+        },
+        {
+          "placement": 3,
+          "name": "hsimm9"
+        },
+        {
+          "placement": 4,
+          "name": "nikkysan"
+        },
+        {
+          "placement": 5,
+          "name": "SHI"
+        },
+        {
+          "placement": 5,
+          "name": "Alex"
+        },
+        {
+          "placement": 7,
+          "name": "UFO"
+        },
+        {
+          "placement": 7,
+          "name": "Rillan"
         }
       ]
     },
@@ -340,7 +387,7 @@
       "game": "Tekken 8",
       "tournament": "THE NEXT LEVEL PLAY 2026  - LCQ",
       "event": "TEKKEN 8 Next Level Play Round LCQ - 2026",
-      "entrants": 108,
+      "entrants": 109,
       "online": false,
       "major": false,
       "startAt": "2026-12-05T06:00:00.000Z",
@@ -405,7 +452,7 @@
       "game": "Guilty Gear -Strive-",
       "tournament": "Wallbreaker - AWT26/27 South America Online Silver Event",
       "event": "Guilty Gear -Strive- (AWT Silver)",
-      "entrants": 98,
+      "entrants": 101,
       "online": true,
       "major": false,
       "startAt": "2026-12-05T22:00:00.000Z",

@@ -1,6 +1,25 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-04T16:06:22.594Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "BETBOOM come back from 1-9 on decider against Astralis to stay alive in Singapore",
+      "url": "https://www.hltv.org/news/46172/betboom-come-back-from-1-9-on-decider-against-astralis-to-stay-alive-in-singapore",
+      "source": "HLTV news",
+      "outlets": [
+        "HLTV news"
+      ],
+      "score": 5.5,
+      "why": [
+        "stand-in*",
+        "record*",
+        "astralis"
+      ],
+      "summary": "Astralis' run with a stand-in ends with a winless Stage 3 record.",
+      "published": "2026-12-04T12:58:00.000Z"
+    },
+    {
       "alertedAt": "2026-12-04T07:16:00.484Z",
       "level": "possible",
       "scene": "Dota",
@@ -35,44 +54,6 @@
       ],
       "summary": "",
       "published": "2026-12-03T09:49:45.000Z"
-    },
-    {
-      "alertedAt": "2026-12-02T08:40:11.316Z",
-      "level": "breaking",
-      "scene": "CS2",
-      "title": "karrigan: \"I have no intention of retiring\"",
-      "url": "https://www.hltv.org/news/46138/karrigan-i-have-no-intention-of-retiring",
-      "source": "HLTV news",
-      "outlets": [
-        "HLTV news"
-      ],
-      "score": 7,
-      "why": [
-        "retiring",
-        "karrigan"
-      ],
-      "summary": "\"I'm still hungry to compete and motivated to win,\" the Danish captain added.",
-      "published": "2026-12-02T07:41:00.000Z"
-    },
-    {
-      "alertedAt": "2026-12-02T08:40:11.316Z",
-      "level": "possible",
-      "scene": "CS2",
-      "title": "Falcons begin Major title defense with victory over 100 Thieves",
-      "url": "https://www.hltv.org/news/46136/falcons-begin-major-title-defense-with-victory-over-100-thieves",
-      "source": "HLTV news",
-      "outlets": [
-        "HLTV news"
-      ],
-      "score": 5.5,
-      "why": [
-        "won*",
-        "champions*",
-        "iem*",
-        "cologne major*"
-      ],
-      "summary": "The IEM Cologne Major champions won their first-ever Cache game.",
-      "published": "2026-12-02T07:04:00.000Z"
     }
   ]
 }
