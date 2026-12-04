@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-04T16:06:43.193Z",
+  "generatedAt": "2026-12-04T23:14:04.791Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Tokon",
-      "storyCount": 1,
+      "storyCount": 2,
       "stories": [
+        {
+          "title": "Guilty Gear Strive introduces new Nexus control type",
+          "url": "/article/151548/guilty-gear-strive-introduces-new-nexus-control-type",
+          "source": "Shacknews",
+          "published": "2026-12-05T02:25:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
         {
           "title": "Marvel Tokon: Fighting Souls Open Beta: Start Times, How to Play, and What's Included",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcm1BVlpKY0tSZWh5YTFaXzdiQWJmZnFjbjVSRGpvTFRpNjhQUVlKMGFUNkhaZXBjT1NScWdCeFMySGdRRWxyX0dFRE91WFIzQ1l3Q0JkV3l0WnpSV3ZPZFZyaGUtaFJBOVRCOHdncUJBdzBXeERralUtbGNrYXRIUkF4THlLOXRhR3EwckdEYnhpMXA2X2xXNE5qMWpXblJLeDhJYVhEM01COWs5N0pLQW5yRm4?oc=5",

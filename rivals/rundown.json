@@ -1,52 +1,45 @@
 {
-  "generatedAt": "2026-12-04T16:06:40.951Z",
+  "generatedAt": "2026-12-04T23:14:02.871Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 6,
+      "storyCount": 5,
       "stories": [
+        {
+          "title": "What is the BEST Convergence Map? | Marvel Rivals Season 11",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9sTXhLUmVFRlM4cUFUU1hzNkNoT0pmeFVVSzZVVEJMZHdIN04zaExtM1RqNmlBTS1hT2lydkFhZW1CQQ?oc=5",
+          "source": "Google News: Rivals esports (YouTube)",
+          "published": "2026-12-04T14:12:51.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "season"
+          ]
+        },
+        {
+          "title": "ATEEZ Advance Single ‘Doomsday’ from Marvel Rivals Out Now",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zaTE4c04zeE9VVkFkeXJqNWNFMFp2MkF2VlNyNGJpaEtZWmMtT2xLS2NYV3VGRnAzOGFJNnpQbDA1Rkp4aDRsX0ZweFJjNDFZQl9BdnphWGY2UGEyUnotSUg4dC1JQWhGY2hxOFM1amQ3bFU?oc=5",
+          "source": "Google News: Rivals patches (Mama's Geeky)",
+          "published": "2026-12-04T19:36:49.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "ATEEZ Drops “Doomsday” For Marvel Rivals: Where To Listen",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56WDlPdVpaQW50MWdmMjNKeTVNRm1uXzRBRVJzZEVvanZPVU8yVkM0QnBkUkt3Z2c1czA4U0NwVWxMTXh2STh3VVFIbDBUSzBILWpHQTJwRG1oOW1IV1Q0RGJUeFFCTHB5dElza2VqaUdNOWV0TnRwdnJ3QXZ0dw?oc=5",
+          "source": "Google News: Rivals patches (Geek Vibes Nation)",
+          "published": "2026-12-04T16:34:54.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
         {
           "title": "Marvel Rivals adds exclusive Subway costume recolors",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xeDhSWmJDZTJKWTdSNGxiRHFKUnR4Ml9XWXJrU1FKcF9wSFR2cnlUVDVEYzRHbUFVdTVlNVdTLTk0b1lmYjVNWnk3d3pHWVpHNHZOc1ljczB6WVJHQWN5VVNaVXVmYlFaTHZGSQ?oc=5",
           "source": "Google News: Rivals patches (games.gg)",
           "published": "2026-12-04T15:51:10.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Subway launches promotion tied to Marvel Rivals video game",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcDdLMENaa1ZtSUNRTzVqdzNXUzVXenViSUdWSlF0cEM3ZjFjZ2EtamoxQkFHWllhVFpWZ3Q1UG1YS3c4WjVoaGJoYzVzcl9oUU1IRWtLNFlXUEFiLURPZmFRc1A1bEFaTU5rQUNZT2RpTjlHTE52ZU1zSDFUS3BjNzY2Z2dOQTYzZDdjbExwTzh4cjNDalFGV1I0Ykl6dw?oc=5",
-          "source": "Google News: Rivals patches (Yahoo)",
-          "published": "2026-12-03T21:37:51.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Subway Brings Its Colors to Marvel Rivals Costumes",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSTRjSkdYeExWWnM1RVFESmpvMGs5ZUZNSnZPOUwzOTl3ZzVUTFRoeHlVU2JqOFRBbnFJTzVFSDJxWDRPMzc2QnJtaklHMVNqME9xZUR5Mlg0N2J2Vi11dG9PY3Q5cDJNdG8wbGg5Y29pV1pyckhPUGZhOWgwenY3Y3FmNDIyOWJYaHlvNExWeDdaem84NTFhS1picTFzcHZJczVJNWxkSFJFWERsUTczRWtMWkducFlqVTFhNE5B?oc=5",
-          "source": "Google News: Rivals patches (NewsBreak: Local News & Alerts)",
-          "published": "2026-12-03T18:25:51.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals Puts past events back in play on December 4",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12Z0xvby1QZE04MXM5SkRlNkRsT001MVRhdTJ4SUhxSXcyaWtDd21tZVAzdTY1b2FCQjI1dVNOdEhLSmx0LUp3V2tnQ1B0UkViMHEwcTBONjY3ZmxGODl4R0dBWQ?oc=5",
-          "source": "Google News: Rivals patches (games.gg)",
-          "published": "2026-12-03T16:36:10.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Subway and Marvel Rivals Team Up for Exclusive In-Game Costumes",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNblhkbEQ4SjEtTGJiY01oRHUwa3pybDJJTjE5Y0plY1FjaFVvRThILXRFVkJOUmFPR201SXF3Ql9Lb3BGenVycmx1Q01vQjVBM2xZaUU0VVNYNEpqNFBpY2RhMXJfRERWeWZuOHJLRURydTJOOVNpYS1IekozSW10WFp6WHhVMk5ubV9BRko3M0Q1Tmc?oc=5",
-          "source": "Google News: Rivals patches (LaughingPlace.com)",
-          "published": "2026-12-03T16:14:56.000Z",
           "score": 1,
           "level": null,
           "why": []
