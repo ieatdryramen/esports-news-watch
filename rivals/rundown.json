@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T04:28:48.098Z",
+  "generatedAt": "2026-12-05T13:40:43.481Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 5,
+      "storyCount": 4,
       "stories": [
         {
           "title": "What is the BEST Convergence Map? | Marvel Rivals Season 11",
@@ -43,17 +43,6 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "Deadpool Gets a Top Hat, Tux and Half Mask in Marvel Rivals’ Second Anniversary Skin",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWUtnUmpCLXhfaUU5MHQ1Q0NxVHR4ZlBGc0x2clItbER2R1pNMHNWRzRJSHV2SXJIQzhWVEtMSHR5U0hkdENucllFMk9rbzYxTmh4Z3k2VEM0TGEtcWM2V29pQmRPVHdZcnp5OVdGVjhydktxY0RCZlBFWVFHZ3FWM3g2YlFEZnBzbHBDV3pfWjFfQ0NYak5jNjlkZndldFhJQk5BZg?oc=5",
-          "source": "Google News: Rivals patches (eGamers.io)",
-          "published": "2026-12-04T10:27:08.000Z",
-          "score": 0,
-          "level": null,
-          "why": [
-            "-skin"
-          ]
         }
       ]
     }
