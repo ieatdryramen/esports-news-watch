@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:28:30.702Z",
+  "generatedAt": "2026-12-05T13:40:25.765Z",
   "source": "start.gg",
   "completed": [
     {
@@ -334,45 +334,6 @@
   ],
   "live": [],
   "upcoming": [
-    {
-      "eventId": "1765187",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "THE NEXT LEVEL PLAY 2026  - LCQ",
-      "event": "TEKKEN 8 Next Level Play Round LCQ - 2026",
-      "entrants": 113,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-05T06:00:00.000Z",
-      "endAt": "2026-12-06T17:00:00.000Z",
-      "url": "https://www.start.gg/tournament/the-next-level-play-2026-lcq/event/tekken-8-next-level-play-round-lcq-2026"
-    },
-    {
-      "eventId": "1754148",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "PAKISTAN TEKKEN LEAGUE 2026 FINALE",
-      "event": "LAST CHANCE QUALIFIER (PLAYER CAP 128)",
-      "entrants": 124,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-05T08:00:00.000Z",
-      "endAt": "2026-12-06T15:00:00.000Z",
-      "url": "https://www.start.gg/tournament/pakistan-tekken-league-2026-finale/event/last-chance-qualifier-player-cap-128"
-    },
-    {
-      "eventId": "1625248",
-      "scene": "legacyfgc",
-      "game": "Virtua Fighter 5",
-      "tournament": "Drowning Pools 2026",
-      "event": "Virtua Fighter 5 R.E.V.O. World Stage - Hosted by Blessy",
-      "entrants": 23,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-05T14:30:00.000Z",
-      "endAt": "2026-12-05T22:00:00.000Z",
-      "url": "https://www.start.gg/tournament/drowning-pools-2026/event/virtua-fighter-5-r-e-v-o-world-stage-hosted-by-blessy"
-    },
     {
       "eventId": "1663101",
       "scene": "melee",

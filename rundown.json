@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:28:42.026Z",
+  "generatedAt": "2026-12-05T13:40:38.010Z",
   "windowHours": 24,
   "scenes": [
     {
@@ -7,14 +7,14 @@
       "storyCount": 4,
       "stories": [
         {
-          "title": "Six unbeaten teams collide in DreamLeague Season 30 Round 3 after Liquid's LGD comeback",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTklnLVFNVmF6a1pCWXJnWVJ0dkNMWkJrTk5oV29TU2xvaG9EQWR1aHZ5WDIxUWJEWHVhaTZLeldnME84cVJvSFVJT1ltaXg3Zm5EUzU5d05XNnRMRDUtVm9pX052QTJwUlBFb1BPZHVjdDF5MDA0aXI0cVRoY2ZlTDRlV3UxYjdQanFHMXpZNmo3WjV3QlZLNVdPdG5vdmRsZnhteHBpUFZVWV9feWFYOW1ydHJTaU5ERGFIcS1KMGU?oc=5",
-          "source": "Google News: Dota (Esports.net)",
-          "published": "2026-12-04T08:47:57.000Z",
-          "score": 6,
-          "level": "possible",
+          "title": "NAVI Upset Spirit, While South American Dota Might Be Back: DreamLeague Season 30 Day 3 Recap",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ1gxWDI0VjYwQWNEV2Jxb0gtSTc2WldCUzFkazhVVUFxOGJFMVdSVkVVMkdOX1QzcVF0TE1hTXFiOS1VQVdQd3h3dEZwT0Y5OWprMXNleXByQXlmbnJya1hza3Jqak1hbUM3WWJBUTlTWkY5VFZBdkVKMjRYUF9KOUdfcTQ1cDBheng5SjZ0T1NTb3ZraThfOG1pSzFzMkhySTJkOWgxVDlLQU13MWRXeWpPYjVUaWp2cDk3VXBR?oc=5",
+          "source": "Google News: Dota (Hotspawn)",
+          "published": "2026-12-05T09:49:06.000Z",
+          "score": 7,
+          "level": "breaking",
           "why": [
-            "comeback",
+            "upset",
             "dreamleague"
           ]
         },
@@ -32,19 +32,21 @@
           ]
         },
         {
+          "title": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0ZTa0dEbmNVS19mQVcyYXp4a1AtbXQwQlVTMmF3dzB1U2hNNXdzd2ZBQWlZcmlBbVpkSW5CaHJxRDc5QmRzTEFXSVBkZzV4dy1Eczh5V0JDZFd5YjRNdG5VQ0ctdEFIczFrOVdaWmZ0c0VjUVZYdUxOcU5GZ3ZRTWN2SGZJNVdkQjQ0?oc=5",
+          "source": "Google News: Dota (Decrypt)",
+          "published": "2026-12-05T04:32:51.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "dreamleague"
+          ]
+        },
+        {
           "title": "Best upgrades in Dota 2 Midway of Madness",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JQ2tsRUhxRDBhOVBVZkJvLU5FYWdXZGpENGh2al9LdWlTQTFTaXlfdUJETlY5TUhlcXRBZWF3UllsWTNLMXZSNWVCcEUwQzRWbHI4RTJMMjlnc240ZzF5dDFvcjZKamJ3cHBFNVN3THh1YUw1TTk2LWdFQlk?oc=5",
           "source": "Google News: Dota (Esports.gg)",
           "published": "2026-12-05T02:30:19.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "All Midway of Madness rewards in Dota 2 and how to get them",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXFPYVlJaGhId3lvTWphX3pLOW1ybjJOa2p3cHFIVlBmdGIyLXBwckNZRWFRVmpMR1ZDTFlObzhZazNoVEJWY1ktcGIxTnkzM1BJRmRrUy1pT2JDdURtQWZyUnRzOVBlVGNYSXdQa1dtc2hBbDlOWmhzMW9ZTlc4Qm9kT2lUNzJJdUh0NFN5UVNkRzgtU0otRw?oc=5",
-          "source": "Google News: Dota (Esports.gg)",
-          "published": "2026-12-04T04:54:33.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -55,6 +57,63 @@
       "scene": "CS2",
       "storyCount": 17,
       "stories": [
+        {
+          "title": "Vitality Beat NiP 2:0, Advance to PGL Major Singapore 2026 Playoffs",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDZPamIzN2lrdGt5cWlxN0RqVWNNNl9Kd2dhaDM3aHE1UXpQZTN2RzRwVk9kb1pkd3NRV2Y4OW4tNFdTNnlvUDh1TTZTdlFaUS1sc2R4Q0txZWx1X2VIWk1NZjNoWXhUS2xjdlVNaDZfajR6alFlRUZLOTBFNU1GMHBQMVFyWjBRTU1yUktjWkMzQ3JWaDZLMmw2OHhKRF9SZE5qWEhBaE5ncE9qdnIw?oc=5",
+          "source": "Google News: CS2 (EGamersWorld)",
+          "published": "2026-12-05T07:54:46.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "vitality",
+            "pgl"
+          ]
+        },
+        {
+          "title": "Vitality secure playoffs after dominating NIP",
+          "url": "https://www.hltv.org/news/46181/vitality-secure-playoffs-after-dominating-nip",
+          "source": "HLTV news",
+          "published": "2026-12-05T07:51:00.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "zywoo*",
+            "vitality"
+          ]
+        },
+        {
+          "title": "1win recover from map one drubbing against MOUZ to secure Singapore playoffs",
+          "url": "https://www.hltv.org/news/46185/1win-recover-from-map-one-drubbing-against-mouz-to-secure-singapore-playoffs",
+          "source": "HLTV news",
+          "published": "2026-12-05T11:14:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "mouz"
+          ]
+        },
+        {
+          "title": "NAVI end BETBOOM's Singapore Major run",
+          "url": "https://www.hltv.org/news/46184/navi-end-betbooms-singapore-major-run",
+          "source": "HLTV news",
+          "published": "2026-12-05T10:47:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "navi"
+          ]
+        },
+        {
+          "title": "G2 Quits the Call of Duty League and Shuts G2 CS2 Academy: Why It Blames Valve's Stickers",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb1ZuU1JMZ0NaOHVJLUNXTTZ2NnJsS1JTVl9RVVRMTEJqT0VRRW1yOHVMZXAyeGpVZmVZRE9IUkNrcnBobkEtTUlybExESmJnR2hMLVhtWGRLcDN2cFZRbWlhZXcwSjhRNGxSTVlmZUlwemtXWVI3cFY4dE93MjlSeXRUenBRWnpEZ3NNTk5aYkFoMDVI?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-05T09:59:09.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "g2"
+          ]
+        },
         {
           "title": "G2 Exits Call of Duty League and Closes CS2 Academy in the Same Week",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iUGp1Ujk1N1VMS3A2UzEwMjhrdGdPMVZ6Ym05SFVpcS1XV3RFb2FlOHBEaVdyZkp1aGVycHZWbEFaaTQtZUJaTUNkd3dYOU1venh0VHpvV0psMVFSaTdGMGotanJGc2xQeFNNdHMyS2hNQlhneWJj?oc=5",
@@ -100,17 +159,6 @@
           ]
         },
         {
-          "title": "FURIA cruise past 1win into Singapore playoffs",
-          "url": "https://www.hltv.org/news/46178/furia-cruise-past-1win-into-singapore-playoffs",
-          "source": "HLTV news",
-          "published": "2026-12-04T15:59:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "furia"
-          ]
-        },
-        {
           "title": "CS2 Major Stage 3: Results, Standings & Upsets (Singapore)",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT2drMUlvSTBSU2FEQlU2LXYydGcyVTVfM0tmQWxhTS1HSEEzVkJCdnJINW5LSjdYdVBzNU1ZU01EUXhnMEgtY1ZsNnFOUUtGSDdJdXhGWjEtY3VBTGJtSC1MZGNFamd4YmtnM0dGektGTWpOUklDZkUzQnh2RS1lc0w3QmxCckhk?oc=5",
           "source": "Google News: CS2 (Everything Edinburgh)",
@@ -122,63 +170,22 @@
           ]
         },
         {
-          "title": "Astralis Out of Singapore Major After 0-3 Stage 3 Run",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVhjZ2JoVHA0Z0w3dlh1alVNa1JMLUpGYzJiMnZHYV9rcUdwUkwyTlpsVUpoT3NYakl0NkNhMElIa2hiSGEyUGZEMC10MDlUUUhNTWttVVIyczJVNVBtUjRzbFh2YVJidmM3WmZsZElTa2llbWZ1bTN6NGhUeXlldkhkMXRpTkRoaEJhZVRwTTJLZ1llZy1Jei1LWDJmYnp6NDl3b1NXRWdyb2g5b2Nr?oc=5",
-          "source": "Google News: CS2 (EGamersWorld)",
-          "published": "2026-12-04T13:00:46.000Z",
-          "score": 3,
+          "title": "Stage 3 unleashes the “true” CS2 Major in Singapore: Stream, matchups, bracket results",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQckVXbmZkWjE3MVRHNUFXelJJVjF0bWhnODNVaUxjQUg4X2UtSmU2VG9HNW51VVE2ZG5uNXRubzVldnhsVm9rRThaYnVTM0tOTG54NldLSnIySnhOcDBZdzM2dXB4aVlsaVE2OUJwUjdwSVRJeDlHNzJIM0lwTm5hb3FqdTJlczBSbk9seENPcw?oc=5",
+          "source": "Google News: CS2 (Esports.gg)",
+          "published": "2026-12-04T16:29:15.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "astralis"
+            "cs2 major",
+            "-stream"
           ]
         },
         {
-          "title": "NiP Sweep Falcons 2-0 at PGL Major Singapore 2026 Stage 3",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUpjTk1MOG9DNTY4c3hMTnFTNGlaT2FfWTZlUktIUU1HTXFXYTRZdUJ5SDlUb1pUYXRSMFkxSGYyZy1YQkE3TTg4VTJPVk9uc2pheUVRYVFvQVN2d1RlM2JVVjFPdE4yZ29lTVQwM18teHl6UjJEeE1RRUR3bGVHR2RpMUY1Y1A0TGdHMFlJN1lUZ21TbDNPRGh5MGhpUjZpM0hEbHdkalVyNnhuX1lB?oc=5",
-          "source": "Google News: CS2 (EGamersWorld)",
-          "published": "2026-12-04T10:17:02.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
-          ]
-        },
-        {
-          "title": "G2 survive three match points against Legacy to reach 2-1",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vbGRickcxTW9ubXFxUTdVNkwwTVJfOThfQkV3QVhtSjhMWG5BcEhvSVh6cjNOTFR6MVZ1NnBzV0dzcmFVT21FUlpDTml6RTRFSkh4amp0VUJlRmZBOENUOWQ3dlBlR3NDQnpZ?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-04T07:41:19.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "g2"
-          ]
-        },
-        {
-          "title": "Falcons vs Aurora headlines Major Stage 3 day 4",
-          "url": "https://www.hltv.org/news/46179/falcons-vs-aurora-headlines-major-stage-3-day-4",
+          "title": "Legacy eliminate Nemiga to keep their Major hopes alive",
+          "url": "https://www.hltv.org/news/46182/legacy-eliminate-nemiga-to-keep-their-major-hopes-alive",
           "source": "HLTV news",
-          "published": "2026-12-04T16:32:00.000Z",
-          "score": 2.5,
-          "level": null,
-          "why": [
-            "champions*"
-          ]
-        },
-        {
-          "title": "dem0n: \"Last [Major] we were missing the balls in important games; now we could show our balls\"",
-          "url": "https://www.hltv.org/news/46175/dem0n-last-major-we-were-missing-the-balls-in-important-games-now-we-could-show-our-balls",
-          "source": "HLTV news",
-          "published": "2026-12-04T19:45:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Krimbo: \"There's definitely some exhaustion, but this tournament is the dream of every CS player\"",
-          "url": "https://www.hltv.org/news/46170/krimbo-theres-definitely-some-exhaustion-but-this-tournament-is-the-dream-of-every-cs-player",
-          "source": "HLTV news",
-          "published": "2026-12-04T19:03:00.000Z",
+          "published": "2026-12-05T08:18:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -186,9 +193,37 @@
       ]
     },
     {
-      "scene": "CoD",
-      "storyCount": 2,
+      "scene": "Tekken",
+      "storyCount": 1,
       "stories": [
+        {
+          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
+          "source": "Google News: Tekken (TechJuice)",
+          "published": "2026-12-05T06:19:15.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "wins"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "CoD",
+      "storyCount": 5,
+      "stories": [
+        {
+          "title": "Houston Empire Beat Miami Heretics 3-2 in CDL Debut",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02ZGswRWJudXZENkM4YU1TbUxteVFrX05qandtb3FOd2wyYTFtUVJEQmJPQXR4dEozSEdHeC1MQUhScS1OTGxTM3dHd0czY3ZVRWVvMmNUbl9qUkZwYm5TNVhmSVlUa1BqS3VxTkppMmtIODB3VzBaT2tlcw?oc=5",
+          "source": "Google News: CoD (RG.org)",
+          "published": "2026-12-05T07:34:20.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "miami heretics"
+          ]
+        },
         {
           "title": "Cloud9 Quits VALORANT Seven Weeks After Saying \"We Are Not Leaving\"",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VTWNUTUtvZ3owdWE5aWdfajM1M1RscUdYeDN6OVJyN2RKN3oxNlZ4S2Vod2dCbGxucVNzVEE4NWdOTHEwSWpMdk5wN05UVTltSnBvaVVSWWFGaEpXWDVzdTJzSkhPYjdIbGtrVlU2cTVEZXBnbTBYZ2lrUQ?oc=5",
@@ -199,6 +234,24 @@
           "why": [
             "cloud9"
           ]
+        },
+        {
+          "title": "G2 Quits the Call of Duty League and Shuts G2 CS2 Academy: Why It Blames Valve's Stickers",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb1ZuU1JMZ0NaOHVJLUNXTTZ2NnJsS1JTVl9RVVRMTEJqT0VRRW1yOHVMZXAyeGpVZmVZRE9IUkNrcnBobkEtTUlybExESmJnR2hMLVhtWGRLcDN2cFZRbWlhZXcwSjhRNGxSTVlmZUlwemtXWVI3cFY4dE93MjlSeXRUenBRWnpEZ3NNTk5aYkFoMDVI?oc=5",
+          "source": "Google News: CoD (TalkEsport)",
+          "published": "2026-12-05T09:59:09.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "CDL 2027 Launches With Serious Tech Issues Weeks After GM’s Departure",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GRTFkWVhYYVpoOGNhUng4MXRaVHY1Zkc5UVEzdmVXRnlkZEI0SXhJbnJOTmR1WkF1TnFOd2VDa2wwMFRaZUlULXR2SlAzeDJPMDlVc2hLcHQyNERPT1JVY1VLU3o2MGdvRjdXZzBfazNKV2ZvYkFMUnBqQ2UwUmc?oc=5",
+          "source": "Google News: CoD (Insider Gaming)",
+          "published": "2026-12-05T09:21:23.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "G2 Exits Call of Duty League and Closes CS2 Academy in the Same Week",
@@ -212,23 +265,14 @@
       ]
     },
     {
-      "scene": "Street Fighter",
-      "storyCount": 2,
+      "scene": "Legacy FGC",
+      "storyCount": 1,
       "stories": [
         {
-          "title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbDJiY1JMWUJHVTlMV0toT0UzZ1B6TzkySXFqdFYtc2IzRnNsUFpzcjFPOGNXSmtBX1JOR0NrMzR5SzFxRWtYc3Z0X29DLVUyeXJsY2QxOGZ4VW5aYXozN2ZISHkxZXFTVi1QQUR2aUE5cGR6eUgyWlRZS3VLazhEV0Zmcw?oc=5",
-          "source": "Google News: Street Fighter (Eurogamer.net)",
-          "published": "2026-12-04T13:07:40.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Capcom unveils Street Fighter 6 tournament and merchandise for Game On, Dreamers! event",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOalk5azdadmRYdmZFSW1NT0dfXzM0R0VFbW9vR0tKTURXLTM5TFo5bURhQm9xRHhuU2FFVHJkZzdCNHpHTHBKeGEyZ2ZxN2N3b1VJZlZidW1QdzVWYXZtcUlBM193SEJ3bFRwdUNmSjNFNkYzaXZma2xDRXRyUEg1YUYzLWEzYS1hNzZja0xTREZGYWgtSUdVRTBSUm5UM1NTLXFRYlJuMTBob1Bxd0tBcGlVN0pCMVRhb1ZuZEtGbS1reFJEYlBVQWU4VHB5Zw?oc=5",
-          "source": "Google News: Street Fighter (The Straits Times)",
-          "published": "2026-12-04T10:50:00.000Z",
+          "title": "Guilty Gear Strive Guest Character Reveal Set for Game Awards: $24.99 Pass Already Covers Fighter",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSlEyRTdKWGpKZ2tuRUc4OXpxcFZXdm9uTzZjS1FFNUZPaEF1UmVaajRQTi1Pek9iaGhZaWZJSkozLVJZX1gwVk9jaG5YTFdnUzlhUW5iZnJuVGZ3czlFMlRRc1ZDQU5hZjB5WURPNXB6RW8tMUVfZFVhU05uTnRIUS1waGN5bU1Dc3dVRmI2U3NUdzFYOWlHaEp0ZHhXaUFSNzM5R3BCTHlUeVE4TWpCSk1VNS1XRzJFOGZZdXZueElKS3ZFd09SRlJkYnRSS19BaFU3VXkyWWx4dEt6Mnc?oc=5",
+          "source": "Google News: Legacy FGC (Tech Times)",
+          "published": "2026-12-05T07:13:50.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -243,8 +287,7 @@
     "Brood War",
     "Trackmania",
     "Warcraft III",
-    "Tekken",
-    "Legacy FGC",
+    "Street Fighter",
     "Quake",
     "Halo"
   ]

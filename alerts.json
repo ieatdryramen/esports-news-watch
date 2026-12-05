@@ -1,6 +1,24 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-05T13:40:25.765Z",
+      "level": "breaking",
+      "scene": "Dota",
+      "title": "NAVI Upset Spirit, While South American Dota Might Be Back: DreamLeague Season 30 Day 3 Recap",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ1gxWDI0VjYwQWNEV2Jxb0gtSTc2WldCUzFkazhVVUFxOGJFMVdSVkVVMkdOX1QzcVF0TE1hTXFiOS1VQVdQd3h3dEZwT0Y5OWprMXNleXByQXlmbnJya1hza3Jqak1hbUM3WWJBUTlTWkY5VFZBdkVKMjRYUF9KOUdfcTQ1cDBheng5SjZ0T1NTb3ZraThfOG1pSzFzMkhySTJkOWgxVDlLQU13MWRXeWpPYjVUaWp2cDk3VXBR?oc=5",
+      "source": "Google News: Dota (Hotspawn)",
+      "outlets": [
+        "Hotspawn"
+      ],
+      "score": 7,
+      "why": [
+        "upset",
+        "dreamleague"
+      ],
+      "summary": "",
+      "published": "2026-12-05T09:49:06.000Z"
+    },
+    {
       "alertedAt": "2026-12-04T16:06:22.594Z",
       "level": "possible",
       "scene": "CS2",
@@ -36,24 +54,6 @@
       ],
       "summary": "",
       "published": "2026-12-04T06:17:24.000Z"
-    },
-    {
-      "alertedAt": "2026-12-03T10:42:20.676Z",
-      "level": "possible",
-      "scene": "Dota",
-      "title": "PARIVISION Sweeps Lynx in DreamLeague Season 30",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaGQ2TDBPTU03N01LQ2pFRDlyOXdVTUgzb1ZCMXRkVXZqUUZDeUJsb0xJTW1HM0ptTVhrcVE3ZUhZMGt0MUVjTWkycFllY0FwVXBTdmV1MExwaE9FYjNvTjZjdUlRX2ZEZ1A4UTJXQWk1dmhNS1ZVVjBqM3J0UzF0a2lqMEVzaUNudFBz?oc=5",
-      "source": "Google News: Dota (Wisevoter)",
-      "outlets": [
-        "Wisevoter"
-      ],
-      "score": 6,
-      "why": [
-        "sweeps",
-        "dreamleague"
-      ],
-      "summary": "",
-      "published": "2026-12-03T09:49:45.000Z"
     }
   ]
 }
