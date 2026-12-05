@@ -1,7 +1,55 @@
 {
-  "generatedAt": "2026-12-04T23:14:03.486Z",
+  "generatedAt": "2026-12-05T04:28:49.047Z",
   "source": "start.gg",
-  "completed": [],
+  "completed": [
+    {
+      "eventId": "1765182",
+      "scene": "tokon",
+      "game": "Fighting Souls",
+      "tournament": "MA: MARVEL Tōkon Fighting Souls NA #17 (PC/PS5) - Buff Loki",
+      "event": "MA: MARVEL Tōkon Fighting Souls NA #17 (PC/PS5) - Buff Loki",
+      "entrants": 51,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-04T01:00:00.000Z",
+      "endAt": "2026-12-05T01:00:00.000Z",
+      "url": "https://www.start.gg/tournament/ma-marvel-t-kon-fighting-souls-na-17-pc-ps5-buff-loki/event/ma-marvel-t-kon-fighting-souls-na-17-pc-ps5-buff-loki",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "ONi | Lucky"
+        },
+        {
+          "placement": 2,
+          "name": "CHD | QueenKoa"
+        },
+        {
+          "placement": 3,
+          "name": "Hooplah"
+        },
+        {
+          "placement": 4,
+          "name": "Stitch-Faced | GothamPaladin"
+        },
+        {
+          "placement": 5,
+          "name": "Inception"
+        },
+        {
+          "placement": 5,
+          "name": "Mkw2422"
+        },
+        {
+          "placement": 7,
+          "name": "AngelPR1"
+        },
+        {
+          "placement": 7,
+          "name": "LYRA | GaleFWQ"
+        }
+      ]
+    }
+  ],
   "live": [],
   "upcoming": [],
   "games": {
