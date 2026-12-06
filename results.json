@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:43:21.076Z",
+  "generatedAt": "2026-12-06T10:57:20.356Z",
   "source": "start.gg",
   "completed": [
     {
@@ -46,6 +46,147 @@
         {
           "placement": 7,
           "name": "Tomatt"
+        }
+      ]
+    },
+    {
+      "eventId": "1663101",
+      "scene": "melee",
+      "game": "Super Smash Bros. Melee",
+      "tournament": "Cross Counter",
+      "event": "Singles",
+      "entrants": 126,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-05T15:00:00.000Z",
+      "endAt": "2026-12-06T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/cross-counter/event/singles",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Preeminent"
+        },
+        {
+          "placement": 2,
+          "name": "Zasa"
+        },
+        {
+          "placement": 3,
+          "name": "BLE | Faith"
+        },
+        {
+          "placement": 4,
+          "name": "Colbol"
+        },
+        {
+          "placement": 5,
+          "name": "MEOW | Free Cuba"
+        },
+        {
+          "placement": 5,
+          "name": "BrockoSpotify | sethibuns"
+        },
+        {
+          "placement": 7,
+          "name": "Grab"
+        },
+        {
+          "placement": 7,
+          "name": "69% | RedX"
+        }
+      ]
+    },
+    {
+      "eventId": "1763572",
+      "scene": "legacyfgc",
+      "game": "Guilty Gear -Strive-",
+      "tournament": "Wallbreaker - AWT26/27 South America Online Silver Event",
+      "event": "Guilty Gear -Strive- (AWT Silver)",
+      "entrants": 131,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-05T22:00:00.000Z",
+      "endAt": "2026-12-06T04:00:00.000Z",
+      "url": "https://www.start.gg/tournament/wallbreaker-awt26-27-south-america-online-silver-event/event/guilty-gear-strive-awt-silver",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "PHT | talvez seja o rang13"
+        },
+        {
+          "placement": 2,
+          "name": "VAL | Bodoque"
+        },
+        {
+          "placement": 3,
+          "name": "PHT | Abbysairaf"
+        },
+        {
+          "placement": 4,
+          "name": "Darkii"
+        },
+        {
+          "placement": 5,
+          "name": "IW | Selend"
+        },
+        {
+          "placement": 5,
+          "name": "PHT | tms"
+        },
+        {
+          "placement": 7,
+          "name": "Starbie"
+        },
+        {
+          "placement": 7,
+          "name": "WG | Whisp"
+        }
+      ]
+    },
+    {
+      "eventId": "1669156",
+      "scene": "melee",
+      "game": "Super Smash Bros. Melee",
+      "tournament": "PGH Smash Presents: \"VIPs Only\" - A Smash Formal",
+      "event": "Melee Singles",
+      "entrants": 66,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-05T19:00:00.000Z",
+      "endAt": "2026-12-06T03:00:00.000Z",
+      "url": "https://www.start.gg/tournament/pgh-smash-presents-vips-only-a-smash-formal-2/event/melee-singles",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Ble$$é"
+        },
+        {
+          "placement": 2,
+          "name": "PBI | Jada"
+        },
+        {
+          "placement": 3,
+          "name": "Ganondorf"
+        },
+        {
+          "placement": 4,
+          "name": "VDL | Just"
+        },
+        {
+          "placement": 5,
+          "name": "Vinsanity"
+        },
+        {
+          "placement": 5,
+          "name": "BorgTech | HOBORG"
+        },
+        {
+          "placement": 7,
+          "name": "Jbhmax"
+        },
+        {
+          "placement": 7,
+          "name": "LemonE"
         }
       ]
     },
