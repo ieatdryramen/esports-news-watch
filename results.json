@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:32:36.652Z",
+  "generatedAt": "2026-12-06T02:43:21.076Z",
   "source": "start.gg",
   "completed": [
     {
@@ -50,6 +50,53 @@
       ]
     },
     {
+      "eventId": "1625248",
+      "scene": "legacyfgc",
+      "game": "Virtua Fighter 5",
+      "tournament": "Drowning Pools 2026",
+      "event": "Virtua Fighter 5 R.E.V.O. World Stage - Hosted by Blessy",
+      "entrants": 23,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-05T13:30:00.000Z",
+      "endAt": "2026-12-05T22:00:00.000Z",
+      "url": "https://www.start.gg/tournament/drowning-pools-2026/event/virtua-fighter-5-r-e-v-o-world-stage-hosted-by-blessy",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Rayne"
+        },
+        {
+          "placement": 2,
+          "name": "Seidon"
+        },
+        {
+          "placement": 3,
+          "name": "My Wife | RedLine"
+        },
+        {
+          "placement": 4,
+          "name": "MarlyJay"
+        },
+        {
+          "placement": 5,
+          "name": "SolidRose"
+        },
+        {
+          "placement": 5,
+          "name": "Everlasting"
+        },
+        {
+          "placement": 7,
+          "name": "SCC | MissLilium"
+        },
+        {
+          "placement": 7,
+          "name": "JOLLY GLORY | mercury!"
+        }
+      ]
+    },
+    {
       "eventId": "1758061",
       "scene": "streetfighter",
       "game": "Street Fighter III: 3rd Strike",
@@ -95,270 +142,22 @@
           "name": "Rillan"
         }
       ]
-    },
-    {
-      "eventId": "1766246",
-      "scene": "melee",
-      "game": "Super Smash Bros. Melee",
-      "tournament": "NYCMelee's Stock Exchange #76",
-      "event": "Melee Singles",
-      "entrants": 66,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-10T00:00:00.000Z",
-      "endAt": "2026-12-03T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/nycmelee-s-stock-exchange-76/event/melee-singles",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "Aklo"
-        },
-        {
-          "placement": 2,
-          "name": "ge | Zanya"
-        },
-        {
-          "placement": 3,
-          "name": "Freezus"
-        },
-        {
-          "placement": 4,
-          "name": "the secret | mayo"
-        },
-        {
-          "placement": 5,
-          "name": "K8A"
-        },
-        {
-          "placement": 5,
-          "name": "SoJu"
-        },
-        {
-          "placement": 7,
-          "name": "SRG | YokaiNels"
-        },
-        {
-          "placement": 7,
-          "name": "KingNut"
-        }
-      ]
-    },
-    {
-      "eventId": "1760372",
-      "scene": "streetfighter",
-      "game": "Street Fighter III: 3rd Strike",
-      "tournament": "Run The Se.T! #133",
-      "event": "Street Fighter III: 3rd Strike",
-      "entrants": 27,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-03T01:00:00.000Z",
-      "endAt": "2026-12-03T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/run-the-se-t-133/event/street-fighter-iii-3rd-strike",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "OPH | Nica K.O"
-        },
-        {
-          "placement": 2,
-          "name": "downrightlag"
-        },
-        {
-          "placement": 3,
-          "name": "Poe22222"
-        },
-        {
-          "placement": 4,
-          "name": "ActionPr0nson"
-        },
-        {
-          "placement": 5,
-          "name": "Nero"
-        },
-        {
-          "placement": 5,
-          "name": "Good Fighters | Stressedin"
-        },
-        {
-          "placement": 7,
-          "name": "Devilmaycats | MrPomegranX"
-        },
-        {
-          "placement": 7,
-          "name": "ABARI | appleshampew"
-        }
-      ]
-    },
-    {
-      "eventId": "1763613",
-      "scene": "streetfighter",
-      "game": "Street Fighter 6",
-      "tournament": "TNS Street Fighter 6 #175",
-      "event": "Street Fighter 6",
-      "entrants": 171,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-03T01:00:00.000Z",
-      "endAt": "2026-12-03T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/tns-street-fighter-6-175/event/street-fighter-6",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "Bandits | Enzo"
-        },
-        {
-          "placement": 2,
-          "name": "Punk"
-        },
-        {
-          "placement": 3,
-          "name": "CR | Dual Kevin"
-        },
-        {
-          "placement": 4,
-          "name": "KB | Star Platinum"
-        },
-        {
-          "placement": 5,
-          "name": "Bryan-D"
-        },
-        {
-          "placement": 5,
-          "name": "RobTV"
-        },
-        {
-          "placement": 7,
-          "name": "FightRise | Lazyboredom"
-        },
-        {
-          "placement": 7,
-          "name": "IMPERIO | Jazdero"
-        }
-      ]
-    },
-    {
-      "eventId": "1765178",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "BREAKOUT Series: TEKKEN 8 | Week #100",
-      "event": "TEKKEN 8 | Week #100",
-      "entrants": 65,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-03T01:00:00.000Z",
-      "endAt": "2026-12-03T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/breakout-series-tekken-8-week-100/event/tekken-8-week-100",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "pling"
-        },
-        {
-          "placement": 2,
-          "name": "STG | N3RO"
-        },
-        {
-          "placement": 3,
-          "name": ".Smajo"
-        },
-        {
-          "placement": 4,
-          "name": "LoG | catalina"
-        },
-        {
-          "placement": 5,
-          "name": "Doshsviel"
-        },
-        {
-          "placement": 5,
-          "name": "MTS | ThePiedPiplup"
-        },
-        {
-          "placement": 7,
-          "name": "HoG | Karlos98k"
-        },
-        {
-          "placement": 7,
-          "name": "Fghtr_JPN"
-        }
-      ]
-    },
-    {
-      "eventId": "1740814",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "#10 BR Kumite - Tekken 8",
-      "event": "BR Kumite - Tekken 8",
-      "entrants": 89,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-02T23:00:00.000Z",
-      "endAt": "2026-12-03T03:00:00.000Z",
-      "url": "https://www.start.gg/tournament/10-br-kumite-tekken-8/event/br-kumite-tekken-8",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "LUA | JVITORTKGOOD"
-        },
-        {
-          "placement": 2,
-          "name": "Kawin"
-        },
-        {
-          "placement": 3,
-          "name": "Hircine"
-        },
-        {
-          "placement": 4,
-          "name": "Mago negro"
-        },
-        {
-          "placement": 5,
-          "name": "RNG | .deb"
-        },
-        {
-          "placement": 5,
-          "name": "LUA | Wipped Out"
-        },
-        {
-          "placement": 7,
-          "name": "EGO | Shiro"
-        },
-        {
-          "placement": 7,
-          "name": "Finnc"
-        }
-      ]
     }
   ],
   "live": [],
   "upcoming": [
     {
-      "eventId": "1763572",
-      "scene": "legacyfgc",
-      "game": "Guilty Gear -Strive-",
-      "tournament": "Wallbreaker - AWT26/27 South America Online Silver Event",
-      "event": "Guilty Gear -Strive- (AWT Silver)",
-      "entrants": 131,
-      "online": true,
+      "eventId": "1731660",
+      "scene": "tekken",
+      "game": "Tekken 8",
+      "tournament": "Makis Tournament #2",
+      "event": "[TEKKEN 8] Makis Tournament #2",
+      "entrants": 96,
+      "online": false,
       "major": false,
-      "startAt": "2026-12-05T22:00:00.000Z",
-      "endAt": "2026-12-06T04:00:00.000Z",
-      "url": "https://www.start.gg/tournament/wallbreaker-awt26-27-south-america-online-silver-event/event/guilty-gear-strive-awt-silver"
-    },
-    {
-      "eventId": "1733321",
-      "scene": "legacyfgc",
-      "game": "Virtua Fighter 5",
-      "tournament": "WOLONG CUP 2026",
-      "event": "WOLONG CUP 2026",
-      "entrants": 104,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-06T02:00:00.000Z",
-      "endAt": "2026-12-06T14:00:00.000Z",
-      "url": "https://www.start.gg/tournament/wolong-cup-2026/event/wolong-cup-2026"
+      "startAt": "2026-12-12T09:00:00.000Z",
+      "endAt": "2026-12-12T22:00:00.000Z",
+      "url": "https://www.start.gg/tournament/makis-tournament-2/event/tekken-8-makis-tournament-2"
     },
     {
       "eventId": "1731475",
