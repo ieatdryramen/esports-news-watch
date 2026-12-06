@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:57:20.356Z",
+  "generatedAt": "2026-12-06T19:10:24.022Z",
   "source": "start.gg",
   "completed": [
     {
@@ -46,6 +46,194 @@
         {
           "placement": 7,
           "name": "Tomatt"
+        }
+      ]
+    },
+    {
+      "eventId": "1748606",
+      "scene": "streetfighter",
+      "game": "Street Fighter III: 3rd Strike",
+      "tournament": "Wasteman Weeklies #583: 'Older Games'",
+      "event": "Street Fighter III: 3rd Strike (CPS3+supergun)",
+      "entrants": 17,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-06T14:00:00.000Z",
+      "endAt": "2026-12-06T18:00:00.000Z",
+      "url": "https://www.start.gg/tournament/wasteman-weeklies-583-older-games/event/street-fighter-iii-3rd-strike-cps3-supergun",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Alexander_Newhati"
+        },
+        {
+          "placement": 2,
+          "name": "Mahiro"
+        },
+        {
+          "placement": 3,
+          "name": "B_ | Bagel"
+        },
+        {
+          "placement": 4,
+          "name": "SMBF | Vertigo"
+        },
+        {
+          "placement": 5,
+          "name": "SDAVGN | Wunkberg"
+        },
+        {
+          "placement": 5,
+          "name": "SMBF | Hurtdeer"
+        },
+        {
+          "placement": 7,
+          "name": "SMBF | AntikasKarios"
+        },
+        {
+          "placement": 7,
+          "name": "SMBF | sandwidge."
+        }
+      ]
+    },
+    {
+      "eventId": "1765187",
+      "scene": "tekken",
+      "game": "Tekken 8",
+      "tournament": "THE NEXT LEVEL PLAY 2026  - LCQ",
+      "event": "TEKKEN 8 Next Level Play Round LCQ - 2026",
+      "entrants": 113,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-05T06:00:00.000Z",
+      "endAt": "2026-12-06T17:00:00.000Z",
+      "url": "https://www.start.gg/tournament/the-next-level-play-2026-lcq/event/tekken-8-next-level-play-round-lcq-2026",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "FRX | toshi"
+        },
+        {
+          "placement": 2,
+          "name": "ZENITH | | Pixel"
+        },
+        {
+          "placement": 3,
+          "name": "CC-WhiTe"
+        },
+        {
+          "placement": 4,
+          "name": "SLY | Lithowanderer"
+        },
+        {
+          "placement": 5,
+          "name": "R.E.D | Sixtyn9ne"
+        },
+        {
+          "placement": 5,
+          "name": "ZENITH DORYA"
+        },
+        {
+          "placement": 7,
+          "name": "GES | Bouta"
+        },
+        {
+          "placement": 7,
+          "name": "SLY | Nioh"
+        }
+      ]
+    },
+    {
+      "eventId": "1754148",
+      "scene": "tekken",
+      "game": "Tekken 8",
+      "tournament": "PAKISTAN TEKKEN LEAGUE 2026 FINALE",
+      "event": "LAST CHANCE QUALIFIER (PLAYER CAP 128)",
+      "entrants": 124,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-05T08:00:00.000Z",
+      "endAt": "2026-12-06T15:00:00.000Z",
+      "url": "https://www.start.gg/tournament/pakistan-tekken-league-2026-finale/event/last-chance-qualifier-player-cap-128",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Falcons | ATIF"
+        },
+        {
+          "placement": 2,
+          "name": "THE JON"
+        },
+        {
+          "placement": 3,
+          "name": "TM | Hafiz Tanveer"
+        },
+        {
+          "placement": 4,
+          "name": "Haris"
+        },
+        {
+          "placement": 5,
+          "name": "ORC | Dawood Sikandar"
+        },
+        {
+          "placement": 5,
+          "name": "STALLIONS | FOXCE"
+        },
+        {
+          "placement": 7,
+          "name": "SWG| | Ahsan Ali"
+        },
+        {
+          "placement": 7,
+          "name": "Jinrang"
+        }
+      ]
+    },
+    {
+      "eventId": "1733321",
+      "scene": "legacyfgc",
+      "game": "Virtua Fighter 5",
+      "tournament": "WOLONG CUP 2026",
+      "event": "WOLONG CUP 2026",
+      "entrants": 104,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-06T02:00:00.000Z",
+      "endAt": "2026-12-06T14:00:00.000Z",
+      "url": "https://www.start.gg/tournament/wolong-cup-2026/event/wolong-cup-2026",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "vfjojo"
+        },
+        {
+          "placement": 2,
+          "name": "【BVFA】 SETA"
+        },
+        {
+          "placement": 3,
+          "name": "喵星人富贵"
+        },
+        {
+          "placement": 4,
+          "name": "绝逼膝盖"
+        },
+        {
+          "placement": 5,
+          "name": "劳模"
+        },
+        {
+          "placement": 5,
+          "name": "jijitax126"
+        },
+        {
+          "placement": 7,
+          "name": "yangning1127"
+        },
+        {
+          "placement": 7,
+          "name": "Shanghai - 山猪"
         }
       ]
     },
@@ -319,7 +507,7 @@
       "game": "Tekken 8",
       "tournament": "Iron Tortellino II",
       "event": "Iron Tortellino II",
-      "entrants": 103,
+      "entrants": 104,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T10:30:00.000Z",

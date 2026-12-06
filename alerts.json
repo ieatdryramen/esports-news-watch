@@ -1,6 +1,43 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-06T19:10:24.022Z",
+      "level": "breaking",
+      "scene": "CS2",
+      "title": "Falcons Reportedly Set to Bench kyousuke, the Teen Star They Signed From Spirit",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdkVoQThmaVpFZVd3SnlfUk5qRlVldEJWSEI2b3FMWGdlX01laHdxa2F6dEQ4WDR1UU5RVVR6OEhTMGplYkhGUXB4R2RuRGJUTnhHV1UyUF9tZmFRSEt5dDhtejNGR2QtNGNWSURRT1JmZWt5QVN3ME9zeTBkM0p1M2VmaHVJd0dibERr?oc=5",
+      "source": "Google News: CS2 (TalkEsport)",
+      "outlets": [
+        "TalkEsport"
+      ],
+      "score": 9,
+      "why": [
+        "signed",
+        "bench",
+        "spirit"
+      ],
+      "summary": "",
+      "published": "2026-12-06T18:25:52.000Z"
+    },
+    {
+      "alertedAt": "2026-12-06T19:10:24.022Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "Media: kyousuke to be benched by Falcons",
+      "url": "https://www.hltv.org/news/46199/media-kyousuke-to-be-benched-by-falcons",
+      "source": "HLTV news",
+      "outlets": [
+        "HLTV news"
+      ],
+      "score": 6,
+      "why": [
+        "benched",
+        "karrigan*"
+      ],
+      "summary": "Falcons' young opener is reportedly set to follow karrigan out the door in 2027.",
+      "published": "2026-12-06T16:40:00.000Z"
+    },
+    {
       "alertedAt": "2026-12-05T13:40:25.765Z",
       "level": "breaking",
       "scene": "Dota",
@@ -17,25 +54,6 @@
       ],
       "summary": "",
       "published": "2026-12-05T09:49:06.000Z"
-    },
-    {
-      "alertedAt": "2026-12-04T16:06:22.594Z",
-      "level": "possible",
-      "scene": "CS2",
-      "title": "BETBOOM come back from 1-9 on decider against Astralis to stay alive in Singapore",
-      "url": "https://www.hltv.org/news/46172/betboom-come-back-from-1-9-on-decider-against-astralis-to-stay-alive-in-singapore",
-      "source": "HLTV news",
-      "outlets": [
-        "HLTV news"
-      ],
-      "score": 5.5,
-      "why": [
-        "stand-in*",
-        "record*",
-        "astralis"
-      ],
-      "summary": "Astralis' run with a stand-in ends with a winless Stage 3 record.",
-      "published": "2026-12-04T12:58:00.000Z"
     }
   ]
 }
