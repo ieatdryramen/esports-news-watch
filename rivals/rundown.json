@@ -1,11 +1,22 @@
 {
-  "generatedAt": "2026-12-07T01:14:25.185Z",
+  "generatedAt": "2026-12-07T09:56:26.879Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 2,
+      "storyCount": 5,
       "stories": [
+        {
+          "title": "Swamp Gaming Wins a Marvel Rivals World Championship as the Game Turns Two",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcmlIdmp2MnNBV2QzaVY2ZTJlWXNhTkNMYmY4OFZBYWpad1JGZFVMNkRkRUZ2WTZKNk05eHhmTWhqTDRkM3dSQ3hNQ0pseEJQWmRXQUNZUnBrT1hMMWd0UmppZl9wZXFMTldoQjEyWHZQY3ZHd1ZRY3VTQXJVWVJJLWlzbFhDR1d1ODF5Ri1zQW81ZUYwRTNoUmJhVQ?oc=5",
+          "source": "Google News: Rivals esports (Happy Gamer)",
+          "published": "2026-12-07T07:46:41.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "wins"
+          ]
+        },
         {
           "title": "Marvel Rivals December 3 Patch Notes: Combo Deal, Throwback Event, Fixes – Esports News Network",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZFM4a3pYLTFRYVJVLWJWSWE1dHJ5aUYwWVJNd2FFVjFLWXpwWmZ3OFlmaklFR2p3MjVqVk9Fc2VWaUszTGRyRmN3eEd2V2RuRnJkUHdWVHcxVWFaamZQNTA2bk5kODMzSGVldi1mcWpwUl9tZ3NxTHEyVUpyc0dubHhIMUZYQmF2Ykx2b3lROGtJUQ?oc=5",
@@ -16,6 +27,24 @@
           "why": [
             "patch notes"
           ]
+        },
+        {
+          "title": "ATEEZ Drops Doomsday Song for Marvel Rivals Second Anniversary",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUWZTTGNfYjdyRU5XMC1lanh4U0o5Wnk1SDdGZ1F3SWYybXd1MUpYYmpWNmcwNE9ySzRDUzM3RzZNQUllNDJjd0ZmTWNVelZ5MHBjRkRwbU9DQkVmM3ZLN0xJajNrQ1RpVmtVeW1iMlY5OVpJa1pIV1dnTE94NkF4SHhTVmk?oc=5",
+          "source": "Google News: Rivals esports (Happy Gamer)",
+          "published": "2026-12-07T06:10:26.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Rocket League, Marvel Rivals, Mario Kart, Madden, Smash Bros",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kYk1WVUkzYVJweWdyeHV4a0x3cXR4NFJuQ25YMnZsc2paZFhNNmFWV0QzVGt5ZDEyV21OcEJkU0p5cFpfNTBuVlFkUjc5Yk9Cc1NhNkZWbXMyNUlOUW5DSHF3ZDFnTjN1?oc=5",
+          "source": "Google News: Rivals esports (NFHS Network)",
+          "published": "2026-12-07T03:54:50.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "Subway x Marvel Rivals: Eat a Meal and Unlock Thor, Black Panther and Magneto Costumes",
