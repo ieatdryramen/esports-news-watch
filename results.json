@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:56:12.715Z",
+  "generatedAt": "2026-12-07T23:43:08.453Z",
   "source": "start.gg",
   "completed": [
     {
@@ -476,6 +476,32 @@
   "live": [],
   "upcoming": [
     {
+      "eventId": "1767390",
+      "scene": "legacyfgc",
+      "game": "Guilty Gear -Strive-",
+      "tournament": "TNS Guilty Gear Strive #234",
+      "event": "Guilty Gear Strive (Crossplay)",
+      "entrants": 97,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-08T01:00:00.000Z",
+      "endAt": "2026-12-08T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/tns-guilty-gear-strive-234/event/guilty-gear-strive-crossplay"
+    },
+    {
+      "eventId": "1758868",
+      "scene": "tekken",
+      "game": "Tekken 8",
+      "tournament": "KO Fight Night at NODWIN Gaming Arena",
+      "event": "Tekken 8 (PS5)",
+      "entrants": 103,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-12T06:30:00.000Z",
+      "endAt": "2026-12-13T14:30:00.000Z",
+      "url": "https://www.start.gg/tournament/ko-fight-night-at-nodwin-gaming-arena/event/tekken-8-ps5"
+    },
+    {
       "eventId": "1731660",
       "scene": "tekken",
       "game": "Tekken 8",
@@ -494,7 +520,7 @@
       "game": "Tekken 8",
       "tournament": "Levels Tekken League Festival",
       "event": "Levels Festival",
-      "entrants": 83,
+      "entrants": 87,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T10:00:00.000Z",
@@ -513,6 +539,19 @@
       "startAt": "2026-12-12T10:30:00.000Z",
       "endAt": "2026-12-12T20:30:00.000Z",
       "url": "https://www.start.gg/tournament/iron-tortellino-ii/event/iron-tortellino-ii"
+    },
+    {
+      "eventId": "1726243",
+      "scene": "melee",
+      "game": "Super Smash Bros. Melee",
+      "tournament": "New England Melee Arcadian 2026",
+      "event": "Arcadian Singles",
+      "entrants": 65,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-12T17:00:00.000Z",
+      "endAt": "2026-12-13T04:00:00.000Z",
+      "url": "https://www.start.gg/tournament/new-england-melee-arcadian-2026/event/arcadian-singles"
     }
   ],
   "games": {
