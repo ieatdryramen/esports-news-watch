@@ -1,11 +1,35 @@
 {
-  "generatedAt": "2026-12-07T09:56:26.879Z",
+  "generatedAt": "2026-12-07T23:43:23.256Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 5,
+      "storyCount": 6,
       "stories": [
+        {
+          "title": "Marvel Rivals Season 11.5 Release Date, Start Times & New Hero",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0hJckQ2d1dwVWlfVE9LbzlXQkhhbWhqU05qN2phTDctVVJUTkY5NFNhdXpYU0xsMEpEVEdjdjA0YnVqXzEybUpnMXhnQkJKcHFrWVlGNWNVeTZ1X2FVZGNmNTBHRThBY2hLQmg3aHJybWpDTk83bXFMM01jZjN3aFl3UkQ4UUVwZVJVbTZIZlk?oc=5",
+          "source": "Google News: Rivals patches (Insider Gaming)",
+          "published": "2026-12-07T10:42:17.000Z",
+          "score": 6,
+          "level": "possible",
+          "why": [
+            "new hero",
+            "season"
+          ]
+        },
+        {
+          "title": "MRC Season 10: Butcher's Blasphemy - Pacific PC",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX2plc2kyelRFTjVERVl5SVpwYng4RlpZdjg2QTNFb2l1ZW1Xdm51RjNaRUpHX2ItYVR4Y2JVaUR4emQ5aVdQdXNadkpkMjY2ZWxXaGZKV3Z3Rk1sNWQxN1pmZHo4VDNOeGlYekxpRFRWOFVCb1NiTERwN21jVHZvXzhhRTVwRUFxaC1Z?oc=5",
+          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
+          "published": "2026-12-07T13:37:39.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "season",
+            "mrc"
+          ]
+        },
         {
           "title": "Swamp Gaming Wins a Marvel Rivals World Championship as the Game Turns Two",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcmlIdmp2MnNBV2QzaVY2ZTJlWXNhTkNMYmY4OFZBYWpad1JGZFVMNkRkRUZ2WTZKNk05eHhmTWhqTDRkM3dSQ3hNQ0pseEJQWmRXQUNZUnBrT1hMMWd0UmppZl9wZXFMTldoQjEyWHZQY3ZHd1ZRY3VTQXJVWVJJLWlzbFhDR1d1ODF5Ri1zQW81ZUYwRTNoUmJhVQ?oc=5",
@@ -18,15 +42,13 @@
           ]
         },
         {
-          "title": "Marvel Rivals December 3 Patch Notes: Combo Deal, Throwback Event, Fixes – Esports News Network",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZFM4a3pYLTFRYVJVLWJWSWE1dHJ5aUYwWVJNd2FFVjFLWXpwWmZ3OFlmaklFR2p3MjVqVk9Fc2VWaUszTGRyRmN3eEd2V2RuRnJkUHdWVHcxVWFaamZQNTA2bk5kODMzSGVldi1mcWpwUl9tZ3NxTHEyVUpyc0dubHhIMUZYQmF2Ykx2b3lROGtJUQ?oc=5",
-          "source": "Google News: Rivals esports (ESTNN)",
-          "published": "2026-12-06T21:18:00.000Z",
-          "score": 4,
+          "title": "Marvel Rivals Creator Awards 2026",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpN3VoYXdwT2xOWnVHQTdsNnFnODdvcl85MmlZZ29vb2Fld3U5VEtlVVNrcEIyeWRzdFNqMmh4MlN4SFp1VmhDT283amszTDZHQk1uX0hsSE5Rbkc5UGd3M2c0Tk1LNnVZb0ROS0FJS0xLVWd6QVNHbA?oc=5",
+          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
+          "published": "2026-12-07T16:31:02.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "patch notes"
-          ]
+          "why": []
         },
         {
           "title": "ATEEZ Drops Doomsday Song for Marvel Rivals Second Anniversary",
@@ -42,15 +64,6 @@
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kYk1WVUkzYVJweWdyeHV4a0x3cXR4NFJuQ25YMnZsc2paZFhNNmFWV0QzVGt5ZDEyV21OcEJkU0p5cFpfNTBuVlFkUjc5Yk9Cc1NhNkZWbXMyNUlOUW5DSHF3ZDFnTjN1?oc=5",
           "source": "Google News: Rivals esports (NFHS Network)",
           "published": "2026-12-07T03:54:50.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Subway x Marvel Rivals: Eat a Meal and Unlock Thor, Black Panther and Magneto Costumes",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdDdRUXcyNDZIYmt0WXpnc0JSanRoaWNDQThWRkFUSnR0UXg3THdNdS1KdndlY3lzRDV3b2xMTXFqT0FXc08wQVNvWndka1FhSW1PclJkRXpENndSZWJ6OTFGcHZObjJZZDQ3UDlyMzBIcFhPY0l6TjdFdHRfWWNucDNoNUd3T1VtRFl4MnZRU1JSUXdvc3F1Y1pLekxmTGs?oc=5",
-          "source": "Google News: Rivals patches (The Main Street Mouse)",
-          "published": "2026-12-06T15:35:31.000Z",
           "score": 1,
           "level": null,
           "why": []
