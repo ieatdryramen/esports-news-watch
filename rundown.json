@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T19:10:36.153Z",
+  "generatedAt": "2026-12-07T01:14:19.808Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 16,
+      "storyCount": 17,
       "stories": [
         {
           "title": "Falcons Reportedly Set to Bench kyousuke, the Teen Star They Signed From Spirit",
@@ -35,7 +35,7 @@
           "title": "NiP, NAVI, and Team Spirit are the final teams to qualify for the CS2 Singapore Major Playoffs",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ2txVWxINFRNX1pwWDhvMFVQbmJUd09GTlFrUzd5ZFpzYVRaSV9FYld3SVBoeWQ4NVE2OEpDY1A5dWZkazZ1ZkNLU2tPaXhhV2ZnV0Q4OWVCd19ZT2c0OU5FYnY1UENfTVZseUxaUnBzQVQyYlJLS1RRYm0tYlBRQk9vRUdLbFdCUlhuNWF2VnlEeVZGU3NlXzFtZllTSUpwVVpBT1FSYmgyR1pRbDFCdGhJWTdwQlV3NE5mUFZmRFRCNThiTmlrd2xLb1dpT1psUWJoSWFmcTllYTVX?oc=5",
           "source": "Google News: CS2 (GosuGamers)",
-          "published": "2026-12-06T15:32:52.000Z",
+          "published": "2026-12-06T15:27:30.000Z",
           "score": 5,
           "level": null,
           "why": [
@@ -83,6 +83,28 @@
           ]
         },
         {
+          "title": "Nine Months of Falling Player Counts and Counter Strike Still Set Its Biggest Viewership Record",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVjNvTTVxNmVraHBUTDhuT1hvdGpIT29VWXVDRExqTFU3ZW9DUDF1cEowQ1RYMjVzQnY4UTh0WkZpd0xaalhud2Z1WGZRWEFpbUZIb2VsU2Roc3h6blp3eEN3SnQ3QnQ5MXdHTFRsWm84QjBWNHZMcXlrZlRPZkc2WGlMUEwtYU9CTHEyOQ?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-06T19:05:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "record"
+          ]
+        },
+        {
+          "title": "NAVI Reach the Singapore Major Playoffs, insani in talks for acquisition",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZUN1S2t1bjhuX24xUkpveW1Dd0x0YnZWd1pYNS1fY1RXcFFkVUxjMnhjcG1iUU5EVFVwUTNwVVI0dmxPOF92SkFmNkxhMDE3N2ViZVZNNWNLT1BqbmluM1pUM2hJZFZHRGdrMG9yYzB2QXF2UzNjN3dnd0gzcXg2azFkOVU1Z18xME1QRA?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-06T18:28:17.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "navi"
+          ]
+        },
+        {
           "title": "PGL Major Singapore 2026 Stage 3 Recap: Playoff Teams and Results",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakE1MVBjTXh5cVZYdU15ZlQxUlZ5cV91RDhINEx5V2NhaEQ2ME1vQW16aTgwSDZzVUFvQjBXa1AzazVMYmJuQjA0a21KaHZKdEp5SVZ0ZkxGenp3OUJIanA4eXFCSjVmZ2ZDT1ROc1phMkZTR2NZM0xUd3I5TC1vX1Vvei1ob1pCcURGM2lKcS10bEZiVlE?oc=5",
           "source": "Google News: CS2 (EGamersWorld)",
@@ -116,17 +138,6 @@
           ]
         },
         {
-          "title": "NAVI Reach the Singapore Major Playoffs, insani in talks for acquisition",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZUN1S2t1bjhuX24xUkpveW1Dd0x0YnZWd1pYNS1fY1RXcFFkVUxjMnhjcG1iUU5EVFVwUTNwVVI0dmxPOF92SkFmNkxhMDE3N2ViZVZNNWNLT1BqbmluM1pUM2hJZFZHRGdrMG9yYzB2QXF2UzNjN3dnd0gzcXg2azFkOVU1Z18xME1QRA?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-06T14:42:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "navi"
-          ]
-        },
-        {
           "title": "NAVI reach playoffs in Singapore with 2-0 victory over Aurora",
           "url": "https://www.hltv.org/news/46195/navi-reach-playoffs-in-singapore-with-2-0-victory-over-aurora",
           "source": "HLTV news",
@@ -136,24 +147,12 @@
           "why": [
             "navi"
           ]
-        },
-        {
-          "title": "Stage 3 unleashes the “true” CS2 Major in Singapore: Stream, matchups, bracket results",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQckVXbmZkWjE3MVRHNUFXelJJVjF0bWhnODNVaUxjQUg4X2UtSmU2VG9HNW51VVE2ZG5uNXRubzVldnhsVm9rRThaYnVTM0tOTG54NldLSnIySnhOcDBZdzM2dXB4aVlsaVE2OUJwUjdwSVRJeDlHNzJIM0lwTm5hb3FqdTJlczBSbk9seENPcw?oc=5",
-          "source": "Google News: CS2 (Esports.gg)",
-          "published": "2026-12-06T07:56:35.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "cs2 major",
-            "-stream"
-          ]
         }
       ]
     },
     {
       "scene": "Dota",
-      "storyCount": 4,
+      "storyCount": 3,
       "stories": [
         {
           "title": "Natus Vincere Defeat Xtreme Gaming at DreamLeague Season 30",
@@ -168,14 +167,14 @@
           ]
         },
         {
-          "title": "LGD Gaming defeat Team Spirit at DreamLeague Season 30",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQzdjaFkyNHVNd0paYUlYamYyV25EVlUxRENKWE5PMXFvS0wtSmxpR0thNFVDelEzVm9MZTRTa3VEelhWQ08xTHBZaVVyWkY2dzcweTZpSW9XaDBHSnFRbUJZNkN1QkdOX2RvVTktd0xCN2xEOE9ReGwxd2lZdFhqUkdTcjduX2syT3JsR3ZkVHNLT1VxS1N6UDJpRjNOU20wdVF4Zw?oc=5",
-          "source": "Google News: Dota (EGamersWorld)",
-          "published": "2026-12-05T21:03:16.000Z",
+          "title": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWI4cDMzbmNHTGVxaldSNk9xOHdPYlZLeUp6bnVCd3phTk82QnRONVEtVmNOak55Wi1Cc0lzZ0U5cDd2eWlnVmxvbGQ4Q3JyVHdCSTRrb21CMVF5cUN1NWp6dzg3cnhPTkR6dHhjYUJEUmxJdFlaTWx2RDlMUTRYWkJMQzZzUUVhenZTcksyS0xFQ0p3UDZnNjVxTnBfSVNK?oc=5",
+          "source": "Google News: Dota (Decrypt)",
+          "published": "2026-12-06T01:19:00.000Z",
           "score": 5,
           "level": null,
           "why": [
-            "team spirit",
+            "xtreme gaming",
             "dreamleague"
           ]
         },
@@ -189,24 +188,24 @@
           "why": [
             "dreamleague"
           ]
-        },
-        {
-          "title": "Team Lynx Defeat Team Resilience 2-1 at DreamLeague Season 30 Group Stage",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeEVHX1F5WGRfb2NsUGVoTWhlZ19yTjlOanBycDNlMndDREMzWE1EdFFXeUFfMno5RDFoWXZvN3FSZkd5aFFreWMtTlo3VzJxSWZ3QVhzalZRelU4Wmd1RnREdHVxeUlyQlAwVUYxZ0c0cms4ZTFDUWR1eWd5OUxYQndqYmN2LWkyQk1HejVoajJMeXdVVkh5QUxaUkVBeHk2WVFQUQ?oc=5",
-          "source": "Google News: Dota (EGamersWorld)",
-          "published": "2026-12-05T21:29:21.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "dreamleague"
-          ]
         }
       ]
     },
     {
       "scene": "CoD",
-      "storyCount": 2,
+      "storyCount": 3,
       "stories": [
+        {
+          "title": "Houston Empire win CDL debut 3-2 over Miami Heretics",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFVFdvUnRSRUN3b1BGRGwtZzFsOXk3T08zTUpkT0ZOLVE4clhjVVZVdkZKdVdIYUozbHJfRUhlYnBZX1Nhb1ZrQnAzaEVHWF83U0txTHZrVWJNSTkxTXNrYng3WUlwdGkwMW5GeTdYQnZYX3lIdUE?oc=5",
+          "source": "Google News: CoD (GameLuster)",
+          "published": "2026-12-06T19:25:13.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "miami heretics"
+          ]
+        },
         {
           "title": "Modern Warfare 4 Season 1 Reloaded Leak: Izzy Bundle, CDL Skins",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNFAyT3lhN3o4WTBfMGNTY0tHMGNib1lXcXJpZGlabktpaUx5RUNSdFMtZFdNc2dtMGplelZlVENSZXlBelAyWEdadnhabVoybHJQbHdEOHdNUEJnVHJWNGl1SWpSempzaGVwUDJqaXZRRmNSNFdwT2FEa3pFTXdCZnA1UjZMNkV2QVdMam5FU2ZNdlU?oc=5",
@@ -228,30 +227,6 @@
           "why": []
         }
       ]
-    },
-    {
-      "scene": "Tekken",
-      "storyCount": 2,
-      "stories": [
-        {
-          "title": "TEKKEN 8 tier list December: Best esports characters (pre-TWT 2026 Finals)",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UaWNDS19wNzNmSlAzbGk0dEl1VEtQaVZCaVRaYldqcWNmdDVMLW1ENjd5aG5VRGoyMlBqRW9KUzg3MHBzTjcxN21pSmNtdVpCb0ZKRzlRWkJnbFVKcVJwMU9xbmg?oc=5",
-          "source": "Google News: Tekken (Esports.gg)",
-          "published": "2026-12-05T20:47:49.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "TEKKEN World Tour 2026 Finals: All qualified players, characters, and format",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zUlc4OGJtRTN0NEN2TlhMTXRVbHZHbzJITDZoX2hFT3hRdllIRTFXQVNva3J1Qm5Fek14bkExc18wUUxkVk81OHh0Z2F6cW0xaTNTTThkZjNfUm1SaVc4emU0QmV0dnl1cGpISUZLdFhqRlFHM2pNM0N3?oc=5",
-          "source": "Google News: Tekken (Esports.gg)",
-          "published": "2026-12-05T20:28:31.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
     }
   ],
   "quiet": [
@@ -262,6 +237,7 @@
     "Trackmania",
     "Warcraft III",
     "Street Fighter",
+    "Tekken",
     "Legacy FGC",
     "Quake",
     "Halo"
