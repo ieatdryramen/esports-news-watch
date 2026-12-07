@@ -1,24 +1,11 @@
 {
-  "generatedAt": "2026-12-07T01:14:19.808Z",
+  "generatedAt": "2026-12-07T09:56:23.536Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 17,
+      "storyCount": 18,
       "stories": [
-        {
-          "title": "Falcons Reportedly Set to Bench kyousuke, the Teen Star They Signed From Spirit",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdkVoQThmaVpFZVd3SnlfUk5qRlVldEJWSEI2b3FMWGdlX01laHdxa2F6dEQ4WDR1UU5RVVR6OEhTMGplYkhGUXB4R2RuRGJUTnhHV1UyUF9tZmFRSEt5dDhtejNGR2QtNGNWSURRT1JmZWt5QVN3ME9zeTBkM0p1M2VmaHVJd0dibERr?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-06T18:25:52.000Z",
-          "score": 9,
-          "level": "breaking",
-          "why": [
-            "signed",
-            "bench",
-            "spirit"
-          ]
-        },
         {
           "title": "Media: kyousuke to be benched by Falcons",
           "url": "https://www.hltv.org/news/46199/media-kyousuke-to-be-benched-by-falcons",
@@ -32,10 +19,35 @@
           ]
         },
         {
+          "title": "PGL Singapore announced for October 2027",
+          "url": "https://www.hltv.org/news/46204/pgl-singapore-announced-for-october-2027",
+          "source": "HLTV news",
+          "published": "2026-12-07T09:35:00.000Z",
+          "score": 5.5,
+          "level": "possible",
+          "why": [
+            "return*",
+            "announced",
+            "pgl"
+          ]
+        },
+        {
+          "title": "PGL returns to Singapore for a $1M CS2 event in 2027",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EZjVMTm9XN0twSGhpaGdwZ3NfV0drd3B0MkoySk9Pem1UcUFmMlUzUktTSk01b1VMUzlOU1o1SFdWaWlHRnZPeDZ5azhwQnJyNlZubktqaE8tMzA?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-07T09:38:03.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "returns",
+            "pgl"
+          ]
+        },
+        {
           "title": "NiP, NAVI, and Team Spirit are the final teams to qualify for the CS2 Singapore Major Playoffs",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ2txVWxINFRNX1pwWDhvMFVQbmJUd09GTlFrUzd5ZFpzYVRaSV9FYld3SVBoeWQ4NVE2OEpDY1A5dWZkazZ1ZkNLU2tPaXhhV2ZnV0Q4OWVCd19ZT2c0OU5FYnY1UENfTVZseUxaUnBzQVQyYlJLS1RRYm0tYlBRQk9vRUdLbFdCUlhuNWF2VnlEeVZGU3NlXzFtZllTSUpwVVpBT1FSYmgyR1pRbDFCdGhJWTdwQlV3NE5mUFZmRFRCNThiTmlrd2xLb1dpT1psUWJoSWFmcTllYTVX?oc=5",
           "source": "Google News: CS2 (GosuGamers)",
-          "published": "2026-12-06T15:27:30.000Z",
+          "published": "2026-12-06T15:27:34.000Z",
           "score": 5,
           "level": null,
           "why": [
@@ -71,6 +83,18 @@
           ]
         },
         {
+          "title": "NAVI Sweep Aurora, Book Playoff Spot at PGL Major Singapore 2026",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaTMxTWp0MzU3UWU4SkdKWUtWOXJsR1pVbUZaekgwbGRZb0JsSUZCOHdxQk5YMkJOWVVxOXNXSUZ5MHZ1NVZEUWRnaS1jdFdHREpxSGhHaUh2LUdiTnRXOHVyM0dYeEpGcDBvRmdsV3Q2clZydl90OGhXWlptVUVFWlJLNjNRbDRJcFJKVW1QUWVRYWJxUGJBZTh0T2FBSURhbGZwTURKVTVBeld4Rk0w?oc=5",
+          "source": "Google News: CS2 (EGamersWorld)",
+          "published": "2026-12-06T13:14:40.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "navi",
+            "pgl"
+          ]
+        },
+        {
           "title": "b1t: \"I'm glad that we managed to show good CS, we weren't over this long journey and we understood that our potential was much higher\"",
           "url": "https://www.hltv.org/news/46197/b1t-im-glad-that-we-managed-to-show-good-cs-we-werent-over-this-long-journey-and-we-understood-that-our-potential-was-much-higher",
           "source": "HLTV news",
@@ -83,8 +107,30 @@
           ]
         },
         {
+          "title": "On the ground at PGL Major Singapore Stage 3",
+          "url": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
+          "source": "HLTV news",
+          "published": "2026-12-07T09:51:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "pgl"
+          ]
+        },
+        {
+          "title": "PGL Major Singapore Stage 3 reaches 926,811 Peak Viewers",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGT3gtR1FMLThLalE3aDdVbEZqckxvRjFETmlQdl9MQjlrRE9JYXBzdWV0U01MN2ZNcVBCcG1yUUxpQUFxQ3VVZnBPMWUzeGNMTG5LQ2FGYzlWcjJjX3VIYkJnTFhYd2pRYXkxUVhZR2ZWZw?oc=5",
+          "source": "Google News: CS2 (Esports Charts)",
+          "published": "2026-12-07T09:49:34.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "pgl"
+          ]
+        },
+        {
           "title": "Nine Months of Falling Player Counts and Counter Strike Still Set Its Biggest Viewership Record",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVjNvTTVxNmVraHBUTDhuT1hvdGpIT29VWXVDRExqTFU3ZW9DUDF1cEowQ1RYMjVzQnY4UTh0WkZpd0xaalhud2Z1WGZRWEFpbUZIb2VsU2Roc3h6blp3eEN3SnQ3QnQ5MXdHTFRsWm84QjBWNHZMcXlrZlRPZkc2WGlMUEwtYU9CTHEyOQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR01FTnZsRk1EMFAxSnhCR21HZVZDdDBLaVBZVVMtOGJNV3N0X09pczQwNGpuazhwUkM0WVg5X3dSSThvbm1DRlVvc0RSR0J0eVI1cHN4NmFrUVRnbkN0RFZpNTZrclNYVlMwQUhKMkNqRGpFbTJ3YXFVQzRBMGxBdVVvanY0b1VtRGRqRXBR?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
           "published": "2026-12-06T19:05:00.000Z",
           "score": 3,
@@ -103,56 +149,51 @@
           "why": [
             "navi"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "scene": "Tekken",
+      "storyCount": 3,
+      "stories": [
         {
-          "title": "PGL Major Singapore 2026 Stage 3 Recap: Playoff Teams and Results",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakE1MVBjTXh5cVZYdU15ZlQxUlZ5cV91RDhINEx5V2NhaEQ2ME1vQW16aTgwSDZzVUFvQjBXa1AzazVMYmJuQjA0a21KaHZKdEp5SVZ0ZkxGenp3OUJIanA4eXFCSjVmZ2ZDT1ROc1phMkZTR2NZM0xUd3I5TC1vX1Vvei1ob1pCcURGM2lKcS10bEZiVlE?oc=5",
-          "source": "Google News: CS2 (EGamersWorld)",
-          "published": "2026-12-06T17:03:42.000Z",
-          "score": 3,
-          "level": null,
+          "title": "Usama Abbasi wins Pakistan's first-ever Tekken League title defeating South Korea's Rangchu",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUHYydkF3YWpDRUVHdDF4UHl6X0xoaHpyVmRhcVpoVjZGWV9ROXBPMGJzNFQtYUFrM21rZVRYeFlfWV9fUjVBaFFHTFJyemwtbEpGTXNlaXN5N3cxYXhERmFwaGtBYWx3em9YcGFxOEpXZnU5bmt2WldyNTlTS1laYVBEVmozUWFZTTVSRFZ1SlQtMVRNVWNUM2NBZXgyamJzN09sbnc0VVFpT2hwRlNZdmV3?oc=5",
+          "source": "Google News: Tekken (thecurrent.pk)",
+          "published": "2026-12-07T07:57:34.000Z",
+          "score": 6,
+          "level": "possible",
           "why": [
-            "pgl"
+            "wins",
+            "rangchu"
           ]
         },
         {
-          "title": "Media: Legacy and NAVI target insani",
-          "url": "https://www.hltv.org/news/46200/media-legacy-and-navi-target-insani",
-          "source": "HLTV news",
-          "published": "2026-12-06T16:24:00.000Z",
-          "score": 3,
+          "title": "The “14th Care eSports Cup,” with an average participant age of 94, has been recognized by Guinness World Records! Online matches were held using “Tekken 8.”",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Sa1VJMzVEcWNIc0JzYXMxZ01abS1ZVTFtZFRZV3JwS0hMNElxR3A3TS1HQnB2SzdnOGtZNE1DOEplTUlVZmcxSGc0OE5BZVJ4S0NCc2pTeWVMWjhzOXEyVlN6MVdzaDhxdzBPYjJNZWI2YkUtYUFsajZrTUQ2UdIBfkFVX3lxTE5Sa1VJMzVEcWNIc0JzYXMxZ01abS1ZVTFtZFRZV3JwS0hMNElxR3A3TS1HQnB2SzdnOGtZNE1DOEplTUlVZmcxSGc0OE5BZVJ4S0NCc2pTeWVMWjhzOXEyVlN6MVdzaDhxdzBPYjJNZWI2YkUtYUFsajZrTUQ2UQ?oc=5",
+          "source": "Google News: Tekken (Saiga NAK)",
+          "published": "2026-12-07T07:14:50.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "navi"
-          ]
+          "why": []
         },
         {
-          "title": "On the ground at PGL Major Singapore Stage 3",
-          "url": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
-          "source": "HLTV news",
-          "published": "2026-12-06T15:47:00.000Z",
-          "score": 3,
+          "title": "Evo Singapore 2027: 15-17 Jan, Marina Bay Sands Guide",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONDdnT3VyWGJ2cGxfeTItY09XWUVTNzFBb092Um5BMVJYWXJFS3F5RGlTM1JRV19kUEpqQWwxN2ZNNjRwMUx2eTNqekV0T0dKcGtJM0FjQjhaakwxejdLSkNpY1MyQ2Jld2phTGFabWJmYXZXTmV6bFIzZUFzRDU5NjIyRVQ3TlM0WGMxXzAtNlI?oc=5",
+          "source": "Google News: Tekken (GameTrader.SG)",
+          "published": "2026-12-06T20:10:51.000Z",
+          "score": 1,
           "level": null,
           "why": [
-            "pgl"
-          ]
-        },
-        {
-          "title": "NAVI reach playoffs in Singapore with 2-0 victory over Aurora",
-          "url": "https://www.hltv.org/news/46195/navi-reach-playoffs-in-singapore-with-2-0-victory-over-aurora",
-          "source": "HLTV news",
-          "published": "2026-12-06T12:15:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "navi"
+            "evo",
+            "-guide"
           ]
         }
       ]
     },
     {
       "scene": "Dota",
-      "storyCount": 3,
+      "storyCount": 4,
       "stories": [
         {
           "title": "Natus Vincere Defeat Xtreme Gaming at DreamLeague Season 30",
@@ -167,14 +208,13 @@
           ]
         },
         {
-          "title": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWI4cDMzbmNHTGVxaldSNk9xOHdPYlZLeUp6bnVCd3phTk82QnRONVEtVmNOak55Wi1Cc0lzZ0U5cDd2eWlnVmxvbGQ4Q3JyVHdCSTRrb21CMVF5cUN1NWp6dzg3cnhPTkR6dHhjYUJEUmxJdFlaTWx2RDlMUTRYWkJMQzZzUUVhenZTcksyS0xFQ0p3UDZnNjVxTnBfSVNK?oc=5",
+          "title": "Dota 2: PlayTime vs DO KONCA (BO3) - DreamLeague Group Stage",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWklZd3pFQnNUNnVCWVlGTDdTLThLOU0xX1A5U1pVZWl1ZXo0dDNYbzFGZzg5akVPWEplMmt1ZGIzeGlTZmJ2YmFVODQ3Rlo1MEFQcE9XSUlyUl84cnV6RTFKcHgzSlM2VEZyNkF2QVNadEpETkhMdzcwYnh2QTVENXdkVV90VTNzWUo3MGlaTzYtblU?oc=5",
           "source": "Google News: Dota (Decrypt)",
-          "published": "2026-12-06T01:19:00.000Z",
-          "score": 5,
+          "published": "2026-12-06T21:29:00.000Z",
+          "score": 3,
           "level": null,
           "why": [
-            "xtreme gaming",
             "dreamleague"
           ]
         },
@@ -188,12 +228,21 @@
           "why": [
             "dreamleague"
           ]
+        },
+        {
+          "title": "Best upgrades in Dota 2 Midway of Madness",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JQ2tsRUhxRDBhOVBVZkJvLU5FYWdXZGpENGh2al9LdWlTQTFTaXlfdUJETlY5TUhlcXRBZWF3UllsWTNLMXZSNWVCcEUwQzRWbHI4RTJMMjlnc240ZzF5dDFvcjZKamJ3cHBFNVN3THh1YUw1TTk2LWdFQlk?oc=5",
+          "source": "Google News: Dota (Esports.gg)",
+          "published": "2026-12-07T01:03:07.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     },
     {
       "scene": "CoD",
-      "storyCount": 3,
+      "storyCount": 2,
       "stories": [
         {
           "title": "Houston Empire win CDL debut 3-2 over Miami Heretics",
@@ -207,37 +256,56 @@
           ]
         },
         {
-          "title": "Modern Warfare 4 Season 1 Reloaded Leak: Izzy Bundle, CDL Skins",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNFAyT3lhN3o4WTBfMGNTY0tHMGNib1lXcXJpZGlabktpaUx5RUNSdFMtZFdNc2dtMGplelZlVENSZXlBelAyWEdadnhabVoybHJQbHdEOHdNUEJnVHJWNGl1SWpSempzaGVwUDJqaXZRRmNSNFdwT2FEa3pFTXdCZnA1UjZMNkV2QVdMam5FU2ZNdlU?oc=5",
-          "source": "Google News: CoD (destroy all fanboys!)",
-          "published": "2026-12-06T02:26:21.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "leak"
-          ]
-        },
-        {
-          "title": "Houston Empire Beat Gentle Mates 3-1, Sit 2-0 at CDL Opener",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWXU0Vjh0cXRkNW9ncmZZX0owVDdPd3RxMnJwLWJoLXk5T1gtUnVMN2g4M0MtN1NwaFJOUGRERWItXzNhU3NSRW5jNTZSMVdMcHU2c1lmSHhDWlZMLS1Na0ktbkdHaVhVcDJVSEo4SkxPdlRMdkxLN2dPeEdqbHJDcEpTVQ?oc=5",
+          "title": "C9 New York, Riyadh Falcons Out; CDL Opening Bracket Set",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObUlLdzV6aE1vWVhfZVJVZHVkS3k1MzBfN2tReEVyc2NMVVBPMkhaZkV0ZDJmTDliNG9pVnd3RDNfZ1lBZi1Dc1F2aXg3WGVnR29oV1ZuaVRzVEZRdEFVZzM2THhVb3lGVDNEZEJ6a0NpbnBaVWdjTUt4NW5sR0Nadk9TbDBTOUJkU21tdTE5dw?oc=5",
           "source": "Google News: CoD (RG.org)",
-          "published": "2026-12-06T07:31:12.000Z",
+          "published": "2026-12-07T08:19:36.000Z",
           "score": 1,
           "level": null,
           "why": []
         }
       ]
+    },
+    {
+      "scene": "Melee",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Ayumi Tachibana was considered for Smash Bros. Melee and rejected due to her limited reach",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZkJuSDJsTENvRmcyRllTdWdWZ3VRR2tTdVFaM09vYWdaWlJhUi1BaHo1ZEZ5M0FYa21LNzdXMlVXRlVxdW4tWm16d2s5S3JVa3RaSFVpLV82YmJzaUhmS2lmNkVDcHN3Z1ViQ0dEUDZfdmgwWUZuS1N4YWR3QWFYZ3pPZmg0T2dKUFFHZWlRVjVsN3EyWUpEdlh0NS1WUXV2VlJQZTh1a2w2QzlzTjdoYXhB?oc=5",
+          "source": "Google News: Melee (Foro3D)",
+          "published": "2026-12-06T19:26:31.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
+    },
+    {
+      "scene": "Street Fighter",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Evo Singapore 2027: 15-17 Jan, Marina Bay Sands Guide",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONDdnT3VyWGJ2cGxfeTItY09XWUVTNzFBb092Um5BMVJYWXJFS3F5RGlTM1JRV19kUEpqQWwxN2ZNNjRwMUx2eTNqekV0T0dKcGtJM0FjQjhaakwxejdLSkNpY1MyQ2Jld2phTGFabWJmYXZXTmV6bFIzZUFzRDU5NjIyRVQ3TlM0WGMxXzAtNlI?oc=5",
+          "source": "Google News: Street Fighter (GameTrader.SG)",
+          "published": "2026-12-06T20:10:51.000Z",
+          "score": 1,
+          "level": null,
+          "why": [
+            "evo",
+            "-guide"
+          ]
+        }
+      ]
     }
   ],
   "quiet": [
-    "Melee",
     "AoE2",
     "Classic Tetris",
     "Brood War",
     "Trackmania",
     "Warcraft III",
-    "Street Fighter",
-    "Tekken",
     "Legacy FGC",
     "Quake",
     "Halo"

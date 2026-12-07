@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:14:07.668Z",
+  "generatedAt": "2026-12-07T09:56:12.715Z",
   "source": "start.gg",
   "completed": [
     {
@@ -46,6 +46,53 @@
         {
           "placement": 7,
           "name": "Tomatt"
+        }
+      ]
+    },
+    {
+      "eventId": "1743472",
+      "scene": "legacyfgc",
+      "game": "Virtua Fighter 5",
+      "tournament": "Saturday Trials 8 ($500+ Pot Bonus!)",
+      "event": "Virtua Fighter 5 R.E.V.O.",
+      "entrants": 18,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-06T21:00:00.000Z",
+      "endAt": "2026-12-07T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/saturday-trials-8-500-pot-bonus/event/virtua-fighter-5-r-e-v-o",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Truly | Mangocopter"
+        },
+        {
+          "placement": 2,
+          "name": "Sente"
+        },
+        {
+          "placement": 3,
+          "name": "Suna"
+        },
+        {
+          "placement": 4,
+          "name": "TRULY | JSwish"
+        },
+        {
+          "placement": 5,
+          "name": "ULTRAFox<3 BFG | Mx. Up!"
+        },
+        {
+          "placement": 5,
+          "name": "DGISALWAYS"
+        },
+        {
+          "placement": 7,
+          "name": "TRULY | OrientalXpress"
+        },
+        {
+          "placement": 7,
+          "name": "FCGC | Cherribee"
         }
       ]
     },
@@ -424,53 +471,6 @@
           "name": "JOLLY GLORY | mercury!"
         }
       ]
-    },
-    {
-      "eventId": "1758061",
-      "scene": "streetfighter",
-      "game": "Street Fighter III: 3rd Strike",
-      "tournament": "1UP Arcade's Fight Club: 3rd Strike + SF EX2 PLUS - DEC 2026",
-      "event": "Street Fighter III: Third Strike Head to Head Exhibition",
-      "entrants": 21,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-04T08:00:00.000Z",
-      "endAt": "2026-12-04T13:00:00.000Z",
-      "url": "https://www.start.gg/tournament/1up-arcade-s-fight-club-3rd-strike-sf-ex2-plus-dec-2026/event/street-fighter-iii-third-strike-head-to-head-exhibition",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "poontangxd"
-        },
-        {
-          "placement": 2,
-          "name": "baffeleo"
-        },
-        {
-          "placement": 3,
-          "name": "hsimm9"
-        },
-        {
-          "placement": 4,
-          "name": "nikkysan"
-        },
-        {
-          "placement": 5,
-          "name": "SHI"
-        },
-        {
-          "placement": 5,
-          "name": "Alex"
-        },
-        {
-          "placement": 7,
-          "name": "UFO"
-        },
-        {
-          "placement": 7,
-          "name": "Rillan"
-        }
-      ]
     }
   ],
   "live": [],
@@ -494,7 +494,7 @@
       "game": "Tekken 8",
       "tournament": "Levels Tekken League Festival",
       "event": "Levels Festival",
-      "entrants": 82,
+      "entrants": 83,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T10:00:00.000Z",

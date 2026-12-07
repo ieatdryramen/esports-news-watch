@@ -1,6 +1,61 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-07T09:56:12.715Z",
+      "level": "possible",
+      "scene": "Tekken",
+      "title": "Usama Abbasi wins Pakistan's first-ever Tekken League title defeating South Korea's Rangchu",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUHYydkF3YWpDRUVHdDF4UHl6X0xoaHpyVmRhcVpoVjZGWV9ROXBPMGJzNFQtYUFrM21rZVRYeFlfWV9fUjVBaFFHTFJyemwtbEpGTXNlaXN5N3cxYXhERmFwaGtBYWx3em9YcGFxOEpXZnU5bmt2WldyNTlTS1laYVBEVmozUWFZTTVSRFZ1SlQtMVRNVWNUM2NBZXgyamJzN09sbnc0VVFpT2hwRlNZdmV3?oc=5",
+      "source": "Google News: Tekken (thecurrent.pk)",
+      "outlets": [
+        "thecurrent.pk"
+      ],
+      "score": 6,
+      "why": [
+        "wins",
+        "rangchu"
+      ],
+      "summary": "",
+      "published": "2026-12-07T07:57:34.000Z"
+    },
+    {
+      "alertedAt": "2026-12-07T09:56:12.715Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "PGL Singapore announced for October 2027",
+      "url": "https://www.hltv.org/news/46204/pgl-singapore-announced-for-october-2027",
+      "source": "HLTV news",
+      "outlets": [
+        "HLTV news"
+      ],
+      "score": 5.5,
+      "why": [
+        "return*",
+        "announced",
+        "pgl"
+      ],
+      "summary": "After hosting the Major there, PGL will return to the Lion City.",
+      "published": "2026-12-07T09:35:00.000Z"
+    },
+    {
+      "alertedAt": "2026-12-07T09:56:12.715Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "PGL returns to Singapore for a $1M CS2 event in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EZjVMTm9XN0twSGhpaGdwZ3NfV0drd3B0MkoySk9Pem1UcUFmMlUzUktTSk01b1VMUzlOU1o1SFdWaWlHRnZPeDZ5azhwQnJyNlZubktqaE8tMzA?oc=5",
+      "source": "Google News: CS2 (Pley.gg)",
+      "outlets": [
+        "Pley.gg"
+      ],
+      "score": 5,
+      "why": [
+        "returns",
+        "pgl"
+      ],
+      "summary": "",
+      "published": "2026-12-07T09:38:03.000Z"
+    },
+    {
       "alertedAt": "2026-12-06T19:10:24.022Z",
       "level": "breaking",
       "scene": "CS2",
