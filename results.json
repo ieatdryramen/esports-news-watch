@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2026-12-07T23:43:08.453Z",
+  "generatedAt": "2026-12-08T08:39:02.936Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1767390",
+      "scene": "legacyfgc",
+      "game": "Guilty Gear -Strive-",
+      "tournament": "TNS Guilty Gear Strive #234",
+      "event": "Guilty Gear Strive (Crossplay)",
+      "entrants": 111,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-08T01:00:00.000Z",
+      "endAt": "2026-12-08T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/tns-guilty-gear-strive-234/event/guilty-gear-strive-crossplay",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "PAR | Jack"
+        },
+        {
+          "placement": 2,
+          "name": "ONi | RedIAmNot"
+        },
+        {
+          "placement": 3,
+          "name": "Classified"
+        },
+        {
+          "placement": 4,
+          "name": "Gamer Supps | FubukiVr"
+        },
+        {
+          "placement": 5,
+          "name": "RRR | MacMens"
+        },
+        {
+          "placement": 5,
+          "name": "YoKai | Sir Kapa"
+        },
+        {
+          "placement": 7,
+          "name": "39 | *Insert*"
+        },
+        {
+          "placement": 7,
+          "name": "NoLs"
+        }
+      ]
+    },
     {
       "eventId": "1751461",
       "scene": "streetfighter",
@@ -140,100 +187,6 @@
         {
           "placement": 7,
           "name": "SMBF | sandwidge."
-        }
-      ]
-    },
-    {
-      "eventId": "1765187",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "THE NEXT LEVEL PLAY 2026  - LCQ",
-      "event": "TEKKEN 8 Next Level Play Round LCQ - 2026",
-      "entrants": 113,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-05T06:00:00.000Z",
-      "endAt": "2026-12-06T17:00:00.000Z",
-      "url": "https://www.start.gg/tournament/the-next-level-play-2026-lcq/event/tekken-8-next-level-play-round-lcq-2026",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "FRX | toshi"
-        },
-        {
-          "placement": 2,
-          "name": "ZENITH | | Pixel"
-        },
-        {
-          "placement": 3,
-          "name": "CC-WhiTe"
-        },
-        {
-          "placement": 4,
-          "name": "SLY | Lithowanderer"
-        },
-        {
-          "placement": 5,
-          "name": "R.E.D | Sixtyn9ne"
-        },
-        {
-          "placement": 5,
-          "name": "ZENITH DORYA"
-        },
-        {
-          "placement": 7,
-          "name": "GES | Bouta"
-        },
-        {
-          "placement": 7,
-          "name": "SLY | Nioh"
-        }
-      ]
-    },
-    {
-      "eventId": "1754148",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "PAKISTAN TEKKEN LEAGUE 2026 FINALE",
-      "event": "LAST CHANCE QUALIFIER (PLAYER CAP 128)",
-      "entrants": 124,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-05T08:00:00.000Z",
-      "endAt": "2026-12-06T15:00:00.000Z",
-      "url": "https://www.start.gg/tournament/pakistan-tekken-league-2026-finale/event/last-chance-qualifier-player-cap-128",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "Falcons | ATIF"
-        },
-        {
-          "placement": 2,
-          "name": "THE JON"
-        },
-        {
-          "placement": 3,
-          "name": "TM | Hafiz Tanveer"
-        },
-        {
-          "placement": 4,
-          "name": "Haris"
-        },
-        {
-          "placement": 5,
-          "name": "ORC | Dawood Sikandar"
-        },
-        {
-          "placement": 5,
-          "name": "STALLIONS | FOXCE"
-        },
-        {
-          "placement": 7,
-          "name": "SWG| | Ahsan Ali"
-        },
-        {
-          "placement": 7,
-          "name": "Jinrang"
         }
       ]
     },
@@ -476,25 +429,12 @@
   "live": [],
   "upcoming": [
     {
-      "eventId": "1767390",
-      "scene": "legacyfgc",
-      "game": "Guilty Gear -Strive-",
-      "tournament": "TNS Guilty Gear Strive #234",
-      "event": "Guilty Gear Strive (Crossplay)",
-      "entrants": 97,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-08T01:00:00.000Z",
-      "endAt": "2026-12-08T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/tns-guilty-gear-strive-234/event/guilty-gear-strive-crossplay"
-    },
-    {
       "eventId": "1758868",
       "scene": "tekken",
       "game": "Tekken 8",
       "tournament": "KO Fight Night at NODWIN Gaming Arena",
       "event": "Tekken 8 (PS5)",
-      "entrants": 103,
+      "entrants": 106,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T06:30:00.000Z",
@@ -546,7 +486,7 @@
       "game": "Super Smash Bros. Melee",
       "tournament": "New England Melee Arcadian 2026",
       "event": "Arcadian Singles",
-      "entrants": 65,
+      "entrants": 66,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T17:00:00.000Z",

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T23:43:18.587Z",
+  "generatedAt": "2026-12-08T08:39:13.315Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 17,
+      "storyCount": 20,
       "stories": [
         {
           "title": "daps parts ways with NRG",
@@ -164,19 +164,21 @@
           ]
         },
         {
-          "title": "The “14th Care eSports Cup,” with an average participant age of 94, has been recognized by Guinness World Records! Online matches were held using “Tekken 8.”",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Sa1VJMzVEcWNIc0JzYXMxZ01abS1ZVTFtZFRZV3JwS0hMNElxR3A3TS1HQnB2SzdnOGtZNE1DOEplTUlVZmcxSGc0OE5BZVJ4S0NCc2pTeWVMWjhzOXEyVlN6MVdzaDhxdzBPYjJNZWI2YkUtYUFsajZrTUQ2UdIBfkFVX3lxTE5Sa1VJMzVEcWNIc0JzYXMxZ01abS1ZVTFtZFRZV3JwS0hMNElxR3A3TS1HQnB2SzdnOGtZNE1DOEplTUlVZmcxSGc0OE5BZVJ4S0NCc2pTeWVMWjhzOXEyVlN6MVdzaDhxdzBPYjJNZWI2YkUtYUFsajZrTUQ2UQ?oc=5",
-          "source": "Google News: Tekken (Saiga NAK)",
-          "published": "2026-12-07T07:14:50.000Z",
-          "score": 1,
+          "title": "Another food brand has entered the EVO Arena! As Airheads offers competitors something sweet to wash out the bitter taste of defeat!",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWUhTMHNNaWdCRjNRV0xDSkx4Q2VOUVlUWTQ1aE9TeEY3cDY1djhkaUJtbXAwc2N3bUM5aUJoLWRTcTE2Ty1QYnNrMWFKa0lzTWx6ZXRxc0xreTNwSEt5THlkVm5VdEhQTkJ0QmxYZExwMUJYZk00SGg3a1dFWkFKa09HeG41S0xrWmNBZEE3VXMwVWZnQjhycC10cjJNdTRYcFV0R3FjV0NTMVVIUkZiYkFCTFM1akRFalc5U2MzRDdISHQtOEZuM3lrWWxrMk55Z0E3MS12TjJPN3d1VHVEMmVxRE9vUFBlbC1VY1JscGJvZEJt0gH6AUFVX3lxTE15eVVuMHA3NjVvQUZ3eE1OTnNOU0pmVnE1MHJlWWNmMGhPWlhLR3Q0Xy01ajQ1T0JyNHN6UTVxUVJsUGRseS1mbDZlbXQxQkZhdmdUcUlNX0t0VVBaQm9DM1NpaUZieExVekdpQUd3OGx2UmpzYm5nbmd4dG5WWEtVd0NsVjVnLW1TSTEyOFE5QnJlQnYyWXgwVW0wRW83RTcta1lGTnoxeklOUThpUFlUcHdwdU56UlVOVkVQaWgzSEZ1NWZ6QWRtTExpaWc1UnlBYkd1OF93NURLdFpWYm5wbW1pVlY0WDNrU2ZXcUdYbFZTeGNaVl9ZVkE?oc=5",
+          "source": "Google News: Tekken (Gaming Age)",
+          "published": "2026-12-07T14:20:34.000Z",
+          "score": 3,
           "level": null,
-          "why": []
+          "why": [
+            "evo"
+          ]
         },
         {
-          "title": "TEKKEN World Tour 2026 Finals: All qualified players, characters, and format",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zUlc4OGJtRTN0NEN2TlhMTXRVbHZHbzJITDZoX2hFT3hRdllIRTFXQVNva3J1Qm5Fek14bkExc18wUUxkVk81OHh0Z2F6cW0xaTNTTThkZjNfUm1SaVc4emU0QmV0dnl1cGpISUZLdFhqRlFHM2pNM0N3?oc=5",
-          "source": "Google News: Tekken (Esports.gg)",
-          "published": "2026-12-07T00:57:29.000Z",
+          "title": "Pakistani gamer Usama Abbasi claims historic Tekken league title",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14dWJHOWwwRjBWQk84ZEJzZDZGbWhsT2tXb0hPdjFnc292VmpxNnRMdG5qSGRmeXFTdE1rLXoyNnBfOS1kX0NESmo0SVpyQjFPYjJxR0lBSExBTVcyMVFibVpXSkRYZlowbEE?oc=5",
+          "source": "Google News: Tekken (Pakistan Connect)",
+          "published": "2026-12-08T07:59:55.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -185,7 +187,7 @@
     },
     {
       "scene": "Dota",
-      "storyCount": 7,
+      "storyCount": 6,
       "stories": [
         {
           "title": "Team Spirit Defeated OG 2-0 at DreamLeague Season 30",
@@ -197,6 +199,17 @@
           "why": [
             "team spirit",
             "og",
+            "dreamleague"
+          ]
+        },
+        {
+          "title": "DreamLeague Season 30 Swiss Stage Results: Did Some Teams Get Robbed?",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSFptWkR5dG93S2pEQ29uYU1YYmhNaThnTER5ZlNoVGlGTElKZV96TzVTanNrUmFCVGpGMDlleFlpUk5XczFTYWFKRC02eDEycmkxOUd6QlFfbFZtMXFLWDVac2NKQTlXOHIzcFdiRVY5SGdlTTh1MmlCcjIxMTNMUnZEQ25QTUNMOHhhU0owZTVRSnhlaUZNSE84SEZoa3RhMWN2azZB?oc=5",
+          "source": "Google News: Dota (Hotspawn)",
+          "published": "2026-12-08T03:39:22.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
             "dreamleague"
           ]
         },
@@ -241,24 +254,24 @@
           "score": 1,
           "level": null,
           "why": []
-        },
+        }
+      ]
+    },
+    {
+      "scene": "Street Fighter",
+      "storyCount": 1,
+      "stories": [
         {
-          "title": "Dota 2 Surpasses 1.1 Million Concurrent Players for the First Time in 10 Years",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQXpudk45N0taZ3IxcUVpVnh2NDVNVVB6aTNJYnk4QWdRY1pLdU43bWkyZTNLY2s2NEszcXotQUowRlhLUExRaTFiYmc3dGNERWMxY1dmZDg5aTk4NFRLX0phWFdMUkhKc19fTHFMM1hnd183c1hSOGo0TVZqTkppN0d0SExoUQ?oc=5",
-          "source": "Google News: Dota (TalkEsport)",
-          "published": "2026-12-07T13:45:35.000Z",
-          "score": 1,
+          "title": "Outfit 4, \"Mecha Honda,\" for \"Edmond Honda\" in Street Fighter VI will be released on December 17! A collaboration track with \"Seikima II\" has been confirmed for the game!",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVkoxM1ByclFlM0lWV1pEdEZKbVU4UHJoUFNyVkYtdWd3X2lWdy1PNTQ2T0FWQzVobzU3aFN0b1BJbXZ5U2phRldWUXhZaGZaZzRLMnFjdHhqU0FhdlRpSmY4NFhOdEdfb0c2VHh2eTJDUUIyQ1FEamF2VzZHSDYzOFN4ZUswd9IBhgFBVV95cUxNVkoxM1ByclFlM0lWV1pEdEZKbVU4UHJoUFNyVkYtdWd3X2lWdy1PNTQ2T0FWQzVobzU3aFN0b1BJbXZ5U2phRldWUXhZaGZaZzRLMnFjdHhqU0FhdlRpSmY4NFhOdEdfb0c2VHh2eTJDUUIyQ1FEamF2VzZHSDYzOFN4ZUswdw?oc=5",
+          "source": "Google News: Street Fighter (Saiga NAK)",
+          "published": "2026-12-08T04:06:14.000Z",
+          "score": 4,
           "level": null,
-          "why": []
-        },
-        {
-          "title": "Best upgrades in Dota 2 Midway of Madness",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JQ2tsRUhxRDBhOVBVZkJvLU5FYWdXZGpENGh2al9LdWlTQTFTaXlfdUJETlY5TUhlcXRBZWF3UllsWTNLMXZSNWVCcEUwQzRWbHI4RTJMMjlnc240ZzF5dDFvcjZKamJ3cHBFNVN3THh1YUw1TTk2LWdFQlk?oc=5",
-          "source": "Google News: Dota (Esports.gg)",
-          "published": "2026-12-07T01:03:07.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
+          "why": [
+            "released",
+            "confirmed"
+          ]
         }
       ]
     },
@@ -280,32 +293,8 @@
       ]
     },
     {
-      "scene": "Street Fighter",
-      "storyCount": 2,
-      "stories": [
-        {
-          "title": "The 8th round of the “Street Fighter” and “BOATRACE” collaboration is now underway! Win an original arcade controller and limited-edition merchandise.",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNFNRMXBnQTd0UnRiV0F0QVQ3dlk4T0U1NFNBSWF2TXBPODNmZFNnR0FnWDk2NFJmSC11TkhtWUNaN3N0Ykd2OTZNeXljVnNOMmZvSm5ka3puSlpEZFNFSUtIT2dYUS1RdnF3VnRKT3BpMlVvc0VIc1Bpd09QcEZacNIBgAFBVV95cUxNNFNRMXBnQTd0UnRiV0F0QVQ3dlk4T0U1NFNBSWF2TXBPODNmZFNnR0FnWDk2NFJmSC11TkhtWUNaN3N0Ykd2OTZNeXljVnNOMmZvSm5ka3puSlpEZFNFSUtIT2dYUS1RdnF3VnRKT3BpMlVvc0VIc1Bpd09QcEZacA?oc=5",
-          "source": "Google News: Street Fighter (Saiga NAK)",
-          "published": "2026-12-07T07:26:37.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Capcom Pro Tour 2026 World Warrior Finals early results, streams",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMEFFNzJLanBpd0dLNk1VSVNVUkJRLURvUHM3b0J3SWEtRUJKY0lEQUtOdklGblE4YjZvMnZDeHZ6YnZTN3VPWmJGZjhKNy1DeUVBM2YxU2N6VlE0SWJqU0o4WnJLUnpwcHNTVWwxaEhGaERkMlU3TXEwUjJQbHBsR3BR?oc=5",
-          "source": "Google News: Street Fighter (EventHubs)",
-          "published": "2026-12-07T01:33:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
       "scene": "CoD",
-      "storyCount": 2,
+      "storyCount": 1,
       "stories": [
         {
           "title": "CDL 2027’s Kick-off Tournament Bracket is Locked In, But The Challengers Teams Aren’t",
@@ -315,35 +304,12 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "C9 New York, Riyadh Falcons Out; CDL Opening Bracket Set",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObUlLdzV6aE1vWVhfZVJVZHVkS3k1MzBfN2tReEVyc2NMVVBPMkhaZkV0ZDJmTDliNG9pVnd3RDNfZ1lBZi1Dc1F2aXg3WGVnR29oV1ZuaVRzVEZRdEFVZzM2THhVb3lGVDNEZEJ6a0NpbnBaVWdjTUt4NW5sR0Nadk9TbDBTOUJkU21tdTE5dw?oc=5",
-          "source": "Google News: CoD (RG.org)",
-          "published": "2026-12-07T08:19:36.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Melee",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "25 Years Later, Super Smash Bros. Melee Is Still The Perfect Sequel",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1YxcnA1VjFMa1JYLVJvdHphTXJYeHJyM0F3ZE9ReE4zakREQjBIaXc1Y29heDd0NGpVWTNjdVExNzRnWlNTV09LWk9HZmtFLWYwSWJnbC1mLWdFTndXdnNYaFVKSVJZdEVUOVEtTm9IckpRNmtPdXpYRklQUXpZd1dtQ1pGbjFCaWFsdXh3?oc=5",
-          "source": "Google News: Melee (GameSpot)",
-          "published": "2026-12-07T11:56:13.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     }
   ],
   "quiet": [
+    "Melee",
     "AoE2",
     "Classic Tetris",
     "Brood War",
