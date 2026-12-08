@@ -1,20 +1,70 @@
 {
-  "generatedAt": "2026-12-08T08:39:17.843Z",
+  "generatedAt": "2026-12-08T20:53:47.259Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 7,
+      "storyCount": 19,
       "stories": [
         {
-          "title": "Marvel Rivals Season 11.5 Exact Release Date, Start Times & New Hero",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdmgxRk90SVI1ajE5SEFHT1J4YVlxR3hqeVNVU1hTa0cwY0d1VEx3YWJ6RER5cWVXbzlfNUVVZ0dYb3hjeWZzYl9TVHdQY2IyV0owOUJPYnBMWmp5amJ0V0FRNmlYT00xXzJOZEpNcWoxX083RFA5TTBpM2tRSVZuSTNxNA?oc=5",
-          "source": "Google News: Rivals patches (games.gg)",
-          "published": "2026-12-07T23:58:11.000Z",
+          "title": "Marvel Rivals Reveals Dracula Update and Major Balance Changes",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rSEtaQVlsSEdoRFVDdkdwZ2NUeTJPTTZxMWN0dHM4SHVLeVFiVE5tYVB1QVUzY3d2WlRjc0FSOHlkVGZOMTY1MlpuNmVNdll6azZjYl9veWYtVGtBN09jQVJmMDkwMnN0VVowcy1WejBCUFc0NEE?oc=5",
+          "source": "Google News: Rivals patches (BeritaJejaring.co.id)",
+          "published": "2026-12-08T19:32:00.000Z",
+          "score": 7,
+          "level": "breaking",
+          "why": [
+            "update",
+            "balance",
+            "balance changes"
+          ]
+        },
+        {
+          "title": "Marvel Rivals - Official 'Dracula Joins the Roster' Dev Vision Vol. 24 Video",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUt6SlJUU3lHQzN4ckk4R1dUa2ZKYXdtT0NSRkdXdWtCS0pWYlNZTEZnTTlxNDh4M1RJMU9GWmlHOWk5Y21EaFl2UUdLclI2YjBOS2VBZlY3YThIbnZQUTZGanZlSS1ObUtacEhfd2p4X3pxWlJGZGl1N0FnYzlmcnlfSDlodm5NMEx5Snp4dW5EY3NpbGNSWUdLMXozSTNUbjRHcllYa3lBVVBBS0lodQ?oc=5",
+          "source": "Google News: Rivals patches (IGN India)",
+          "published": "2026-12-08T16:17:11.000Z",
+          "score": 7,
+          "level": "breaking",
+          "why": [
+            "joins",
+            "roster",
+            "official"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Season 11.5 - Release date, timings, new hero & more details",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0ZqSWFlV3BfRFpMdGNuU1F3cTYtYk5YZlh0aG9TUkdNVzM1MEdpdHI5SVVONTBoaER0Zm9wSUl5TDhRb2pjRDV5bTctUEFUMWh4aWlVQlpuX0ZwTkxwS0dseTdTR2QwU0FNNDBGTlRTQWZBVkluYjg2bmRCMi04X1hSZG5kLXVyNFozbQ?oc=5",
+          "source": "Google News: Rivals patches (Khel Now)",
+          "published": "2026-12-08T15:30:00.000Z",
           "score": 6,
           "level": "possible",
           "why": [
             "new hero",
+            "season"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Season 11.5 Patch Notes—All Buffs & Nerfs",
+          "url": "https://insider-gaming.com/marvel-rivals-season-11-5-patch-notes-all-buffs-nerfs/",
+          "source": "Insider Gaming",
+          "published": "2026-12-08T19:03:56.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "patch notes",
+            "season"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Season 11.5 Dev Vision: Dracula Joins as Vanguard and Doom Arrives in PvE Mode",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XTnJCUUk4SVdNZHJlLXIxVEJuUnY4a2xEUmZyM2VZZnVUMW9mNnVkQ3M2REdlbzNSQ3BfZUJQdDVYVV9UeFpUUEs3dGhJelpsYmhWZXdmNEJSdF9UMkNKeG83eGd2U3fSAWxBVV95cUxOa25MTHY1NDcwdVM2Uk9WMkdCYnZQcTNEVVkzREIwQ3YyNWFZRzRtWGxhTlRqUjVtN1Vtb01xQ0tYTFk4aXlBMEJ3MnNxaDN2YzR3NnVGQnp1TVhYYWNMYm4xd09XZXlHTFgzdnQ?oc=5",
+          "source": "Google News: Rivals patches (Beebom)",
+          "published": "2026-12-08T17:40:43.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "joins",
             "season"
           ]
         },
@@ -30,22 +80,21 @@
           ]
         },
         {
-          "title": "MRC Season 10: Butcher's Blasphemy - Pacific PC",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX2plc2kyelRFTjVERVl5SVpwYng4RlpZdjg2QTNFb2l1ZW1Xdm51RjNaRUpHX2ItYVR4Y2JVaUR4emQ5aVdQdXNadkpkMjY2ZWxXaGZKV3Z3Rk1sNWQxN1pmZHo4VDNOeGlYekxpRFRWOFVCb1NiTERwN21jVHZvXzhhRTVwRUFxaC1Z?oc=5",
-          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
-          "published": "2026-12-07T13:37:39.000Z",
-          "score": 4,
+          "title": "Marvel Rivals Adjusts Hero Abilities and Combat Balance",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lXzBhZGdtcThxQTByN2xoMndJajU1QmJqT3Z2ODZfSHF0ZFFmc0Qxd3ltQko1azlFMWVRSjRTaWhjQzhhTDRUNGphaGlud0FsdlBldURtWEVYM2NOWDBEMV9MLUdhYVVsLTJSTzZ2Q2dMc0Jmb2w5Uk1B?oc=5",
+          "source": "Google News: Rivals patches (BeritaJejaring.co.id)",
+          "published": "2026-12-08T19:46:00.000Z",
+          "score": 3,
           "level": null,
           "why": [
-            "season",
-            "mrc"
+            "balance"
           ]
         },
         {
-          "title": "Marvel Rivals Season 11: Start Date, Nightcrawler, Battle Pass and When 11.5 Arrives",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tNEJrNEZoTXFlZ1NfYmFXSGx4M1ZYRDZMS0lSdHI0aEFKLVd0TGIwTG5vYWFTcHFkMjFBeERydGtKSnNMcDJ4NUlGWXVkeDY3ejhGUDV3Sl9NcEQwVWF5bURFZ18?oc=5",
-          "source": "Google News: Rivals esports (Happy Gamer)",
-          "published": "2026-12-08T07:44:35.000Z",
+          "title": "Marvel Rivals Adds Dracula and Reveals Season 11.5 Updates",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UdnBFQUhYelVydEVzU1pNZUtzWlJJWE94cXdmQTNiWE5RZ19OOF9RX0R4WkRWMVVoRklOb09VUzNkaXczMnRhbHluejQtWlFNUkhRNkhQY3MwbjNueVpabFNjN3V4NU1t?oc=5",
+          "source": "Google News: Rivals patches (bsinews.id)",
+          "published": "2026-12-08T19:37:00.000Z",
           "score": 2,
           "level": null,
           "why": [
@@ -53,31 +102,48 @@
           ]
         },
         {
-          "title": "Marvel Rivals Free Units and Skins: Every Anniversary Reward and When It Ends",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WNUtjeWZSTG5VaUJUclUyWjZMWWpsdkdPLXZmYTV0anVia0Z0dGVrYWM2Y3pFQmp2eHh0aEJNdW5zdnVfbXlneHRpem5JRklsMDEtQ3VSVjFkVmVjclFFZk1Mc3UyMmpYTFZDbHVB?oc=5",
-          "source": "Google News: Rivals esports (Happy Gamer)",
-          "published": "2026-12-08T07:44:48.000Z",
-          "score": 1,
+          "title": "'Marvel Rivals' Season 11.5: Doomsday Begins Later This Week, Adds Dracula, Visual Upgrades, Events And More",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdWdSLTBHWEIyOWRNOGFOajdwVzNDTWlHR05fY0V5c21SUGJTeGJDaW0yYUpRN1BVZ3F5REJyVkJ3WlNxeVdRa3BLVFFoY3dzV0xPOG1GRlNQUzZLc3liX2hPQVZxSTVzR1Y2Y2Z5ajJLeElEc2Q4T29xZktxTTZzZXZEVW9OZG1fdG43UFVIYTd1UU5sWGRVYUlqSmFEU2JXVExKR3hoX2c0TnRHdTduMWNYbnBhYlEyX2E3YU15dVBfZERsZXlzOFNOZXc5eDVtZ0tNUXZrRGRSeUtIWW11anJUV05mdVBrbUNPdTh3?oc=5",
+          "source": "Google News: Rivals esports (Worthplaying)",
+          "published": "2026-12-08T18:58:00.000Z",
+          "score": 2,
           "level": null,
-          "why": []
+          "why": [
+            "season"
+          ]
         },
         {
-          "title": "Rocket League, Marvel Rivals, Mario Kart, Madden, Smash Bros",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kYk1WVUkzYVJweWdyeHV4a0x3cXR4NFJuQ25YMnZsc2paZFhNNmFWV0QzVGt5ZDEyV21OcEJkU0p5cFpfNTBuVlFkUjc5Yk9Cc1NhNkZWbXMyNUlOUW5DSHF3ZDFnTjN1?oc=5",
-          "source": "Google News: Rivals esports (NFHS Network)",
-          "published": "2026-12-08T00:54:23.000Z",
-          "score": 1,
+          "title": "Marvel Rivals’ next Path to Doomsday mode will be available 24/7, and the update also brings visual optimizations",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrbzZZaVBKWXdYZkdFVTRZell4b1MzUDVwMUNBVmFRUHhMcEdEMldzbTktZWptUlVuMkFuM29TT3JQMHBPc2U3cE1iSEs5NkxMNlIza21MUFF0bnVHMWtMY3paSTVvSUEtZGxONHFFS0ZleDhZem5Cc1hEb0s0dw?oc=5",
+          "source": "Google News: Rivals esports (Dot Esports)",
+          "published": "2026-12-08T17:45:00.000Z",
+          "score": 2,
           "level": null,
-          "why": []
+          "why": [
+            "update"
+          ]
         },
         {
-          "title": "Marvel Rivals Creator Awards 2026",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpN3VoYXdwT2xOWnVHQTdsNnFnODdvcl85MmlZZ29vb2Fld3U5VEtlVVNrcEIyeWRzdFNqMmh4MlN4SFp1VmhDT283amszTDZHQk1uX0hsSE5Rbkc5UGd3M2c0Tk1LNnVZb0ROS0FJS0xLVWd6QVNHbA?oc=5",
-          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
-          "published": "2026-12-07T16:31:02.000Z",
-          "score": 1,
+          "title": "Marvel Rivals Season 11.5 adds Dracula as Vanguard, Avengers Doomsday mode, and Christmas events",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQa2wyeF9JeWxyX3JvX0E5UEN6MkZHNVhYRGV5MHd1MTJvOUFvMWE0MzRKbFNBaEY3TDIzbXFRd1pvQkR3NWdySi1ha0R4WmNuaTdSY003Mi03UF9fUGlRMkJLclZsaUxTTW1xQ0l0UzdzNFRiS3otM0VLTHh2ZE14dHBLXzhNZXlXbE1ZelVWU2ZWVXAxWUxUT0xtcktLbGhQV3lPTjJvMms0eE5RZlUyVnNOY1pLQjBTcFBBVm5KU2NzMXJKUDFIeWlrLUQzNzdSUmNiX2VQM3V0enp1Y1c4?oc=5",
+          "source": "Google News: Rivals patches (GosuGamers)",
+          "published": "2026-12-08T17:30:59.000Z",
+          "score": 2,
           "level": null,
-          "why": []
+          "why": [
+            "season"
+          ]
+        },
+        {
+          "title": "Marvel Rivals - Official Dracula Character Reveal Trailer",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR2ZxSE5zUG9BTXhJdDlsS1l1Zm44WmMtODJobjdTUFNtZDBIdWhweHBiYmtNSzRodlRXaGFWWG9RNEdWMXVZRmg4aDVCLV9TY2xUd3U4MlZIZmhHM3ByOHVVbkdVX3JMazVXYmFQRllKRzFiYXRlUW5haXFZUmRfRk54Ukx4c3hXd2ZSNUxCc29QaTZiM0xRX1VPUQ?oc=5",
+          "source": "Google News: Rivals rosters (IGN India)",
+          "published": "2026-12-08T17:10:46.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "official"
+          ]
         }
       ]
     }

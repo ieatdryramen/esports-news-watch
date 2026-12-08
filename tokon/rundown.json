@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-08T08:39:20.206Z",
+  "generatedAt": "2026-12-08T20:53:49.888Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Tokon",
-      "storyCount": 3,
+      "storyCount": 2,
       "stories": [
         {
-          "title": "Marvel Tokon: Fighting Souls - Official 'Latveria News Report' Trailer",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalNLb1IyWW9VWFVBS1JkWmwwYUhQUm9jNUd0MzVaTE5HREF6QVZNOU8tTFdnVlpEbHREelpVYk1QN2llMm1OeUJEVjMtUWl2dFpjbXItZGRqRHJSbXhhZEMydkpUeG9ORWtvUzV3dGdob25oenhPakJyTnFldU1Ka0NGaVgyNjNfYU1rQnBPbld4bVVyZWZkRmI2SmpwaUhQTEc2ZmdSZTFxMmhLVGtWa2s1RndackhhZkow?oc=5",
-          "source": "Google News: Tokon (IGN Africa)",
-          "published": "2026-12-07T18:21:46.000Z",
-          "score": 2,
+          "title": "Marvel Tokon: Fighting Souls Unveils ‘Phoenix Cyclops’ as the First Year 1 DLC!",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU1FZa3I4WkFTMjAycEZ6YzFZWThkOWlyUllxOXh0Uzc4RjMtSGFUQ3lpaEFXUmRJX1FWbTNrVVFvdTllTWdTYUx3S3IydWI1WTJQV0Q2WnlvbFA2UGIwOHZjeFBfUVpMRi15N2ZBUjNlNnN5VGdPS0FFV1VrcVZWQ0pTZVI1alkwMmdWLUc5WUtLQjN3N2ZGTFFNQ1pKRmNkcWZN?oc=5",
+          "source": "Google News: Tokon (TechJuice)",
+          "published": "2026-12-08T05:39:21.000Z",
+          "score": 4,
           "level": null,
           "why": [
-            "official"
+            "dlc"
           ]
         },
         {
@@ -22,15 +22,6 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tOXltbUVXbUJOMXF3LWUxUkxFdl85VmlkT0wxVE9wTDJiQm1CcEhxREcxNWdOa3o2Y2VXei1waUNCbTFzUFIyZkNoYTNNSGhNZW5TdENlNFNSZ1ZZNzMwUzVtU3o?oc=5",
           "source": "Google News: EventHubs/Dot/Dashfight (EventHubs)",
           "published": "2026-12-08T00:26:56.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Second place CEO 2026 finalist for Dragon Ball FighterZ releases match up chart for Marvel Tokon's Iron Man",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KTVY4WDdHQUljM0x5NVVMLWZfVXZ6a3lUZS0xLWVxTl9TSWhBT1J4amVSaGc4N2h2TXBua1ByZGJxRlpzakc1Rkk5VndwdjZZVWZrSE53bU10bnlibFRidW52TTNFc2JkZHIxU1hONEtlSlVZS3RMM0g5Rkx1aTA?oc=5",
-          "source": "Google News: Tokon (EventHubs)",
-          "published": "2026-12-07T14:04:32.000Z",
           "score": 1,
           "level": null,
           "why": []

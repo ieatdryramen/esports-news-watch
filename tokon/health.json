@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:39:18.381Z",
+  "generatedAt": "2026-12-08T20:53:48.064Z",
   "sources": [
     {
       "name": "Steam: Marvel Tokon (official news + patch notes)",
@@ -14,7 +14,7 @@
       "ok": true,
       "skipped": false,
       "items": 50,
-      "newest": "2026-12-07T21:42:50.000Z",
+      "newest": "2026-12-08T19:45:11.000Z",
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-08T06:39:57.000Z",
+      "newest": "2026-12-08T19:04:52.000Z",
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "skipped": false,
       "items": 15,
-      "newest": "2026-12-07T13:06:35.000Z",
+      "newest": "2026-12-08T13:07:06.000Z",
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-08T08:26:46.000Z",
+      "newest": "2026-12-08T20:45:53.000Z",
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-08T15:05:00.000Z",
+      "newest": "2026-12-09T02:59:00.000Z",
       "error": null
     },
     {
@@ -62,38 +62,38 @@
       "ok": true,
       "skipped": false,
       "items": 25,
-      "newest": "2026-12-08T03:30:00.000Z",
+      "newest": "2026-12-08T19:00:00.000Z",
       "error": null
     },
     {
       "name": "Google News: Tokon",
       "ok": true,
       "skipped": false,
-      "items": 5,
-      "newest": "2026-12-07T21:47:00.000Z",
+      "items": 6,
+      "newest": "2026-12-08T20:00:00.000Z",
       "error": null
     },
     {
       "name": "Google News: Tokon competitive",
       "ok": true,
       "skipped": false,
-      "items": 1,
-      "newest": "2026-12-07T12:05:02.000Z",
+      "items": 0,
+      "newest": null,
       "error": null
     },
     {
       "name": "Google News: Tokon patches + DLC",
       "ok": true,
       "skipped": false,
-      "items": 6,
-      "newest": "2026-12-08T04:48:44.000Z",
+      "items": 5,
+      "newest": "2026-12-08T14:33:55.000Z",
       "error": null
     },
     {
       "name": "Google News: EventHubs/Dot/Dashfight",
       "ok": true,
       "skipped": false,
-      "items": 3,
+      "items": 2,
       "newest": "2026-12-08T00:26:56.000Z",
       "error": null
     },
