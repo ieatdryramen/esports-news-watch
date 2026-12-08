@@ -1,82 +1,42 @@
 {
-  "generatedAt": "2026-12-08T08:39:13.315Z",
+  "generatedAt": "2026-12-08T20:53:41.735Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 20,
+      "storyCount": 11,
       "stories": [
         {
-          "title": "daps parts ways with NRG",
-          "url": "https://www.hltv.org/news/46205/daps-parts-ways-with-nrg",
+          "title": "mithR leaves JiJieHao",
+          "url": "https://www.hltv.org/news/46207/mithr-leaves-jijiehao",
           "source": "HLTV news",
-          "published": "2026-12-07T19:16:00.000Z",
-          "score": 6.5,
-          "level": "possible",
-          "why": [
-            "parts ways",
-            "leaves*"
-          ]
-        },
-        {
-          "title": "PGL Singapore announced for October 2027",
-          "url": "https://www.hltv.org/news/46204/pgl-singapore-announced-for-october-2027",
-          "source": "HLTV news",
-          "published": "2026-12-07T09:35:00.000Z",
-          "score": 5.5,
-          "level": "possible",
-          "why": [
-            "return*",
-            "announced",
-            "pgl"
-          ]
-        },
-        {
-          "title": "PGL Announces October 2027 Singapore CS2 Event, $1M Winnings",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUHF6WnNYUzZocExENTE1cE9nRE1SMGgxM0xBMVduZGtLaXZ0dVItajBQMkRwU1F1WjUzemZucHFXbl9EdlNSaEtmZGswbnBpM0c3b3lUdmR1YU5mTEEtRjlmUE4wX2RTanVQYXNjcFRUUFdoVWlTYXZvTC1NU19NMEVIUGx5QQ?oc=5",
-          "source": "Google News: CS2 (RG.org)",
-          "published": "2026-12-07T17:34:40.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "announces",
-            "pgl"
-          ]
-        },
-        {
-          "title": "Spirit vs MOUZ: Singapore Major viewership peak",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWURCTFFiS1NOVFowNG5Td3JIS2FKbnoxOUJvVUtNMExYX2pSOWtnMlBabG1neVBXckhkRG1Tb0lNdFlBalcxN2xBbWJIcWc4OWxnUlZITl9GWHR6WjhzM0k3UlVIb194c211XzBsYVhXR0V1UEI3ZTgyaFZ4WnVZSWRCRWtzYi01SGJjeUQ1ZkJkVW9FSDFjdy1OaHF2S2c?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-07T13:00:00.000Z",
-          "score": 5,
-          "level": null,
-          "why": [
-            "spirit",
-            "mouz"
-          ]
-        },
-        {
-          "title": "Team Spirit's decider match helps PGL Major Singapore Stage 3 hit 927K Peak Viewers",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGT3gtR1FMLThLalE3aDdVbEZqckxvRjFETmlQdl9MQjlrRE9JYXBzdWV0U01MN2ZNcVBCcG1yUUxpQUFxQ3VVZnBPMWUzeGNMTG5LQ2FGYzlWcjJjX3VIYkJnTFhYd2pRYXkxUVhZR2ZWZw?oc=5",
-          "source": "Google News: CS2 (Esports Charts)",
-          "published": "2026-12-07T11:41:58.000Z",
-          "score": 5,
-          "level": null,
-          "why": [
-            "spirit",
-            "pgl"
-          ]
-        },
-        {
-          "title": "sycrone on MOUZ's season: \"I give it a 7.5/10\"",
-          "url": "https://www.hltv.org/news/46202/sycrone-on-mouzs-season-i-give-it-a-75-10",
-          "source": "HLTV news",
-          "published": "2026-12-07T12:00:00.000Z",
+          "published": "2026-12-08T10:58:00.000Z",
           "score": 4,
           "level": null,
           "why": [
-            "won*",
+            "leaves"
+          ]
+        },
+        {
+          "title": "MOUZ Tops Valve's December Regional Standings",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmFkNnRVQlJFbFVBRUZSMWxzM2ZWSmFPSHE0cUxSNXk1NkpMRGdQNEJrOW5pSmtzYUxtQ1VQekZOSFlSSjJjTlJLWldLeVhXY1pObEhQVmNMQ19FWktfX3BrTk5PRXB3aHA2WVoyQVEzS0NFUm4xSXRMaFdsbUh5WUp2MGgyajZmLUE?oc=5",
+          "source": "Google News: CS2 (Wisevoter)",
+          "published": "2026-12-08T13:25:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
             "mouz"
+          ]
+        },
+        {
+          "title": "huNter-: \"The last couple of months were one of the toughest periods in my career, but we just kept believing\"",
+          "url": "https://www.hltv.org/news/46190/hunter-the-last-couple-of-months-were-one-of-the-toughest-periods-in-my-career-but-we-just-kept-believing",
+          "source": "HLTV news",
+          "published": "2026-12-08T12:30:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "the last"
           ]
         },
         {
@@ -91,50 +51,6 @@
           ]
         },
         {
-          "title": "PGL Singapore Major 2026 Playoffs Pick'Ems Predictions",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaGNRUDZ3d1BqdUV1b01IOE9kd2ZVaWdhOVcxSWpwZWk3YkxhTnVoT3duV21HUURNSVptTkQyT0hvVDJoalRNa21tb1pUMzRlbTYxbk45X01FWVJlNnd4M29qc2U3S25UZ1ZWR1dzRjQxY2k3cVRLcUlES0s3VXo3RFZiUWtwVndy?oc=5",
-          "source": "Google News: CS2 (Insider Gaming)",
-          "published": "2026-12-07T15:44:08.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
-          ]
-        },
-        {
-          "title": "PGL Is Bringing CS2 Back to Singapore in October 2027 With $1 Million in Winnings and No Open Qualifier",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeFdIT3MzTW9ZN1FWZnlBSHJkUnIzdzE5cXRLUDFRTjRYdUNEa1dsbU40UkFVMXptdXBuSTZ6VXFRaFI3UEszSV9IWXJoSUtFOURUN29TUFJ1WjVnUzlWNjhZd2NtQVEzdE9jSkVUbk5ac2pPVVo5S3NiSVd0WUFoLUVjZGpqR2phb0tV?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-07T10:50:41.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
-          ]
-        },
-        {
-          "title": "On the ground at PGL Major Singapore Stage 3",
-          "url": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
-          "source": "HLTV news",
-          "published": "2026-12-07T09:51:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
-          ]
-        },
-        {
-          "title": "Singapore to host another CS2 tournament by PGL in 2027",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFl2WTlVVW9vLXU0WmZOWlJyT1dtQVZBanF1dzk1bEduSjFjaHBDaVRobW9mb3NlY1ZiZktaSGxlRXkyZHpBb2NSNlE5V3hlakFUOWs4WFZxcjR6RXJ3eVZlN3kxeEo2TmlSNndRT1BPU2hmS0FfTXhGQklWRElobFNSQ1JxeC1tcnlmZkV1R0tXMG1aT1QxUEZQbHlzbnFCWldzTVQtN1BrVlE?oc=5",
-          "source": "Google News: CS2 (GosuGamers)",
-          "published": "2026-12-07T09:32:27.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
-          ]
-        },
-        {
           "title": "Valve releases December VRS",
           "url": "https://www.hltv.org/news/46206/valve-releases-december-vrs",
           "source": "HLTV news",
@@ -144,41 +60,57 @@
           "why": [
             "pgl*"
           ]
-        }
-      ]
-    },
-    {
-      "scene": "Tekken",
-      "storyCount": 3,
-      "stories": [
-        {
-          "title": "Usama Abbasi wins Pakistan's first-ever Tekken League title defeating South Korea's Rangchu",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUHYydkF3YWpDRUVHdDF4UHl6X0xoaHpyVmRhcVpoVjZGWV9ROXBPMGJzNFQtYUFrM21rZVRYeFlfWV9fUjVBaFFHTFJyemwtbEpGTXNlaXN5N3cxYXhERmFwaGtBYWx3em9YcGFxOEpXZnU5bmt2WldyNTlTS1laYVBEVmozUWFZTTVSRFZ1SlQtMVRNVWNUM2NBZXgyamJzN09sbnc0VVFpT2hwRlNZdmV3?oc=5",
-          "source": "Google News: Tekken (The Current)",
-          "published": "2026-12-07T18:58:34.000Z",
-          "score": 6,
-          "level": "possible",
-          "why": [
-            "wins",
-            "rangchu"
-          ]
         },
         {
-          "title": "Another food brand has entered the EVO Arena! As Airheads offers competitors something sweet to wash out the bitter taste of defeat!",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWUhTMHNNaWdCRjNRV0xDSkx4Q2VOUVlUWTQ1aE9TeEY3cDY1djhkaUJtbXAwc2N3bUM5aUJoLWRTcTE2Ty1QYnNrMWFKa0lzTWx6ZXRxc0xreTNwSEt5THlkVm5VdEhQTkJ0QmxYZExwMUJYZk00SGg3a1dFWkFKa09HeG41S0xrWmNBZEE3VXMwVWZnQjhycC10cjJNdTRYcFV0R3FjV0NTMVVIUkZiYkFCTFM1akRFalc5U2MzRDdISHQtOEZuM3lrWWxrMk55Z0E3MS12TjJPN3d1VHVEMmVxRE9vUFBlbC1VY1JscGJvZEJt0gH6AUFVX3lxTE15eVVuMHA3NjVvQUZ3eE1OTnNOU0pmVnE1MHJlWWNmMGhPWlhLR3Q0Xy01ajQ1T0JyNHN6UTVxUVJsUGRseS1mbDZlbXQxQkZhdmdUcUlNX0t0VVBaQm9DM1NpaUZieExVekdpQUd3OGx2UmpzYm5nbmd4dG5WWEtVd0NsVjVnLW1TSTEyOFE5QnJlQnYyWXgwVW0wRW83RTcta1lGTnoxeklOUThpUFlUcHdwdU56UlVOVkVQaWgzSEZ1NWZ6QWRtTExpaWc1UnlBYkd1OF93NURLdFpWYm5wbW1pVlY0WDNrU2ZXcUdYbFZTeGNaVl9ZVkE?oc=5",
-          "source": "Google News: Tekken (Gaming Age)",
-          "published": "2026-12-07T14:20:34.000Z",
-          "score": 3,
+          "title": "Short news: Week 47",
+          "url": "https://www.hltv.org/news/46117/short-news-week-47",
+          "source": "HLTV news",
+          "published": "2026-12-08T20:00:00.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "evo"
-          ]
+          "why": []
         },
         {
-          "title": "Pakistani gamer Usama Abbasi claims historic Tekken league title",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14dWJHOWwwRjBWQk84ZEJzZDZGbWhsT2tXb0hPdjFnc292VmpxNnRMdG5qSGRmeXFTdE1rLXoyNnBfOS1kX0NESmo0SVpyQjFPYjJxR0lBSExBTVcyMVFibVpXSkRYZlowbEE?oc=5",
-          "source": "Google News: Tekken (Pakistan Connect)",
-          "published": "2026-12-08T07:59:55.000Z",
+          "title": "Media: Legacy turn to luchov as insani alternative",
+          "url": "https://www.hltv.org/news/46208/media-legacy-turn-to-luchov-as-insani-alternative",
+          "source": "HLTV news",
+          "published": "2026-12-08T16:50:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHhya3lzRjBKeUZObF9aQXF1OGp3V09wU29ndnU2TnRNYndzckdJUS1hak9Fb0g1ZXZtLWROM0N6VE84V2pybFRXWDU3eHNSV0FiMFpwVTBCc0pHZ1NFeWp1VzVENzhQeE1MRzladG1rdmhyaXJIUlFHTUV6MnUwc19idGxfY3E2dHRn?oc=5",
+          "source": "Google News: CS2 (Esports.gg)",
+          "published": "2026-12-08T14:30:24.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Gabe Newell wanted Valve to sell \"an actual knife for Counter-Strike\"",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdXUwT0FfOWR6dTRuMG84cV9fU0trdGdLMDM5aTlUX0kydEZNQ2tKR3VzSzNVVUpZRW5BMGo2YnJQTGRRWU1zc1p1M21pcU9BMWZicEtweEJtLURNVlZzYkxSOF9IS1BpaWlHVk96Z1laNGRNOTBvaDB3bEFPOHUyTWRNckVmaDV6dzEzZDRYMm41Zw?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-08T10:29:01.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Valve Quietly Updates CS2 Vote Kick and Crab Rave Sounds",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWHotY08wZXNMRE1nZFY2d0otX3NkdEhkZ3NyaFdoSmNIRnBnZlNhMWJBRk1FdVp0OUdXZF85aDdncGM4NUUyYjVzNUVpN3NjLXhMSENDS0g1TGlSLWNXVWZuQWVvZ0hpUWlOSURfY25NMjJwVVdjWGx5Q25CdTZ4TQ?oc=5",
+          "source": "Google News: CS2 (Wisevoter)",
+          "published": "2026-12-08T00:45:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Valve Quietly Fixes the CS2 Vote Kick Menu and Makes Crab Rave’s MVP Anthem Longer",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1Fza29oVWlvenBwb3R6dEhqMDFsS3BjTjdUY0x0ZzAtamFtOU5DclJrMldSV2pPT3NzV19xTng5UFRlT3ZqaHBLbmRTbzRaYndadWdEclR0WFJtS2FxN1Bzak1HcWdyOWNGQ3J6RlV3N2tUR3BLbTZoNU5JZ2NEQnhYWVdVT1loaXFXcXZR?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-08T00:30:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -186,19 +118,57 @@
       ]
     },
     {
-      "scene": "Dota",
-      "storyCount": 6,
+      "scene": "Street Fighter",
+      "storyCount": 2,
       "stories": [
         {
-          "title": "Team Spirit Defeated OG 2-0 at DreamLeague Season 30",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPakRMUkc1QV9lRTJ2VE45c0pLelhsQi04d0d4b3BScHlBVkNaRWxZMmJNWFJ0eDF3SHVHTk56akM4VjBOcHJfUjg3ZlJoZlZtZWo3T2dDb2tBWlpSdFZwLU9BTHgtYnJzVUs3WFhLR21ITm9jMlQ0c0NaVk1mWXZTTDU3V3BVM1JoSGRDYXhyYUJTOXFCbWpPT0JwMVExMlNZTzBOaA?oc=5",
-          "source": "Google News: Dota (EGamersWorld)",
-          "published": "2026-12-07T18:55:23.000Z",
-          "score": 5,
+          "title": "Outfit 4, \"Mecha Honda,\" for \"Edmond Honda\" in Street Fighter VI will be released on December 17! A collaboration track with \"Seikima II\" has been confirmed for the game!",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVkoxM1ByclFlM0lWV1pEdEZKbVU4UHJoUFNyVkYtdWd3X2lWdy1PNTQ2T0FWQzVobzU3aFN0b1BJbXZ5U2phRldWUXhZaGZaZzRLMnFjdHhqU0FhdlRpSmY4NFhOdEdfb0c2VHh2eTJDUUIyQ1FEamF2VzZHSDYzOFN4ZUswd9IBhgFBVV95cUxNVkoxM1ByclFlM0lWV1pEdEZKbVU4UHJoUFNyVkYtdWd3X2lWdy1PNTQ2T0FWQzVobzU3aFN0b1BJbXZ5U2phRldWUXhZaGZaZzRLMnFjdHhqU0FhdlRpSmY4NFhOdEdfb0c2VHh2eTJDUUIyQ1FEamF2VzZHSDYzOFN4ZUswdw?oc=5",
+          "source": "Google News: Street Fighter (Saiga NAK)",
+          "published": "2026-12-08T04:06:14.000Z",
+          "score": 4,
           "level": null,
           "why": [
-            "team spirit",
-            "og",
+            "released",
+            "confirmed"
+          ]
+        },
+        {
+          "title": "Street Fighter 6 and PUBG: BATTLEGROUNDS confirmed for Esports World Cup 2027 in Riyadh",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OYkExUTEyelpQanVIME0xRXVUd0JNR2lmYjFMNl9NaVAwRmsyZFY5Vm92b1pSQ1lxWW5TWnEtSl9RMnZmaGZ2TmRSN1g4TGc?oc=5",
+          "source": "Google News: Street Fighter (懂球帝)",
+          "published": "2026-12-08T11:35:00.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "confirmed"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Dota",
+      "storyCount": 4,
+      "stories": [
+        {
+          "title": "Misha: Puppey to build team with Satanic, Collapse, and zai as position 4",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1hTQ0xDby0xWjJZaE1nM19QSkthb3NJUXNHc3V1XzZsYUdCcHBkNFVyZElvSWRSbFU1UHlyWWlMeEx6ekxYVHpwWXgyYWVxdUx2SFlZaDFHZGpSOFlsWFUzYVJmSEFUTUt2MHhpU2o1Nm81TW5ZbDFDY09ib1FrZ3RQWGpTSEVRS1BmNVVDcUllcjZNY0tYVF9tdEtzbTBZR3pBbWdZWlJtb3M5OEdELURQX0E?oc=5",
+          "source": "Google News: Dota (escorenews.com)",
+          "published": "2026-12-08T18:18:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "collapse"
+          ]
+        },
+        {
+          "title": "DreamLeague Season 30 Playoffs Preview",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGVxQUJBU1NlTnZFYzhLdzN2MEJnSmx1X1RZTm1MUjRIalp6TVNpeEUyUjZiV193M2RBTU51b0Vlb2FiUmVYS2tjRGN0RHpiMEVUaVFLY3A5MGRrUVNYaUwxSUU1RUl4THpvUXJsYi1yNWZ1Ti1wTHB3M0paUEJiRHhobkFaZC1aQ1Z2MXh5RS1qN1RYV0E?oc=5",
+          "source": "Google News: Dota (EGamersWorld)",
+          "published": "2026-12-08T09:38:35.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
             "dreamleague"
           ]
         },
@@ -214,43 +184,10 @@
           ]
         },
         {
-          "title": "DreamLeague Season 30 Playoffs Set in Dota 2",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbGhsYnFVNG4zdnJXU1MybUlXbVE4Z3U1cDIxWXFaYnYybXpvajE5RkJrMkZUM3l5WFJ6OUNmbXZUdTlNXzdvRWxYdUNnMFp5dm1pX3ZGZHBfT1JmYnRndi1CeXlTNzdrSnZiTE1idkJyd2dZTHdUakN1S3hfcVhvZzhB?oc=5",
-          "source": "Google News: Dota (Wisevoter)",
-          "published": "2026-12-07T22:10:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "dreamleague"
-          ]
-        },
-        {
-          "title": "1w Team Beat PARIVISION Again at DreamLeague Season 30",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORjc4ZnkyTlIxQzZaWFJxYk5kR0NjWTB4QUxzUGRnSjF2SmlZQ1VUSld5MjUwTVp2M3U5aTRqaGpvVGlhOWNYR3NxTDlMNS1IUTRoNTdoVVJwQzlITGVPWDE2ektjaUk3TDNxbU1yNThnZkpPT1ZyRmZObUQ0ZGNLY0VfMA?oc=5",
-          "source": "Google News: Dota (The Loadout)",
-          "published": "2026-12-07T14:00:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "dreamleague"
-          ]
-        },
-        {
-          "title": "Team Yandex make it six from six at DreamLeague Season 30 by sweeping 1w Team",
-          "url": "https://esports-news.co.uk/2026/12/07/team-yandex-make-it-six-from-six-at-dreamleague-season-30-by-sweeping-1w-team/",
-          "source": "Esports News UK",
-          "published": "2026-12-07T13:06:35.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "dreamleague"
-          ]
-        },
-        {
-          "title": "Dota 2 Hits 1.1 Million Concurrent Steam Players",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbnBQbDlhMU1jY2RjVFF5UE5HNy15X09FUndvNHNrQThTSFpILWtNZXFNeFlpamNkTDNCeV8zNTdDN1ZWNUxITkFIRUd0bi1YOUZFZkxnWnpmM3FSb2RPLTlsOWVUYkcyR0dYTG1zemNGbUJ3eWJ2QUdadTJETy1GXw?oc=5",
-          "source": "Google News: Dota (Wisevoter)",
-          "published": "2026-12-07T13:54:00.000Z",
+          "title": "How to unlock Cosmic Chaos Baby Roshan in Midway of Madness in Dota 2. What are achievement conditions for a Legendary courier in Dark Carnival",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNR2ZfZVNnSC1ldXFhTlpoeFRWXzJEOEN5dk1pazR5TzVYVlFIUTFBTUlrbnp5cnNsNlRMbXFwdXZkRlBzby1VRF9DdG55SFhCYndrN3ZWUTZtYjNDNlJfMlRiUGpoVHVSTU1ZUmFWR212WDlTbnU5Nnl5NDkwM1JWVk5vTFlxYXVCQ3hkVGxRbmt3VXVaUjA2YjlxQVEzdVZyRk9IR1hGajFPVXNHS1BqazJNTzNCbjkxaFQ3dkJpT2xtc0laZzBDaVVYOG1xRE1zZGNnM2hpZUpPM0ZWQnhQek1Ma29OOXpjRDhrNkxvMnowbEo3b1RqYmVzd0FfdW5ITXFtYkhsYld4dEllQmhzZWhjRC12ZUZP?oc=5",
+          "source": "Google News: Dota (escorenews.com)",
+          "published": "2026-12-08T12:47:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -258,49 +195,25 @@
       ]
     },
     {
-      "scene": "Street Fighter",
-      "storyCount": 1,
+      "scene": "Tekken",
+      "storyCount": 2,
       "stories": [
         {
-          "title": "Outfit 4, \"Mecha Honda,\" for \"Edmond Honda\" in Street Fighter VI will be released on December 17! A collaboration track with \"Seikima II\" has been confirmed for the game!",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVkoxM1ByclFlM0lWV1pEdEZKbVU4UHJoUFNyVkYtdWd3X2lWdy1PNTQ2T0FWQzVobzU3aFN0b1BJbXZ5U2phRldWUXhZaGZaZzRLMnFjdHhqU0FhdlRpSmY4NFhOdEdfb0c2VHh2eTJDUUIyQ1FEamF2VzZHSDYzOFN4ZUswd9IBhgFBVV95cUxNVkoxM1ByclFlM0lWV1pEdEZKbVU4UHJoUFNyVkYtdWd3X2lWdy1PNTQ2T0FWQzVobzU3aFN0b1BJbXZ5U2phRldWUXhZaGZaZzRLMnFjdHhqU0FhdlRpSmY4NFhOdEdfb0c2VHh2eTJDUUIyQ1FEamF2VzZHSDYzOFN4ZUswdw?oc=5",
-          "source": "Google News: Street Fighter (Saiga NAK)",
-          "published": "2026-12-08T04:06:14.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "released",
-            "confirmed"
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "Trackmania",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "BIG TRACKMANIA CUP 2026",
-          "url": "https://blog.trackmania.com/2026/12/07/big-trackmania-cup-2026/",
-          "source": "Trackmania blog",
-          "published": "2026-12-07T13:00:00.000Z",
+          "title": "Tekken 8 tier list – Best characters ranked in 2026",
+          "url": "https://www.dexerto.com/tekken/tekken-8-tier-list-best-fighters-ranked-2496864/",
+          "source": "Dexerto",
+          "published": "2026-12-08T11:50:03.000Z",
           "score": 2,
           "level": null,
           "why": [
-            "returns*"
+            "roster*"
           ]
-        }
-      ]
-    },
-    {
-      "scene": "CoD",
-      "storyCount": 1,
-      "stories": [
+        },
         {
-          "title": "CDL 2027’s Kick-off Tournament Bracket is Locked In, But The Challengers Teams Aren’t",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PS1BuYUNlQTluU1JwNjBsTURWekxSUDZhczlYTVdwU005WFNvbFV1dHZ3YXBlQ1pQbUh3SlhQZFFpT3ZOMTEyanlvbl9tUTNOWGhHaXBzQV95UkQ4X2ZJNWZZSjlxM0xWd19ZRkRSNXdLejg2SnlVZTFoZw?oc=5",
-          "source": "Google News: CoD (Insider Gaming)",
-          "published": "2026-12-07T10:16:10.000Z",
+          "title": "Pakistani gamer Usama Abbasi claims historic Tekken league title",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14dWJHOWwwRjBWQk84ZEJzZDZGbWhsT2tXb0hPdjFnc292VmpxNnRMdG5qSGRmeXFTdE1rLXoyNnBfOS1kX0NESmo0SVpyQjFPYjJxR0lBSExBTVcyMVFibVpXSkRYZlowbEE?oc=5",
+          "source": "Google News: Tekken (Pakistan Connect)",
+          "published": "2026-12-08T07:59:55.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -313,8 +226,10 @@
     "AoE2",
     "Classic Tetris",
     "Brood War",
+    "Trackmania",
     "Warcraft III",
     "Legacy FGC",
+    "CoD",
     "Quake",
     "Halo"
   ]
