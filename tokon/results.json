@@ -1,55 +1,7 @@
 {
-  "generatedAt": "2026-12-07T23:43:24.040Z",
+  "generatedAt": "2026-12-08T08:39:18.381Z",
   "source": "start.gg",
-  "completed": [
-    {
-      "eventId": "1762673",
-      "scene": "tokon",
-      "game": "Fighting Souls",
-      "tournament": "PlayStation Marvel Tokon Experience @ Delhi Comic Con",
-      "event": "Marvel Tokon",
-      "entrants": 130,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-05T07:30:00.000Z",
-      "endAt": "2026-12-06T15:30:00.000Z",
-      "url": "https://www.start.gg/tournament/playstation-marvel-tokon-experience-delhi-comic-con/event/marvel-tokon",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "Rivrock"
-        },
-        {
-          "placement": 2,
-          "name": "Toap"
-        },
-        {
-          "placement": 3,
-          "name": "Kunnu"
-        },
-        {
-          "placement": 4,
-          "name": "Rajit"
-        },
-        {
-          "placement": 5,
-          "name": "S8UL | b_HAUNT"
-        },
-        {
-          "placement": 5,
-          "name": "Arish Ahmad"
-        },
-        {
-          "placement": 7,
-          "name": "Shoaib"
-        },
-        {
-          "placement": 7,
-          "name": "Harish"
-        }
-      ]
-    }
-  ],
+  "completed": [],
   "live": [],
   "upcoming": [],
   "games": {
