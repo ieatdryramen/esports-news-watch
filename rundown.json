@@ -1,11 +1,35 @@
 {
-  "generatedAt": "2026-12-08T20:53:41.735Z",
+  "generatedAt": "2026-12-09T05:20:13.142Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
       "storyCount": 11,
       "stories": [
+        {
+          "title": "CS2 Major Pick'em: PGL Singapore Playoff Picks 2026",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcDdKLVRFWWVJVWdsRW1sc2hRYTA2b1hFVEsxbVZWVWRmNTJUdG90eElKdlUxWGN0elN3dTJtdHdMWDI0Vno5MDBJdEItcXBKWVNfQzRUN0dhVU9DQW1vUGNvVmk3MzUyOXRsbGRYamxiOXBGenk3QkJZWTdxdERJOERqcw?oc=5",
+          "source": "Google News: CS2 (Everything Edinburgh)",
+          "published": "2026-12-08T11:15:31.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "pgl",
+            "cs2 major"
+          ]
+        },
+        {
+          "title": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2VyMnhYQWp6cnBaM0tlTFZpaTFlR0tHLWJaWmZfSFV0MGhod2pBSV9WVXV1ODd0cGFYa3pCd21DVTQxbVl3VFhBU0I0dkFseTU3bGI5a05SalVPeHdNYVp5ZG5xS0pYaGFweUJvYWEwT3VWdWR0SkJHV3BtTXpDWkpQbDUxRkYwdS1lTjdrOXRWSnMxR0hSTHp1bUR1ZXVfTlV3?oc=5",
+          "source": "Google News: CS2 (Decrypt)",
+          "published": "2026-12-08T09:05:00.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "vitality",
+            "pgl"
+          ]
+        },
         {
           "title": "mithR leaves JiJieHao",
           "url": "https://www.hltv.org/news/46207/mithr-leaves-jijiehao",
@@ -15,6 +39,17 @@
           "level": null,
           "why": [
             "leaves"
+          ]
+        },
+        {
+          "title": "IEM USA 2027 Is Heading to Pittsburgh, Public Records Show, With a $75,000 City Grant Already Approved",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOajJkWDZidEN3STkxamI0eElHa2NxU0ViamVIaTlEUkJfcUdWb3BwbzBULUM2UzBEV2JBNk9YX3RwZFpfeE85M09xNnVaWUR6UDFhYWVXVFdJcklIeEVtVHBGNTRSVDI3WDUwSzJiMEVBQ3FXTHl6THlLRUxWNDR3ckVOZ3kwbm5OcXln?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-09T03:02:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "iem"
           ]
         },
         {
@@ -40,25 +75,14 @@
           ]
         },
         {
-          "title": "FURIA Reveals Its Black and Gold adidas Jersey for new season",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVU42ZmdFQ0d3alhSU3NfcHNUOTRBZXJjQXpseDk0R1BaWlFhM21Tbm05OEViRnNvZzN6dVliMk1wejlCakFiZkhFQVBxeUF3dzZneFJPbHdkWlRxcEV0SEZwNUZEWThQanFPb2Utd3lGS0s5UFpPSW15eDBWdlRwZldFaw?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-07T21:53:00.000Z",
+          "title": "sycrone after the Major exit: “It’s not the same MOUZ that you saw before”",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSERsRTZIMDMtcGNoMDh1WDF5U2NkQ1dUcGNUNldqZk1lUzFzNU1OQmN5dV9rNkR6RkUyb25ERlM3QTRkSUJhaHEtSU1sX3FjTG5QWHFJdWtHLVRYZU4ta2FNRklKS2k1MURkXzI0N3BaTEIyb3FodmlUNmxRVTg1RldtcC1leV9va2pCMngtQ21iN0EyTHc?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-08T11:57:00.000Z",
           "score": 3,
           "level": null,
           "why": [
-            "furia"
-          ]
-        },
-        {
-          "title": "Valve releases December VRS",
-          "url": "https://www.hltv.org/news/46206/valve-releases-december-vrs",
-          "source": "HLTV news",
-          "published": "2026-12-07T22:01:00.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "pgl*"
+            "mouz"
           ]
         },
         {
@@ -96,59 +120,12 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "Valve Quietly Updates CS2 Vote Kick and Crab Rave Sounds",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWHotY08wZXNMRE1nZFY2d0otX3NkdEhkZ3NyaFdoSmNIRnBnZlNhMWJBRk1FdVp0OUdXZF85aDdncGM4NUUyYjVzNUVpN3NjLXhMSENDS0g1TGlSLWNXVWZuQWVvZ0hpUWlOSURfY25NMjJwVVdjWGx5Q25CdTZ4TQ?oc=5",
-          "source": "Google News: CS2 (Wisevoter)",
-          "published": "2026-12-08T00:45:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Valve Quietly Fixes the CS2 Vote Kick Menu and Makes Crab Rave’s MVP Anthem Longer",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1Fza29oVWlvenBwb3R6dEhqMDFsS3BjTjdUY0x0ZzAtamFtOU5DclJrMldSV2pPT3NzV19xTng5UFRlT3ZqaHBLbmRTbzRaYndadWdEclR0WFJtS2FxN1Bzak1HcWdyOWNGQ3J6RlV3N2tUR3BLbTZoNU5JZ2NEQnhYWVdVT1loaXFXcXZR?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-08T00:30:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Street Fighter",
-      "storyCount": 2,
-      "stories": [
-        {
-          "title": "Outfit 4, \"Mecha Honda,\" for \"Edmond Honda\" in Street Fighter VI will be released on December 17! A collaboration track with \"Seikima II\" has been confirmed for the game!",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVkoxM1ByclFlM0lWV1pEdEZKbVU4UHJoUFNyVkYtdWd3X2lWdy1PNTQ2T0FWQzVobzU3aFN0b1BJbXZ5U2phRldWUXhZaGZaZzRLMnFjdHhqU0FhdlRpSmY4NFhOdEdfb0c2VHh2eTJDUUIyQ1FEamF2VzZHSDYzOFN4ZUswd9IBhgFBVV95cUxNVkoxM1ByclFlM0lWV1pEdEZKbVU4UHJoUFNyVkYtdWd3X2lWdy1PNTQ2T0FWQzVobzU3aFN0b1BJbXZ5U2phRldWUXhZaGZaZzRLMnFjdHhqU0FhdlRpSmY4NFhOdEdfb0c2VHh2eTJDUUIyQ1FEamF2VzZHSDYzOFN4ZUswdw?oc=5",
-          "source": "Google News: Street Fighter (Saiga NAK)",
-          "published": "2026-12-08T04:06:14.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "released",
-            "confirmed"
-          ]
-        },
-        {
-          "title": "Street Fighter 6 and PUBG: BATTLEGROUNDS confirmed for Esports World Cup 2027 in Riyadh",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OYkExUTEyelpQanVIME0xRXVUd0JNR2lmYjFMNl9NaVAwRmsyZFY5Vm92b1pSQ1lxWW5TWnEtSl9RMnZmaGZ2TmRSN1g4TGc?oc=5",
-          "source": "Google News: Street Fighter (懂球帝)",
-          "published": "2026-12-08T11:35:00.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "confirmed"
-          ]
         }
       ]
     },
     {
       "scene": "Dota",
-      "storyCount": 4,
+      "storyCount": 3,
       "stories": [
         {
           "title": "Misha: Puppey to build team with Satanic, Collapse, and zai as position 4",
@@ -173,17 +150,6 @@
           ]
         },
         {
-          "title": "DreamLeague Season 30 Swiss Stage Results: Did Some Teams Get Robbed?",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSFptWkR5dG93S2pEQ29uYU1YYmhNaThnTER5ZlNoVGlGTElKZV96TzVTanNrUmFCVGpGMDlleFlpUk5XczFTYWFKRC02eDEycmkxOUd6QlFfbFZtMXFLWDVac2NKQTlXOHIzcFdiRVY5SGdlTTh1MmlCcjIxMTNMUnZEQ25QTUNMOHhhU0owZTVRSnhlaUZNSE84SEZoa3RhMWN2azZB?oc=5",
-          "source": "Google News: Dota (Hotspawn)",
-          "published": "2026-12-08T03:39:22.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "dreamleague"
-          ]
-        },
-        {
           "title": "How to unlock Cosmic Chaos Baby Roshan in Midway of Madness in Dota 2. What are achievement conditions for a Legendary courier in Dark Carnival",
           "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNR2ZfZVNnSC1ldXFhTlpoeFRWXzJEOEN5dk1pazR5TzVYVlFIUTFBTUlrbnp5cnNsNlRMbXFwdXZkRlBzby1VRF9DdG55SFhCYndrN3ZWUTZtYjNDNlJfMlRiUGpoVHVSTU1ZUmFWR212WDlTbnU5Nnl5NDkwM1JWVk5vTFlxYXVCQ3hkVGxRbmt3VXVaUjA2YjlxQVEzdVZyRk9IR1hGajFPVXNHS1BqazJNTzNCbjkxaFQ3dkJpT2xtc0laZzBDaVVYOG1xRE1zZGNnM2hpZUpPM0ZWQnhQek1Ma29OOXpjRDhrNkxvMnowbEo3b1RqYmVzd0FfdW5ITXFtYkhsYld4dEllQmhzZWhjRC12ZUZP?oc=5",
           "source": "Google News: Dota (escorenews.com)",
@@ -196,7 +162,7 @@
     },
     {
       "scene": "Tekken",
-      "storyCount": 2,
+      "storyCount": 3,
       "stories": [
         {
           "title": "Tekken 8 tier list – Best characters ranked in 2026",
@@ -210,6 +176,15 @@
           ]
         },
         {
+          "title": "Kanme Online Klash #55 - Tekken 8 Tournament Top 8 (Jack-8, Roger Jr., Zafina & More)",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMNmhQQk5WZ0U3bjdrQm9uUW5HSURNa3NsdXJXamlIQWdScXREMVJaak51a2c1SXhucFdQRTZyRTNISTEzZGtlWFdjZms5ZTZ1NGZIXzFZbEVQZThv?oc=5",
+          "source": "Google News: Tekken (YouTube)",
+          "published": "2026-12-08T17:40:11.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
           "title": "Pakistani gamer Usama Abbasi claims historic Tekken league title",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14dWJHOWwwRjBWQk84ZEJzZDZGbWhsT2tXb0hPdjFnc292VmpxNnRMdG5qSGRmeXFTdE1rLXoyNnBfOS1kX0NESmo0SVpyQjFPYjJxR0lBSExBTVcyMVFibVpXSkRYZlowbEE?oc=5",
           "source": "Google News: Tekken (Pakistan Connect)",
@@ -217,6 +192,23 @@
           "score": 1,
           "level": null,
           "why": []
+        }
+      ]
+    },
+    {
+      "scene": "Street Fighter",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Street Fighter 6 and PUBG: BATTLEGROUNDS confirmed for Esports World Cup 2027 in Riyadh",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OYkExUTEyelpQanVIME0xRXVUd0JNR2lmYjFMNl9NaVAwRmsyZFY5Vm92b1pSQ1lxWW5TWnEtSl9RMnZmaGZ2TmRSN1g4TGc?oc=5",
+          "source": "Google News: Street Fighter (懂球帝)",
+          "published": "2026-12-08T11:35:00.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "confirmed"
+          ]
         }
       ]
     }

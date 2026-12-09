@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:53:32.838Z",
+  "generatedAt": "2026-12-09T05:20:02.983Z",
   "source": "start.gg",
   "completed": [
     {
@@ -142,103 +142,23 @@
           "name": "SMBF | sandwidge."
         }
       ]
-    },
-    {
-      "eventId": "1733321",
-      "scene": "legacyfgc",
-      "game": "Virtua Fighter 5",
-      "tournament": "WOLONG CUP 2026",
-      "event": "WOLONG CUP 2026",
-      "entrants": 104,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-06T02:00:00.000Z",
-      "endAt": "2026-12-06T14:00:00.000Z",
-      "url": "https://www.start.gg/tournament/wolong-cup-2026/event/wolong-cup-2026",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "vfjojo"
-        },
-        {
-          "placement": 2,
-          "name": "【BVFA】 SETA"
-        },
-        {
-          "placement": 3,
-          "name": "喵星人富贵"
-        },
-        {
-          "placement": 4,
-          "name": "绝逼膝盖"
-        },
-        {
-          "placement": 5,
-          "name": "劳模"
-        },
-        {
-          "placement": 5,
-          "name": "jijitax126"
-        },
-        {
-          "placement": 7,
-          "name": "yangning1127"
-        },
-        {
-          "placement": 7,
-          "name": "Shanghai - 山猪"
-        }
-      ]
-    },
-    {
-      "eventId": "1763572",
-      "scene": "legacyfgc",
-      "game": "Guilty Gear -Strive-",
-      "tournament": "Wallbreaker - AWT26/27 South America Online Silver Event",
-      "event": "Guilty Gear -Strive- (AWT Silver)",
-      "entrants": 131,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-05T22:00:00.000Z",
-      "endAt": "2026-12-06T04:00:00.000Z",
-      "url": "https://www.start.gg/tournament/wallbreaker-awt26-27-south-america-online-silver-event/event/guilty-gear-strive-awt-silver",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "PHT | talvez seja o rang13"
-        },
-        {
-          "placement": 2,
-          "name": "VAL | Bodoque"
-        },
-        {
-          "placement": 3,
-          "name": "PHT | Abbysairaf"
-        },
-        {
-          "placement": 4,
-          "name": "Darkii"
-        },
-        {
-          "placement": 5,
-          "name": "IW | Selend"
-        },
-        {
-          "placement": 5,
-          "name": "PHT | tms"
-        },
-        {
-          "placement": 7,
-          "name": "Starbie"
-        },
-        {
-          "placement": 7,
-          "name": "WG | Whisp"
-        }
-      ]
     }
   ],
-  "live": [],
+  "live": [
+    {
+      "eventId": "1767398",
+      "scene": "tekken",
+      "game": "Tekken 8",
+      "tournament": "TNS TEKKEN 8 #145",
+      "event": "Tekken 8",
+      "entrants": 168,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-09T01:00:00.000Z",
+      "endAt": "2026-12-09T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/tns-tekken-8-145/event/tekken-8"
+    }
+  ],
   "upcoming": [
     {
       "eventId": "1771422",
@@ -246,7 +166,7 @@
       "game": "Super Smash Bros. Melee",
       "tournament": "Adam's Smash Series #214: FALLEN WILL WIN THE MAJOR #VAMOS",
       "event": "Melee Singles",
-      "entrants": 65,
+      "entrants": 67,
       "online": false,
       "major": false,
       "startAt": "2026-12-10T02:00:00.000Z",
