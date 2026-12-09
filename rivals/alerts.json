@@ -1,6 +1,65 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-09T19:12:33.509Z",
+      "level": "breaking",
+      "scene": "Marvel Rivals",
+      "title": "Dracula Joins Marvel Rivals’ Roster With Season 11.5, New Trailer Showcases Abilities",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3NUd3FRaTBldEpZb3dOQl9yZzdTck5ZWi1YcFRkM3YxUkM2eUJqXzdlRzVIYmpjUDhGcVpsU3Y0U2ttV1RORWNjV3lqY1pyVER2dDhqWllKQ2VsVGN3Wkg3MlFCRnA5Si1JVXh4ekRJclpTYVJmZ1lvT19XYkM1YUtCSXY2MTRqUGtBMzY4NkJGbFhrdTlJSEIwR2ZyMmg0d0FkMzNVVkRWZw?oc=5",
+      "source": "Google News: Rivals patches (GamingBolt)",
+      "outlets": [
+        "GamingBolt"
+      ],
+      "score": 7,
+      "why": [
+        "joins",
+        "roster",
+        "season"
+      ],
+      "summary": "",
+      "published": "2026-12-09T13:25:31.000Z"
+    },
+    {
+      "alertedAt": "2026-12-09T19:12:33.509Z",
+      "level": "possible",
+      "scene": "Marvel Rivals",
+      "title": "Marvel Rivals Season 11.5 Roadmap Revealed",
+      "url": "https://insider-gaming.com/marvel-rivals-season-11-5-roadmap-revealed/",
+      "source": "Insider Gaming",
+      "outlets": [
+        "Insider Gaming"
+      ],
+      "score": 6,
+      "why": [
+        "revealed",
+        "season",
+        "roadmap"
+      ],
+      "summary": "Marvel Rivals has revealed its roadmap for Season 11.5, and there's a ton of content coming to the hero shooter over the next month. The post Marvel Rivals Season 11.5 Roadmap Revealed appeared first on Insider Gaming .",
+      "published": "2026-12-09T16:08:04.000Z"
+    },
+    {
+      "alertedAt": "2026-12-09T19:12:33.509Z",
+      "level": "possible",
+      "scene": "Marvel Rivals",
+      "title": "Marvel Rivals Season 11.5 Arriving Soon! Dracula is Going to be Your New Vanguard",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPREhPWkJRLWVpM21Ydk1MSWZqWUhfM3lneXFCaktHTjJGX3I3Sk5MYWlOSm9GSzVPeXZCTU1uVUkxODZteVNEUnF6ZmlEQjdfOUlsWEZfdGxDNWxKWlBwSDhTMTR2VEI0WkozY3RYOWVMalY2QUdERUVPUDNIWml6aV9vY0lteE5oR1pJcEJYSFhsQlRHWnRTSTl2ajJkQWphcnVfOVBEZWN6QQ?oc=5",
+      "source": "Google News: Rivals patches (TechJuice)",
+      "outlets": [
+        "OpenCritic",
+        "GameRant",
+        "games.gg",
+        "TechJuice"
+      ],
+      "score": 5,
+      "why": [
+        "season",
+        "4 outlets"
+      ],
+      "summary": "",
+      "published": "2026-12-09T14:59:51.000Z"
+    },
+    {
       "alertedAt": "2026-12-09T05:20:18.155Z",
       "level": "breaking",
       "scene": "Marvel Rivals",
@@ -23,7 +82,7 @@
     },
     {
       "alertedAt": "2026-12-09T05:20:18.155Z",
-      "level": "possible",
+      "level": "breaking",
       "scene": "Marvel Rivals",
       "title": "Marvel Rivals Season 11.5 adds Dracula on December 11",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FZUZVSmtDeF9PMk13OUdkQm1RY3pHQmlKaWVOVzd5WVQtbThFSDFHLTBvMkhlRmZBNFVTOTZHRnFISFBiMVRfUTVjUjJRc0p5bmRrWDdqWkwxaWR0bW9qd283cDNYUWdLRG1QMjVaNm9aRUN2?oc=5",
@@ -31,12 +90,16 @@
       "outlets": [
         "게임메카",
         "Cinelinx",
-        "MonsterVine"
+        "MonsterVine",
+        "OpenCritic",
+        "GameRant",
+        "games.gg"
       ],
       "score": 5,
       "why": [
         "season",
-        "3 outlets"
+        "3 outlets",
+        "6 outlets"
       ],
       "summary": "",
       "published": "2026-12-09T04:16:03.000Z"
@@ -103,19 +166,21 @@
     },
     {
       "alertedAt": "2026-12-08T20:53:46.821Z",
-      "level": "possible",
+      "level": "breaking",
       "scene": "Marvel Rivals",
       "title": "Marvel Rivals Season 11.5 Patch Notes—All Buffs & Nerfs",
       "url": "https://insider-gaming.com/marvel-rivals-season-11-5-patch-notes-all-buffs-nerfs/",
       "source": "Insider Gaming",
       "outlets": [
         "Insider Gaming",
-        "GosuGamers"
+        "GosuGamers",
+        "games.gg"
       ],
       "score": 5,
       "why": [
         "patch notes",
-        "season"
+        "season",
+        "3 outlets"
       ],
       "summary": "Season 11.5 is almost here for Marvel Rivals, and with it comes a brand new sweep of buffs and nerfs for a host of characters. The post Marvel Rivals Season 11.5 Patch Notes—All Buffs & Nerfs appeared first on Insider Gaming .",
       "published": "2026-12-08T19:03:56.000Z"
