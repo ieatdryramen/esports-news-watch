@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2026-12-09T05:20:02.983Z",
+  "generatedAt": "2026-12-09T19:12:21.305Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1767398",
+      "scene": "tekken",
+      "game": "Tekken 8",
+      "tournament": "TNS TEKKEN 8 #145",
+      "event": "Tekken 8",
+      "entrants": 168,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-09T01:00:00.000Z",
+      "endAt": "2026-12-09T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/tns-tekken-8-145/event/tekken-8",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Kanme | Shadow 20z"
+        },
+        {
+          "placement": 2,
+          "name": "pling"
+        },
+        {
+          "placement": 3,
+          "name": "PAR | JoeCrush"
+        },
+        {
+          "placement": 4,
+          "name": "Fisherboat"
+        },
+        {
+          "placement": 5,
+          "name": "STG | N3RO"
+        },
+        {
+          "placement": 5,
+          "name": "HoG | Karlos98k"
+        },
+        {
+          "placement": 7,
+          "name": "LD | RTM | John3:16"
+        },
+        {
+          "placement": 7,
+          "name": "AB | | Hyde"
+        }
+      ]
+    },
     {
       "eventId": "1767390",
       "scene": "legacyfgc",
@@ -95,70 +142,9 @@
           "name": "Tomatt"
         }
       ]
-    },
-    {
-      "eventId": "1748606",
-      "scene": "streetfighter",
-      "game": "Street Fighter III: 3rd Strike",
-      "tournament": "Wasteman Weeklies #583: 'Older Games'",
-      "event": "Street Fighter III: 3rd Strike (CPS3+supergun)",
-      "entrants": 17,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-06T14:00:00.000Z",
-      "endAt": "2026-12-06T18:00:00.000Z",
-      "url": "https://www.start.gg/tournament/wasteman-weeklies-583-older-games/event/street-fighter-iii-3rd-strike-cps3-supergun",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "Alexander_Newhati"
-        },
-        {
-          "placement": 2,
-          "name": "Mahiro"
-        },
-        {
-          "placement": 3,
-          "name": "B_ | Bagel"
-        },
-        {
-          "placement": 4,
-          "name": "SMBF | Vertigo"
-        },
-        {
-          "placement": 5,
-          "name": "SDAVGN | Wunkberg"
-        },
-        {
-          "placement": 5,
-          "name": "SMBF | Hurtdeer"
-        },
-        {
-          "placement": 7,
-          "name": "SMBF | AntikasKarios"
-        },
-        {
-          "placement": 7,
-          "name": "SMBF | sandwidge."
-        }
-      ]
     }
   ],
-  "live": [
-    {
-      "eventId": "1767398",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "TNS TEKKEN 8 #145",
-      "event": "Tekken 8",
-      "entrants": 168,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-09T01:00:00.000Z",
-      "endAt": "2026-12-09T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/tns-tekken-8-145/event/tekken-8"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "eventId": "1771422",
@@ -166,7 +152,7 @@
       "game": "Super Smash Bros. Melee",
       "tournament": "Adam's Smash Series #214: FALLEN WILL WIN THE MAJOR #VAMOS",
       "event": "Melee Singles",
-      "entrants": 67,
+      "entrants": 66,
       "online": false,
       "major": false,
       "startAt": "2026-12-10T02:00:00.000Z",
@@ -179,7 +165,7 @@
       "game": "Tekken 8",
       "tournament": "KO Fight Night at NODWIN Gaming Arena",
       "event": "Tekken 8 (PS5)",
-      "entrants": 116,
+      "entrants": 119,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T06:30:00.000Z",
@@ -205,7 +191,7 @@
       "game": "Tekken 8",
       "tournament": "Levels Tekken League Festival",
       "event": "Levels Festival",
-      "entrants": 89,
+      "entrants": 93,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T10:00:00.000Z",
@@ -218,7 +204,7 @@
       "game": "Tekken 8",
       "tournament": "Iron Tortellino II",
       "event": "Iron Tortellino II",
-      "entrants": 105,
+      "entrants": 104,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T10:30:00.000Z",
@@ -231,12 +217,25 @@
       "game": "Super Smash Bros. Melee",
       "tournament": "New England Melee Arcadian 2026",
       "event": "Arcadian Singles",
-      "entrants": 68,
+      "entrants": 71,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T17:00:00.000Z",
       "endAt": "2026-12-13T04:00:00.000Z",
       "url": "https://www.start.gg/tournament/new-england-melee-arcadian-2026/event/arcadian-singles"
+    },
+    {
+      "eventId": "1771412",
+      "scene": "legacyfgc",
+      "game": "The King of Fighters XV",
+      "tournament": "#1 Mini Camp SilvaGames - KOF XV",
+      "event": "Torneio SilvaGames",
+      "entrants": 35,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-12T21:00:00.000Z",
+      "endAt": "2026-12-13T01:00:00.000Z",
+      "url": "https://www.start.gg/tournament/1-mini-camp-silvagames-kof-xv/event/torneio-silvagames"
     }
   ],
   "games": {

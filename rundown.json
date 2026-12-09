@@ -1,44 +1,102 @@
 {
-  "generatedAt": "2026-12-09T05:20:13.142Z",
+  "generatedAt": "2026-12-09T19:12:29.811Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 11,
+      "storyCount": 15,
       "stories": [
         {
-          "title": "CS2 Major Pick'em: PGL Singapore Playoff Picks 2026",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcDdKLVRFWWVJVWdsRW1sc2hRYTA2b1hFVEsxbVZWVWRmNTJUdG90eElKdlUxWGN0elN3dTJtdHdMWDI0Vno5MDBJdEItcXBKWVNfQzRUN0dhVU9DQW1vUGNvVmk3MzUyOXRsbGRYamxiOXBGenk3QkJZWTdxdERJOERqcw?oc=5",
-          "source": "Google News: CS2 (Everything Edinburgh)",
-          "published": "2026-12-08T11:15:31.000Z",
-          "score": 5,
-          "level": null,
+          "title": "Official: Falcons bench karrigan and kyousuke",
+          "url": "https://www.hltv.org/news/46209/official-falcons-bench-karrigan-and-kyousuke",
+          "source": "HLTV news",
+          "published": "2026-12-09T17:01:00.000Z",
+          "score": 7,
+          "level": "breaking",
           "why": [
-            "pgl",
-            "cs2 major"
+            "bench",
+            "official",
+            "karrigan"
           ]
         },
         {
-          "title": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2VyMnhYQWp6cnBaM0tlTFZpaTFlR0tHLWJaWmZfSFV0MGhod2pBSV9WVXV1ODd0cGFYa3pCd21DVTQxbVl3VFhBU0I0dkFseTU3bGI5a05SalVPeHdNYVp5ZG5xS0pYaGFweUJvYWEwT3VWdWR0SkJHV3BtTXpDWkpQbDUxRkYwdS1lTjdrOXRWSnMxR0hSTHp1bUR1ZXVfTlV3?oc=5",
-          "source": "Google News: CS2 (Decrypt)",
-          "published": "2026-12-08T09:05:00.000Z",
-          "score": 5,
+          "title": "Alliance Bench CS2 Roster, Say They Remain Committed to the Game",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OaEFjNmNMU3hLcFduUFNrMUpRR0RZN2I3RlR0WlllRnpjaWZoWWJCdjlFN3hzT1Q2TUgxdm9tMkV5VVJqaWs3aldnVXdSOHlycUtibUdabVdLTlk4TDByN2FCeGhrS0x6OVhXdmQzbmgtaGtOZUE0S1FR?oc=5",
+          "source": "Google News: CS2 (RG.org)",
+          "published": "2026-12-09T17:34:57.000Z",
+          "score": 6,
+          "level": "possible",
+          "why": [
+            "bench",
+            "roster"
+          ]
+        },
+        {
+          "title": "Alliance bench roster*",
+          "url": "https://www.hltv.org/news/46211/alliance-bench-roster",
+          "source": "HLTV news",
+          "published": "2026-12-09T14:50:00.000Z",
+          "score": 6,
+          "level": "possible",
+          "why": [
+            "bench",
+            "roster"
+          ]
+        },
+        {
+          "title": "zonic interview: Singapore Major results, double change, IGL NiKo, and 2027 goals",
+          "url": "https://www.hltv.org/news/46216/zonic-interview-singapore-major-results-double-change-igl-niko-and-2027-goals",
+          "source": "HLTV news",
+          "published": "2026-12-09T18:00:00.000Z",
+          "score": 4,
           "level": null,
           "why": [
-            "vitality",
+            "roster*",
+            "niko"
+          ]
+        },
+        {
+          "title": "PGL Offers Top CS2 Teams $60,000 to Attend as Major Sticker Revenue Collapses",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb3dnSWE4QUgzRjJkVTgtb2FCdVZreVZic0N2YlVMTmNFUjAyS3Z1VVZ2Z1VEX1FZa0JaMk9BWlRwclpLeXNBdjJ5MUc4X2pIUy1LNnlLUnlkamNGMWo3ak9lWnlvQlZDQ3BIZUZ6bTE4UlJDRXRVVl9VbFNSX3F3a01FNkN4VDNFSWVrbW5GMmNEX0k4?oc=5",
+          "source": "Google News: CS2 (The Esports Advocate)",
+          "published": "2026-12-09T18:50:55.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
             "pgl"
           ]
         },
         {
-          "title": "mithR leaves JiJieHao",
-          "url": "https://www.hltv.org/news/46207/mithr-leaves-jijiehao",
-          "source": "HLTV news",
-          "published": "2026-12-08T10:58:00.000Z",
-          "score": 4,
+          "title": "ESL Pro League Season 25 Moved From Saudi Arabia to Sweden",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd1RodFVQaFQ1RE9OVVBvMkFzX2JFTzFSUkhkaTk3bktaUTZHSXRnVTg0Mk5HYmt6RjkteV9zSTlQVUM4b1ZEbEc2T3JFRFpLdmFZdW1vdzl1bi1hQUFqbTJDVFEtVjJJQVlULWdMZFh5eWNXczNRbTlhSlZ4ZXlud2FR?oc=5",
+          "source": "Google News: CS2 (Insider Gaming)",
+          "published": "2026-12-09T15:56:14.000Z",
+          "score": 3,
           "level": null,
           "why": [
-            "leaves"
+            "esl pro league"
+          ]
+        },
+        {
+          "title": "Esports Social Engagement: FURIA and LOUD Stand Out in November",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41MnZBMnFIbVVzOExldF9icmFYVjBDcXY1OU9qaW5QeGl5c0JsSnJNLTlJMXJoV01sbDNtd2VMQWRNV0l3NzVldWVWWFlzV3dYcDNuSE1Rb0ZndEM2TTlYYTNMbHF4ZHFQWjlSV1FJWHNCUHM?oc=5",
+          "source": "Google News: CS2 (Esports Charts)",
+          "published": "2026-12-09T12:09:51.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "furia"
+          ]
+        },
+        {
+          "title": "ESL Pro League S25 moved to Stockholm",
+          "url": "https://www.hltv.org/news/46213/esl-pro-league-s25-moved-to-stockholm",
+          "source": "HLTV news",
+          "published": "2026-12-09T10:41:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "esl pro league"
           ]
         },
         {
@@ -53,70 +111,30 @@
           ]
         },
         {
-          "title": "MOUZ Tops Valve's December Regional Standings",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmFkNnRVQlJFbFVBRUZSMWxzM2ZWSmFPSHE0cUxSNXk1NkpMRGdQNEJrOW5pSmtzYUxtQ1VQekZOSFlSSjJjTlJLWldLeVhXY1pObEhQVmNMQ19FWktfX3BrTk5PRXB3aHA2WVoyQVEzS0NFUm4xSXRMaFdsbUh5WUp2MGgyajZmLUE?oc=5",
-          "source": "Google News: CS2 (Wisevoter)",
-          "published": "2026-12-08T13:25:00.000Z",
-          "score": 3,
+          "title": "1xBet hosts back-to-back CS2 VRS tournaments in Belgrade",
+          "url": "https://esports.gg/news/betting/vrs-dast-cs2-tournaments-1xbet/",
+          "source": "esports.gg",
+          "published": "2026-12-09T16:37:57.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "mouz"
-          ]
-        },
-        {
-          "title": "huNter-: \"The last couple of months were one of the toughest periods in my career, but we just kept believing\"",
-          "url": "https://www.hltv.org/news/46190/hunter-the-last-couple-of-months-were-one-of-the-toughest-periods-in-my-career-but-we-just-kept-believing",
-          "source": "HLTV news",
-          "published": "2026-12-08T12:30:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "the last"
-          ]
-        },
-        {
-          "title": "sycrone after the Major exit: “It’s not the same MOUZ that you saw before”",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSERsRTZIMDMtcGNoMDh1WDF5U2NkQ1dUcGNUNldqZk1lUzFzNU1OQmN5dV9rNkR6RkUyb25ERlM3QTRkSUJhaHEtSU1sX3FjTG5QWHFJdWtHLVRYZU4ta2FNRklKS2k1MURkXzI0N3BaTEIyb3FodmlUNmxRVTg1RldtcC1leV9va2pCMngtQ21iN0EyTHc?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-08T11:57:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "mouz"
+            "the last*"
           ]
         },
         {
           "title": "Short news: Week 47",
           "url": "https://www.hltv.org/news/46117/short-news-week-47",
           "source": "HLTV news",
-          "published": "2026-12-08T20:00:00.000Z",
+          "published": "2026-12-09T18:55:00.000Z",
           "score": 1,
           "level": null,
           "why": []
         },
         {
-          "title": "Media: Legacy turn to luchov as insani alternative",
-          "url": "https://www.hltv.org/news/46208/media-legacy-turn-to-luchov-as-insani-alternative",
+          "title": "Inner Circle reinstate jR as head coach",
+          "url": "https://www.hltv.org/news/46218/inner-circle-reinstate-jr-as-head-coach",
           "source": "HLTV news",
-          "published": "2026-12-08T16:50:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHhya3lzRjBKeUZObF9aQXF1OGp3V09wU29ndnU2TnRNYndzckdJUS1hak9Fb0g1ZXZtLWROM0N6VE84V2pybFRXWDU3eHNSV0FiMFpwVTBCc0pHZ1NFeWp1VzVENzhQeE1MRzladG1rdmhyaXJIUlFHTUV6MnUwc19idGxfY3E2dHRn?oc=5",
-          "source": "Google News: CS2 (Esports.gg)",
-          "published": "2026-12-08T14:30:24.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Gabe Newell wanted Valve to sell \"an actual knife for Counter-Strike\"",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdXUwT0FfOWR6dTRuMG84cV9fU0trdGdLMDM5aTlUX0kydEZNQ2tKR3VzSzNVVUpZRW5BMGo2YnJQTGRRWU1zc1p1M21pcU9BMWZicEtweEJtLURNVlZzYkxSOF9IS1BpaWlHVk96Z1laNGRNOTBvaDB3bEFPOHUyTWRNckVmaDV6dzEzZDRYMm41Zw?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-08T10:29:01.000Z",
+          "published": "2026-12-09T18:34:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -125,24 +143,37 @@
     },
     {
       "scene": "Dota",
-      "storyCount": 3,
+      "storyCount": 8,
       "stories": [
         {
-          "title": "Misha: Puppey to build team with Satanic, Collapse, and zai as position 4",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1hTQ0xDby0xWjJZaE1nM19QSkthb3NJUXNHc3V1XzZsYUdCcHBkNFVyZElvSWRSbFU1UHlyWWlMeEx6ekxYVHpwWXgyYWVxdUx2SFlZaDFHZGpSOFlsWFUzYVJmSEFUTUt2MHhpU2o1Nm81TW5ZbDFDY09ib1FrZ3RQWGpTSEVRS1BmNVVDcUllcjZNY0tYVF9tdEtzbTBZR3pBbWdZWlJtb3M5OEdELURQX0E?oc=5",
-          "source": "Google News: Dota (escorenews.com)",
-          "published": "2026-12-08T18:18:00.000Z",
-          "score": 3,
-          "level": null,
+          "title": "Falcons Bench kyousuke and karrigan After Early Exit From PGL Major Singapore 2026",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNkQwM0ZZUDZCYU16LWozZW93MjhsNWJCM3BzUmdfZVJmWmoydGFJSmRTZmZ6bHdUVW1EU0FGOVJ6VmVlbzFERjFQVEJqNVg1MTdLanpuR0dwM2Z2Tm9TWEJoVEhiVU1odFVWMk9iNU42Wm5hc1QyYkRPTDBHdVF6ZFR4eW9VRmhoSEc0YXpKZzREVHd4OHBPU2E0cUFicUthS2FNOVJWd01PLUFKYU9F?oc=5",
+          "source": "Google News: Dota (EGamersWorld)",
+          "published": "2026-12-09T17:28:34.000Z",
+          "score": 6,
+          "level": "possible",
           "why": [
-            "collapse"
+            "bench",
+            "falcons"
           ]
         },
         {
-          "title": "DreamLeague Season 30 Playoffs Preview",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGVxQUJBU1NlTnZFYzhLdzN2MEJnSmx1X1RZTm1MUjRIalp6TVNpeEUyUjZiV193M2RBTU51b0Vlb2FiUmVYS2tjRGN0RHpiMEVUaVFLY3A5MGRrUVNYaUwxSUU1RUl4THpvUXJsYi1yNWZ1Ti1wTHB3M0paUEJiRHhobkFaZC1aQ1Z2MXh5RS1qN1RYV0E?oc=5",
+          "title": "1w Defeat Xtreme Gaming at DreamLeague Season 30 Playoffs",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVI4TXU5eGJYRUtjTmNIM1RZSl85eGdCck9OZjFkMWlwSlpRcnk5ODFVVGc2RHcxcWlfdDdsLXllcUN2SHZYSll3MlN4VjdpX3phWHBFbHR6M0R3VEZVcUViUE9UdDI3TGVxVGVEUUsyQnFjMHZ6bEQ3c2VKb0dXYUxEUmhDRjJNSGMzUTFWVVA4TDNtWm5SX2lRSENUb2JRSVB3eg?oc=5",
           "source": "Google News: Dota (EGamersWorld)",
-          "published": "2026-12-08T09:38:35.000Z",
+          "published": "2026-12-09T16:28:47.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "xtreme gaming",
+            "dreamleague"
+          ]
+        },
+        {
+          "title": "Dota 2 DreamLeague Season 30: Comparing all 8 playoff teams",
+          "url": "https://esports.gg/news/dota-2/dreamleague-season-30-playoffs-top-8-dota-2-teams/",
+          "source": "esports.gg",
+          "published": "2026-12-09T12:15:25.000Z",
           "score": 3,
           "level": null,
           "why": [
@@ -150,45 +181,48 @@
           ]
         },
         {
-          "title": "How to unlock Cosmic Chaos Baby Roshan in Midway of Madness in Dota 2. What are achievement conditions for a Legendary courier in Dark Carnival",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNR2ZfZVNnSC1ldXFhTlpoeFRWXzJEOEN5dk1pazR5TzVYVlFIUTFBTUlrbnp5cnNsNlRMbXFwdXZkRlBzby1VRF9DdG55SFhCYndrN3ZWUTZtYjNDNlJfMlRiUGpoVHVSTU1ZUmFWR212WDlTbnU5Nnl5NDkwM1JWVk5vTFlxYXVCQ3hkVGxRbmt3VXVaUjA2YjlxQVEzdVZyRk9IR1hGajFPVXNHS1BqazJNTzNCbjkxaFQ3dkJpT2xtc0laZzBDaVVYOG1xRE1zZGNnM2hpZUpPM0ZWQnhQek1Ma29OOXpjRDhrNkxvMnowbEo3b1RqYmVzd0FfdW5ITXFtYkhsYld4dEllQmhzZWhjRC12ZUZP?oc=5",
-          "source": "Google News: Dota (escorenews.com)",
-          "published": "2026-12-08T12:47:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Tekken",
-      "storyCount": 3,
-      "stories": [
-        {
-          "title": "Tekken 8 tier list – Best characters ranked in 2026",
-          "url": "https://www.dexerto.com/tekken/tekken-8-tier-list-best-fighters-ranked-2496864/",
-          "source": "Dexerto",
-          "published": "2026-12-08T11:50:03.000Z",
+          "title": "Miposhka answered honestly whether he would return to professional Dota 2",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ0hsWmhaaXZBRUxqLXN1bW9RVlRRVEpZdGoxN00tNG9Eb3pxMUdJRFMtWlE2M1M4UWowVkNYdTA2X0V3MVRGYUgyQTZDNEVmc05FUXkzaTNpOHktTWRWOG82cWUzaDNtTUxBMTl6N19EYl9DbUxIejVCUmkwTWNBYkVJWXR2X2NlRUxYYW5B?oc=5",
+          "source": "Google News: Dota (Hawk Live)",
+          "published": "2026-12-09T08:25:33.000Z",
           "score": 2,
           "level": null,
           "why": [
-            "roster*"
+            "return"
           ]
         },
         {
-          "title": "Kanme Online Klash #55 - Tekken 8 Tournament Top 8 (Jack-8, Roger Jr., Zafina & More)",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMNmhQQk5WZ0U3bjdrQm9uUW5HSURNa3NsdXJXamlIQWdScXREMVJaak51a2c1SXhucFdQRTZyRTNISTEzZGtlWFdjZms5ZTZ1NGZIXzFZbEVQZThv?oc=5",
-          "source": "Google News: Tekken (YouTube)",
-          "published": "2026-12-08T17:40:11.000Z",
+          "title": "Who are nine hidden heroes in Midway of Madness. When new heroes unlock in Dota 2 PvE mode",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX3l2cll2ZjIwR25XS1UzWVNJcHZOOGREcWRpNFYza0tfUFJMam1OVllUREdVYm1oLVBWbHh2bV9LX2I1ZFZPRk5DU1d1a25oejIwQVVMRGctN1FWWVpWTm9VQ3ZxZi1yQkJIbVVCQlh1LUdZSE82dmtGYzZsWkFqczRYRmYtMmV1WndXOEtYeW0zTERVM2xOeWZSSHB1aXBlRXl6OFYzaWNhdXdfQjA1bGJlZHZPTDBzeGlDbUhqWGpLWEZWQWd4U1N1TmhrS2FGcVE?oc=5",
+          "source": "Google News: Dota (escorenews.com)",
+          "published": "2026-12-09T10:01:00.000Z",
           "score": 1,
           "level": null,
           "why": []
         },
         {
-          "title": "Pakistani gamer Usama Abbasi claims historic Tekken league title",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14dWJHOWwwRjBWQk84ZEJzZDZGbWhsT2tXb0hPdjFnc292VmpxNnRMdG5qSGRmeXFTdE1rLXoyNnBfOS1kX0NESmo0SVpyQjFPYjJxR0lBSExBTVcyMVFibVpXSkRYZlowbEE?oc=5",
-          "source": "Google News: Tekken (Pakistan Connect)",
-          "published": "2026-12-08T07:59:55.000Z",
+          "title": "When will Difficulty 4 unlock in Midway of Madness? Leaks of Harlequin+ release date for PvE Dota 2 event",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTFFwSFJ6eGJNbGFNLUg3VnJBaFg2anppckpTVnZRQW5tRHFDR0kyRXQxVTFxYkxEWlhSWkl4RHRhTWkyeDB5WDFNc0lGQXg3cnBNUjV5UktIeXVvWlFTUGplMU1iMmJCRHVoa3JuV01YRk04WjdzQnVNc0lsZ2p0WXYyZ2wwc1JmalNMT2gwQTVJc015a25oa3lyeUg5b0NiYmdZbkVhQllrNFZUM0NpdTcxOUYtZzgwZ3Z4aHRRaVRTM3JESllXRjJtVTF0eEJwcmtxVU9vRTBFUk1qb1VCa1p0S2s?oc=5",
+          "source": "Google News: Dota (escorenews.com)",
+          "published": "2026-12-09T09:01:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Dota 2: MODUS vs Team Synapse (BO3) - EPL Masters Play-In Group A",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVnYzT3IyUFQzd0tFY1lXYVQtc19lTnhDMTBfb1ZSajhnYlZ2VU56enNHei1RaWJxSVBVZ2tHOXAyU09Jb2pieUZ4YjlIT0xsNVVPRkxoZVNRRUczVGZoazVvTEt3VU1nNko5MGJmQUMyMkczalh3NEFMR2tIYUVCSUJ2eXdKQUQwQUYzQzZ2NGZZWFFmazc3bHNR?oc=5",
+          "source": "Google News: Dota (Decrypt)",
+          "published": "2026-12-08T23:34:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Dota 2: Amaru Gaming vs Hokori (BO3) - Esports Pro Circuit Decider",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSTdEODJOTm10NE5yU1dDalNqM1oxTFlzOUg5c2R3VTU4Q2E1QW1MTURuSThvOURHQkZ5SWZXUTR3NWdqUE4tYWU2czFRcks1VjM3OWM1a0dqR21QTnU5UG5PdzRZZGIwZnpQM2U1SC1MRGJNVkgwLXpvRF9oM3NhTmtTVU5FOEM0V2RrUHh1V0ZIb2VjUFNXSTZXaw?oc=5",
+          "source": "Google News: Dota (Decrypt)",
+          "published": "2026-12-08T23:09:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -200,15 +234,30 @@
       "storyCount": 1,
       "stories": [
         {
-          "title": "Street Fighter 6 and PUBG: BATTLEGROUNDS confirmed for Esports World Cup 2027 in Riyadh",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OYkExUTEyelpQanVIME0xRXVUd0JNR2lmYjFMNl9NaVAwRmsyZFY5Vm92b1pSQ1lxWW5TWnEtSl9RMnZmaGZ2TmRSN1g4TGc?oc=5",
-          "source": "Google News: Street Fighter (懂球帝)",
-          "published": "2026-12-08T11:35:00.000Z",
+          "title": "Street Fighter 6 - Official E. Honda Outfit 4 Showcase Trailer",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUWJLMnRJLTBzQW1ycEJOVDVwQzJKclhfWVZJQzFGZko4RFNLbm9RYm9fWmtLRk1BQlo2Qkswd2ktNmdjSjVzZVk5eEdFVFN4bGZma01zR0tfUEs5RDFIVFRHdld1aFF4NVdZYkNhV1ZFUDdhd2wzY19QRWZLTlB4blNPSWNlM0FPTVJ3dWh3OA?oc=5",
+          "source": "Google News: Street Fighter (IGN)",
+          "published": "2026-12-09T17:45:33.000Z",
           "score": 2,
           "level": null,
           "why": [
-            "confirmed"
+            "official"
           ]
+        }
+      ]
+    },
+    {
+      "scene": "Legacy FGC",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Face-Off: Mortal Kombat 1's Best Character",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXZmT2FIc2dkUGg1TW1uVVh6WXdsTmowMFI5NzZCZjFNbXNMbzhIT3owd2tJNC1wZ0pKMG9VMGdlN0pMemN6ZXd4aXpNNjVMdjdYQV8tQ1AweTc5bTI4YVpuQmdycE9UMUhoZG5HaThicEgyanlHU1ZJdnlrTF9tU1E2QQ?oc=5",
+          "source": "Google News: Legacy FGC (IGN)",
+          "published": "2026-12-09T01:22:26.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     }
@@ -220,7 +269,7 @@
     "Brood War",
     "Trackmania",
     "Warcraft III",
-    "Legacy FGC",
+    "Tekken",
     "CoD",
     "Quake",
     "Halo"
