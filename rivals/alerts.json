@@ -1,6 +1,24 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-10T08:20:47.689Z",
+      "level": "possible",
+      "scene": "Marvel Rivals",
+      "title": "Marvel Rivals Season 11.5 Patch Notes: Dracula, Merry Winter Night Event, and More",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YLVlzdjF2ajV0QmRZbUJRX0MwTWlSS3UwRkpkTmI0SG1aV0RwLWY4czNjUENhOTRDRlBQa0lmRFJWdkpYbFMwZ1QwTkxDcW9NNC04YVNtR0JuQkMzeWxVX1Z4eWRBZGVV?oc=5",
+      "source": "Google News: Rivals patches (Beebom)",
+      "outlets": [
+        "Beebom"
+      ],
+      "score": 5,
+      "why": [
+        "patch notes",
+        "season"
+      ],
+      "summary": "",
+      "published": "2026-12-10T08:00:52.000Z"
+    },
+    {
       "alertedAt": "2026-12-09T19:12:33.509Z",
       "level": "breaking",
       "scene": "Marvel Rivals",
@@ -27,7 +45,8 @@
       "url": "https://insider-gaming.com/marvel-rivals-season-11-5-roadmap-revealed/",
       "source": "Insider Gaming",
       "outlets": [
-        "Insider Gaming"
+        "Insider Gaming",
+        "Happy Gamer"
       ],
       "score": 6,
       "why": [
