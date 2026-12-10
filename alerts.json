@@ -1,6 +1,27 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-10T08:20:35.316Z",
+      "level": "breaking",
+      "scene": "Street Fighter",
+      "title": "EVO 2024 Champion Punk Joins the \"Crazy Raccoon\" Professional Esports Team's STREET FIGHTER Division! Announcement Video Also Released",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oUGhjM3oxcjlxanNDNWpOVUM1dUt3Y3E2OE1QRjFQUEFEczNVZU5JN0FQOTg0LXVYalRyZjFvZE8xOEF4OGlfR2xDa1p0dVpyVTE1b3U1cTdhU2ZqTUdBSHd4TdIBY0FVX3lxTE5oUGhjM3oxcjlxanNDNWpOVUM1dUt3Y3E2OE1QRjFQUEFEczNVZU5JN0FQOTg0LXVYalRyZjFvZE8xOEF4OGlfR2xDa1p0dVpyVTE1b3U1cTdhU2ZqTUdBSHd4TQ?oc=5",
+      "source": "Google News: Street Fighter (Saiga NAK)",
+      "outlets": [
+        "Saiga NAK"
+      ],
+      "score": 13,
+      "why": [
+        "joins",
+        "released",
+        "champion",
+        "punk",
+        "evo"
+      ],
+      "summary": "",
+      "published": "2026-12-10T02:48:25.000Z"
+    },
+    {
       "alertedAt": "2026-12-09T19:12:21.305Z",
       "level": "breaking",
       "scene": "CS2",
@@ -73,24 +94,6 @@
       ],
       "summary": "",
       "published": "2026-12-09T17:28:34.000Z"
-    },
-    {
-      "alertedAt": "2026-12-07T23:43:08.453Z",
-      "level": "possible",
-      "scene": "CS2",
-      "title": "daps parts ways with NRG",
-      "url": "https://www.hltv.org/news/46205/daps-parts-ways-with-nrg",
-      "source": "HLTV news",
-      "outlets": [
-        "HLTV news"
-      ],
-      "score": 6.5,
-      "why": [
-        "parts ways",
-        "leaves*"
-      ],
-      "summary": "The Canadian coach leaves the organization after three years.",
-      "published": "2026-12-07T19:16:00.000Z"
     }
   ]
 }

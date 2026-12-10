@@ -1,11 +1,74 @@
 {
-  "generatedAt": "2026-12-09T19:12:29.811Z",
+  "generatedAt": "2026-12-10T08:20:44.360Z",
   "windowHours": 24,
   "scenes": [
     {
-      "scene": "CS2",
-      "storyCount": 15,
+      "scene": "Street Fighter",
+      "storyCount": 4,
       "stories": [
+        {
+          "title": "EVO 2024 Champion Punk Joins the \"Crazy Raccoon\" Professional Esports Team's STREET FIGHTER Division! Announcement Video Also Released",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oUGhjM3oxcjlxanNDNWpOVUM1dUt3Y3E2OE1QRjFQUEFEczNVZU5JN0FQOTg0LXVYalRyZjFvZE8xOEF4OGlfR2xDa1p0dVpyVTE1b3U1cTdhU2ZqTUdBSHd4TdIBY0FVX3lxTE5oUGhjM3oxcjlxanNDNWpOVUM1dUt3Y3E2OE1QRjFQUEFEczNVZU5JN0FQOTg0LXVYalRyZjFvZE8xOEF4OGlfR2xDa1p0dVpyVTE1b3U1cTdhU2ZqTUdBSHd4TQ?oc=5",
+          "source": "Google News: Street Fighter (Saiga NAK)",
+          "published": "2026-12-10T02:48:25.000Z",
+          "score": 13,
+          "level": "breaking",
+          "why": [
+            "joins",
+            "released",
+            "champion",
+            "punk",
+            "evo"
+          ]
+        },
+        {
+          "title": "Street Fighter 6 - Official E. Honda Outfit 4 Showcase Trailer",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUWJLMnRJLTBzQW1ycEJOVDVwQzJKclhfWVZJQzFGZko4RFNLbm9RYm9fWmtLRk1BQlo2Qkswd2ktNmdjSjVzZVk5eEdFVFN4bGZma01zR0tfUEs5RDFIVFRHdld1aFF4NVdZYkNhV1ZFUDdhd2wzY19QRWZLTlB4blNPSWNlM0FPTVJ3dWh3OA?oc=5",
+          "source": "Google News: Street Fighter (IGN)",
+          "published": "2026-12-09T17:45:33.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "official"
+          ]
+        },
+        {
+          "title": "Play Street Fighter 6 in Ueno This Year-End! Sycom Hosts Free Play Session and Gaming PC Demo Event",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QZk1HdzBTRFNReWtsWmNtdU9RNUVPWlRvNVc5dzNibmIzZ3VmSnFXZ0xzT3FLdFZHSFIwREpFcUpIODZmZUlZM3h3Uk1ISk0tQ2U4dElJSWU?oc=5",
+          "source": "Google News: Street Fighter (ASCII.jp)",
+          "published": "2026-12-10T06:30:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Street Fighter 6 sales top eight million",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10em03VlVMRm1tN3hSRFhIRG5DMUVzWFRLd05STjRfQTBTMDBoc21qbllUZlI3RUV1WmpuN1Y3NGN5S2xfaS0xZ25nQUdmWnBJcTI5TlM1bDQ0YnRkdW5jQXAxbElVcnNLaXhRcnlJZDdUOGVYTlQ2VUhsZ3M?oc=5",
+          "source": "Google News: Street Fighter (Gematsu)",
+          "published": "2026-12-09T23:26:38.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
+    },
+    {
+      "scene": "CS2",
+      "storyCount": 18,
+      "stories": [
+        {
+          "title": "Falcons Bench karrigan and kyousuke Six Months After Winning the Cologne Major",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXLVFwWGlLcmUwQksyXzBmUDBUSWRyQmhvWi1qQnJVZ08xcGVmOXdleXdxZi0wNHVEc1RlalBOREtfWUZEcDN5MUdvRzBUclVKN0M3ZFUta2NQUGdveEppMGJWd2NRMmtvMlpVbTRxNFdKUWhnS2c?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-09T20:25:00.000Z",
+          "score": 8,
+          "level": "breaking",
+          "why": [
+            "bench",
+            "karrigan",
+            "cologne major"
+          ]
+        },
         {
           "title": "Official: Falcons bench karrigan and kyousuke",
           "url": "https://www.hltv.org/news/46209/official-falcons-bench-karrigan-and-kyousuke",
@@ -44,6 +107,17 @@
           ]
         },
         {
+          "title": "dumau on missing playoffs: \"It was a very big deal personally; it's like the second step to be a Major champion. But I believe one day I will make it\"",
+          "url": "https://www.hltv.org/news/46194/dumau-on-missing-playoffs-it-was-a-very-big-deal-personally-its-like-the-second-step-to-be-a-major-champion-but-i-believe-one-day-i-will-make-it",
+          "source": "HLTV news",
+          "published": "2026-12-09T20:33:00.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "champion"
+          ]
+        },
+        {
           "title": "zonic interview: Singapore Major results, double change, IGL NiKo, and 2027 goals",
           "url": "https://www.hltv.org/news/46216/zonic-interview-singapore-major-results-double-change-igl-niko-and-2027-goals",
           "source": "HLTV news",
@@ -53,6 +127,17 @@
           "why": [
             "roster*",
             "niko"
+          ]
+        },
+        {
+          "title": "On the ground at PGL Major Singapore playoffs",
+          "url": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs",
+          "source": "HLTV news",
+          "published": "2026-12-10T08:09:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "pgl"
           ]
         },
         {
@@ -100,17 +185,6 @@
           ]
         },
         {
-          "title": "IEM USA 2027 Is Heading to Pittsburgh, Public Records Show, With a $75,000 City Grant Already Approved",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOajJkWDZidEN3STkxamI0eElHa2NxU0ViamVIaTlEUkJfcUdWb3BwbzBULUM2UzBEV2JBNk9YX3RwZFpfeE85M09xNnVaWUR6UDFhYWVXVFdJcklIeEVtVHBGNTRSVDI3WDUwSzJiMEVBQ3FXTHl6THlLRUxWNDR3ckVOZ3kwbm5OcXln?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-09T03:02:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "iem"
-          ]
-        },
-        {
           "title": "1xBet hosts back-to-back CS2 VRS tournaments in Belgrade",
           "url": "https://esports.gg/news/betting/vrs-dast-cs2-tournaments-1xbet/",
           "source": "esports.gg",
@@ -120,41 +194,23 @@
           "why": [
             "the last*"
           ]
-        },
-        {
-          "title": "Short news: Week 47",
-          "url": "https://www.hltv.org/news/46117/short-news-week-47",
-          "source": "HLTV news",
-          "published": "2026-12-09T18:55:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Inner Circle reinstate jR as head coach",
-          "url": "https://www.hltv.org/news/46218/inner-circle-reinstate-jr-as-head-coach",
-          "source": "HLTV news",
-          "published": "2026-12-09T18:34:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
     {
       "scene": "Dota",
-      "storyCount": 8,
+      "storyCount": 11,
       "stories": [
         {
-          "title": "Falcons Bench kyousuke and karrigan After Early Exit From PGL Major Singapore 2026",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNkQwM0ZZUDZCYU16LWozZW93MjhsNWJCM3BzUmdfZVJmWmoydGFJSmRTZmZ6bHdUVW1EU0FGOVJ6VmVlbzFERjFQVEJqNVg1MTdLanpuR0dwM2Z2Tm9TWEJoVEhiVU1odFVWMk9iNU42Wm5hc1QyYkRPTDBHdVF6ZFR4eW9VRmhoSEc0YXpKZzREVHd4OHBPU2E0cUFicUthS2FNOVJWd01PLUFKYU9F?oc=5",
+          "title": "NAVI Defeat Team Spirit at DreamLeague Season 30 Playoffs",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcndPcy1wZTNLclptMUozQ0RYS3hqdXlLMkZ6NXZFRHBobUJUdzQwaVBkNDNZU1ZnN3ZvbUVJbzQzUE9tRFpiVE9jenBCY1FvY3ZGSDd6SW5IckYySmMxYWtVWGMxNm5YZHZsS0dJdFJkN3NxVWZIUV9VRlo3cWNDTkNyNUFVdE9WUUtETnlfUXYxTkRMRTdnNkg4RTQzcEhMczlQMw?oc=5",
           "source": "Google News: Dota (EGamersWorld)",
-          "published": "2026-12-09T17:28:34.000Z",
-          "score": 6,
-          "level": "possible",
+          "published": "2026-12-09T21:06:59.000Z",
+          "score": 5,
+          "level": null,
           "why": [
-            "bench",
-            "falcons"
+            "team spirit",
+            "dreamleague"
           ]
         },
         {
@@ -170,6 +226,17 @@
           ]
         },
         {
+          "title": "Yandex, 1w, Natus Vincere advance in DreamLeague Season 30 playoffs",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVjFkUVlRYmtHY1RqZE9lSWRXZVZLWmFPS0ViTHlkTkM3UHFQNHg5UjFsUE5ZcV9tUWkyQUJfSDNfWXRQLUowMTRmQUNIeWNuRUdGcnlYRWdHMVZSVVJ6bURqcnpkNWhPWDdadzU5NWNLdWJOdXdUcW82cDNIdTJvMUFhSk9WTDBnRDFPaUNKU0tvSWZxZjYtUHFkZ2gwQmY2Y1BsZw?oc=5",
+          "source": "Google News: Dota (Field Level Media)",
+          "published": "2026-12-10T07:52:34.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "dreamleague"
+          ]
+        },
+        {
           "title": "Dota 2 DreamLeague Season 30: Comparing all 8 playoff teams",
           "url": "https://esports.gg/news/dota-2/dreamleague-season-30-playoffs-top-8-dota-2-teams/",
           "source": "esports.gg",
@@ -181,21 +248,59 @@
           ]
         },
         {
-          "title": "Miposhka answered honestly whether he would return to professional Dota 2",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ0hsWmhaaXZBRUxqLXN1bW9RVlRRVEpZdGoxN00tNG9Eb3pxMUdJRFMtWlE2M1M4UWowVkNYdTA2X0V3MVRGYUgyQTZDNEVmc05FUXkzaTNpOHktTWRWOG82cWUzaDNtTUxBMTl6N19EYl9DbUxIejVCUmkwTWNBYkVJWXR2X2NlRUxYYW5B?oc=5",
-          "source": "Google News: Dota (Hawk Live)",
-          "published": "2026-12-09T08:25:33.000Z",
+          "title": "Dota 2 DreamLeague Season 30: Full schedule, group stage results, and prize pool",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSUlxWnJZalJzSHctbmVlRFhmUy1XbzRtY3lFdkxZel9lNHdld2V5N2JzUW9IYjY1ZC1rQmkzSHdtNWN1Mk9zUkhpOXNDMHpZWXhlM3JTRmNEREY1RWNNNnR1cElJX2lhMWV0LUF5X1A3RFBvSk9zTVVXMDlQT3c2X1hyN0EzVGZfTldiNFk5Tlp2Zw?oc=5",
+          "source": "Google News: Dota (Esports.gg)",
+          "published": "2026-12-09T12:34:55.000Z",
           "score": 2,
           "level": null,
           "why": [
-            "return"
+            "prize pool",
+            "dreamleague",
+            "-schedule"
           ]
         },
         {
-          "title": "Who are nine hidden heroes in Midway of Madness. When new heroes unlock in Dota 2 PvE mode",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX3l2cll2ZjIwR25XS1UzWVNJcHZOOGREcWRpNFYza0tfUFJMam1OVllUREdVYm1oLVBWbHh2bV9LX2I1ZFZPRk5DU1d1a25oejIwQVVMRGctN1FWWVpWTm9VQ3ZxZi1yQkJIbVVCQlh1LUdZSE82dmtGYzZsWkFqczRYRmYtMmV1WndXOEtYeW0zTERVM2xOeWZSSHB1aXBlRXl6OFYzaWNhdXdfQjA1bGJlZHZPTDBzeGlDbUhqWGpLWEZWQWd4U1N1TmhrS2FGcVE?oc=5",
+          "title": "All Bex & Bogg abilities in Dota 2 explained",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTVlRRZmE3LUVyTFE3cl9hRExMaVNIQ2Q5dTlkNzJTYlhWT0dPWTd2X1NGeWdmYURqd2o2WnpkNjVMMUgwYk5zWEZaam5ERW8wS2JvM2JCdTY4QUxnejhOYVloc3oxNVMwaV9jUElLX1IyU0E?oc=5",
+          "source": "Google News: Dota (Dot Esports)",
+          "published": "2026-12-10T04:37:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Meet Bex & Bogg, Dota 2’s newest Intelligence hero",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFNUdLYUUxTU1Hakh1cWhUdklQQW1WdkMzWkZtS3hta2p4LXI2X3AzWjNyM0tJZ2ZjdnFRQjB5b3p5cFNIQVR5NXpfUVRtTkxSVVplTTM3QWg1WVNNUmwwMzVZeTAyVzA?oc=5",
+          "source": "Google News: Dota (Esports.gg)",
+          "published": "2026-12-10T00:18:05.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Dota 2 Adds New Support Duo Bex & Bogg With High Control and Teamfight Impact",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzZtcUM3a1NWTjJIRnduVWw1VVAwWGREY0hVZ1EzSnVrQ3RKVVVLMWV6OWgybW1GbzVzdHpURDJwb2pTYnRoVF9QbUsxejdQOGtfcWJXLWI3OUtWWlJ3dWhhTzVHekw1TlJzb0JLUEZXN0hzMkxWdDhPaVE3UExtemJ2YmZmZ29nMmN6bW1MMEo5dlBydmR3NGVFNjZzR21nbEFwRQ?oc=5",
+          "source": "Google News: Dota (EGamersWorld)",
+          "published": "2026-12-09T22:49:44.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Bex and Bogg duo added to Dota 2 as a new hero with unique Madness mechanic",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdXAwQ2lwdzFNOFBBclN3ZzRTcWl3WlNpdC12SXRWVmdnTktUNlM3MFpweHlXOUl6UWhoOTBkMU5jM3dqLWxaZ2psV0pFeXk1bE9DRExGRUs5MTJOVjktSjBVdVJMN2VCY3hXakMzU19YekZkRjVLa1BZRUpRc3ZLU2ZPMlI1M2haRnZrWjFuYUVnX3hzX3dEZno2UC1VVkxUcWg4ektUQWRKX2J4a3J6QXFOUHZKMmE4WmNV?oc=5",
           "source": "Google News: Dota (escorenews.com)",
-          "published": "2026-12-09T10:01:00.000Z",
+          "published": "2026-12-09T22:23:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Dota 2: Amaru Gaming vs old blood (BO3) - Esports Pro Circuit Decider",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSEVrZHJLaUJOYXlpcUtxS1BuODNnbXdvZDF1QVhMUnVJUGZ0YTdybnV6N19TdE5zMUF5OWhpX1Y0MHd3VzJMUE42UGh3V0hYVFJ6aE1OZGs3eFZsRjVUTzc3RldDYUNtTmZET2xmWk5XdEl2eW9mcXZ5U21XX091X2xUa0RBd0p3aS1vNjBRQjdyQVNNZUNXZVI4Z21zTjA?oc=5",
+          "source": "Google News: Dota (Decrypt)",
+          "published": "2026-12-09T21:39:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -208,56 +313,23 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "Dota 2: MODUS vs Team Synapse (BO3) - EPL Masters Play-In Group A",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVnYzT3IyUFQzd0tFY1lXYVQtc19lTnhDMTBfb1ZSajhnYlZ2VU56enNHei1RaWJxSVBVZ2tHOXAyU09Jb2pieUZ4YjlIT0xsNVVPRkxoZVNRRUczVGZoazVvTEt3VU1nNko5MGJmQUMyMkczalh3NEFMR2tIYUVCSUJ2eXdKQUQwQUYzQzZ2NGZZWFFmazc3bHNR?oc=5",
-          "source": "Google News: Dota (Decrypt)",
-          "published": "2026-12-08T23:34:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Dota 2: Amaru Gaming vs Hokori (BO3) - Esports Pro Circuit Decider",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSTdEODJOTm10NE5yU1dDalNqM1oxTFlzOUg5c2R3VTU4Q2E1QW1MTURuSThvOURHQkZ5SWZXUTR3NWdqUE4tYWU2czFRcks1VjM3OWM1a0dqR21QTnU5UG5PdzRZZGIwZnpQM2U1SC1MRGJNVkgwLXpvRF9oM3NhTmtTVU5FOEM0V2RrUHh1V0ZIb2VjUFNXSTZXaw?oc=5",
-          "source": "Google News: Dota (Decrypt)",
-          "published": "2026-12-08T23:09:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
     {
-      "scene": "Street Fighter",
+      "scene": "Trackmania",
       "storyCount": 1,
       "stories": [
         {
-          "title": "Street Fighter 6 - Official E. Honda Outfit 4 Showcase Trailer",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUWJLMnRJLTBzQW1ycEJOVDVwQzJKclhfWVZJQzFGZko4RFNLbm9RYm9fWmtLRk1BQlo2Qkswd2ktNmdjSjVzZVk5eEdFVFN4bGZma01zR0tfUEs5RDFIVFRHdld1aFF4NVdZYkNhV1ZFUDdhd2wzY19QRWZLTlB4blNPSWNlM0FPTVJ3dWh3OA?oc=5",
-          "source": "Google News: Street Fighter (IGN)",
-          "published": "2026-12-09T17:45:33.000Z",
-          "score": 2,
+          "title": "Esports World Cup",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYmVQVHBObWtCMjBOMUJGRi00Z0Y4WWxGb1dGNldsc2F1WWhsUDROMEYxVEExRXl5UVdxRHdDWFNnWHNXNkN2MkVLaklSSHhuODd6TDZTTEwzM0ZTRm9QckVXc0hQaFlVS2JncVhqMlV6NGl0U1AwclNuUFljTXJjTkRB?oc=5",
+          "source": "Google News: Trackmania (DAZN)",
+          "published": "2026-12-09T20:55:11.000Z",
+          "score": 3,
           "level": null,
           "why": [
-            "official"
+            "esports world cup"
           ]
-        }
-      ]
-    },
-    {
-      "scene": "Legacy FGC",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Face-Off: Mortal Kombat 1's Best Character",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXZmT2FIc2dkUGg1TW1uVVh6WXdsTmowMFI5NzZCZjFNbXNMbzhIT3owd2tJNC1wZ0pKMG9VMGdlN0pMemN6ZXd4aXpNNjVMdjdYQV8tQ1AweTc5bTI4YVpuQmdycE9UMUhoZG5HaThicEgyanlHU1ZJdnlrTF9tU1E2QQ?oc=5",
-          "source": "Google News: Legacy FGC (IGN)",
-          "published": "2026-12-09T01:22:26.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     }
@@ -267,9 +339,9 @@
     "AoE2",
     "Classic Tetris",
     "Brood War",
-    "Trackmania",
     "Warcraft III",
     "Tekken",
+    "Legacy FGC",
     "CoD",
     "Quake",
     "Halo"

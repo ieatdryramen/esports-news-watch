@@ -1,7 +1,101 @@
 {
-  "generatedAt": "2026-12-09T19:12:21.305Z",
+  "generatedAt": "2026-12-10T08:20:35.316Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1771786",
+      "scene": "melee",
+      "game": "Super Smash Bros. Melee",
+      "tournament": "The Cashbox #51",
+      "event": "Melee Singles",
+      "entrants": 104,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-09T23:00:00.000Z",
+      "endAt": "2026-12-10T05:00:00.000Z",
+      "url": "https://www.start.gg/tournament/the-cashbox-51/event/melee-singles",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Tempo | Axe"
+        },
+        {
+          "placement": 2,
+          "name": "Liquid | Hungrybox"
+        },
+        {
+          "placement": 3,
+          "name": "parry.gg | Ultra"
+        },
+        {
+          "placement": 4,
+          "name": "OG Kid"
+        },
+        {
+          "placement": 5,
+          "name": "Ben"
+        },
+        {
+          "placement": 5,
+          "name": "CTRL | Bobstradamus"
+        },
+        {
+          "placement": 7,
+          "name": "Parry.gg | Dial M"
+        },
+        {
+          "placement": 7,
+          "name": "Roast | Toast"
+        }
+      ]
+    },
+    {
+      "eventId": "1768090",
+      "scene": "streetfighter",
+      "game": "Street Fighter 6",
+      "tournament": "TNS Street Fighter 6 #176",
+      "event": "Street Fighter 6",
+      "entrants": 205,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-10T01:00:00.000Z",
+      "endAt": "2026-12-10T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/tns-street-fighter-6-176/event/street-fighter-6",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Azan"
+        },
+        {
+          "placement": 2,
+          "name": "Punk"
+        },
+        {
+          "placement": 3,
+          "name": "SR NuckleDu"
+        },
+        {
+          "placement": 4,
+          "name": "Ferreras"
+        },
+        {
+          "placement": 5,
+          "name": "EVG | La_grasa01"
+        },
+        {
+          "placement": 5,
+          "name": "CR | Dual Kevin"
+        },
+        {
+          "placement": 7,
+          "name": "Squall"
+        },
+        {
+          "placement": 7,
+          "name": "Shine"
+        }
+      ]
+    },
     {
       "eventId": "1767398",
       "scene": "tekken",
@@ -147,25 +241,12 @@
   "live": [],
   "upcoming": [
     {
-      "eventId": "1771422",
-      "scene": "melee",
-      "game": "Super Smash Bros. Melee",
-      "tournament": "Adam's Smash Series #214: FALLEN WILL WIN THE MAJOR #VAMOS",
-      "event": "Melee Singles",
-      "entrants": 66,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-10T02:00:00.000Z",
-      "endAt": "2026-12-10T06:30:00.000Z",
-      "url": "https://www.start.gg/tournament/adam-s-smash-series-214-fallen-will-win-the-major-vamos/event/melee-singles"
-    },
-    {
       "eventId": "1758868",
       "scene": "tekken",
       "game": "Tekken 8",
       "tournament": "KO Fight Night at NODWIN Gaming Arena",
       "event": "Tekken 8 (PS5)",
-      "entrants": 119,
+      "entrants": 120,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T06:30:00.000Z",
@@ -191,7 +272,7 @@
       "game": "Tekken 8",
       "tournament": "Levels Tekken League Festival",
       "event": "Levels Festival",
-      "entrants": 93,
+      "entrants": 95,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T10:00:00.000Z",
@@ -217,7 +298,7 @@
       "game": "Super Smash Bros. Melee",
       "tournament": "New England Melee Arcadian 2026",
       "event": "Arcadian Singles",
-      "entrants": 71,
+      "entrants": 77,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T17:00:00.000Z",
@@ -230,7 +311,7 @@
       "game": "The King of Fighters XV",
       "tournament": "#1 Mini Camp SilvaGames - KOF XV",
       "event": "Torneio SilvaGames",
-      "entrants": 35,
+      "entrants": 44,
       "online": true,
       "major": false,
       "startAt": "2026-12-12T21:00:00.000Z",
