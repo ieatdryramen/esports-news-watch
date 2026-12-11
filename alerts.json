@@ -1,6 +1,62 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-11T17:12:25.370Z",
+      "level": "breaking",
+      "scene": "Dota",
+      "title": "Team Spirit’s Yatoro crowned Best Esports Athlete at The Game Awards 2026",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU0NVSEtLVFFUcFFzV0w1VDVBdTZvOXpEUEkyOGtCS0dZTnUteUdSM2wyWUEtcXdWYklRMW03VzZSdnhHNkprY2lNcWduSHl2RmNEY1owN3lTTkp5TWwxSDhqTUlRNUt3S0xsemxqWnppRXV0eHBCSGZJWndNREtGS3JZcjdXQ3cwYmJGcjVERUtOcEFoVzNhOTBrQUtndw?oc=5",
+      "source": "Google News: Dota (Esports.gg)",
+      "outlets": [
+        "Esports.gg"
+      ],
+      "score": 9,
+      "why": [
+        "crowned",
+        "team spirit",
+        "yatoro"
+      ],
+      "summary": "",
+      "published": "2026-12-11T13:29:27.000Z"
+    },
+    {
+      "alertedAt": "2026-12-11T17:12:25.370Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "Vitality Wins Best Esports Team Award at TGA 2026",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYzZWVW1lRmdGbUxReUN5MHdEMmthUnlQSm45Sk00Z2R0ODMzSURjYVY3bk9UNUJvVEZfQnVhMmhvUVZ1SVFRYUswUHBqV0E5cDZZTlk3YXNPemZfMHQ2UFAwdmlMdy1MeE1kaWZUbFZyUGVZaW4wMnBlYjhQWEZCZjlHN2V5ZGpmUS11WVB3?oc=5",
+      "source": "Google News: CS2 (Skin.Club Community)",
+      "outlets": [
+        "Skin.Club Community"
+      ],
+      "score": 6,
+      "why": [
+        "wins",
+        "vitality"
+      ],
+      "summary": "",
+      "published": "2026-12-11T14:15:08.000Z"
+    },
+    {
+      "alertedAt": "2026-12-11T17:12:25.370Z",
+      "level": "possible",
+      "scene": "Legacy FGC",
+      "title": "Injustice 3 revealed with release date and roster: Brutal superhero fights are back!",
+      "url": "https://esports.gg/guides/fgc/injustice-3-details-release-date/",
+      "source": "esports.gg",
+      "outlets": [
+        "esports.gg"
+      ],
+      "score": 5.5,
+      "why": [
+        "roster",
+        "revealed",
+        "confirmed*"
+      ],
+      "summary": "The fan theory that NetherRealm Studios abandoned Mortal Kombat 1 to work on the Injustice series was confirmed during The Game Awards ceremony.",
+      "published": "2026-12-11T12:28:33.000Z"
+    },
+    {
       "alertedAt": "2026-12-11T01:45:38.936Z",
       "level": "possible",
       "scene": "CS2",

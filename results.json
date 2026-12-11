@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:45:38.936Z",
+  "generatedAt": "2026-12-11T17:12:25.370Z",
   "source": "start.gg",
   "completed": [
     {
@@ -147,19 +147,6 @@
   "live": [],
   "upcoming": [
     {
-      "eventId": "1758868",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "KO Fight Night at NODWIN Gaming Arena",
-      "event": "Tekken 8 (PS5)",
-      "entrants": 123,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-12T06:30:00.000Z",
-      "endAt": "2026-12-13T14:30:00.000Z",
-      "url": "https://www.start.gg/tournament/ko-fight-night-at-nodwin-gaming-arena/event/tekken-8-ps5"
-    },
-    {
       "eventId": "1731660",
       "scene": "tekken",
       "game": "Tekken 8",
@@ -204,7 +191,7 @@
       "game": "Super Smash Bros. Melee",
       "tournament": "New England Melee Arcadian 2026",
       "event": "Arcadian Singles",
-      "entrants": 83,
+      "entrants": 84,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T17:00:00.000Z",
