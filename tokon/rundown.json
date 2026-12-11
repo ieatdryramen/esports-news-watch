@@ -1,21 +1,54 @@
 {
-  "generatedAt": "2026-12-11T01:45:54.196Z",
+  "generatedAt": "2026-12-11T17:12:43.619Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Tokon",
-      "storyCount": 2,
+      "storyCount": 5,
       "stories": [
         {
-          "title": "Marvel Tokon: Fighting Souls Unveils ‘Phoenix Cyclops’ as the First Year 1 DLC!",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU1FZa3I4WkFTMjAycEZ6YzFZWThkOWlyUllxOXh0Uzc4RjMtSGFUQ3lpaEFXUmRJX1FWbTNrVVFvdTllTWdTYUx3S3IydWI1WTJQV0Q2WnlvbFA2UGIwOHZjeFBfUVpMRi15N2ZBUjNlNnN5VGdPS0FFV1VrcVZWQ0pTZVI1alkwMmdWLUc5WUtLQjN3N2ZGTFFNQ1pKRmNkcWZN?oc=5",
-          "source": "Google News: Tokon (TechJuice)",
-          "published": "2026-12-10T06:42:13.000Z",
+          "title": "Marvel Tokon: Fighting Souls wins Best Fighting Game of 2026 at Game Awards",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaHVfb3V1a2wyYVRXYlowX2EzbTlsMWVzWmxHSWdJTE5uOXJrY29ReEVVdjZzS3Q3TWo3a0h6VHBpdlQzNWVrNUxCbHh0ZnQ2MTk1dE5jbGNIdDNVVXdPTjc3dWY4YktaYnRhVmVvTUpHcDk1b05ETmtpaV9hWlF5ZA?oc=5",
+          "source": "Google News: Tokon (EventHubs)",
+          "published": "2026-12-11T14:33:53.000Z",
           "score": 4,
           "level": null,
           "why": [
-            "dlc"
+            "wins"
           ]
+        },
+        {
+          "title": "Sony Still Takes Two Game Awards in Softer Year for PS5 First-Party",
+          "url": "https://www.pushsquare.com/news/2026/12/sony-still-takes-two-game-awards-in-softer-year-for-ps5-first-party",
+          "source": "Push Square",
+          "published": "2026-12-11T16:00:00.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "won*"
+          ]
+        },
+        {
+          "title": "Guide: All The Game Awards 2026 Winners",
+          "url": "https://www.pushsquare.com/guides/all-the-game-awards-2026-winners",
+          "source": "Push Square",
+          "published": "2026-12-11T04:15:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": [
+            "announced*",
+            "revealed*",
+            "-guide"
+          ]
+        },
+        {
+          "title": "New Until Dawn 2 Trailer, Marvel’s Wolverine And Marvel Tōkon: Fighting Souls Win Awards",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYzctRVR3OTVVM3J5ZEFfclhUd0UzWVAyS3BJakdvaVlST0Q0cWpTWmZTcUFZSnFJeU9VOUJMYk9POTdDWnZydUszTU4wVEZEZnVUQW1sSTAtYjhKUVJBVWtwRUtmVHd5eHhFU0ZiZkx6Y2JGQjZBbWZXRTlmb0NCdS12TVg3ODVsUXZaZnNrcXUxZVNLM1M5RHd1NllTLUlJSFNVT2RWVThoX3pXOUxPNFVyYw?oc=5",
+          "source": "Google News: Tokon (MKAU Gaming)",
+          "published": "2026-12-11T03:02:41.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "Marvel Tōkon: Fighting Souls for PS5 Drops to $39.97 at Walmart",
