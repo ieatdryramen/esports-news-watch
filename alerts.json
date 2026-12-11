@@ -1,6 +1,26 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-11T01:45:38.936Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "BLAST Leaves Rio for Gambling Hub Malta Before Brazil Decides on Betting Ban",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lVDJBY2R2QnRRVVRvUWF0WGtKSGhQMUlpVXFpZzd5QXJFNTB1NXVwS3hwc2NDdkwtckprTEhyMVFrMUpQSV8wbnpTS1dUZmx5WktwaHNoZjgxZVJsaGFBOUpSOXFsc2NkZHVTcF9YNmVOT0Q2LWhLQQ?oc=5",
+      "source": "Google News: CS2 (The Esports Advocate)",
+      "outlets": [
+        "The Esports Advocate"
+      ],
+      "score": 6,
+      "why": [
+        "ban",
+        "leaves",
+        "blast",
+        "-betting"
+      ],
+      "summary": "",
+      "published": "2026-12-10T21:20:59.000Z"
+    },
+    {
       "alertedAt": "2026-12-10T08:20:35.316Z",
       "level": "breaking",
       "scene": "Street Fighter",

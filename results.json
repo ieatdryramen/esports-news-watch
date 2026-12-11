@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:20:35.316Z",
+  "generatedAt": "2026-12-11T01:45:38.936Z",
   "source": "start.gg",
   "completed": [
     {
@@ -142,100 +142,6 @@
           "name": "AB | | Hyde"
         }
       ]
-    },
-    {
-      "eventId": "1767390",
-      "scene": "legacyfgc",
-      "game": "Guilty Gear -Strive-",
-      "tournament": "TNS Guilty Gear Strive #234",
-      "event": "Guilty Gear Strive (Crossplay)",
-      "entrants": 111,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-08T01:00:00.000Z",
-      "endAt": "2026-12-08T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/tns-guilty-gear-strive-234/event/guilty-gear-strive-crossplay",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "PAR | Jack"
-        },
-        {
-          "placement": 2,
-          "name": "ONi | RedIAmNot"
-        },
-        {
-          "placement": 3,
-          "name": "Classified"
-        },
-        {
-          "placement": 4,
-          "name": "Gamer Supps | FubukiVr"
-        },
-        {
-          "placement": 5,
-          "name": "RRR | MacMens"
-        },
-        {
-          "placement": 5,
-          "name": "YoKai | Sir Kapa"
-        },
-        {
-          "placement": 7,
-          "name": "39 | *Insert*"
-        },
-        {
-          "placement": 7,
-          "name": "NoLs"
-        }
-      ]
-    },
-    {
-      "eventId": "1751461",
-      "scene": "streetfighter",
-      "game": "Street Fighter III: 3rd Strike",
-      "tournament": "Toronto 3rd Strike - TDOT x MTL",
-      "event": "3rd Strike Singles",
-      "entrants": 18,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-08T01:30:00.000Z",
-      "endAt": "2026-12-08T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/toronto-3rd-strike-tdot-x-mtl/event/3rd-strike-singles",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "Samir"
-        },
-        {
-          "placement": 2,
-          "name": "Chi-Rithy"
-        },
-        {
-          "placement": 3,
-          "name": "Italdan"
-        },
-        {
-          "placement": 4,
-          "name": "Queege"
-        },
-        {
-          "placement": 5,
-          "name": "Infamous647"
-        },
-        {
-          "placement": 5,
-          "name": "Zed"
-        },
-        {
-          "placement": 7,
-          "name": "Best Akuma HK"
-        },
-        {
-          "placement": 7,
-          "name": "Tomatt"
-        }
-      ]
     }
   ],
   "live": [],
@@ -246,7 +152,7 @@
       "game": "Tekken 8",
       "tournament": "KO Fight Night at NODWIN Gaming Arena",
       "event": "Tekken 8 (PS5)",
-      "entrants": 120,
+      "entrants": 123,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T06:30:00.000Z",
@@ -272,7 +178,7 @@
       "game": "Tekken 8",
       "tournament": "Levels Tekken League Festival",
       "event": "Levels Festival",
-      "entrants": 95,
+      "entrants": 96,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T10:00:00.000Z",
@@ -285,7 +191,7 @@
       "game": "Tekken 8",
       "tournament": "Iron Tortellino II",
       "event": "Iron Tortellino II",
-      "entrants": 104,
+      "entrants": 102,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T10:30:00.000Z",
@@ -298,7 +204,7 @@
       "game": "Super Smash Bros. Melee",
       "tournament": "New England Melee Arcadian 2026",
       "event": "Arcadian Singles",
-      "entrants": 77,
+      "entrants": 83,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T17:00:00.000Z",
@@ -311,7 +217,7 @@
       "game": "The King of Fighters XV",
       "tournament": "#1 Mini Camp SilvaGames - KOF XV",
       "event": "Torneio SilvaGames",
-      "entrants": 44,
+      "entrants": 52,
       "online": true,
       "major": false,
       "startAt": "2026-12-12T21:00:00.000Z",
