@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T17:12:41.115Z",
+  "generatedAt": "2026-12-12T08:48:51.111Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 26,
+      "storyCount": 15,
       "stories": [
         {
           "title": "Marvel Rivals Season 11.5: Dracula, Balance Changes, Merry Winter Night and Patch Notes",
@@ -21,10 +21,23 @@
           ]
         },
         {
+          "title": "Marvel Rivals Releases Season 11.5 Balance Changes Buffing and Nerfing Nearly Every Character",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWUEzd0xnbnhVRU1jVnpDbFlYbl9ZdG9zOFpPYTdCTTMybzRUdW9pM3pVdy1oVmxwbEFrZEY1M3p1OUhfbEpyRU05cmZPWUFWdzdvOG45NlNoaHp3b1JoT29uLWFyOVpSOHJFVWY4VnZLd3NvUlFOVHU3bjN4Q0dTTmtiQXJtdUk?oc=5",
+          "source": "Google News: Rivals esports (Wisevoter)",
+          "published": "2026-12-12T02:04:00.000Z",
+          "score": 7,
+          "level": "breaking",
+          "why": [
+            "balance",
+            "balance changes",
+            "season"
+          ]
+        },
+        {
           "title": "Marvel Rivals Patch Notes Today: Latest Update and Every Season 11 Version",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZeWVwYkJVV3owOWVVTXNJQm9nb1BpMi1rWDAtNGhGQ3FuMFlvRWo4Xzdta2ZNUk1QRGNRSms0aVFaeVFpbVVnNlNiZWNfQ1lJT3padzNIUlpEdHBIWXpaLVRaLTlzazZiTU9nTlBweTRHbzJnaVE?oc=5",
           "source": "Google News: Rivals esports (TalkEsport)",
-          "published": "2026-12-11T05:46:00.000Z",
+          "published": "2026-12-11T13:28:38.000Z",
           "score": 6,
           "level": "possible",
           "why": [
@@ -34,23 +47,10 @@
           ]
         },
         {
-          "title": "Doctor Doom Is Coming To Marvel Rivals In Season 12: The Emperor Returns, Revealed At The Game Awards",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdm4wQjNhRmtBdzJ5c0xpWHlmNGUxQkZSRFZpWTgyV0pnVUtXSkFiMGhrdk1oTDdOUUotcElXbFlWRDZmaUhHS1FsT1ZtaDVHNjVxNFoyQm0xczhSWkdrT3owcnV4UkpUWnM1UThYazl3QnJNWmN5WEkzNC14Z1EtZzRLckJFYnJJek5OVlFlYnFFc05tTEE4cGZoT3FHMEJOalFER1cxbUJrMkpDdkx4TWx0a3h3U0dXelliaFlvc0NUN0ZWTVEydlBjSzlGd1NUemhRUkNmNlJ0TFVZRWdPR25ySFlVdlZNbHdueTBJRQ?oc=5",
-          "source": "Google News: Rivals patches (GameFragger.com)",
-          "published": "2026-12-11T04:20:00.000Z",
-          "score": 6,
-          "level": "possible",
-          "why": [
-            "returns",
-            "revealed",
-            "season"
-          ]
-        },
-        {
-          "title": "Doctor Doom joins Marvel Rivals as a playable Season 12 hero",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mU3hfaEtYd3h0Xy1EWTdQajktcXd1TG90ODg1ck5LclR3bXlUNXZlZTdOaWpMaC1pXzJkV2dRbndTSmZBNWNFa2VlTUQzRmVNVGZUdGJkY2dRNmRhbldHbE04RXpYNl9kOGkyVUhQQWE0bGszWmc?oc=5",
-          "source": "Google News: Rivals patches (games.gg)",
-          "published": "2026-12-11T08:37:06.000Z",
+          "title": "Doctor Doom Joins Marvel Rivals | Season 12 Trailer",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMUpLOU5Sd2stMUhrb09TYTBTZjY2M1oxaVJWVEpOSnlHQ1NELUZvd3FOQ0JaUGlMdmRHTVFsaDZPOUFXTTZ4WTVlQzlGNW85SW1tSHJHMVhnalFSUldNSFRfd2ozY3RuQm03QmoxTDFPMkRSZ0duX0ZNTUE2XzFWVndnRkFZTlhNRVR6emM2aHAyc09IbEFOeWVOX0N6MVNDUGJwdHlQM1NSUVB5Z3k0NTEwQTdPYUxvVG1jYUFaUV9VZw?oc=5",
+          "source": "Google News: Rivals patches (Alienware Arena)",
+          "published": "2026-12-11T22:09:44.000Z",
           "score": 5,
           "level": "possible",
           "why": [
@@ -59,33 +59,22 @@
           ]
         },
         {
-          "title": "MRC Season 11: Doomsday - Americas PC",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOWtvSmo3cVM3cGprcUlMbHpUVUl2b3o3RExTdHR4SXp1WjVFdWpuQUxPandvdF9IaVR1ZTJ4aHhGUjZSbVJrdWJiVW4yY3k2WDNpamI1X3BKU3F0blhYTkkyeFU5MUw4NGk2djVoWXM3VmdaUmlTRmstR3N3dWNyTksyRnpTRi1hOXhXMQ?oc=5",
-          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
-          "published": "2026-12-11T04:31:57.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "season",
-            "mrc"
-          ]
-        },
-        {
-          "title": "Doctor Doom Finally Joins Marvel Rivals On January 8, 2027",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJMnliTXl2eEU0T2RWcmhoS3pHUllfTkM0OF9oa3FUQ1l0cnpPY3AwTUs2LXdoT0xMVV8tUEdVVENnR0dUX1U4QkxQVnRwejZUV1ZDSmJJQWpOeUtCNnc?oc=5",
-          "source": "Google News: Rivals patches (Cosmic Book News)",
-          "published": "2026-12-11T03:07:33.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "joins"
-          ]
-        },
-        {
-          "title": "Marvel Rivals Season 12: The Emperor Returns Reportedly Launches January 8",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdndyWHZsbGlyQnIySFB4R3Rtd2FDWU55bExrYXEwRVQ5Qkt5akY4UkpQcjVxdi03a2J6OHRWN0tEU0pkY0JKUVdSOU9UQnhEeUtDWGlvNDBGcF9uZFRENnQzUVZwb2w2eHNZUGF0RnBfN2dfOFFTYjlKYzc0VmdwY3JUUHVBcUpkTHRfS3VJY0F2LXNfc3JGRA?oc=5",
+          "title": "Robert Downey Jr Announces Doctor Doom for Marvel Rivals Season 12 on January 8",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb2hBSUN5QTdFZjBKeE9MOV9BNmE0Yko4QnpBUFp4NDZUemdaX2wxVGpzTjdjTHBjYm5TVzlSYUI2YmZkTmZrRkxJVU9HRWZZSDJnNU9wZldxbDY4Z3lIbDlEbU1XUWZucW1obkg5UzFWRHM3M2hWelBiMDI0dkt6Yy1R?oc=5",
           "source": "Google News: Rivals patches (Happy Gamer)",
-          "published": "2026-12-10T18:58:00.000Z",
+          "published": "2026-12-12T07:54:36.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "announces",
+            "season"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Season 12: The Emperor Returns Arrives in January 2027",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeERDbzlwMEdUcDJ0dmx1UmI3RlQyTWZwRVFFUXFSZ0JpbDNxbXN4ZzlockZnNVMxWVptcHp2bDl5bGdtLTNuVzY0clh0TXdyWjhIZWV2cUxaN0c3QjRuSEN1Wks3ZGFPSTF1NHZMeHlzUjdTZUF1dE0wODljTF9XTVVzTnZvRmVPNkMwblhXbHZQcTdNUGh5NWFaM2dRdWV3MnFj?oc=5",
+          "source": "Google News: Rivals patches (COGconnected)",
+          "published": "2026-12-12T06:50:57.000Z",
           "score": 4,
           "level": null,
           "why": [
@@ -94,36 +83,37 @@
           ]
         },
         {
-          "title": "Marvel Rivals Will Ban Players Using Plugins That Reveal Enemy Hero Picks",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQlFkTWJDWTBJQzhmV2l5bi0zN1lPQ1Vyb0JuNU52Ul9MZ3F1RVlXT3JaS09JVjU3X0hPMGxCMUlVZElILXp6b2FBV0JUbUdUWVVGc0NSc05qM3ducmp4Q2VtZ19nMWZZQm0yYXY3OU84LVNqSTVlamo2cHpENUc0WTJUZ05KaTUybmswUXZVeTdQVVdBT2UxX0VCSnc?oc=5",
-          "source": "Google News: Rivals esports (TalkEsport)",
-          "published": "2026-12-10T17:25:33.000Z",
+          "title": "MRC Season 11: Doomsday - Americas PC",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOWtvSmo3cVM3cGprcUlMbHpUVUl2b3o3RExTdHR4SXp1WjVFdWpuQUxPandvdF9IaVR1ZTJ4aHhGUjZSbVJrdWJiVW4yY3k2WDNpamI1X3BKU3F0blhYTkkyeFU5MUw4NGk2djVoWXM3VmdaUmlTRmstR3N3dWNyTksyRnpTRi1hOXhXMQ?oc=5",
+          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
+          "published": "2026-12-12T05:19:35.000Z",
           "score": 4,
           "level": null,
           "why": [
-            "ban"
+            "season",
+            "mrc"
           ]
         },
         {
-          "title": "Doctor Doom will burst into Marvel Rivals in 2027. Character trailer revealed",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFp2QkdKOFF0dTFQOHE3SXE1RUpBa2xtZzF4cGFYeW80YXd6N1ljSWF2TFlzWTdLU2R4Tkt1bE84cE01S2QySXdPdUVJRHFua1FtUDNUMzF0eHVOelRTaHdDbnZPMkF0cUQ4SFlmYjUwZi1KM2s3RHRydTlaUW9nNlJoaTZMVlM3Z0U2a1hUbW5VSFZpWDNsYV9SZk53VGgxYmFLR3JzS1hIUGN6RVhReG8wVVBLbzRvTzZ4c2FtZ2PSAcABQVVfeXFMT1hadkJHSjhRdHUxUDhxN0lxNUVKQWtsbWcxeHBhWHlvNGF3ejdZY0lhdkxZc1k3S1NkeE5LdWxPOHBNNUtkMkl3T3VFSURxbmtRbVAzVDMxdHh1TnpUU2h3Q252TzJBdHFEOEhZZmI1MGYtSjNrN0R0cnU5WlFvZzZSaGk2TFZTN2dFNmtYVG1uVUhWaVgzbGFfUmZOd1RoMWJhS0dyc0tYSFBjekVYUXhvMFVQS280b082eHNhbWdj?oc=5",
-          "source": "Google News: Rivals patches (iXBT.games)",
-          "published": "2026-12-11T04:47:00.000Z",
-          "score": 3,
+          "title": "Marvel Rivals: Season 11.5 Buffs & Nerfs Explained",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzctZ1dRX052TXIyMTJBN1pSSkFZRjJxS2hhWHNTTk1nQXU4cGlLTUxHMEVzck1CMG9yNnNSRFJkRGhDUy1iSTgzaWFnWTRLVXdILV9HZjVTQjZsbXhIVDZITUVMNmlERkhFbzlVUTVYTVBPV2JVVFBNT3N2UnlXRXhB?oc=5",
+          "source": "Google News: Rivals patches (ScreenRant)",
+          "published": "2026-12-12T01:30:00.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "revealed"
+            "season"
           ]
         },
         {
-          "title": "Marvel Rivals’ Doctor Doom Release Date Revealed in New Trailer Starring RDJ",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjdLaEFPUUE1cXZ4dXltQ0pXOE1icTZud3hUa2JXQ0pydmFyeGFNNWVoRVEtZVRDb3czTjBhT3NVT3pveTY2dzVUT1BmVlBLb2pWRUItSG5TMDNXSklSTVVsQkthSUlubV9vUmNYNlhseDV0OFJGNkZEX0dVOFpZUXBGeXRSbTRVZS1TZVB1Rk9wZFdLRXUtSXZMWnZmcVlld0NWYnJ3SGltSnVUZlQw?oc=5",
-          "source": "Google News: Rivals patches (ComicBook.com)",
-          "published": "2026-12-11T03:25:59.000Z",
-          "score": 3,
+          "title": "Marvel Rivals Reveals Season 12 & Playable Doctor Doom, With Season 11.5 (and Dracula) Out Today",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa2dUczlpWnd2N2ROZXVkcUJSb3ZyR29XZWR3RERmMTN0Ym8yMldKX0ZIRS1Ubm5XVmR3V1ZPOGxLbVBIT3ZDY2pmN2NpVFJTOWdrLXZPUTZYZFlnQU9NdXhmdDdxSjVsci1FNGExd0F3WlFhZVdkdEZwY0M5eC1UT0NQME5aZkFoTEczV0tmTEVUYXg0b2k1STYzbmk2U0dCYlNzWUNkQU8xR1FQMDdmUElEUWZZc0hmeXhrcDBhSWlWM2VjOXlqeE1LSldoZWI1dmljWXBJWF9kZ9IB2gFBVV95cUxNa2dUczlpWnd2N2ROZXVkcUJSb3ZyR29XZWR3RERmMTN0Ym8yMldKX0ZIRS1Ubm5XVmR3V1ZPOGxLbVBIT3ZDY2pmN2NpVFJTOWdrLXZPUTZYZFlnQU9NdXhmdDdxSjVsci1FNGExd0F3WlFhZVdkdEZwY0M5eC1UT0NQME5aZkFoTEczV0tmTEVUYXg0b2k1STYzbmk2U0dCYlNzWUNkQU8xR1FQMDdmUElEUWZZc0hmeXhrcDBhSWlWM2VjOXlqeE1LSldoZWI1dmljWXBJWF9kZw?oc=5",
+          "source": "Google News: Rivals patches (MMORPG.com)",
+          "published": "2026-12-11T22:15:00.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "revealed"
+            "season"
           ]
         },
         {
@@ -142,6 +132,17 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUjdySHlnU2syVFJXdENTZlBTODFlS1Zsc0tsdHFmdUY3YV9GRWtBSFFUZGJFVGdCSllrSm1NcUgzeE5kYjVTVm5yQ3ZQVUR6ZTZUMlZsUmt4Q1U5NUdsNlpaUG9MNzZRa09BZXg0eG42VGdfcjhpeDNsb3l5VjdDSGpEb3VGOUNSWUVNTHk2b3ROQmtrTXgwMl9RclF5Y0U?oc=5",
           "source": "Google News: Rivals patches (Softonic)",
           "published": "2026-12-11T11:11:33.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "season"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Season 11.5 Release Time: When Will Servers Be Back Up? Maintenance Schedule",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS2xDRml1dHlGNVBEdkFWZTR1Rzh2Y1Iwdi11RXdJZElZRzNfZHJaNDZQMG5fS2tJQ2ZJeXFYY3JleVgxdE5ITHpzaUV1aURkekVRR2daVVJPdzVpLTFqWlRJdlE4bEFXeEdZSElkLWZXLVB2eTdaZGYxdjNad2FRVGY2dldIS1NnN21nb1VBNGo0dnJjc05vQjZ1WkxnbHRIMEowVVlWR1U5RDZRODVGTEJDYWlDbmdpMENiakl3?oc=5",
+          "source": "Google News: Rivals patches (MMOexp)",
+          "published": "2026-12-11T09:34:14.000Z",
           "score": 2,
           "level": null,
           "why": [
