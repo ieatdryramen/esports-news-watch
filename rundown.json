@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-11T17:12:35.777Z",
+  "generatedAt": "2026-12-12T08:48:45.636Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Dota",
-      "storyCount": 8,
+      "storyCount": 3,
       "stories": [
         {
           "title": "Team Spirit’s Yatoro crowned Best Esports Athlete at The Game Awards 2026",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU0NVSEtLVFFUcFFzV0w1VDVBdTZvOXpEUEkyOGtCS0dZTnUteUdSM2wyWUEtcXdWYklRMW03VzZSdnhHNkprY2lNcWduSHl2RmNEY1owN3lTTkp5TWwxSDhqTUlRNUt3S0xsemxqWnppRXV0eHBCSGZJWndNREtGS3JZcjdXQ3cwYmJGcjVERUtOcEFoVzNhOTBrQUtndw?oc=5",
-          "source": "Google News: Dota (Esports.gg)",
-          "published": "2026-12-11T13:29:27.000Z",
+          "url": "https://esports.gg/news/dota-2/yatoro-team-spirit-wins-best-esports-athlete-the-game-awards-2026/",
+          "source": "esports.gg",
+          "published": "2026-12-11T08:53:49.000Z",
           "score": 9,
           "level": "breaking",
           "why": [
@@ -20,26 +20,14 @@
           ]
         },
         {
-          "title": "Yandex and Team Liquid Set for DreamLeague Season 30 Upper-Bracket Final",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMmxTNWFDOEVhVUthb1lxZmpYZ2lPZFlvVm1rSXdudnlYSjQwX1NyQzNmWEdCNDdUSUkxWk5CYzltOEF4ODROVDBkYVRiNzFTN1A5cWdWY3I1RDc5RHlRWjdzeUQ1OGhGQWZ5dXRveEQ4ZnVsV3VnSEUwbWdRd0ZKSC1QM056MnB4WjhmR05n?oc=5",
-          "source": "Google News: Dota (Wisevoter)",
-          "published": "2026-12-10T23:57:00.000Z",
-          "score": 5,
-          "level": null,
-          "why": [
-            "team liquid",
-            "dreamleague"
-          ]
-        },
-        {
-          "title": "Team Liquid Defeat NAVI at DreamLeague Season 30 Playoffs",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXNqdU5LQUIwc2FVel9FcUh0bUFWRmE1NGg1UGh3d19SMzJKODdfU0xYS1lOQkJ6dFMtVUhUMzQ1ejRsRUJmamJsSVlRRUViLTlrMGZ4RUZGMnY4bmdUZGM2TWRUVlFYQUFGeF94cjFJeXZIVmM2NVBXTDNGUXVpWjBLU1VWdGJ6Y0NPTVVVOGNqUV9MT250cUVOQ29oLWVRa1FpNg?oc=5",
+          "title": "Team Spirit Defeat LGD Gaming at DreamLeague Season 30 Lower Bracket Round 1",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR1RYZm16XzBJSlA2d2xxXzZDenJralp4bU53QlZxbkYwWk9xcU5hV2F3RjhWRmtndXZvM1NTaktCVllFTWVId2c3UENWQVdubU8zSjRHVk1hUXBGaHJ3LWV2TE50THdmU2xtWUtmQndZcTBTeG1mUFVkck1QZ0FHLUhkdGNMVjdWTzN0U0NTMWdfRHZQV2VybUQxQWR4Sk5LQXlGUQ?oc=5",
           "source": "Google News: Dota (EGamersWorld)",
-          "published": "2026-12-10T21:50:14.000Z",
+          "published": "2026-12-11T19:39:48.000Z",
           "score": 5,
           "level": null,
           "why": [
-            "team liquid",
+            "team spirit",
             "dreamleague"
           ]
         },
@@ -53,83 +41,12 @@
           "why": [
             "yatoro"
           ]
-        },
-        {
-          "title": "Yatoro, Team Vitality and League of Legends Win the Esports Awards at The Game Awards 2026",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcUc3c19SaGcyd190THhVV0QwTmhhMkM5cm1aOVJFXzZWVEkzNU9XYjU4ZFA2WHBsOURHekw5STBJY09DemJNcTNxNm5FazVUTkF6LWRRa0FHNGU1YWk1aHBmaFJTMDRfcFlIcDk5cENXZ2FRcVdYQU9IaTE1TmpKN0tGRWctZzZOYzZLNU85QjFGYl9pd0hmU1cxTUt0a0l1VVpxSU1NUF9SYXJqWUF2Xw?oc=5",
-          "source": "Google News: Dota (TalkEsport)",
-          "published": "2026-12-11T05:51:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "yatoro"
-          ]
-        },
-        {
-          "title": "Liquid And Yandex Secure Top 3 Again As DreamLeague Lower Bracket Bloodbath Begins",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3RobVI2UGRqdGNDdnJacGx1UTkydnZVS3I3bFpUV0Etc2lXXzRJbHN3QnMzelk1SFpoN1lETEkxSHMxN3hLbVVSZGVpQWppU055U1RSem94ZlVJX1ZIZ1lSaVdLMWZ2eklmdGJVQmNNbXVMWHBZV3VNRTBKQUJqMFEwUEt2RXVycnNCLTFRSjRBSVBHQWFrZnlzaGFHYmotMjl2dWRndnpMQkRub3VlOVFwZTdzOUg2LVE?oc=5",
-          "source": "Google News: Dota (Hotspawn)",
-          "published": "2026-12-10T23:41:21.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "dreamleague"
-          ]
-        },
-        {
-          "title": "Dota 2 Adds Bex & Bogg, a New Duo Hero Built on Madness",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLXdSMUJDYVJhVVNHcnFoeVFLOU1GcDdMSFAtMzA1Q0tiaXhac1NHTHFYZ1dDdkVId0IxNWJYZ3NtYmpTY1hoVEhfZ1JWdTZaS2JqWEFFV1Jtd2swNExqNG1BV0ZVdFVIYkduTEprVnVJd21jX2EyWVN1U2JWdlYxUWtlLU1jUQ?oc=5",
-          "source": "Google News: Dota (The Loadout)",
-          "published": "2026-12-10T18:00:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "TY - Liquid, December 12, 2026 - match stream, live broadcast - DL S30 - Dota 2",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0tKdXNnNmJfbmppLWpkbkxFM2s1emNQMDZEdFB6MVJ2aHhlWW4zWk90M2RwcGxlMEdhNzRrNXl1bzJmaGxhaGFWTUI1aGdwbzYwbDVzSU1nUTFZd1k4RnM5bnJrUDN1SzNyTHZSVnpkRTJ4RjF2R0h5M2pzbkFLOHVWVWxRbERuN0EwQ1pwS0VkSXFGVFE?oc=5",
-          "source": "Google News: Dota (escorenews.com)",
-          "published": "2026-12-10T21:38:56.000Z",
-          "score": 0,
-          "level": null,
-          "why": [
-            "-stream"
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "Tekken",
-      "storyCount": 2,
-      "stories": [
-        {
-          "title": "A 103-Year-Old Just Helped Set a Tekken 8 Guinness World Record | News Roundup",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMWg3RERqTFdUeTVNSnB4NThlQmZYZHJjMTBvLUY3QkQ1LWZXUFBScXVpTHdRSUdnYWNuekFmbDVQTGtpNTdCTVI1X2N0YXY0WC1vUXFTVndYa3JpZFJIX1hRcWROWW1IZjFJWmN6RUNzWG9OYUJEVkJjU05LT3E4bUVScFVRYTljMXV2cEpHRGVJVmJCSFVJZnZSd2d5U3U0Q1c4Zm5n?oc=5",
-          "source": "Google News: Tekken (Tokyo Weekender)",
-          "published": "2026-12-11T02:30:11.000Z",
-          "score": 7,
-          "level": "breaking",
-          "why": [
-            "world record",
-            "record"
-          ]
-        },
-        {
-          "title": "TEKKEN 8’s Reina joins FATAL FURY: City of the Wolves on December 17",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMkhpOTBhT3VfeEE0eDdZcVFPTWpjUEJ5dk91eGRaMnA4Z1VMeEZYU2I3VEd0U0RqVkU4ZmF5SzA4Qnd2WFgzVk4yMFdkTW5fak5iT0VXcGJZeEQ2U3RfS1hmTldCMGI4QjM5dWoxRlNvX0R1bTlNbVl1TGc1Rk1BNzVmcmFmWmhLc1FuM3RZVldMOE9LVWdV?oc=5",
-          "source": "Google News: Tekken (Esports Kingdom)",
-          "published": "2026-12-10T23:11:00.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "joins"
-          ]
         }
       ]
     },
     {
       "scene": "CS2",
-      "storyCount": 22,
+      "storyCount": 16,
       "stories": [
         {
           "title": "Vitality Wins Best Esports Team Award at TGA 2026",
@@ -156,54 +73,28 @@
           ]
         },
         {
-          "title": "Game Awards 2026: League of Legends wins Best Esports Game, Team Vitality's CS Team wins back-to-back Esports Team of the Year award",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSktMQklEX2JlcEtLNlY0STNJc20yWnAyNFZZcUpRc0ZKeFZYT3pyd2NkbkR1eGtGQ2JBclV3ZzFIV0Q1b1B5a0tiYW13OG1fMFZHSGhxVDRRYUN2WW1JYzZ0U0Rqdk1oeTQwSGNJZnJOS3VyYWJtVUNsX21oc3hYQldyY2xqYjBPVXV1WDhIakJoOFFhdXpXQS1QV1VWRUQ4Qkxtc0FlOWdud25HcU1KX2g1Qmw4OXZwSm9iU0trdmxkamhwQWZNX3E4ZEZKd0IzeHNPVg?oc=5",
-          "source": "Google News: CS2 (Sheep Esports)",
-          "published": "2026-12-11T08:00:39.000Z",
-          "score": 6,
+          "title": "IEM Rio 2027: CS2 Returns to Rio de Janeiro in May",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVjhNQjM3SzUzaUtDeEdKLWJ0TjNJczlFYTNmNzhURzkxNXZMTVdYNzBmTkl4U2dIcHMxTEJLYkluNnRDR1F5bC16NjUzUEJGemZ0Zzd2X0sxVm5oMFhOc2N6MUhMUGh0VS1MRWhUZFdlWmhrYlpoenluaFNuZktyYVBES0VpUGoyVEI5aVlnN2Rha1NfeWc?oc=5",
+          "source": "Google News: CS2 (destroy all fanboys!)",
+          "published": "2026-12-11T18:44:20.000Z",
+          "score": 5,
           "level": "possible",
           "why": [
-            "wins",
-            "vitality"
+            "returns",
+            "iem"
           ]
         },
         {
-          "title": "BLAST Leaves Rio for Gambling Hub Malta Before Brazil Decides on Betting Ban",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lVDJBY2R2QnRRVVRvUWF0WGtKSGhQMUlpVXFpZzd5QXJFNTB1NXVwS3hwc2NDdkwtckprTEhyMVFrMUpQSV8wbnpTS1dUZmx5WktwaHNoZjgxZVJsaGFBOUpSOXFsc2NkZHVTcF9YNmVOT0Q2LWhLQQ?oc=5",
-          "source": "Google News: CS2 (The Esports Advocate)",
-          "published": "2026-12-10T21:20:59.000Z",
-          "score": 6,
-          "level": "possible",
-          "why": [
-            "ban",
-            "leaves",
-            "blast",
-            "-betting"
-          ]
-        },
-        {
-          "title": "BLAST Premier Open Malta 2027 Replaces Rio de Janeiro Event",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5femdNUUFtMGpmdVlOODcwNHZDM0FWWTVfU1V6Wk04MHpERVFZMC1VRWQyQjFqOGw5eEFFR1JuR2tvdm9LdktSWmZrcU5UQmo5c21GMXJuMGlDN05XN2lZNm1GRko4eGJiZHhvcGlaaTNNTkNa?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-10T17:47:30.000Z",
-          "score": 6,
-          "level": "possible",
-          "why": [
-            "replaces",
-            "blast"
-          ]
-        },
-        {
-          "title": "FURIA overcome Spirit to make Major semi-finals",
-          "url": "https://www.hltv.org/news/46231/furia-overcome-spirit-to-make-major-semi-finals",
-          "source": "HLTV news",
-          "published": "2026-12-11T16:21:00.000Z",
+          "title": "FURIA Beat Spirit 2:1 to Reach PGL Major Singapore 2026 Semifinals",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWUdDVHRiTzlxTWVRSkk1VWRlb3JHOTFLVDAzVnhjcTdYcTN5WncyZi13Z1VmMHZvTXJEd2pnSk1rWk9wME81bHVKWE0wQ21NTWVYem9SOG8yczJTV3dNZlhpZWdQcW1fa3A4YTdLZWxOMHN2SG5rRXhsT3RNOGFmRVZBMGFOT0pTWGdUeVlMQ3pIZ0tvQ2R5M214NkZQRl84NW9FQU1BckQ5OGVzcld3?oc=5",
+          "source": "Google News: CS2 (EGamersWorld)",
+          "published": "2026-12-11T16:46:52.000Z",
           "score": 5,
           "level": null,
           "why": [
-            "donk*",
             "spirit",
-            "furia"
+            "furia",
+            "pgl"
           ]
         },
         {
@@ -219,27 +110,15 @@
           ]
         },
         {
-          "title": "Aleksib: \"I feel happy for makazze, I know it's slightly personal and I think the NAVI Junior guys feel it as well\"",
-          "url": "https://www.hltv.org/news/46226/aleksib-i-feel-happy-for-makazze-i-know-its-slightly-personal-and-i-think-the-navi-junior-guys-feel-it-as-well",
-          "source": "HLTV news",
-          "published": "2026-12-10T19:59:00.000Z",
-          "score": 5,
-          "level": null,
-          "why": [
-            "aleksib",
-            "navi"
-          ]
-        },
-        {
-          "title": "mezii: \"The way we lost the last couple tournaments is not on the IGL or just one guy\"",
-          "url": "https://www.hltv.org/news/46229/mezii-the-way-we-lost-the-last-couple-tournaments-is-not-on-the-igl-or-just-one-guy",
-          "source": "HLTV news",
-          "published": "2026-12-11T17:04:00.000Z",
+          "title": "IEM Rio 2027 Confirmed for May with $1mn pool",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNzZRSHJ4R0ZPTUtmQTFDVzFTOGl2c0k4WF9YWDlkTDJNR2Zuc2VfZXdLSkJGbUpPajdVVE5USGZwaXJlaFpnY3FJUms0bFFrQzd3T0xxNEp5SVhjRjg1YXZHcWs4aFRpcC1uSzFRS2loOHBISTU1OWlsN2wtUWhGUHpPMUc4bGhO?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-11T15:13:14.000Z",
           "score": 4,
           "level": null,
           "why": [
-            "the last",
-            "vitality*"
+            "confirmed",
+            "iem"
           ]
         },
         {
@@ -255,10 +134,34 @@
           ]
         },
         {
+          "title": "Betting ban prompts BLAST Open to move from Rio de Janeiro to Malta",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbE52ZFZGTDBJN3RVeEtsXzVLTC1WeVJiLXpKNGIxeUgxQWFvTG9kdDNnaXVlcDVSZlR3a2RsZGFSN1BJV3F1VW1UNlVXYlNHX0YwOGVzNzBmTmtGV2FmMmhNQUFoY3oySks5WFY1N2V4S3otZG1RUkFkb01XWmFpLW5LdWdIbEpEbjl6dFRYVDVNUmVlVFdKXzU3RWRIZEZpbURtRHg3bUt5MzQtWm50QXpYazNPOWM4aUhr?oc=5",
+          "source": "Google News: CS2 (iGaming Brazil)",
+          "published": "2026-12-11T18:05:07.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "ban",
+            "blast",
+            "-betting"
+          ]
+        },
+        {
+          "title": "apEX after Vitality’s Major exit: “I didn’t call well”",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnOG9BMTJYbkZIeFdFN2dvb0VrZF9Od2xReVhTOEpLQWxXVFF0Q3hXZERkcnF0eGhLc2p6ZGJaaGtKbFY2VVZKUmY0MTBZeDlYU1RaaXRKRU04TmhyeG45UzdPcFUxWkdqbTl5VkQ0VVI1YTMwbTEwc2VB?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-11T16:40:58.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "vitality"
+          ]
+        },
+        {
           "title": "The One and FURIA round out the Top 4 at the CS2 Singapore Major",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYXlXMXk4ZFdHdXplUEZTd3E5REh5UDIyaWRPSFF5b0ozUFpZbUtVVldHaWIzMkk1X1haS1V1bU9YajBfTGRzYTYxMThHRnN1cnhkcHo4X3VpWEY5TUVyUXg3cjQ3R0Q5RWtsaHlyeDNlZEE4SkoyeXM5UTN2OTRabTBWbldDSGxuQUZmNXNsdmdvTUdhVGxXMVhKTHlqMnVOQldhOVFmOWdLLUpLZHNBeVNyRWNfRjg?oc=5",
           "source": "Google News: CS2 (GosuGamers)",
-          "published": "2026-12-11T16:45:37.000Z",
+          "published": "2026-12-11T16:18:50.000Z",
           "score": 3,
           "level": null,
           "why": [
@@ -266,14 +169,25 @@
           ]
         },
         {
-          "title": "Rio de Janeiro to host IEM Brazil 2027",
-          "url": "https://www.hltv.org/news/46230/rio-de-janeiro-to-host-iem-brazil-2027",
-          "source": "HLTV news",
-          "published": "2026-12-11T15:04:00.000Z",
+          "title": "Counter-Strike 2: BLAST moves 2027 Premier Open from Rio to Malta",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80SDVuTGFDWE9DZ1RNSHd6SjlTQWQwbmlZeVIwRXJ1WW9mQXFOa25HNy1sTGRZMDlDbENCdFA0b2hVOG54blI4RjBmc3dWU1l3Smw3SHprWVQwX3ozX2YtRVZsUmZFZzk2aFdPaktHbUZWVWtNSWJWZA?oc=5",
+          "source": "Google News: CS2 (games.gg)",
+          "published": "2026-12-11T14:29:12.000Z",
           "score": 3,
           "level": null,
           "why": [
-            "iem"
+            "blast"
+          ]
+        },
+        {
+          "title": "NAVI vs FUT lifts the Singapore Major peak to 963K",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94bU55ZVJwRjAtSGZoMV8xSjFaWFZjbW9HYmNZbXNCcDBRdGhrS1NYZVZ3UWthZFdGMjNaRTBFNFAzNUd0RFpQR2preHRQaHh0MFpCNWR5azNwTk1tT1J0R3pYQWpBNW9QQ01EU3ZWdkY2bDUxaHJYQVlFVQ?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-11T10:47:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "navi"
           ]
         }
       ]
@@ -299,30 +213,8 @@
     },
     {
       "scene": "Street Fighter",
-      "storyCount": 3,
+      "storyCount": 1,
       "stories": [
-        {
-          "title": "\"Tifa\" Joins \"Street Fighter 6\" on January 26, 2027! First-Ever Gameplay Trailer Unveiled",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT1dPU3M3LS1yMlB1dkktSGhOXzBTdzdWc3kzV3ZOa19uM21MR3EyalRWa2RlaE5xelRvY2NjRm5jYlptVXctOEEyQUxBUWFadFVXQ09fQjlHZktlVHNROFBPX21CWmxpdDBFTlRNR3UyeXNTVlAxZkhyajJVZkw2X3VR0gGCAUFVX3lxTE5PV09TczctLXIyUHV2SS1IaE5fMFN3N1ZzeTNXdk5rX24zbUxHcTJqVFZrZGVoTnF6VG9jY2NGbmNiWm1Vdy04QTJBTEFRYVp0VVdDT19COUdmS2VUc1E4UE9fbUJabGl0MEVOVE1HdTJ5c1NWUDFmSHJqMlVmTDZfdVE?oc=5",
-          "source": "Google News: Street Fighter (Saiga NAK)",
-          "published": "2026-12-11T02:22:02.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "joins"
-          ]
-        },
-        {
-          "title": "Street Fighter 6 - Official Tifa Character Gameplay Trailer | The Game Awards 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb29QLTBPV3VXbjBlRnZNM093ZjYweDE5cWJPbGRaLW54dzRIdHlHNDJmNVNCNDN6cHBaQV9uWE96cmJscnloMnNTWmE0ZlRONWR0VEt2aUVkb3RkWW5jSXg5UWd2RkJCQ1pNX2NXNXN1SzMyNXRURkoxc19uTU1uV3FaajBJWnJHeDhEb3JYUzFfQk1iTERPNEpMOXljeDZvVEZuZzhjMFU?oc=5",
-          "source": "Google News: Street Fighter (IGN)",
-          "published": "2026-12-11T01:13:51.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "official"
-          ]
-        },
         {
           "title": "Street Fighter 6 Tifa gameplay breakdown: High-speed rushdown, mixups, and setplay",
           "url": "https://esports.gg/guides/street-fighter-6/sf6-tifa-gameplay-breakdown/",
@@ -348,21 +240,6 @@
           "why": []
         }
       ]
-    },
-    {
-      "scene": "CoD",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "2027 Call of Duty League Kickoff Classic Prize Money & Points Breakdown",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNGhheGwtM082RjRjRUU0TVltYlJyWWVTS3BHb2x6cGlPOFZmZnBrbTNYOGNtUklYZnVrODBTX2t5YWlEWEgtcFVzdnNYUVN6YnJncV9MTlZZM2ZSaHR0bHRMRjFkV3c4LXNSQmtLZ2pIZXVScHh4ZFRBZWNPb1d3NVNNZmRKVm1JLVVVckh1ZHNxLWhzYU9IUEVMSXpKcThnVGFYVTRuTXlzMGVHQ2xpV2RpWGtTckRMY1FFTlV5NFF6VEg2SC1Ld2hndw?oc=5",
-          "source": "Google News: CoD (news.bet365.com)",
-          "published": "2026-12-10T20:47:12.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
     }
   ],
   "quiet": [
@@ -371,6 +248,8 @@
     "Classic Tetris",
     "Brood War",
     "Warcraft III",
+    "Tekken",
+    "CoD",
     "Quake",
     "Halo"
   ]

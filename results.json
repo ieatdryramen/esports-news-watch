@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2026-12-11T17:12:25.370Z",
+  "generatedAt": "2026-12-12T08:48:35.134Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1771906",
+      "scene": "legacyfgc",
+      "game": "Guilty Gear -Strive-",
+      "tournament": "The Jeekly 117",
+      "event": "Guilty Gear: Strive",
+      "entrants": 66,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-12T01:00:00.000Z",
+      "endAt": "2026-12-12T04:55:00.000Z",
+      "url": "https://www.start.gg/tournament/the-jeekly-117/event/guilty-gear-strive",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "ONi | RedIAmNot"
+        },
+        {
+          "placement": 2,
+          "name": "39 | *Insert*"
+        },
+        {
+          "placement": 3,
+          "name": "PleaseWipeMe"
+        },
+        {
+          "placement": 4,
+          "name": "Waynes Memes | JazzPanther"
+        },
+        {
+          "placement": 5,
+          "name": "satanbug"
+        },
+        {
+          "placement": 5,
+          "name": "totsubunger"
+        },
+        {
+          "placement": 7,
+          "name": "Casper"
+        },
+        {
+          "placement": 7,
+          "name": "GUINEOS | CHAINSAW NAN"
+        }
+      ]
+    },
     {
       "eventId": "1771786",
       "scene": "melee",
@@ -95,77 +142,17 @@
           "name": "Shine"
         }
       ]
-    },
-    {
-      "eventId": "1767398",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "TNS TEKKEN 8 #145",
-      "event": "Tekken 8",
-      "entrants": 168,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-09T01:00:00.000Z",
-      "endAt": "2026-12-09T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/tns-tekken-8-145/event/tekken-8",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "Kanme | Shadow 20z"
-        },
-        {
-          "placement": 2,
-          "name": "pling"
-        },
-        {
-          "placement": 3,
-          "name": "PAR | JoeCrush"
-        },
-        {
-          "placement": 4,
-          "name": "Fisherboat"
-        },
-        {
-          "placement": 5,
-          "name": "STG | N3RO"
-        },
-        {
-          "placement": 5,
-          "name": "HoG | Karlos98k"
-        },
-        {
-          "placement": 7,
-          "name": "LD | RTM | John3:16"
-        },
-        {
-          "placement": 7,
-          "name": "AB | | Hyde"
-        }
-      ]
     }
   ],
   "live": [],
   "upcoming": [
-    {
-      "eventId": "1731660",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "Makis Tournament #2",
-      "event": "[TEKKEN 8] Makis Tournament #2",
-      "entrants": 96,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-12T09:00:00.000Z",
-      "endAt": "2026-12-12T22:00:00.000Z",
-      "url": "https://www.start.gg/tournament/makis-tournament-2/event/tekken-8-makis-tournament-2"
-    },
     {
       "eventId": "1731475",
       "scene": "tekken",
       "game": "Tekken 8",
       "tournament": "Levels Tekken League Festival",
       "event": "Levels Festival",
-      "entrants": 96,
+      "entrants": 103,
       "online": false,
       "major": false,
       "startAt": "2026-12-12T10:00:00.000Z",
@@ -186,15 +173,28 @@
       "url": "https://www.start.gg/tournament/iron-tortellino-ii/event/iron-tortellino-ii"
     },
     {
+      "eventId": "1753329",
+      "scene": "streetfighter",
+      "game": "Street Fighter III: 3rd Strike",
+      "tournament": "COSMIC ZONE #11",
+      "event": "Side Event: Street Fighter III: 3rd Strike",
+      "entrants": 16,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-12T13:00:00.000Z",
+      "endAt": "2026-12-12T21:00:00.000Z",
+      "url": "https://www.start.gg/tournament/cosmic-zone-11/event/side-event-street-fighter-iii-3rd-strike"
+    },
+    {
       "eventId": "1726243",
       "scene": "melee",
       "game": "Super Smash Bros. Melee",
       "tournament": "New England Melee Arcadian 2026",
       "event": "Arcadian Singles",
-      "entrants": 84,
+      "entrants": 83,
       "online": false,
       "major": false,
-      "startAt": "2026-12-12T17:00:00.000Z",
+      "startAt": "2026-12-12T20:00:00.000Z",
       "endAt": "2026-12-13T04:00:00.000Z",
       "url": "https://www.start.gg/tournament/new-england-melee-arcadian-2026/event/arcadian-singles"
     },
@@ -204,7 +204,7 @@
       "game": "The King of Fighters XV",
       "tournament": "#1 Mini Camp SilvaGames - KOF XV",
       "event": "Torneio SilvaGames",
-      "entrants": 52,
+      "entrants": 54,
       "online": true,
       "major": false,
       "startAt": "2026-12-12T21:00:00.000Z",
