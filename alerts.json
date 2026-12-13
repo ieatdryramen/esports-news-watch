@@ -1,6 +1,24 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-13T13:55:21.703Z",
+      "level": "possible",
+      "scene": "Dota",
+      "title": "Team Yandex await foe at DreamLeague Season 30 grand final",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSVEyVkQtckpPbE1VSHNFdnh1SDF0bGlKMFduTUh5Ql9saXlfdXBqZlZYLVAzallMNjJHbXY1U2ZpNGRBWDBhdm1Ncm42ajlZWGRSdGhVYTI2cWN3M2tQbkd6RUQyWGNxelFnek9PbDBWWUlTdHhpMS00d1VxUGVGT2VaUkU2Q1JTLURPTmlZS05sMTUxOUtqYTRNbw?oc=5",
+      "source": "Google News: Dota (Field Level Media)",
+      "outlets": [
+        "Field Level Media"
+      ],
+      "score": 5,
+      "why": [
+        "grand final",
+        "dreamleague"
+      ],
+      "summary": "",
+      "published": "2026-12-13T09:11:15.000Z"
+    },
+    {
       "alertedAt": "2026-12-11T17:12:25.370Z",
       "level": "breaking",
       "scene": "Dota",
@@ -55,26 +73,6 @@
       ],
       "summary": "The fan theory that NetherRealm Studios abandoned Mortal Kombat 1 to work on the Injustice series was confirmed during The Game Awards ceremony.",
       "published": "2026-12-11T12:28:33.000Z"
-    },
-    {
-      "alertedAt": "2026-12-11T01:45:38.936Z",
-      "level": "possible",
-      "scene": "CS2",
-      "title": "BLAST Leaves Rio for Gambling Hub Malta Before Brazil Decides on Betting Ban",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lVDJBY2R2QnRRVVRvUWF0WGtKSGhQMUlpVXFpZzd5QXJFNTB1NXVwS3hwc2NDdkwtckprTEhyMVFrMUpQSV8wbnpTS1dUZmx5WktwaHNoZjgxZVJsaGFBOUpSOXFsc2NkZHVTcF9YNmVOT0Q2LWhLQQ?oc=5",
-      "source": "Google News: CS2 (The Esports Advocate)",
-      "outlets": [
-        "The Esports Advocate"
-      ],
-      "score": 6,
-      "why": [
-        "ban",
-        "leaves",
-        "blast",
-        "-betting"
-      ],
-      "summary": "",
-      "published": "2026-12-10T21:20:59.000Z"
     }
   ]
 }

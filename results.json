@@ -1,7 +1,148 @@
 {
-  "generatedAt": "2026-12-13T00:39:49.530Z",
+  "generatedAt": "2026-12-13T13:55:21.703Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1730922",
+      "scene": "legacyfgc",
+      "game": "Guilty Gear -Strive-",
+      "tournament": "SoCal Colosseum Clash #36",
+      "event": "GUILTY GEAR -STRIVE-",
+      "entrants": 71,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-13T01:00:00.000Z",
+      "endAt": "2026-12-13T07:59:00.000Z",
+      "url": "https://www.start.gg/tournament/socal-colosseum-clash-36/event/guilty-gear-strive",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "THELANDOFBUMS | FishyFishy"
+        },
+        {
+          "placement": 2,
+          "name": "ICDS"
+        },
+        {
+          "placement": 3,
+          "name": "Uwabami"
+        },
+        {
+          "placement": 4,
+          "name": "CHD | QueenKoa"
+        },
+        {
+          "placement": 5,
+          "name": "Aloa"
+        },
+        {
+          "placement": 5,
+          "name": "+edge | Lēʻahi"
+        },
+        {
+          "placement": 7,
+          "name": "SCS | AshAshAshAsh"
+        },
+        {
+          "placement": 7,
+          "name": "+edge | hopeful romantic"
+        }
+      ]
+    },
+    {
+      "eventId": "1726243",
+      "scene": "melee",
+      "game": "Super Smash Bros. Melee",
+      "tournament": "New England Melee Arcadian 2026",
+      "event": "Arcadian Singles",
+      "entrants": 83,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-12T20:00:00.000Z",
+      "endAt": "2026-12-13T04:00:00.000Z",
+      "url": "https://www.start.gg/tournament/new-england-melee-arcadian-2026/event/arcadian-singles",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "hc | Coolslice"
+        },
+        {
+          "placement": 2,
+          "name": "BINGHI"
+        },
+        {
+          "placement": 3,
+          "name": "hc | Good1ife"
+        },
+        {
+          "placement": 4,
+          "name": "cruor"
+        },
+        {
+          "placement": 5,
+          "name": "Deadstock"
+        },
+        {
+          "placement": 5,
+          "name": "Ant"
+        },
+        {
+          "placement": 7,
+          "name": "MEAT"
+        },
+        {
+          "placement": 7,
+          "name": "bonn eSports | Lati"
+        }
+      ]
+    },
+    {
+      "eventId": "1771412",
+      "scene": "legacyfgc",
+      "game": "The King of Fighters XV",
+      "tournament": "#1 Mini Camp SilvaGames - KOF XV",
+      "event": "Torneio SilvaGames",
+      "entrants": 64,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-12T21:00:00.000Z",
+      "endAt": "2026-12-13T01:00:00.000Z",
+      "url": "https://www.start.gg/tournament/1-mini-camp-silvagames-kof-xv/event/torneio-silvagames",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Alexkidd"
+        },
+        {
+          "placement": 2,
+          "name": "FKang"
+        },
+        {
+          "placement": 3,
+          "name": "Komitê | Laerte"
+        },
+        {
+          "placement": 4,
+          "name": "Silva Games | RUAN BAHIA"
+        },
+        {
+          "placement": 5,
+          "name": "SilvaGames | KBECINHA"
+        },
+        {
+          "placement": 5,
+          "name": "Soviético"
+        },
+        {
+          "placement": 7,
+          "name": "Komitê | Nilosharex"
+        },
+        {
+          "placement": 7,
+          "name": "Komitê | RaT3x"
+        }
+      ]
+    },
     {
       "eventId": "1731660",
       "scene": "tekken",
@@ -236,57 +377,37 @@
           "name": "GUINEOS | CHAINSAW NAN"
         }
       ]
-    },
-    {
-      "eventId": "1768090",
-      "scene": "streetfighter",
-      "game": "Street Fighter 6",
-      "tournament": "TNS Street Fighter 6 #176",
-      "event": "Street Fighter 6",
-      "entrants": 205,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-10T01:00:00.000Z",
-      "endAt": "2026-12-10T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/tns-street-fighter-6-176/event/street-fighter-6",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "Azan"
-        },
-        {
-          "placement": 2,
-          "name": "Punk"
-        },
-        {
-          "placement": 3,
-          "name": "SR NuckleDu"
-        },
-        {
-          "placement": 4,
-          "name": "Ferreras"
-        },
-        {
-          "placement": 5,
-          "name": "EVG | La_grasa01"
-        },
-        {
-          "placement": 5,
-          "name": "CR | Dual Kevin"
-        },
-        {
-          "placement": 7,
-          "name": "Squall"
-        },
-        {
-          "placement": 7,
-          "name": "Shine"
-        }
-      ]
     }
   ],
   "live": [],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "eventId": "1740399",
+      "scene": "melee",
+      "game": "Super Smash Bros. Melee",
+      "tournament": "SUPER DED! Night of the Living DED #16",
+      "event": "Melee Singles",
+      "entrants": 74,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-19T23:00:00.000Z",
+      "endAt": "2026-12-20T04:58:00.000Z",
+      "url": "https://www.start.gg/tournament/super-ded-night-of-the-living-ded-16/event/melee-singles"
+    },
+    {
+      "eventId": "1744798",
+      "scene": "streetfighter",
+      "game": "Street Fighter 6",
+      "tournament": "Hi-tech SF6 #01",
+      "event": "12/20 Sun. Hi-tech SF6 1v1",
+      "entrants": 146,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-20T02:00:00.000Z",
+      "endAt": "2026-12-20T11:00:00.000Z",
+      "url": "https://www.start.gg/tournament/hi-tech-sf6-01/event/12-20-sun-hi-tech-sf6-1v1"
+    }
+  ],
   "games": {
     "Super Smash Bros. Melee": [
       {
