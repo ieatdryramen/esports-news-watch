@@ -1,47 +1,28 @@
 {
-  "generatedAt": "2026-12-13T00:40:06.142Z",
+  "generatedAt": "2026-12-13T13:55:41.134Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Tokon",
-      "storyCount": 4,
+      "storyCount": 2,
       "stories": [
         {
-          "title": "Marvel Tokon To Add Dr. Doom and Carnage Skins as DLC Next Week",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15eG1aVk9NNzdOMGxIeU9MUExHQmgzVFpLcG5fMmkxb2h1dXN0Vk5lbHJRZkNRdlJGc3I2TVd5dWVaaU5oVWJDTE5nYUxoUnkxWTFSdmtSLWN3UnA0WllpS3RXQk5LaThOU0lsMHEyTHlpZ25yekJQd2J3X3dtZw?oc=5",
-          "source": "Google News: Tokon (Wisevoter)",
-          "published": "2026-12-12T03:15:00.000Z",
-          "score": 4,
-          "level": null,
+          "title": "Marvel Tokon: Fighting Souls Revealed 'Phoenix Cyclops' as DLC!",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU1FZa3I4WkFTMjAycEZ6YzFZWThkOWlyUllxOXh0Uzc4RjMtSGFUQ3lpaEFXUmRJX1FWbTNrVVFvdTllTWdTYUx3S3IydWI1WTJQV0Q2WnlvbFA2UGIwOHZjeFBfUVpMRi15N2ZBUjNlNnN5VGdPS0FFV1VrcVZWQ0pTZVI1alkwMmdWLUc5WUtLQjN3N2ZGTFFNQ1pKRmNkcWZN?oc=5",
+          "source": "Google News: Tokon (TechJuice)",
+          "published": "2026-12-12T17:20:16.000Z",
+          "score": 6,
+          "level": "possible",
           "why": [
+            "revealed",
             "dlc"
-          ]
-        },
-        {
-          "title": "Marvel Tokon: Fighting Souls Wins Best Fighting Game at The Game Awards",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUU9DRi1mZDBzTWZsempDelNyVTg1MnAwdmxhOEMzYWpZOHZWVDIzckRaQU91Y3A4aFh0LThLaU1yYW5VTGVyYnZtQ0RpcXltUnpNbHZqNWMxR2NzX2k1WFVpZFZZSXd3SkR0UHFJd1hUZkhJcXF0QkNQZjE1Rlp3bllXcmpYYlFQSm1PV3V6Sm5aRDB6U1ZlQnZR?oc=5",
-          "source": "Google News: Tokon (Happy Gamer)",
-          "published": "2026-12-12T00:51:30.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "wins"
           ]
         },
         {
           "title": "Marvel Tokon: Fighting Souls Open Beta: Start Times, How to Play, and What's Included",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcm1BVlpKY0tSZWh5YTFaXzdiQWJmZnFjbjVSRGpvTFRpNjhQUVlKMGFUNkhaZXBjT1NScWdCeFMySGdRRWxyX0dFRE91WFIzQ1l3Q0JkV3l0WnpSV3ZPZFZyaGUtaFJBOVRCOHdncUJBdzBXeERralUtbGNrYXRIUkF4THlLOXRhR3EwckdEYnhpMXA2X2xXNE5qMWpXblJLeDhJYVhEM01COWs5N0pLQW5yRm4?oc=5",
           "source": "Google News: Tokon (Push Square)",
-          "published": "2026-12-12T08:30:45.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Dr. Doom and Carnage get new skins in Marvel Tokon: Fighting Souls",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iNEM5T0RIM2pmZUMyZGpZWk1zUlNlRXNubDBXYmNoTEFuWEhqYklmckVvU29VV2lKQV9FNFJsRVFUd1RwUDBNcTVicmZwZ3VmSktzSUpRMWtwZHM4LVM4OHQxT2VjSlZISUFoYUstd3NHRDktOG95RQ?oc=5",
-          "source": "Google News: Tokon (EventHubs)",
-          "published": "2026-12-12T02:41:12.000Z",
+          "published": "2026-12-12T21:49:10.000Z",
           "score": 1,
           "level": null,
           "why": []
