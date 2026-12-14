@@ -1,6 +1,45 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-14T04:54:03.795Z",
+      "level": "breaking",
+      "scene": "Dota",
+      "title": "Team Liquid Win DreamLeague Season 30: 3-2 Reverse Sweep Ends Team Yandex 20-Game Streak",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONjFFeWV2OGNFVm5BTFpPcUR6bi1tVG1WdW4xTEUxMkJ4b3pvX2hmUHVYekFXZjRQc0hrb3NaUWw5d3pISVFQRUx5NEQ0QWhGVm5DbzVWbHQ5dnpPeFNJcTd0X2lQVmQ1UkQtNVVrMHBDRUtORVZrY1ZYbG5nd0hxb0o2NEtMemZBSW1hVWZvbkVKbFZIZzdpSFpSRXBBbWRqZ2F6MTlJLUxCVF9aSWFLdlRlMk54eUxaUmFJ?oc=5",
+      "source": "Google News: Dota (stupidDOPE)",
+      "outlets": [
+        "stupidDOPE"
+      ],
+      "score": 9,
+      "why": [
+        "reverse sweep",
+        "team liquid",
+        "dreamleague"
+      ],
+      "summary": "",
+      "published": "2026-12-14T01:18:54.000Z"
+    },
+    {
+      "alertedAt": "2026-12-14T04:54:03.795Z",
+      "level": "breaking",
+      "scene": "Dota",
+      "title": "Team Liquid claims another title with Dota 2 DreamLeague Season 30 victory",
+      "url": "https://esports.gg/news/dota-2/team-liquid-wins-dota-2-dreamleague-season-30/",
+      "source": "esports.gg",
+      "outlets": [
+        "esports.gg"
+      ],
+      "score": 7,
+      "why": [
+        "grand final*",
+        "revealed*",
+        "team liquid",
+        "dreamleague"
+      ],
+      "summary": "Team Liquid revealed its most unexpected secret weapon to end Team Yandex’s massive winning streak and turn the tables in the DreamLeague Season 30 grand final.",
+      "published": "2026-12-14T00:37:20.000Z"
+    },
+    {
       "alertedAt": "2026-12-13T13:55:21.703Z",
       "level": "possible",
       "scene": "Dota",
@@ -17,62 +56,6 @@
       ],
       "summary": "",
       "published": "2026-12-13T09:11:15.000Z"
-    },
-    {
-      "alertedAt": "2026-12-11T17:12:25.370Z",
-      "level": "breaking",
-      "scene": "Dota",
-      "title": "Team Spirit’s Yatoro crowned Best Esports Athlete at The Game Awards 2026",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU0NVSEtLVFFUcFFzV0w1VDVBdTZvOXpEUEkyOGtCS0dZTnUteUdSM2wyWUEtcXdWYklRMW03VzZSdnhHNkprY2lNcWduSHl2RmNEY1owN3lTTkp5TWwxSDhqTUlRNUt3S0xsemxqWnppRXV0eHBCSGZJWndNREtGS3JZcjdXQ3cwYmJGcjVERUtOcEFoVzNhOTBrQUtndw?oc=5",
-      "source": "Google News: Dota (Esports.gg)",
-      "outlets": [
-        "Esports.gg"
-      ],
-      "score": 9,
-      "why": [
-        "crowned",
-        "team spirit",
-        "yatoro"
-      ],
-      "summary": "",
-      "published": "2026-12-11T13:29:27.000Z"
-    },
-    {
-      "alertedAt": "2026-12-11T17:12:25.370Z",
-      "level": "possible",
-      "scene": "CS2",
-      "title": "Vitality Wins Best Esports Team Award at TGA 2026",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYzZWVW1lRmdGbUxReUN5MHdEMmthUnlQSm45Sk00Z2R0ODMzSURjYVY3bk9UNUJvVEZfQnVhMmhvUVZ1SVFRYUswUHBqV0E5cDZZTlk3YXNPemZfMHQ2UFAwdmlMdy1MeE1kaWZUbFZyUGVZaW4wMnBlYjhQWEZCZjlHN2V5ZGpmUS11WVB3?oc=5",
-      "source": "Google News: CS2 (Skin.Club Community)",
-      "outlets": [
-        "Skin.Club Community"
-      ],
-      "score": 6,
-      "why": [
-        "wins",
-        "vitality"
-      ],
-      "summary": "",
-      "published": "2026-12-11T14:15:08.000Z"
-    },
-    {
-      "alertedAt": "2026-12-11T17:12:25.370Z",
-      "level": "possible",
-      "scene": "Legacy FGC",
-      "title": "Injustice 3 revealed with release date and roster: Brutal superhero fights are back!",
-      "url": "https://esports.gg/guides/fgc/injustice-3-details-release-date/",
-      "source": "esports.gg",
-      "outlets": [
-        "esports.gg"
-      ],
-      "score": 5.5,
-      "why": [
-        "roster",
-        "revealed",
-        "confirmed*"
-      ],
-      "summary": "The fan theory that NetherRealm Studios abandoned Mortal Kombat 1 to work on the Injustice series was confirmed during The Game Awards ceremony.",
-      "published": "2026-12-11T12:28:33.000Z"
     }
   ]
 }

@@ -1,109 +1,162 @@
 {
-  "generatedAt": "2026-12-13T13:55:33.031Z",
+  "generatedAt": "2026-12-14T04:54:14.594Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 8,
+      "storyCount": 21,
       "stories": [
         {
-          "title": "NAVI and FURIA blaze past G2 and 1win to reach PGL CS2 Major Singapore 2026 Grand Final",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZW5Vb1JWekZjX2dzZkl3b3Vuanc3Tlc4Q3phRGxHa2NBSmRQNzlrOEEzdzRWcXZZcFJjSThGdTBDOUJyTkJKMHotUTBMV21WeXI0SXNxa0k2WDhUbGVrQ2dQbU9LYVVPZGpzM2FKUTNSd0JZaEUzTnZuLWMwWEtlTWNXY3UwMWQ2ZEdFQjRSUFZ5cTBWOF9OdDR3?oc=5",
+          "title": "FURIA crowned PGL Major Singapore champions with 3-1 victory over NAVI",
+          "url": "https://www.hltv.org/news/46243/furia-crowned-pgl-major-singapore-champions-with-3-1-victory-over-navi",
+          "source": "HLTV news",
+          "published": "2026-12-13T14:54:00.000Z",
+          "score": 13,
+          "level": "breaking",
+          "why": [
+            "champions",
+            "crowned",
+            "grand final*",
+            "navi",
+            "furia",
+            "pgl"
+          ]
+        },
+        {
+          "title": "PGL Major Singapore 2026 draws 2.31M live viewers as FURIA wins",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SQ1BkZGhvMGZlZnFjdHY5d25DNG9fUnpoUU1xbzZHXzFwTHFrZks5bTBtTGZaankwRzRJLUk4aWQtU0JHbV8wWFRxMmRGMFI1bGw2VU92ZHZZRGo1TndONkFkeko5YjI3TF9J?oc=5",
+          "source": "Google News: CS2 (Esports Charts)",
+          "published": "2026-12-13T16:01:21.000Z",
+          "score": 8,
+          "level": "breaking",
+          "why": [
+            "wins",
+            "furia",
+            "pgl"
+          ]
+        },
+        {
+          "title": "FURIA beat NAVI 3-1 to win PGL CS2 Major Singapore 2026 Grand Final behind molodoy",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNXpPMkZxM2x6bDk5dHpTNVJ0UHF3QURqVVlsUFFURVhqdkVuNkg0SXozUHFJRWlVaEd2ZV9naF9yc3o1aGJSWXVDbjNJT2YyTGE4ODUzWFRZRlZFYklVT214RWxpT19ORkxmcnpPS2tKWXBsSktyeG1PVWRITTl6RUNuUFd0amo4?oc=5",
           "source": "Google News: CS2 (Dot Esports)",
-          "published": "2026-12-13T06:56:00.000Z",
+          "published": "2026-12-13T18:09:00.000Z",
           "score": 7,
           "level": "breaking",
           "why": [
             "grand final",
             "navi",
-            "g2",
             "furia",
             "pgl",
             "cs2 major"
           ]
         },
         {
-          "title": "NAVI and FURIA Meet in the Singapore Major Grand Final",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04ekljTWFUM1lQUmJCeXN1dV91NzdZSU13SWhmd0g0YS1naThLUzFmOTNEM2Z6SW9iR18wTkxVSkRGcWhaZUh6ZmppWTJDOVdDRkhUUEpvX2tKb3ZZdngyTmtnVHNLX0ZpWG8yaUNfV2pJem1BX0VEbUx5S0Fzdw?oc=5",
-          "source": "Google News: CS2 (Happy Gamer)",
-          "published": "2026-12-13T06:05:53.000Z",
+          "title": "FURIA-NAVI final takes Singapore Major to third in CS viewership history",
+          "url": "https://www.hltv.org/news/46251/furia-navi-final-takes-singapore-major-to-third-in-cs-viewership-history",
+          "source": "HLTV news",
+          "published": "2026-12-13T18:06:00.000Z",
+          "score": 7,
+          "level": "breaking",
+          "why": [
+            "history",
+            "navi",
+            "furia"
+          ]
+        },
+        {
+          "title": "FURIA vs NAVI draws 2.32 million viewers, third most in CS history",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWHhqcGtxLVQzczNFdmNRYjFsSURna2k0czRMX2hTZTlmNWt2UkRaYWhxaE9hUjk2aG5JTTM0d05naHBUTmozQUprY2ZYcGRRalZoRDZ4WmVNR2ZVLW1oNDl6eUlBN19qYkh5WEQ2OTh6eUxZYk1DSnVMUngtMDJGTVdZUGZaS0dIZ2o5cEJxdw?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-13T17:32:51.000Z",
+          "score": 7,
+          "level": "breaking",
+          "why": [
+            "history",
+            "navi",
+            "furia"
+          ]
+        },
+        {
+          "title": "PGL Major Singapore grand final as it happened",
+          "url": "https://www.hltv.org/news/46240/pgl-major-singapore-grand-final-as-it-happened",
+          "source": "HLTV news",
+          "published": "2026-12-13T16:36:00.000Z",
           "score": 7,
           "level": "breaking",
           "why": [
             "grand final",
-            "navi",
-            "furia"
+            "navi*",
+            "furia*",
+            "pgl"
           ]
         },
         {
-          "title": "ESL keeps IEM Rio 2027 in Brazil after BLAST exit, expands arena playoff to eight teams",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNVVhOGIzdTg5YVNMV19MQ0k3Tm1xaEhrUjVXZ3liOHRHV2ZkdDVCdGh3WHI1aGc3Z3dZamEtR1NsZ0x4SjVRR1JRcDZIdVROdnRNYy1iU1pjX3E1blFhZnlSNmtKSjF0WThoaTVYTFlFVm9UNGdrSHpsMTZmSUlkdjJ0MldzaGZ6SVdrLUpEcnBlTEtFc0VmQlNuX3p3XzN0aUxId0dreDhlaXZhbUlQNFlPN0pjVUc0TVlSTlkwaWg?oc=5",
-          "source": "Google News: CS2 (Esports.net)",
-          "published": "2026-12-13T09:26:16.000Z",
+          "title": "PGL Major Singapore 2026 becomes third most-watched Counter-Strike event in history",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYnV4YUY4aE9Pc0FJajRESW04dlhpMDJSWTZoZndZbHZKbzlOS0FNYkxrckVhQkhybDU5aW4wdHdmckxHTi12c2ZmZi1hV3d1Nldib0p3N19DV243NVg0OS1HY0FsWGhtektpT3BSbnE0YlpULVBveHFoaWM1a0FMNjVjd1R3a01TYUJITTZsVXRWRW92LUxNTVhzclVYVVRQSWdKbnh2c1N1eGhRbG12dUwxVXhtOWRibllmMXdPdWxSZ0JEdFE?oc=5",
+          "source": "Google News: CS2 (Sheep Esports)",
+          "published": "2026-12-13T19:23:54.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "history",
+            "pgl"
+          ]
+        },
+        {
+          "title": "FURIA win PGL Major Singapore 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd2JuOXNpXzd0XzJvbGxqR0JRbk9saFhHcjExVDJSc3ZKZ3N3Um9xUEhMQVB1SUVoajVKMFhtYnZYb3pRZURHc3RDUFp0ck1mLUFSeFZteElLS0l1ZjREUjB2LWVYb2dLNS16Tk9kNTVYNmNpQ20xbkJKbVRFRW5VWmNpLTc?oc=5",
+          "source": "Google News: CS2 (Sheep Esports)",
+          "published": "2026-12-13T14:57:33.000Z",
           "score": 5,
           "level": null,
           "why": [
-            "iem",
-            "blast"
+            "furia",
+            "pgl"
           ]
         },
         {
-          "title": "NAVI vs. G2: CS2 Major semifinal score and result",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGtFbTJfalhqU0pZaE40cHRYTGlOMmpVZUMxcWdPbFlDbVdMaXQ0VTBtbzJ0aU1VcWdtS1VMdWlYcExsN1dDTnNNX1pSNldDQWFMM2JHSE1HMU5mNll6QVY1dmNOekVrRnZkNGxvN2ZhdzloWl8yV1BBX0lMNldWMkVmWE1YclBTc3c?oc=5",
-          "source": "Google News: CS2 (NeoTeo)",
-          "published": "2026-12-12T17:00:57.000Z",
-          "score": 5,
-          "level": null,
-          "why": [
-            "navi",
-            "g2",
-            "cs2 major"
-          ]
-        },
-        {
-          "title": "FURIA Sweep The One, Set Up Singapore Major Final vs NAVI",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTDF5ZGFHVGR5TXB6OF9PZFd4TUNhV3BIZE1NR0tja2pZSVpnM2hYVzRJWUlNMjFvSHQwS1U5NFNhNkVwUGV2elBmMmQzODhvZkZHNl9jZGtxdlh2TEJmckRES3BjVjRXQXUtUFhzU0I4UTFxM0FldWMwaUIzbjV3N3N6V25oWDlHOG1qRndqRURteEpwcGZXSG5OQU1xS3g5NWU5dHZXa3JpVjkydnFn?oc=5",
-          "source": "Google News: CS2 (EGamersWorld)",
-          "published": "2026-12-12T15:36:29.000Z",
-          "score": 5,
-          "level": null,
-          "why": [
-            "navi",
-            "furia"
-          ]
-        },
-        {
-          "title": "CS2 PGL Singapore Major Grand Final: NAVI vs FURIA Start Time, Prize Money and How to Watch",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeEpLVjhoUHdCdnFMdElmaXpSN0tTVGtPS180ZlNwdmF5YU9uOWpSTnp2NE1DNFF1bkU0b2JxendjZVhYWGU2VUd5VEdDaXBfUHppRzlReFpRYmc1c1lCSDExbXZPYXVHbmVoVFhJaktLUTdYLVJLbjJxN2ppT3NtNm9tLV9YbTNVUXZ1RENZLXdkeGRjcFpZMmFUWDU0ZkNJQXFYbjVmMlVfYURr?oc=5",
-          "source": "Google News: CS2 (stupidDOPE)",
-          "published": "2026-12-13T02:49:32.000Z",
+          "title": "FURIA win CS2 Singapore Major: All playoff battles, full results",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHhya3lzRjBKeUZObF9aQXF1OGp3V09wU29ndnU2TnRNYndzckdJUS1hak9Fb0g1ZXZtLWROM0N6VE84V2pybFRXWDU3eHNSV0FiMFpwVTBCc0pHZ1NFeWp1VzVENzhQeE1MRzladG1rdmhyaXJIUlFHTUV6MnUwc19idGxfY3E2dHRn?oc=5",
+          "source": "Google News: CS2 (Esports.gg)",
+          "published": "2026-12-13T21:28:47.000Z",
           "score": 3,
           "level": null,
           "why": [
-            "grand final",
-            "navi",
-            "furia",
-            "pgl",
-            "-how to watch"
+            "furia"
           ]
         },
         {
-          "title": "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHhya3lzRjBKeUZObF9aQXF1OGp3V09wU29ndnU2TnRNYndzckdJUS1hak9Fb0g1ZXZtLWROM0N6VE84V2pybFRXWDU3eHNSV0FiMFpwVTBCc0pHZ1NFeWp1VzVENzhQeE1MRzladG1rdmhyaXJIUlFHTUV6MnUwc19idGxfY3E2dHRn?oc=5",
-          "source": "Google News: CS2 (Esports.gg)",
-          "published": "2026-12-13T07:20:21.000Z",
-          "score": 1,
+          "title": "On the ground at PGL Major Singapore playoffs",
+          "url": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs",
+          "source": "HLTV news",
+          "published": "2026-12-13T20:00:00.000Z",
+          "score": 3,
           "level": null,
-          "why": []
+          "why": [
+            "pgl"
+          ]
         },
         {
-          "title": "Valve Confirms Counter-Strike 2 Content for 2027 Release Without Giving Details",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1acUVWMG54bFlQWks1WTRGYUdLeW5SMkRjWnlhUnFRMXczYmFNaDQ5WTY1ck80SGhjQlNNOFptdlpGc0xYZldTUmItWHM3b3RWbjBBT1dNMEFXbzQtUXM3Y0tEUWRsdXBBX0JSaGkzWWU5ODM1MlVNaUJLTFJQaFk?oc=5",
-          "source": "Google News: CS2 (Wisevoter)",
-          "published": "2026-12-13T06:55:00.000Z",
-          "score": 1,
+          "title": "History of Indian Counter-Strike: Timeline 2005 to 2019",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJR01iMDNERlNHd3IzVi1vekQzclhvRlBQbmFrdkxUN2RQNFhzbVppS3FJNzNDcDhjR1k5VmN2bjFfbnMtOHVKbGtUR2JJNG1wQnRpcXBsclkwWExsUDItMW9YRnpVekhwdFp6ZFdqT19RUU0?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-13T19:54:15.000Z",
+          "score": 3,
           "level": null,
-          "why": []
+          "why": [
+            "history"
+          ]
+        },
+        {
+          "title": "FURIA become the first Brazilian organization to win a Counter-Strike Major",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0VXZTRQeUUzSzJuazVBQmVtT29XM3lDS21qZnpOczVmWGRXdU5BMndaWkozbmNBXzVqcF9udTVueUFGREozamdPMXNpaDFsMzNoaVE1YUtVTkNueVBocE5hN1RLZGF5dkE3OS1tQTRyMkdWcUNmdzRkY1FBbDQ4a2R1VmN6OENpd0xOd2k3R2pEOGlfNkZ2dzZEQVg1M0oxY3hoRUtaQVotQUk3aktnYUNpdUtCMEhFNjBj?oc=5",
+          "source": "Google News: CS2 (Sheep Esports)",
+          "published": "2026-12-13T16:40:45.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "furia"
+          ]
         }
       ]
     },
@@ -112,65 +165,53 @@
       "storyCount": 4,
       "stories": [
         {
-          "title": "Team Yandex await foe at DreamLeague Season 30 grand final",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSVEyVkQtckpPbE1VSHNFdnh1SDF0bGlKMFduTUh5Ql9saXlfdXBqZlZYLVAzallMNjJHbXY1U2ZpNGRBWDBhdm1Ncm42ajlZWGRSdGhVYTI2cWN3M2tQbkd6RUQyWGNxelFnek9PbDBWWUlTdHhpMS00d1VxUGVGT2VaUkU2Q1JTLURPTmlZS05sMTUxOUtqYTRNbw?oc=5",
-          "source": "Google News: Dota (Field Level Media)",
-          "published": "2026-12-13T09:11:15.000Z",
-          "score": 5,
-          "level": "possible",
+          "title": "Team Liquid Win DreamLeague Season 30: 3-2 Reverse Sweep Ends Team Yandex 20-Game Streak",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONjFFeWV2OGNFVm5BTFpPcUR6bi1tVG1WdW4xTEUxMkJ4b3pvX2hmUHVYekFXZjRQc0hrb3NaUWw5d3pISVFQRUx5NEQ0QWhGVm5DbzVWbHQ5dnpPeFNJcTd0X2lQVmQ1UkQtNVVrMHBDRUtORVZrY1ZYbG5nd0hxb0o2NEtMemZBSW1hVWZvbkVKbFZIZzdpSFpSRXBBbWRqZ2F6MTlJLUxCVF9aSWFLdlRlMk54eUxaUmFJ?oc=5",
+          "source": "Google News: Dota (stupidDOPE)",
+          "published": "2026-12-14T01:18:54.000Z",
+          "score": 9,
+          "level": "breaking",
           "why": [
-            "grand final",
-            "dreamleague"
-          ]
-        },
-        {
-          "title": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOHVEWjJ5OHlXeEsxd2tWR3ZOTkJBR2NJdDN0VHBONE5acV9MSUNGNEl1YnZXanoyZVF6UjRVRXBQencwVmw5eFBpcXh5LU9CVGJkMk11VEM2Yi1xemRmWE5CbHBUNmlXWkEtcFlXUjNRRlVtczAxME1mZWw0YUpERloxS3dGV2VpUkFYOUNB?oc=5",
-          "source": "Google News: Dota (Decrypt)",
-          "published": "2026-12-12T21:14:00.000Z",
-          "score": 5,
-          "level": null,
-          "why": [
+            "reverse sweep",
             "team liquid",
             "dreamleague"
           ]
         },
         {
-          "title": "DreamLeague Season 30 Final Day Predictions: Who Will Take The Final Trophy Of 2026?",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTFdwQ2ViWlhyNkJsQmNzX1hVb2pSblBwUEZrZjVVR1dQcmZ3QmNKRWUyVzhTZlh1aWpILW1FamtZYXdCY3NoaUlxbzdOcll0U09wajVKRlNsSEVLZjhEanZKVWM1Tm5YY0pCWXdoSlYtaEstRHJLcVRscnBqODVqWEV4NTk5Ti03bGNlZV9IcjZ3LTZDbnB0VUZ2d1ZGRnNXanNFQ3ZtM0lfOWlGb1Nid0EzVFZfc1l1Tnc?oc=5",
-          "source": "Google News: Dota (Hotspawn)",
-          "published": "2026-12-13T03:46:34.000Z",
-          "score": 3,
-          "level": null,
+          "title": "Team Liquid claims another title with Dota 2 DreamLeague Season 30 victory",
+          "url": "https://esports.gg/news/dota-2/team-liquid-wins-dota-2-dreamleague-season-30/",
+          "source": "esports.gg",
+          "published": "2026-12-14T00:37:20.000Z",
+          "score": 7,
+          "level": "breaking",
           "why": [
+            "grand final*",
+            "revealed*",
+            "team liquid",
             "dreamleague"
           ]
         },
         {
-          "title": "Down To The Final Three: DreamLeague Season 30 Playoffs Day 4 Recap",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb3hkLUJpOEJUNUVvRHQwcHp6NXc5WWhHMjlPbjJsbE0xRDJjZEVXREN0S3VKc3JjNzZhd3MtTnRzN0xaWm44TzFJUUtnUjk1dFg0WFJXOVhTcy1SdmJUVTk4Mnl1UG5VSTFFX2xnTmpxMFFvS28tb290NUVUUndWZFJkU2tlam5Cc2wyZF9fblBlbnpHeUxSNm45MGZuWGlmNUR0dg?oc=5",
-          "source": "Google News: Dota (Hotspawn)",
-          "published": "2026-12-12T23:46:53.000Z",
+          "title": "The Game Awards 2026: LoL retakes Best Esports Game, Vitality and Yatoro also win",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mTUZ4eDNfQUhienVRaXc5cjJBd2FqX0pwT2J6bE1mVXY0b1lXX3BqVDNzSnh5M0lTS2RiU2FnSS1adWZnNmwtZGs3dGp5Y3Npa0dYWU16d0J6WTlReEtkQlp0em1mNDVQNVpWalpMNi1LZ1U?oc=5",
+          "source": "Google News: Dota (GINX TV)",
+          "published": "2026-12-13T08:20:20.000Z",
           "score": 3,
           "level": null,
           "why": [
-            "dreamleague"
+            "yatoro"
           ]
-        }
-      ]
-    },
-    {
-      "scene": "Tekken",
-      "storyCount": 1,
-      "stories": [
+        },
         {
-          "title": "TEKKEN World Tour 2026 Global Finals Heads to Singapore in January 2027",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeGRxWVJ5X3JfVmdXYnZKVUI4MC05akF0WUxHYkFKWVFvNTR5a0pvY0pjS1l2VHlqdkFzSGVDZ2ZjTVp2NFk4R2c1NS1adG1fU0lMSFRodGtiTE9xc1VjbmJIUnRtV1FKLWl0a25HSWNRb3JIV0FPNUNhdFZKb1dJX0FXemhSa3d4cUJ2bXFKbER5NnRG?oc=5",
-          "source": "Google News: Tekken (Happy Gamer)",
-          "published": "2026-12-13T00:53:43.000Z",
-          "score": 1,
+          "title": "TY - Liquid, December 13, 2026 - match stream, live broadcast - DL S30 - Dota 2",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN1ozcWF3a2xZb1RFUW1HaDhsc2NWWWdWUU05THhXZ1UySVBHSmh0R096TTRuMmFEYW1pU3FSZnpwakxHZGZndnJDNFpsS0xnQTJtWTBUZU1nNzhhWnZVSXlIZ1JPZVUyVnM2ZHNKb0ljUHdtWU96aVZ1eGFQOEx2a0xPTWVGaEhFNERoRWwyTkxhSEtvMlE?oc=5",
+          "source": "Google News: Dota (escorenews.com)",
+          "published": "2026-12-13T14:59:02.000Z",
+          "score": 0,
           "level": null,
-          "why": []
+          "why": [
+            "-stream"
+          ]
         }
       ]
     },
@@ -179,10 +220,27 @@
       "storyCount": 1,
       "stories": [
         {
-          "title": "Face-Off: Mortal Kombat 1's Best Character",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXZmT2FIc2dkUGg1TW1uVVh6WXdsTmowMFI5NzZCZjFNbXNMbzhIT3owd2tJNC1wZ0pKMG9VMGdlN0pMemN6ZXd4aXpNNjVMdjdYQV8tQ1AweTc5bTI4YVpuQmdycE9UMUhoZG5HaThicEgyanlHU1ZJdnlrTF9tU1E2QQ?oc=5",
-          "source": "Google News: Legacy FGC (IGN)",
-          "published": "2026-12-12T22:29:53.000Z",
+          "title": "Guilty Gear’s official account sets a Game Awards reveal for Strive’s next guest",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HR0d6RmdVSlktdmlDSFpYUzFjZVlPUmdDakFBbmJUTm9YLXU1SWstY1VzUEYxWlZDRDVwTEd6NlhzSldiZURr?oc=5",
+          "source": "Google News: Legacy FGC (Digg)",
+          "published": "2026-12-13T15:47:54.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "official"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "CoD",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Call of Duty League 2027 Kickoff Classic: Teams, Competitive Changes and the Road to Major 1",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXphREl2b1V0NnB0NURsQzNnb2QzeVRPU2VxSFI4QmVzbkh6UHdaTUNoWHA1WWFHQ21PVWVxcGtsT3V6OGI2Z3RUZkJldzhRZXB1T2pZWm1qVHFzRnlLWW5ZWlQxbHJlSzdMV3F3RmVCNzd4UkxYdzAxODMyWC1UdUdOc1E1dG9ERmlLNkNEQ0YzWDB4Um1FSF9GS1JjUWZsOFhRQnc4YmNoMG5xSEJTZFB5SzFTWDdSQnc?oc=5",
+          "source": "Google News: CoD (TheXboxHub)",
+          "published": "2026-12-13T12:32:18.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -198,7 +256,7 @@
     "Trackmania",
     "Warcraft III",
     "Street Fighter",
-    "CoD",
+    "Tekken",
     "Quake",
     "Halo"
   ]
