@@ -1,54 +1,7 @@
 {
-  "generatedAt": "2026-12-14T04:54:03.795Z",
+  "generatedAt": "2026-12-14T22:00:31.309Z",
   "source": "start.gg",
   "completed": [
-    {
-      "eventId": "1758868",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "KO Fight Night at NODWIN Gaming Arena",
-      "event": "Tekken 8 (PS5)",
-      "entrants": 128,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-12T06:30:00.000Z",
-      "endAt": "2026-12-13T14:30:00.000Z",
-      "url": "https://www.start.gg/tournament/ko-fight-night-at-nodwin-gaming-arena/event/tekken-8-ps5",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "DNA | Fardeen"
-        },
-        {
-          "placement": 2,
-          "name": "S8UL | Weak Akuma"
-        },
-        {
-          "placement": 3,
-          "name": "S8UL | SOUL"
-        },
-        {
-          "placement": 4,
-          "name": "Nakhlau | Afshan"
-        },
-        {
-          "placement": 5,
-          "name": "CelestraCore | Arsalan w"
-        },
-        {
-          "placement": 5,
-          "name": "S8UL | Arhaan"
-        },
-        {
-          "placement": 7,
-          "name": "CelestraCore | Yoshikiller719"
-        },
-        {
-          "placement": 7,
-          "name": "DNA | Mr. Khan"
-        }
-      ]
-    },
     {
       "eventId": "1730922",
       "scene": "legacyfgc",
@@ -447,7 +400,7 @@
       "game": "Street Fighter 6",
       "tournament": "Hi-tech SF6 #01",
       "event": "12/20 Sun. Hi-tech SF6 1v1",
-      "entrants": 147,
+      "entrants": 142,
       "online": false,
       "major": false,
       "startAt": "2026-12-20T02:00:00.000Z",
