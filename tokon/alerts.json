@@ -1,3 +1,22 @@
 {
-  "alerts": []
+  "alerts": [
+    {
+      "alertedAt": "2026-12-14T22:00:50.926Z",
+      "level": "possible",
+      "scene": "Marvel Tokon",
+      "title": "Marvel Tokon: Fighting Souls December 14 update patch notes",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZZHZ6TDBnLW9SUlN1M0pUdFZfNXAzWHl5NERYQ0lsRURZUFBWUUZHdEYyeWRWU3hjajBYM3VpVmo0SHczU3JENDI5aW84MFZOOVhFdlZkd21aZFhQcXFQNEdSM0RxbU9FNUcyWGtqb3I3NlE2eWY1OXJjeTdMekU?oc=5",
+      "source": "Google News: Tokon (EventHubs)",
+      "outlets": [
+        "EventHubs"
+      ],
+      "score": 5,
+      "why": [
+        "update",
+        "patch notes"
+      ],
+      "summary": "",
+      "published": "2026-12-14T17:27:24.000Z"
+    }
+  ]
 }
