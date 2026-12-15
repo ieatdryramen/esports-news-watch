@@ -1,42 +1,16 @@
 {
-  "generatedAt": "2026-12-14T22:00:52.749Z",
+  "generatedAt": "2026-12-15T15:59:31.528Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Tokon",
-      "storyCount": 7,
+      "storyCount": 3,
       "stories": [
         {
-          "title": "MARVEL Tōkon: Fighting Souls Update Adds Carnage and Doctor Doom Costumes, Holiday Event, and Extensive Balance Changes",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFFQUVRqUG9qeTJJMlZ3VE1QWWI1QmxseFp0Z3JIOEtKQWk1a0ZvNEtNVm1KYk01alRuSGwtVExTX1lNNG9DTVpZZHVtUmtKYjhFZlFFVTlMT3c3U29WYTY2Q2paS0lLVUw1T2VzeGY1Vlk5dGhMRlFVQ0QzUDZjZkV4VXIyX2hDNnY2OTZjZHl5enJtbXljdmd5TDBqc2tTOEl3?oc=5",
-          "source": "Google News: Tokon (Noisy Pixel)",
-          "published": "2026-12-14T14:01:22.000Z",
-          "score": 7,
-          "level": "breaking",
-          "why": [
-            "update",
-            "balance",
-            "balance changes"
-          ]
-        },
-        {
           "title": "MARVEL Tōkon massive update: Patch notes, Doctor Doom and Carnage costumes",
-          "url": "https://esports.gg/guides/fgc/marvel-tokon-dec-2026-update-doom-carnage-skins/",
-          "source": "esports.gg",
-          "published": "2026-12-14T14:32:36.000Z",
-          "score": 6.5,
-          "level": "possible",
-          "why": [
-            "update",
-            "patch notes",
-            "dlc*"
-          ]
-        },
-        {
-          "title": "Marvel Tokon: Fighting Souls December 14 update patch notes",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZZHZ6TDBnLW9SUlN1M0pUdFZfNXAzWHl5NERYQ0lsRURZUFBWUUZHdEYyeWRWU3hjajBYM3VpVmo0SHczU3JENDI5aW84MFZOOVhFdlZkd21aZFhQcXFQNEdSM0RxbU9FNUcyWGtqb3I3NlE2eWY1OXJjeTdMekU?oc=5",
-          "source": "Google News: Tokon (EventHubs)",
-          "published": "2026-12-14T17:27:24.000Z",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdHlRSUlvUVNwSF9pMWdoRFZKQ2Rha2FmSVlNNTMwWVJ5bEV4QVBxNU16bVpLR3NxZ0tfSGlXRFk1OGV6eEQyZ3dZdlIzUkRKTGg3SXNKMDJmUWhoTUpudHFTZWZOWnBhOVpVM0xUTjhHQlJxa1dDX2F5MElkaUY5S3lTeW0?oc=5",
+          "source": "Google News: Tokon (Esports.gg)",
+          "published": "2026-12-15T00:59:29.000Z",
           "score": 5,
           "level": "possible",
           "why": [
@@ -45,47 +19,22 @@
           ]
         },
         {
-          "title": "2026's Best PS5 Fighting Game Gets a Big Update Before Avengers: Doomsday",
-          "url": "https://www.pushsquare.com/news/2026/12/2026s-best-ps5-fighting-game-gets-a-big-update-before-avengers-doomsday",
-          "source": "Push Square",
-          "published": "2026-12-14T15:30:00.000Z",
-          "score": 4.5,
-          "level": null,
+          "title": "Marvel Tōkon: Fighting Souls Releases December 14 Update and Patch Notes",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUzQzLVRnVjZrLWQwUEdzanlROUIxX2sySXdnVnlYQS1NaXpqVW1uSHpXVVN3MmlJTExBdkZmN2dMOEU2ekJxeWdyMkdEWjJQMVQ0OWExWkx4QnpuRDNZRDl4YTF1SEhkczJIM2h4UlRtMURvOXRXUm4tUWVfUXNLZUhBVnNYZGpUckF2WUpnbW5kdHRvVjM1enBn?oc=5",
+          "source": "Google News: Tokon (Final Weapon)",
+          "published": "2026-12-14T19:29:19.000Z",
+          "score": 5,
+          "level": "possible",
           "why": [
             "update",
-            "balance*",
-            "balance changes*"
+            "patch notes"
           ]
         },
         {
-          "title": "Patch Update - 14 December 2026",
-          "url": "https://store.steampowered.com/news/app/3787240/view/701035659504125613",
-          "source": "Steam: Marvel Tokon (official news + patch notes)",
-          "published": "2026-12-14T07:59:34.000Z",
-          "score": 4.5,
-          "level": null,
-          "why": [
-            "update",
-            "balance*",
-            "dlc*"
-          ]
-        },
-        {
-          "title": "Marvel Tokon wins the Best Fighting Game award for 2026 at The Game Awards",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSm9CX1BwMzRLaGFQcjhObXMtVlg5SmY3NkdySjFEclhYYkNkU2FKTDFLTEFKZGw3NFc2VEU2OVhudS11RUVmMFlma09GT01TbnF0aWVicVFmZE9fRGNmRkk2WFA4SlVkdGMwTkhETXZBY1FhUDh6X0lvU29GamxtLTMybkExMlNPSWN3VzhzR3RPQmxpVW9wU1lHSDJ6ckpHRkxUYlV4UUtpYXJNdXdMenVn?oc=5",
-          "source": "Google News: Tokon (Foro3D)",
-          "published": "2026-12-14T08:46:48.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "wins"
-          ]
-        },
-        {
-          "title": "Marvel Tokon Fighting Souls December Update Adds Room Customization and Fighter Adjustments",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbGZDSGN1ZkIwcXZ6MmNUdHVlNTZTaUVCYUdUNjVXTXZLODlRdnF2OXgycVlFcDBPdWdZc3p1dzhKX3QzSS1iRTMySDJ5QVNya1VETXdkbl9nRWFfM3lLMmtLdUtPUVJVTkh1b0NDdVdjY3FGcFJ3Tjh3RWhKSU5VMXlPWkRYWFVh?oc=5",
-          "source": "Google News: Tokon (TwistedVoxel)",
-          "published": "2026-12-14T08:53:37.000Z",
+          "title": "Marvel Tōkon: Fighting Souls Update Adds New Costumes and Balancing Changes",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUWRyNHpaVjk0alNRWTI1bWk1ZEo2RFVSbjIyRGsxd1ZJbFJWcDdwYVZseXhOT3YwT2lqMFNxWFFhc2doU3Q4QWg1cGR0Ql9oSEpwTUxXNkFZLVZmRnFJNUxBZlFhRFViSWhVVzF6ZFBhd3RZZXp6YV9jejlKRnpvd05XMU8ybjQ1dEEtcUdSQXJJV0NLY2ZpYUlQUlp3dw?oc=5",
+          "source": "Google News: Tokon (GamingBolt)",
+          "published": "2026-12-15T12:53:22.000Z",
           "score": 2,
           "level": null,
           "why": [
