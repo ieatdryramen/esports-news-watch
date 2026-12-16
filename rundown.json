@@ -1,34 +1,21 @@
 {
-  "generatedAt": "2026-12-16T07:40:40.962Z",
+  "generatedAt": "2026-12-16T18:24:25.646Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 11,
+      "storyCount": 12,
       "stories": [
         {
-          "title": "21-year-old Kazakhstani esports player wins PGL Major Singapore 2026 Counter-Strike 2 tournament",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTlkwWUN1WFY5MVhFb1hWVDgteEo4cERwS3l2eFRES2dCbUlVaXhwREhrczl4dVpaZnNKaDE4MWlzVWVncTkzWEZGV3lTN0w2RGJTNTlIX3NUVEpPOTNyR3dSZGtGQXJVVGZqVGNWdXlVMnI1ZXNJSEVka2RPaWk4V0RWejZyLVlydV9oY3MwM3BaeS1nVU9lSEZEeG5MaWV0bnFHa2hwa3hoYkRRaElyNEVfaEllMFFFUnF2Mk1LcS1VeG9wZlloSGFrcXJvZm8?oc=5",
-          "source": "Google News: CS2 (Zamin.uz)",
-          "published": "2026-12-15T09:54:00.000Z",
-          "score": 6,
-          "level": "possible",
+          "title": "HLTV Conference returns during Awards weekend tackling the CS economy and match-fixing",
+          "url": "https://www.hltv.org/news/46263/hltv-conference-returns-during-awards-weekend-tackling-the-cs-economy-and-match-fixing",
+          "source": "HLTV news",
+          "published": "2026-12-16T13:55:00.000Z",
+          "score": 8,
+          "level": "breaking",
           "why": [
-            "wins",
-            "pgl"
-          ]
-        },
-        {
-          "title": "NAVI return to the HLTV top 5 after PGL Major Singapore final",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdXlvc003OEtFdGhpVWFYX3pjM0lZTVBxT2FsVFgzYWZDcFNqRmpzNGhlQkpyZnRYeDJRT0hwRnlzS2QyR1k5SDRyckZMbERYdmRNSFpXWFlBVldScWFRLUVWdjI4YnJGY21uX1ZsV282WlZBMzFzeXVDNXJ1OWxzVm5fRmZMaTQ2VVBUQTk2WEFTeXpzZnVUVNIBoAFBVV95cUxOOVZ1eGpVaTZQN3hoWldQXzVKNzU3eXF2c0F0NTJIYWd2MmZnMHUyUFROZmhUOC1heDRiMTdjai12NkJsc2RFVElDMV9yLWt4bldVSWs3TTZYRTNCQWxxSGZ2S3FaZTZVbDBFall6ZTd5LXdIaVc2V0U3UzN5UldpUDlBc1RsQ2xmaWRuU1dKeTh2dWhoMlVLTThSZnUzVnVO?oc=5",
-          "source": "Google News: CS2 (Players)",
-          "published": "2026-12-15T08:46:29.000Z",
-          "score": 6,
-          "level": "possible",
-          "why": [
-            "return",
-            "navi",
-            "pgl"
+            "match-fixing",
+            "returns"
           ]
         },
         {
@@ -40,6 +27,18 @@
           "level": "possible",
           "why": [
             "won",
+            "furia"
+          ]
+        },
+        {
+          "title": "FURIA break 10-year-old Major record for pistol rounds",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQUM1dm8yU0VTOFl4UzFKeEZSUUhyd0tHTmxaYTBTY096S291RnNyTlFYVVJkTUNQY1FFcVVBUFFVWC0yOHBlelBHZzZ2cTl3Q3lGYXZLQWJRLTJKZlJxbGNLUGFvay1za2xnN3pZUnVSRjA1Q3cyNnZvUUh5M3ZnSl8zTXdJUmdrYnVmVFQxdEQtOEdjR0xGaDVRU1Baem8?oc=5",
+          "source": "Google News: CS2 (Sheep Esports)",
+          "published": "2026-12-16T05:00:28.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "record",
             "furia"
           ]
         },
@@ -57,27 +56,79 @@
           ]
         },
         {
-          "title": "Sources: b1t, w0nderful and makazze commit future to NAVI",
-          "url": "https://www.hltv.org/news/46261/sources-b1t-w0nderful-and-makazze-commit-future-to-navi",
+          "title": "SINNERS bench kisserek; open to discussing options for team",
+          "url": "https://www.hltv.org/news/46262/sinners-bench-kisserek-open-to-discussing-options-for-team",
           "source": "HLTV news",
-          "published": "2026-12-15T14:56:00.000Z",
-          "score": 5,
+          "published": "2026-12-16T09:33:00.000Z",
+          "score": 4,
           "level": null,
           "why": [
-            "b1t",
-            "navi"
+            "bench"
           ]
         },
         {
-          "title": "G2 gain the most from the Major in Valve's VRS",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3YkVXQTNYMkpHZjhMT080ZENvYjJLOWZCaG5fV3ZFOWk1c2ZsMFh6SUN3M19JMk04cTlVY1JXdXVSWmt1T0dyTE5RQ1ZfS3dBOU0wNzdaVTNjbHUzWDNITmdGa3A5TVZGN0wycWZCbFFFTXBVNFhNWEhR?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-15T08:22:17.000Z",
+          "title": "Counter-Strike 2 Wins Esports Game of the Year as the Singapore Major Takes Over",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHhtQWhLOE9BWDVtdEpZdHk3VkhYeUpGQnlfSHJvVUIyOWk0THlwOV9DRi0zMTF5QXFvUEotSEM4VDk0YlhCMVo5aWMxV2tEeU9XcU10YU1WSkRQMzlEbXk3NS1mbkNHOVF6MW5JakJWS1dsTmdubXEzWDF2Y2RxNE1mOHVVLVBjRnJndjVpaW9OWXdZcmc?oc=5",
+          "source": "Google News: CS2 (EGamersWorld)",
+          "published": "2026-12-16T08:00:00.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "wins"
+          ]
+        },
+        {
+          "title": "Highest-Earning CS2 Teams of 2026 Listed, With Vitality on Top at $4.36 Million",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUl0cHdVeF94ZHRsX25lSXVjR2p1M3doSWJlNU1sc3ZFV1Nlbk4tbFI1d2F5RkpVMUdLNFhYZXVmRThvWjBiUGpKV2kxUktSSTkzSndTT1hpd2lNYy1ZcllOcE9xRkx2MnBhbE1oOVBuSm9ITUcyd3NYZHBsVmpKYk40YXRWQzhMZ1BWZWJKMGRtYXhIQjN2Tk9kODJ6RVU1MDU0QkJRQ1ZxdWtrRmNEV1lURVg?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-16T15:39:44.000Z",
           "score": 3,
           "level": null,
           "why": [
-            "g2"
+            "vitality"
           ]
+        },
+        {
+          "title": "Most Used Mouse and Keyboard by Pros in PGL Singapore Major",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRTFheHBldWdWNnhadnBfNW43WVQxRzhKZXJ0endlaG9RZTgycDh6Y3ZTMHRubHU5NEM1S2ZUSlRxNGR4enNRVldQZmdEYktQN2otNEdEQXNuTFQ3TU9vSkF5Tm50b0FWUE53S0RYSjNoNGZUa3pCS1BlNExvSTJNYndySHRCSGRwYUVxNDVTZw?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-16T14:23:07.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "pgl"
+          ]
+        },
+        {
+          "title": "Lucaozy announces free agency",
+          "url": "https://www.hltv.org/news/46269/lucaozy-announces-free-agency",
+          "source": "HLTV news",
+          "published": "2026-12-16T13:01:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "announces"
+          ]
+        },
+        {
+          "title": "BLAST Bounty 2027 qualifiers: four spots left in Malta as the world's top teams head to Bucharest",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQczRYVGRzb3VXdldWWEQtZFMtT0FLQXBLbDF1UFhBVWQwS1Y4SkIxVlJoZDRLM05uZnNlWGRRSExxWkYxWUk1X3IwdjZ0WWs2QzlveXREZ21LTGcwX1pJaUR5MVp3NEJ5Qi05RFo5T0R3RTloYjB1N2ZNWGlybmNMX09wWUFocE5mWTI1QjF4bjM?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-16T06:21:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "blast"
+          ]
+        },
+        {
+          "title": "Short news: Week 48",
+          "url": "https://www.hltv.org/news/46254/short-news-week-48",
+          "source": "HLTV news",
+          "published": "2026-12-16T17:07:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "CS2 lost 325,000 players this year, but the maths says most of them were bots, not people",
@@ -87,101 +138,44 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "Short news: Week 48",
-          "url": "https://www.hltv.org/news/46254/short-news-week-48",
-          "source": "HLTV news",
-          "published": "2026-12-15T17:19:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Romania beat Mongolia in 43-minute opener at IESF World Championship 2026",
-          "url": "https://esports-news.co.uk/2026/12/15/romania-beat-mongolia-in-43-minute-opener-at-iesf-world-championship-2026/",
-          "source": "Esports News UK",
-          "published": "2026-12-15T14:06:27.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "1win and BASED Esports to run six $100,000 Private Club events in 2027",
-          "url": "https://www.hltv.org/news/46260/1win-and-based-esports-to-run-six-100000-private-club-events-in-2027",
-          "source": "HLTV news",
-          "published": "2026-12-15T12:18:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "New player comparison page goes live",
-          "url": "https://www.hltv.org/news/46257/new-player-comparison-page-goes-live",
-          "source": "HLTV news",
-          "published": "2026-12-15T11:41:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
     {
       "scene": "Trackmania",
-      "storyCount": 2,
-      "stories": [
-        {
-          "title": "ANTI-CHEAT & FAIR PLAY IN TRACKMANIA",
-          "url": "https://blog.trackmania.com/2026/12/15/anti-cheat-fair-play-in-trackmania/",
-          "source": "Trackmania blog",
-          "published": "2026-12-15T16:00:00.000Z",
-          "score": 6,
-          "level": "possible",
-          "why": [
-            "cheating*",
-            "cheat"
-          ]
-        },
-        {
-          "title": "Trackmania Update 2027 ChangeLog",
-          "url": "https://blog.trackmania.com/2026/12/15/trackmania-update-2027-changelog/",
-          "source": "Trackmania blog",
-          "published": "2026-12-15T16:00:00.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "update"
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "Halo",
       "storyCount": 1,
       "stories": [
         {
-          "title": "Halo: Campaign Evolved Gets Firefight Update as Halo Studios Closes",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iV1JMQ0t5eGJxRXBQeE5rNVQtZVNnWmFIVEl1Vy00TUJmRWR4T0pGNHRSRjhaMVloUXpMQkRzbDY4ZDZSaTk2RmtHaUJDMGd2OEw2TDBhOXI2MThpc2VqbjVjdDY3cGNrNFpiajdmRXBCOVFrdnc5X0dyRlk5ekk?oc=5",
-          "source": "Google News: Halo (NoobFeed)",
-          "published": "2026-12-15T17:59:02.000Z",
-          "score": 4,
+          "title": "Trackmania Receives Official Ukrainian Localization",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWFXYzhENW9OT2dmRUVDdjZqdzhVR2M4YlZWTmU0VmJxbGJYalBWRWNZOWtNNk9tSkpDSGJka3FDSk95dTJGeHlDRlUtWjl4Tm9iZE1hdGJTUXV4UHdNbWt2MHU5R3J4WGN6NWpmR3RXSGxLOGtuSW5NM3BpYWo0T0h0VFJuWG1kWm9v0gGTAUFVX3lxTE5EVkdwZ1E0bnRCU05qejNEUHpUTi1MWU01bnZNN09CcXJLc3VBRU0zSk9VY1NDbEFLUTVLR3NaQzZsY2tfSG1oa0plcUtBSjZGRktYX2x2cnRTMXowQkpBRW9Fdnloa0VEcGNVS3NJNWtlOHBTN1lISG9tN0I1UE9zdlFqUzhoaElsNUVmUWFLZTNIZw?oc=5",
+          "source": "Google News: Trackmania (Players)",
+          "published": "2026-12-16T05:00:00.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "update",
-            "halo studios"
+            "official"
           ]
         }
       ]
     },
     {
       "scene": "Dota",
-      "storyCount": 1,
+      "storyCount": 2,
       "stories": [
         {
-          "title": "Invoker bug lets Dota 2 players breeze through Midway of Madness",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5SnhpQjQ0ZnpydjZrcHV6Zm1PRUE0RmRsbFNxUkxUQlNOS185MTRCZnlRaDVxTzZsSjliX09KOTBiV0FTdTl4ZEdmdmxLOW93TG5RR0RKS0pmbHgtN2RTSFg2MUc4Q1RreHhOdFpDNkxSXzZBYTIw?oc=5",
-          "source": "Google News: Dota (Esports.gg)",
-          "published": "2026-12-15T12:51:37.000Z",
+          "title": "Dota 2 Midway of Madness: All Aghanim boss rewards explained",
+          "url": "https://esports.gg/guides/dota-2/dota-2-midway-of-madness-aghanim-rewards/",
+          "source": "esports.gg",
+          "published": "2026-12-16T08:36:08.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Dota 2: Team Synapse vs Legends Gaming (BO3) - Esports Pro Circuit Playoffs",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVEFkWjNDUzlCMl9LOGRZeXg1b2ZKUjNDWDFDOGZCUldZN3FEZWFnTGJGdnhqU1lOVmYzV3lSczlLVHEzWHNkSE5GX2xLdnNGVUFKTURoM1VPd2JOZnZ1UzF1MTdpVkxLUWthNlZHbFg0WnRzSVZody1JVTlXU3NDOWNYWWV6eGp1TURoY013R3FpM0tNTm14TXN6bjA0cW1Cc0Q5a1RMNA?oc=5",
+          "source": "Google News: Dota (Decrypt)",
+          "published": "2026-12-16T07:23:29.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -199,6 +193,7 @@
     "Tekken",
     "Legacy FGC",
     "CoD",
-    "Quake"
+    "Quake",
+    "Halo"
   ]
 }
