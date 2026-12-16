@@ -1,58 +1,10 @@
 {
-  "generatedAt": "2026-12-15T15:59:23.413Z",
+  "generatedAt": "2026-12-16T07:40:40.962Z",
   "windowHours": 24,
   "scenes": [
     {
-      "scene": "Dota",
-      "storyCount": 4,
-      "stories": [
-        {
-          "title": "Team Liquid Win DreamLeague Season 30 Grand Final 3-2",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTNNM21yOFo1NTFnOGc2cWUxcEJwZl9fMzQ2dXpOTkpSb2FRVkU1MFc1WHpQeWstLTc4NHZPMWk0SUVmNGMzUlE0ZDFfRWIzU0ZyLWtDZU4wNG5JUk1PeDJRbXZuRkFrb1VlVHlUSHFERnBaWEt6Z292YlVmMHcwUkxoYlRaWEFoaXlKa3dPWVowV091YTFYbnBn?oc=5",
-          "source": "Google News: Dota (destroy all fanboys!)",
-          "published": "2026-12-14T19:00:26.000Z",
-          "score": 7,
-          "level": "breaking",
-          "why": [
-            "grand final",
-            "team liquid",
-            "dreamleague"
-          ]
-        },
-        {
-          "title": "Best Bex & Bogg counters in Dota 2: Heroes and items to beat them",
-          "url": "https://esports.gg/guides/dota-2/bex-bogg-hero-item-counters-dota-2/",
-          "source": "esports.gg",
-          "published": "2026-12-15T05:29:20.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "released*"
-          ]
-        },
-        {
-          "title": "DOTA 2 IESF World Esports Championship 2026",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXRrZW1aeHFnMzhnbmJJQzJtUW1xdVNwNURjSldlOVY1XzdLaUprd19VdWlIN2M0VDd6X0pScXNkTDlhVVcxV1JVOGtYTUFsSXRNUkZ3YzVfdWYzZ3VKQTFuNE1IakVVU1FVajhxQmstX2IyTk01RTZwUWliSWx2MlplZnJRLXFfMF95YnRIWkpMazV0TGxVZ0FB?oc=5",
-          "source": "Google News: Dota (GosuGamers)",
-          "published": "2026-12-15T05:19:40.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Invoker bug lets Dota 2 players breeze through Midway of Madness",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5SnhpQjQ0ZnpydjZrcHV6Zm1PRUE0RmRsbFNxUkxUQlNOS185MTRCZnlRaDVxTzZsSjliX09KOTBiV0FTdTl4ZEdmdmxLOW93TG5RR0RKS0pmbHgtN2RTSFg2MUc4Q1RreHhOdFpDNkxSXzZBYTIw?oc=5",
-          "source": "Google News: Dota (Esports.gg)",
-          "published": "2026-12-15T03:06:20.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
       "scene": "CS2",
-      "storyCount": 13,
+      "storyCount": 11,
       "stories": [
         {
           "title": "21-year-old Kazakhstani esports player wins PGL Major Singapore 2026 Counter-Strike 2 tournament",
@@ -80,6 +32,31 @@
           ]
         },
         {
+          "title": "Gaules had 656,000 people watching with him on Kick as FURIA finally won a Counter Strike Major",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMTRkX0RhOERjWUpJaF9idEF3SnlwQ1p6UkJyUDM2MUtxR20yeUw4NW5heGd2dkktLXZId3c3Y0xweGNzNmkxN29ISnYwYmc1M3BsUS1saXp5cVFOWFZWX1BpSkJQbk5PUnM2aVRMMWNjcTNWaG1xYzFPTEVyNzUtVTNpdmJvMURLbFJ6LWNDU3JqVG8?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-16T05:50:00.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "won",
+            "furia"
+          ]
+        },
+        {
+          "title": "FURIA beat NAVI 3-1 to win PGL Major Singapore, a first Major for a Brazilian organization",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUVlGZ2J3MHI5N3RzbDdTOGJjTktTSldpLW9oNDRPUjdKdFFOUkt1X2JUZE5zY0kxN2hLVUtTTWxFeHF3YU9PSUszTGRKZnNTUGhDR0dNM1Q1T0haYWhRNENVRDF4VmRnNzVVZHgxOGZsUXJOZHVyUDh4LXZEbVdMaWhsS2RyelFXMGJXSUdqT09CUlZWbFplVWdTQm92bU5pb0s5YjFTRkRJZkoxTXhRazg1NC1YTWFrbkhvSEphOTZndEQ3?oc=5",
+          "source": "Google News: CS2 (Esports.net)",
+          "published": "2026-12-15T19:43:43.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "navi",
+            "furia",
+            "pgl"
+          ]
+        },
+        {
           "title": "Sources: b1t, w0nderful and makazze commit future to NAVI",
           "url": "https://www.hltv.org/news/46261/sources-b1t-w0nderful-and-makazze-commit-future-to-navi",
           "source": "HLTV news",
@@ -92,37 +69,33 @@
           ]
         },
         {
-          "title": "molodoy Gets a Hero’s Welcome at Astana Airport After PGL Major Singapore Win",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkdKUkRwZXg3d0luMWgtckt4R3NlbGFLMmVDYkN0ZUczVzc1dzg1OUFBdXN6VFIyQVNqZldheHZMakFCam9hakJ3cC1oMWVEbUhJOTNaMkFsdmhKdGdIYklXdW4zanpRMWpjclViYUxhVjdHdl9UUTVPNW9BTTlkMXhhSkNRREt2S2lqRm9FbVItNE9RZEZZUEthaGdzSXJyTzdZMGIwdXp0UDFvNnpKYXhYSQ?oc=5",
+          "title": "G2 gain the most from the Major in Valve's VRS",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3YkVXQTNYMkpHZjhMT080ZENvYjJLOWZCaG5fV3ZFOWk1c2ZsMFh6SUN3M19JMk04cTlVY1JXdXVSWmt1T0dyTE5RQ1ZfS3dBOU0wNzdaVTNjbHUzWDNITmdGa3A5TVZGN0wycWZCbFFFTXBVNFhNWEhR?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-15T08:22:17.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "g2"
+          ]
+        },
+        {
+          "title": "CS2 lost 325,000 players this year, but the maths says most of them were bots, not people",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeGxFOHVvdkpIVE9JMkcxRTlXUzViWXBHVHUzNkZfVl9ObnN5S1F4MTJHOVZDSlhHckQyY2NjOXBVRVZ3ajV2ekozR0IyU0hTOWFuaFkxT0I0bmdvOWZ2SGRVRXh4Qmo2cHU2aThWUXM0c1hZY0xEbTJSSll5aDNVWW5oeXhrdHB3UE0yUnp5T0JnZnBI?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-15T05:57:00.000Z",
-          "score": 3,
+          "published": "2026-12-16T05:42:00.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "pgl"
-          ]
+          "why": []
         },
         {
-          "title": "PGL CS2 Calendar 2029 and 2030: All 13 Event Dates",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkdhYUwwLU8tRFJoWHZucDVtcmJCVENEU0hrWm9QT3cyak9La0gwenk3R2hKdlpGaVNpMElDbi1hNWd6bjJCSi1pTi1jUkFDYWJaWFhydExTc3IyZmdiMnlFc04xZEtHOE1RZ0pJMVdKbUNxV2pZclJxOXNEQ0ZTTVFia0E?oc=5",
-          "source": "Google News: CS2 (destroy all fanboys!)",
-          "published": "2026-12-14T20:58:17.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
-          ]
-        },
-        {
-          "title": "Sources: Astralis close in on Dawy and Anlelele",
-          "url": "https://www.hltv.org/news/46256/sources-astralis-close-in-on-dawy-and-anlelele",
+          "title": "Short news: Week 48",
+          "url": "https://www.hltv.org/news/46254/short-news-week-48",
           "source": "HLTV news",
-          "published": "2026-12-14T20:50:00.000Z",
-          "score": 3,
+          "published": "2026-12-15T17:19:00.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "astralis"
-          ]
+          "why": []
         },
         {
           "title": "Romania beat Mongolia in 43-minute opener at IESF World Championship 2026",
@@ -150,79 +123,68 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "Only 0.2% of CS2 Singapore Major Pick’Em Players Earned a Diamond Coin",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY2JaaVhrMWhzS2REUkpVQVNqbnMyb3RqR3BtbnBhSHlmMV9sTHR1V0hGM2wtNy1xZG9TODJzeko4aWo5OE1ESFp3NGJtdzBFZTlSLUZVS0tRMmdLaHZVWmdhWGR4WHpXdjUxOE5FSDl5S2laMDFxYW82dkp4RmtkMnhERVltZjctTTRMYkR1MVpqME12N0E4SWtwR3NCQnRQQkVCcVhBZko?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-15T11:38:24.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Short news: Week 48",
-          "url": "https://www.hltv.org/news/46254/short-news-week-48",
-          "source": "HLTV news",
-          "published": "2026-12-15T10:17:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Looking Back At Our Bold CS2 Predictions For 2026",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVUp2ZUJsNU90QTNzZy1rMkhXTC15LWl4clZ0MnJQcWU5RGp3aUxucmUzemI3OGcwMEZ4b3VpTlFydVlTVHpteEw3RWlaZWFqamI1VW1tOXZXLW1PdDBQbkZ3NnNJX01sZlM4NWFXQ3NRWTNfaTB0U0V4TmNmdGJWTW1mcm4wbDVMOEtaLWNmZnA1WWhMM0JhWm13?oc=5",
-          "source": "Google News: CS2 (Hotspawn)",
-          "published": "2026-12-14T17:50:14.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
     {
-      "scene": "Brood War",
+      "scene": "Trackmania",
       "storyCount": 2,
       "stories": [
         {
-          "title": "‘StarCraft’ Jaedong and Lee Young-ho to Face Off Again... SOOP and Google Play Esports Special Event",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01bFJGaWt2RTZ0MTF1dUxISXRELTlBWEFKR0FjQTk5SHFOS0ZEajBUM3E3ei1aOU1CVHdrN1ktWlBFR3Q0MUJweV9XOTBWcGdDU0ZPWkZzUEo?oc=5",
-          "source": "Google News: Brood War (파이낸셜뉴스)",
-          "published": "2026-12-15T01:59:00.000Z",
-          "score": 5,
-          "level": null,
+          "title": "ANTI-CHEAT & FAIR PLAY IN TRACKMANIA",
+          "url": "https://blog.trackmania.com/2026/12/15/anti-cheat-fair-play-in-trackmania/",
+          "source": "Trackmania blog",
+          "published": "2026-12-15T16:00:00.000Z",
+          "score": 6,
+          "level": "possible",
           "why": [
-            "jaedong",
-            "soop"
+            "cheating*",
+            "cheat"
           ]
         },
         {
-          "title": "SOOP to Host Special Esports Event 'STARLIGHT' on Dec. 27",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3BNX0VrMXBxWjlza3lpTWxmcDljNHl4WURqYUsyNXhLcWtCcnZ2YjhGVXVvY003cjVyc2M5aDBYM2RLa1Y5ZVQyV2dvNnUzbnR6ajZza1NFeHpHcmN1RUQ2aTctVC1tR2xibGRWTE1lTDlIemxIb0FmbjNlQVI1anE3eGVrUFVSVmoxZnU3UmRRbl9qUUtBQVh0WklBUQ?oc=5",
-          "source": "Google News: Brood War (Inven Global)",
-          "published": "2026-12-15T00:51:26.000Z",
-          "score": 3,
+          "title": "Trackmania Update 2027 ChangeLog",
+          "url": "https://blog.trackmania.com/2026/12/15/trackmania-update-2027-changelog/",
+          "source": "Trackmania blog",
+          "published": "2026-12-15T16:00:00.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "soop"
+            "update"
           ]
         }
       ]
     },
     {
-      "scene": "CoD",
+      "scene": "Halo",
       "storyCount": 1,
       "stories": [
         {
-          "title": "FaZe Vegas and Gentle Mates Set One Hell of a Standard For CDL 2027",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9US0Y0ZThEamx4RGxPUk04NHlKWnl1Z2VBX2ZFYW1Sdk1TZUtZM1FvUEl0QmtRNENSekVsdXk0c1VzeWZ6Tm9hbjlJaVJCMVJxYmpaYmo0ci1mMFQwUnM1TjJKNlIwTDdFdjRrdEJQd1pqRFBHZnF2RzF0azhpZw?oc=5",
-          "source": "Google News: CoD (Insider Gaming)",
-          "published": "2026-12-14T16:28:53.000Z",
-          "score": 3,
+          "title": "Halo: Campaign Evolved Gets Firefight Update as Halo Studios Closes",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iV1JMQ0t5eGJxRXBQeE5rNVQtZVNnWmFIVEl1Vy00TUJmRWR4T0pGNHRSRjhaMVloUXpMQkRzbDY4ZDZSaTk2RmtHaUJDMGd2OEw2TDBhOXI2MThpc2VqbjVjdDY3cGNrNFpiajdmRXBCOVFrdnc5X0dyRlk5ekk?oc=5",
+          "source": "Google News: Halo (NoobFeed)",
+          "published": "2026-12-15T17:59:02.000Z",
+          "score": 4,
           "level": null,
           "why": [
-            "faze"
+            "update",
+            "halo studios"
           ]
+        }
+      ]
+    },
+    {
+      "scene": "Dota",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Invoker bug lets Dota 2 players breeze through Midway of Madness",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5SnhpQjQ0ZnpydjZrcHV6Zm1PRUE0RmRsbFNxUkxUQlNOS185MTRCZnlRaDVxTzZsSjliX09KOTBiV0FTdTl4ZEdmdmxLOW93TG5RR0RKS0pmbHgtN2RTSFg2MUc4Q1RreHhOdFpDNkxSXzZBYTIw?oc=5",
+          "source": "Google News: Dota (Esports.gg)",
+          "published": "2026-12-15T12:51:37.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     }
@@ -231,12 +193,12 @@
     "Melee",
     "AoE2",
     "Classic Tetris",
-    "Trackmania",
+    "Brood War",
     "Warcraft III",
     "Street Fighter",
     "Tekken",
     "Legacy FGC",
-    "Quake",
-    "Halo"
+    "CoD",
+    "Quake"
   ]
 }
