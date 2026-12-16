@@ -1,34 +1,65 @@
 {
-  "generatedAt": "2026-12-15T15:59:29.362Z",
+  "generatedAt": "2026-12-16T07:40:44.471Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 2,
+      "storyCount": 5,
       "stories": [
         {
-          "title": "Marvel Rivals Players Can Unlock Two Free Skins as Dracula Joins Season 11.5",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYTJ1cjFLWXh6aFdMWlp5Rm5VdWtEYUdicGY2ZnhLMWJ1UFJOZlUwa0E2ZVZybFdBUW5HTVZCWTF1aDdWTTVjTklONllUQWFYUlgyNzJLYXBtSWRjLUtIOVVGNWlIU1R4M1RfTW1UNXhBNzdpNi1qYzBObGs3OTRkZnFLU1RrQ0FFX0hURkJJdWd2OFJDdmtJaTFidWxqVDA1X19xcw?oc=5",
-          "source": "Google News: Rivals patches (inkl)",
-          "published": "2026-12-15T02:30:15.000Z",
-          "score": 5,
+          "title": "Marvel Rivals upcoming characters: New heroes, leaks, and rumors",
+          "url": "https://esports.gg/guides/marvel-rivals/marvel-rivals-upcoming-characters-new-heroes-leaks-and-rumors/",
+          "source": "esports.gg",
+          "published": "2026-12-15T21:27:20.000Z",
+          "score": 6,
           "level": "possible",
           "why": [
-            "joins",
-            "season"
+            "roster*",
+            "new heroes"
           ]
         },
         {
-          "title": "MRC Season 10: Butcher's Blasphemy - Pacific PC",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX2plc2kyelRFTjVERVl5SVpwYng4RlpZdjg2QTNFb2l1ZW1Xdm51RjNaRUpHX2ItYVR4Y2JVaUR4emQ5aVdQdXNadkpkMjY2ZWxXaGZKV3Z3Rk1sNWQxN1pmZHo4VDNOeGlYekxpRFRWOFVCb1NiTERwN21jVHZvXzhhRTVwRUFxaC1Z?oc=5",
+          "title": "MRC Season 10: Butcher's Blasphemy - EMEA PC",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdk9FTEhGblRaSFdKZmtBekRNVDhzOF9odjk4YmgtRnJLZWtnX0QyVGhKOHhzNTFuZGZwWlUtV05MYjdWZFpkcG1VbnN0Z0pQb19MNzIwWU1FYjFza0xsWlV6UGVyakViVGlUaFo1VVU1c0pSMjk0eUhZb3o3dC00ckJqbExpb2M?oc=5",
           "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
-          "published": "2026-12-15T05:09:43.000Z",
+          "published": "2026-12-16T05:07:38.000Z",
           "score": 4,
           "level": null,
           "why": [
             "season",
             "mrc"
           ]
+        },
+        {
+          "title": "Doctor Doom is coming to Marvel Rivals Season 12",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU1BJbW9jcThiMUdScUxINHVmSVRqN3ZySlFjNjZLTGxXcEZiTEliaG1TMUVjZ2hxd0JqSHdCNFlCQmwxcnVseWlSdl9ZYklnVWVDQnpUTUZDRE4yYnNkVU85ZDFHbjlvVjRDOWFkM215aE1GRjRzS3ZHNnc0V3BrTEhYQ3VDUTZB?oc=5",
+          "source": "Google News: Rivals patches (Pixelkin)",
+          "published": "2026-12-15T18:06:39.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "season"
+          ]
+        },
+        {
+          "title": "This is How I Make BLADE Look BROKEN In Season 11.5 of Marvel Rivals",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0yd04wVV9rdFFuSENadWo0dkFuN05MSEc0X0xuZjJ4b1NySHpjZTRRVFUyblNXZzdGVzdv?oc=5",
+          "source": "Google News: Rivals patches (Howl.Link)",
+          "published": "2026-12-15T16:30:04.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "season"
+          ]
+        },
+        {
+          "title": "Marvel Rivals has a throwing epidemic, but NetEase has acted quickly, banning 'several accounts' found guilty of intentional deranking",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQcEFqeXFvZWo0N21sVFlYMDRneU84NzBtOFNPT1A0M3N6cWUtTnFFMHpWbmt3WXVPNzhTZE1TT0JDNmFFNnFBdDR1UTRXU0daSjU0dlRwUl9LVDBBaW1lRzdmTUpEaU50SFNGVVJQczc2Y2xZZHRzWGxHM0MxSnVzQVhKT0dUcHUwUm4tVlRkejNsUWx5aERva3JuSWI2eXpZd01qMFp5WHJXaDlocVZYNndrdXVkZDYxSF9EWkN5T1A4MmVoTEZFM05ScDdvOU0wei1ZV25STHNqXzhVVHhwaV8tVTEwNEtPQnlUQlprNlZKMVljZXVreVp1QVNfejdkM2dKTUpQNnV1OTVzSTUw?oc=5",
+          "source": "Google News: Rivals patches (PC Gamer)",
+          "published": "2026-12-15T17:39:14.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     }
