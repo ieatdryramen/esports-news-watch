@@ -1,32 +1,19 @@
 {
-  "generatedAt": "2026-12-16T07:40:46.666Z",
+  "generatedAt": "2026-12-16T18:24:31.314Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Tokon",
-      "storyCount": 2,
+      "storyCount": 1,
       "stories": [
         {
-          "title": "Marvel Tokon: Fighting Souls - Official Doom, The Conqueror! Trailer",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN250VWpmdDF2aUVXOVZRdU02Zjg1YzVNNXJmTFdWaGRNZFRQRi13LVFXOHdFSGlFbWRvRmNIaGlkOWNCSFlCZFNXNTRLVVZkaklxS2tKanZocjA5R3RCN1J1NUJ4RlU2YkRqZ0JiNVduX05UTXVfQ3VTcTYwQTVOWWZFQW5DdTRKM1d3UDN3SmdlcjJjTkM3SXAwLWFnUEFCRkJkWE53YWVXel9jS1hCMmxvMDdsbFJZ?oc=5",
-          "source": "Google News: Tokon (IGN India)",
-          "published": "2026-12-15T18:14:20.000Z",
-          "score": 2,
+          "title": "Marvel Tokon stories",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VWVEwZHJZNmtzdmg1WEQxUGEyMnI1YkhieE1UZWN5ekI2b0ltM0NQZnZ0bjZ1RVppNGNvbDlsa2MxNWxkaWMxWGs4cVpab1VES0dyU041aWI5QkhfWXhMNVlDNHk?oc=5",
+          "source": "Google News: EventHubs/Dot/Dashfight (EventHubs)",
+          "published": "2026-12-16T06:21:13.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "official"
-          ]
-        },
-        {
-          "title": "Marvel Tōkon: Fighting Souls Update Adds New Costumes and Balancing Changes",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUWRyNHpaVjk0alNRWTI1bWk1ZEo2RFVSbjIyRGsxd1ZJbFJWcDdwYVZseXhOT3YwT2lqMFNxWFFhc2doU3Q4QWg1cGR0Ql9oSEpwTUxXNkFZLVZmRnFJNUxBZlFhRFViSWhVVzF6ZFBhd3RZZXp6YV9jejlKRnpvd05XMU8ybjQ1dEEtcUdSQXJJV0NLY2ZpYUlQUlp3dw?oc=5",
-          "source": "Google News: Tokon (GamingBolt)",
-          "published": "2026-12-15T12:53:22.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "update"
-          ]
+          "why": []
         }
       ]
     }
