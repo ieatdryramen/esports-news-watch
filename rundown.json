@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T00:30:41.545Z",
+  "generatedAt": "2026-12-17T06:31:05.459Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 5,
+      "storyCount": 11,
       "stories": [
         {
           "title": "BLAST's teaser leaves Austin behind, and Las Vegas has already signed off $2 million for a CS2 Major",
@@ -18,6 +18,18 @@
             "leaves",
             "blast",
             "cs2 major"
+          ]
+        },
+        {
+          "title": "HLTV Conference returns during Awards weekend tackling the CS economy and match-fixing",
+          "url": "https://www.hltv.org/news/46263/hltv-conference-returns-during-awards-weekend-tackling-the-cs-economy-and-match-fixing",
+          "source": "HLTV news",
+          "published": "2026-12-16T13:55:00.000Z",
+          "score": 8,
+          "level": "breaking",
+          "why": [
+            "match-fixing",
+            "returns"
           ]
         },
         {
@@ -43,6 +55,18 @@
           ]
         },
         {
+          "title": "fl0m bumps prize pool to $50,000 for 2027 Mythical LAN",
+          "url": "https://www.hltv.org/news/46271/fl0m-bumps-prize-pool-to-50000-for-2027-mythical-lan",
+          "source": "HLTV news",
+          "published": "2026-12-16T20:56:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "revealed*",
+            "prize pool"
+          ]
+        },
+        {
           "title": "Highest-Earning CS2 Teams of 2026 Listed, With Vitality on Top at $4.36 Million",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUl0cHdVeF94ZHRsX25lSXVjR2p1M3doSWJlNU1sc3ZFV1Nlbk4tbFI1d2F5RkpVMUdLNFhYZXVmRThvWjBiUGpKV2kxUktSSTkzSndTT1hpd2lNYy1ZcllOcE9xRkx2MnBhbE1oOVBuSm9ITUcyd3NYZHBsVmpKYk40YXRWQzhMZ1BWZWJKMGRtYXhIQjN2Tk9kODJ6RVU1MDU0QkJRQ1ZxdWtrRmNEV1lURVg?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
@@ -63,6 +87,44 @@
           "why": [
             "pgl"
           ]
+        },
+        {
+          "title": "Lucaozy announces free agency",
+          "url": "https://www.hltv.org/news/46269/lucaozy-announces-free-agency",
+          "source": "HLTV news",
+          "published": "2026-12-16T13:01:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "announces"
+          ]
+        },
+        {
+          "title": "Short news: Week 48",
+          "url": "https://www.hltv.org/news/46254/short-news-week-48",
+          "source": "HLTV news",
+          "published": "2026-12-16T20:19:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "HLTV Prospects ranking: December 2026",
+          "url": "https://www.hltv.org/news/46250/hltv-prospects-ranking-december-2026",
+          "source": "HLTV news",
+          "published": "2026-12-16T19:30:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Streamer of the Year 2026 - Community Voting",
+          "url": "https://www.hltv.org/news/46268/streamer-of-the-year-2026-community-voting",
+          "source": "HLTV news",
+          "published": "2026-12-16T19:00:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     },
@@ -84,26 +146,18 @@
       ]
     },
     {
-      "scene": "Trackmania",
-      "storyCount": 1,
+      "scene": "Dota",
+      "storyCount": 3,
       "stories": [
         {
-          "title": "Trackmania Receives Official Ukrainian Localization",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWFXYzhENW9OT2dmRUVDdjZqdzhVR2M4YlZWTmU0VmJxbGJYalBWRWNZOWtNNk9tSkpDSGJka3FDSk95dTJGeHlDRlUtWjl4Tm9iZE1hdGJTUXV4UHdNbWt2MHU5R3J4WGN6NWpmR3RXSGxLOGtuSW5NM3BpYWo0T0h0VFJuWG1kWm9v0gGTAUFVX3lxTE5EVkdwZ1E0bnRCU05qejNEUHpUTi1MWU01bnZNN09CcXJLc3VBRU0zSk9VY1NDbEFLUTVLR3NaQzZsY2tfSG1oa0plcUtBSjZGRktYX2x2cnRTMXowQkpBRW9Fdnloa0VEcGNVS3NJNWtlOHBTN1lISG9tN0I1UE9zdlFqUzhoaElsNUVmUWFLZTNIZw?oc=5",
-          "source": "Google News: Trackmania (Players)",
-          "published": "2026-12-16T05:00:00.000Z",
-          "score": 2,
+          "title": "Dota 2 Midway of Madness: What does Luck do?",
+          "url": "https://esports.gg/guides/dota-2/dota-2-midway-of-madness-what-does-luck-do/",
+          "source": "esports.gg",
+          "published": "2026-12-17T03:56:53.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "official"
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "Dota",
-      "storyCount": 2,
-      "stories": [
+          "why": []
+        },
         {
           "title": "Dota 2: casinOK vs Zero Tenacity (BO5) - Esports Pro Circuit Playoffs",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMC1PMW1BZ28tVjA2bjU5Z2JBalZRaHNJQ3pKM1QwTlcwZk9mTno2U0hOWnFoa3BhNXpoYmdRUHFLU195X216dlZ4VXd3dlpDODMwUFFtT0hOc2x3Um90WkJ2SXVpeFN3Mzg5MkFWWkhxYzI3eFBIOGRQMnB6OF84OG1GMHpIU01IV0pNOVdBVDZTbVNnNTRkcW5XTzRJR3M?oc=5",
@@ -123,6 +177,21 @@
           "why": []
         }
       ]
+    },
+    {
+      "scene": "Legacy FGC",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Face-Off: Mortal Kombat 1's Best Character",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXZmT2FIc2dkUGg1TW1uVVh6WXdsTmowMFI5NzZCZjFNbXNMbzhIT3owd2tJNC1wZ0pKMG9VMGdlN0pMemN6ZXd4aXpNNjVMdjdYQV8tQ1AweTc5bTI4YVpuQmdycE9UMUhoZG5HaThicEgyanlHU1ZJdnlrTF9tU1E2QQ?oc=5",
+          "source": "Google News: Legacy FGC (IGN)",
+          "published": "2026-12-16T21:21:15.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
     }
   ],
   "quiet": [
@@ -130,9 +199,9 @@
     "AoE2",
     "Classic Tetris",
     "Brood War",
+    "Trackmania",
     "Warcraft III",
     "Street Fighter",
-    "Legacy FGC",
     "CoD",
     "Quake",
     "Halo"
