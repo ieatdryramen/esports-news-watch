@@ -1,28 +1,34 @@
 {
-  "generatedAt": "2026-12-17T13:42:39.269Z",
+  "generatedAt": "2026-12-17T18:40:43.398Z",
   "windowHours": 24,
   "scenes": [
     {
-      "scene": "Tekken",
-      "storyCount": 1,
+      "scene": "CS2",
+      "storyCount": 12,
       "stories": [
         {
-          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
-          "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-16T17:57:52.000Z",
+          "title": "Opinion: FURIA’s PGL Singapore Major Triumph was one of Counter-Strike’s Most Romantic",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NS1dSQ05FYkpTNjdxNmpYdTQxdXA2c3hJTllvX1FLYmc1RDZpa0xRSk5NU1ZXR1V5WmluU2RmdDBPdEg4VHRnbzZZTkV3UktoWENCRmJhdkZBZlZRb1p6SVFuNDJ1NEplVk9jb2V6Y1cxUQ?oc=5",
+          "source": "Google News: CS2 (Insider Gaming)",
+          "published": "2026-12-17T16:22:20.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "furia",
+            "pgl"
+          ]
+        },
+        {
+          "title": "ksloks' stand-in stint with Legacy concludes",
+          "url": "https://www.hltv.org/news/46274/ksloks-stand-in-stint-with-legacy-concludes",
+          "source": "HLTV news",
+          "published": "2026-12-17T16:23:00.000Z",
           "score": 4,
           "level": null,
           "why": [
-            "wins"
+            "stand-in"
           ]
-        }
-      ]
-    },
-    {
-      "scene": "CS2",
-      "storyCount": 9,
-      "stories": [
+        },
         {
           "title": "The EVPs and All-Stars of PGL Major Singapore 2026",
           "url": "https://www.hltv.org/news/46252/the-evps-and-all-stars-of-pgl-major-singapore-2026",
@@ -47,32 +53,46 @@
           ]
         },
         {
-          "title": "Highest-Earning CS2 Teams of 2026 Listed, With Vitality on Top at $4.36 Million",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUl0cHdVeF94ZHRsX25lSXVjR2p1M3doSWJlNU1sc3ZFV1Nlbk4tbFI1d2F5RkpVMUdLNFhYZXVmRThvWjBiUGpKV2kxUktSSTkzSndTT1hpd2lNYy1ZcllOcE9xRkx2MnBhbE1oOVBuSm9ITUcyd3NYZHBsVmpKYk40YXRWQzhMZ1BWZWJKMGRtYXhIQjN2Tk9kODJ6RVU1MDU0QkJRQ1ZxdWtrRmNEV1lURVg?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-16T15:39:44.000Z",
-          "score": 3,
+          "title": "Rostermania tracker: Winter 2026",
+          "url": "https://www.hltv.org/news/46270/rostermania-tracker-winter-2026",
+          "source": "HLTV news",
+          "published": "2026-12-17T17:51:00.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "vitality"
-          ]
+          "why": []
         },
         {
-          "title": "Most Used Mouse and Keyboard by Pros in PGL Singapore Major",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRTFheHBldWdWNnhadnBfNW43WVQxRzhKZXJ0endlaG9RZTgycDh6Y3ZTMHRubHU5NEM1S2ZUSlRxNGR4enNRVldQZmdEYktQN2otNEdEQXNuTFQ3TU9vSkF5Tm50b0FWUE53S0RYSjNoNGZUa3pCS1BlNExvSTJNYndySHRCSGRwYUVxNDVTZw?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-16T14:23:07.000Z",
-          "score": 3,
+          "title": "Counter-Strike tops 2026 esports prize money rankings",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXZfYTRlR3lOcEx6Y0lMZjhjOXJGYXpaTHYwdGJXY0VoMmZ3NGxKd1BHTU8xS0ZfUDY2N0RSdF9VWGlSU1l6RG5vaFBxdVVILThxbC1LNTRUeVpHM1g1Y1NwOVczWUVVTk5GVHdxRFUzMW1LVTk5eldOOVpoNHBxd1lyQ29EM2NGVXMyUGZXV1ZOOFU?oc=5",
+          "source": "Google News: CS2 (Skin.Club Community)",
+          "published": "2026-12-17T15:13:51.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "pgl"
-          ]
+          "why": []
         },
         {
-          "title": "Counter-Strike Tops Esports Prize Money in 2026 With $36.53 Million",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lRzNlRWFTMnZHNHNld0tFOXRYMjJrZU5nYTRZWGtKTzNRS2FHZ1FPNUk3YnhsRlJ2MElRNmtwV0VleGNUNVd1TkxIdk5QQmRNaEhLLXI3ZkZIOE1pVTBGSHpSMW5fbC0yWFhqd0Vn?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-17T13:19:51.000Z",
+          "title": "Counter-Strike is the third most-watched esport of 2026",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTElLLUZFYXZQWF9zR2tIbEdyOU9TZjFmRVdMTG85OWpBUXMzZjJJVjg2TGtzUFFoVktDb2VOemJ3WnZQUDJqWUZrNy1ITnlGUlpVbUMwUmtFTWtFSkdEV0dtTkNmTFp3RU9kSFdrYXZ5NW9ROFFTeU5kR29RUjRrR2x3?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-17T14:30:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Short news: Week 48",
+          "url": "https://www.hltv.org/news/46254/short-news-week-48",
+          "source": "HLTV news",
+          "published": "2026-12-17T14:19:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "2026 esports tournaments offered $280M in prize money, with CS2 leading rankings",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWU5WZFdVUndDT3ZGWUcyVm9oeUdna2hGM3E2WEcySmJRbG9oYVdMNFFxQl9idVE0dUZublVPN2FMNVdNdHJlcFRDU1NlR285U3otT2lUd043eW12S1R4dkhCcEZ1U0cxdzJDa0xHTVQ2MFBSaWlibHNXVjItSzMtUFZOcS1DOHdmWGVRYnRPWlpuMHJINDVTQ2RFbllNM2p5WFhURF9DM1RxOWs3TEV1bjlWNVZiNHM0cVdV?oc=5",
+          "source": "Google News: CS2 (Sheep Esports)",
+          "published": "2026-12-17T14:01:21.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -82,15 +102,6 @@
           "url": "https://www.hltv.org/news/46273/sources-fokus-open-to-offers-for-players",
           "source": "HLTV news",
           "published": "2026-12-17T12:58:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Short news: Week 48",
-          "url": "https://www.hltv.org/news/46254/short-news-week-48",
-          "source": "HLTV news",
-          "published": "2026-12-16T20:19:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -116,23 +127,40 @@
       ]
     },
     {
+      "scene": "Tekken",
+      "storyCount": 2,
+      "stories": [
+        {
+          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
+          "source": "Google News: Tekken (TechJuice)",
+          "published": "2026-12-17T13:14:56.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "wins"
+          ]
+        },
+        {
+          "title": "TEKKEN 8’s Reina enters FATAL FURY: City of the Wolves with animated trailer and cosplay collab",
+          "url": "https://esports.gg/news/fgc/tekken-8-reina-fatal-fury-city-of-the-wolves-patch-notes-trailer-cosplay/",
+          "source": "esports.gg",
+          "published": "2026-12-17T18:21:45.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
+    },
+    {
       "scene": "Dota",
-      "storyCount": 3,
+      "storyCount": 2,
       "stories": [
         {
           "title": "Dota 2 Midway of Madness: What does Luck do?",
           "url": "https://esports.gg/guides/dota-2/dota-2-midway-of-madness-what-does-luck-do/",
           "source": "esports.gg",
           "published": "2026-12-17T03:56:53.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Dota 2: casinOK vs Zero Tenacity (BO5) - Esports Pro Circuit Playoffs",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMC1PMW1BZ28tVjA2bjU5Z2JBalZRaHNJQ3pKM1QwTlcwZk9mTno2U0hOWnFoa3BhNXpoYmdRUHFLU195X216dlZ4VXd3dlpDODMwUFFtT0hOc2x3Um90WkJ2SXVpeFN3Mzg5MkFWWkhxYzI3eFBIOGRQMnB6OF84OG1GMHpIU01IV0pNOVdBVDZTbVNnNTRkcW5XTzRJR3M?oc=5",
-          "source": "Google News: Dota (Decrypt)",
-          "published": "2026-12-16T16:29:00.000Z",
           "score": 1,
           "level": null,
           "why": []
