@@ -1,11 +1,24 @@
 {
-  "generatedAt": "2026-12-17T18:40:43.398Z",
+  "generatedAt": "2026-12-17T22:31:17.302Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 12,
+      "storyCount": 13,
       "stories": [
+        {
+          "title": "CS2 Update Adds FURIA Champions Stickers, Major Sale and 2027 Service Medal",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNkI2RVA3YlVtTGR3cjBlSGxpZ2ZWTzFSOEd0UU9qbmVhd0hOLVpOeXZXTGkwOThNS0tPd1BMekhjalBwaTRmWHd6ZzhvTnJTSVBHZVVZM3ViNGI0MFlBbjQ0bERfTWFySHdfLXpNS2NFWDhGTlRKeFBOaVFCQzNjVVc0QV9WOV93YWFhVzRzSFFLVnJQUWc?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-17T11:31:22.000Z",
+          "score": 7,
+          "level": "breaking",
+          "why": [
+            "update",
+            "champions",
+            "furia"
+          ]
+        },
         {
           "title": "Opinion: FURIA’s PGL Singapore Major Triumph was one of Counter-Strike’s Most Romantic",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NS1dSQ05FYkpTNjdxNmpYdTQxdXA2c3hJTllvX1FLYmc1RDZpa0xRSk5NU1ZXR1V5WmluU2RmdDBPdEg4VHRnbzZZTkV3UktoWENCRmJhdkZBZlZRb1p6SVFuNDJ1NEplVk9jb2V6Y1cxUQ?oc=5",
@@ -30,6 +43,17 @@
           ]
         },
         {
+          "title": "Dimash met with CS2 champion Danil Golubenko before his concert in China.",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTUFVSWp1M0FVY0tIU0QySXRKdTJoSERCdWdOMVN4bFNjdEFOcUtyODBJZEk1SkFBRUFBcGI4WGlFeUJVb2owSlNfUWd2NlR6VHk4MHdwRkMyZFZYNTcxaTlMaDBVTGgxTkxEbF9USVBUVDN6dVgzRkpQMllKUFhDUHFJalJVZnFkVU5CMnNQNU1PVnY2anRoZXFRZEpfMU9Rc1VBYkVYczhEcUU3NklOYlA2RWJzenJPQ2MtcXV5MTFLRUd5MUVacGdnTzk5a1VG?oc=5",
+          "source": "Google News: CS2 (gursesintour.com)",
+          "published": "2026-12-17T10:30:21.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "champion"
+          ]
+        },
+        {
           "title": "The EVPs and All-Stars of PGL Major Singapore 2026",
           "url": "https://www.hltv.org/news/46252/the-evps-and-all-stars-of-pgl-major-singapore-2026",
           "source": "HLTV news",
@@ -41,15 +65,25 @@
           ]
         },
         {
-          "title": "fl0m bumps prize pool to $50,000 for 2027 Mythical LAN",
-          "url": "https://www.hltv.org/news/46271/fl0m-bumps-prize-pool-to-50000-for-2027-mythical-lan",
+          "title": "GamerLegion bid farewell to Snax",
+          "url": "https://www.hltv.org/news/46275/gamerlegion-bid-farewell-to-snax",
           "source": "HLTV news",
-          "published": "2026-12-16T20:56:00.000Z",
-          "score": 3,
+          "published": "2026-12-17T18:50:00.000Z",
+          "score": 2.5,
           "level": null,
           "why": [
-            "revealed*",
-            "prize pool"
+            "bench*"
+          ]
+        },
+        {
+          "title": "CS2 Winter Update Still Missing as Valve Skips Holiday Events for a Seventh December",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUFsLUNGTHNRekV4bXlNZ2JIa3BXc25ZRkdxRXktLTB6YmdabHRGR2hUVlFUTDg0TUVrTDdHTDgwWHlxWTJKcHBPRmw3UkZIQTltaW5TRnk4S1c4SGV2bS1RUndPVHdMaEIwZHlGYlpXY2JDaHdYbUxPQ3RsdmhGTThGdFJJX1h3TGtUV214QjJkXzZhMUhzel9Pa1ptdDJYbkZ2WWF3NmwtVnppS29Fd3h1RzlKZUZXbkgwQk5B?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-17T11:59:33.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "update"
           ]
         },
         {
@@ -96,33 +130,6 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "Sources: FOKUS open to offers for players",
-          "url": "https://www.hltv.org/news/46273/sources-fokus-open-to-offers-for-players",
-          "source": "HLTV news",
-          "published": "2026-12-17T12:58:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "HLTV Prospects ranking: December 2026",
-          "url": "https://www.hltv.org/news/46250/hltv-prospects-ranking-december-2026",
-          "source": "HLTV news",
-          "published": "2026-12-16T19:30:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Streamer of the Year 2026 - Community Voting",
-          "url": "https://www.hltv.org/news/46268/streamer-of-the-year-2026-community-voting",
-          "source": "HLTV news",
-          "published": "2026-12-16T19:00:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
@@ -142,10 +149,10 @@
           ]
         },
         {
-          "title": "TEKKEN 8’s Reina enters FATAL FURY: City of the Wolves with animated trailer and cosplay collab",
-          "url": "https://esports.gg/news/fgc/tekken-8-reina-fatal-fury-city-of-the-wolves-patch-notes-trailer-cosplay/",
-          "source": "esports.gg",
-          "published": "2026-12-17T18:21:45.000Z",
+          "title": "TEKKEN 8's Reina enters FATAL FURY: City of the Wolves with animated trailer and cosplay collab",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzFhR21mN1M3eC1vV1JXY2luVmZBS2NWczc5YjlSTG55RlVBUmc4cEpNTl94RHVBSHBvOFVMQXExSWxqU05EV1hZUmw2RWZLc0o1N3FRcEpPZndxdGZsR0VRUHVfSWxUSzRqcXZGR0tKT0ttWC1IYjI3SkpQVDFHOVpfOC1HaXBMYWJYTXluWV9CR1hLWWs1eGRuNHVQaFo4ck5B?oc=5",
+          "source": "Google News: Tekken (Esports.gg)",
+          "published": "2026-12-17T18:23:03.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -154,41 +161,13 @@
     },
     {
       "scene": "Dota",
-      "storyCount": 2,
+      "storyCount": 1,
       "stories": [
         {
           "title": "Dota 2 Midway of Madness: What does Luck do?",
           "url": "https://esports.gg/guides/dota-2/dota-2-midway-of-madness-what-does-luck-do/",
           "source": "esports.gg",
           "published": "2026-12-17T03:56:53.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aaTg4TlRheVFtTkFCS091N0pqQVlBUUx3NkhPVEYtbHdLcjFRcDQxY09BWUczazUxX2lyMGgtV2w3NGE3SENkR3FXYllpeWQxUUNINko2RUVXNGxvaUYyWXl1MlpjV05JV2RwUg?oc=5",
-          "source": "Google News: Dota (Esports Charts)",
-          "published": "2026-12-16T20:28:33.000Z",
-          "score": 0,
-          "level": null,
-          "why": [
-            "prize pool",
-            "dreamleague",
-            "-viewership, overview"
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "Legacy FGC",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Face-Off: Mortal Kombat 1's Best Character",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXZmT2FIc2dkUGg1TW1uVVh6WXdsTmowMFI5NzZCZjFNbXNMbzhIT3owd2tJNC1wZ0pKMG9VMGdlN0pMemN6ZXd4aXpNNjVMdjdYQV8tQ1AweTc5bTI4YVpuQmdycE9UMUhoZG5HaThicEgyanlHU1ZJdnlrTF9tU1E2QQ?oc=5",
-          "source": "Google News: Legacy FGC (IGN)",
-          "published": "2026-12-16T21:21:15.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -204,6 +183,7 @@
     "Trackmania",
     "Warcraft III",
     "Street Fighter",
+    "Legacy FGC",
     "CoD",
     "Quake",
     "Halo"
