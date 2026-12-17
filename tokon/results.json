@@ -1,9 +1,23 @@
 {
-  "generatedAt": "2026-12-17T18:40:48.446Z",
+  "generatedAt": "2026-12-17T22:31:50.578Z",
   "source": "start.gg",
   "completed": [],
   "live": [],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "eventId": "1772378",
+      "scene": "tokon",
+      "game": "Fighting Souls",
+      "tournament": "TNS x Team Arc Creators – The Age of Doom",
+      "event": "Marvel Tokon",
+      "entrants": 49,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-20T01:00:00.000Z",
+      "endAt": "2026-12-20T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/tns-x-team-arc-creators-the-age-of-doom/event/marvel-tokon"
+    }
+  ],
   "games": {
     "Fighting Souls": [
       {

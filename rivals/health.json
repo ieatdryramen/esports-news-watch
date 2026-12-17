@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:40:47.524Z",
+  "generatedAt": "2026-12-17T22:31:35.109Z",
   "sources": [
     {
       "name": "Steam: Marvel Rivals (official news + patch notes)",
@@ -14,16 +14,16 @@
       "ok": true,
       "skipped": false,
       "items": 50,
-      "newest": "2026-12-17T16:13:27.000Z",
+      "newest": "2026-12-17T21:16:43.000Z",
       "error": null
     },
     {
       "name": "esports.gg",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "items": 10,
-      "newest": "2026-12-17T18:21:45.000Z",
-      "error": null
+      "items": 0,
+      "newest": null,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "name": "Esports News UK",
@@ -46,7 +46,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-17T18:38:04.000Z",
+      "newest": "2026-12-17T21:53:28.000Z",
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-18T02:32:00.000Z",
+      "newest": "2026-12-18T04:56:00.000Z",
       "error": null
     },
     {
@@ -62,22 +62,22 @@
       "ok": true,
       "skipped": false,
       "items": 11,
-      "newest": "2026-12-17T15:07:00.000Z",
+      "newest": "2026-12-17T19:44:58.000Z",
       "error": null
     },
     {
       "name": "Google News: Rivals patches",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "items": 38,
-      "newest": "2026-12-17T17:54:54.000Z",
-      "error": null
+      "items": 0,
+      "newest": null,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: Rivals rosters",
       "ok": true,
       "skipped": false,
-      "items": 12,
+      "items": 11,
       "newest": "2026-12-17T15:07:00.000Z",
       "error": null
     },
@@ -86,7 +86,7 @@
       "ok": true,
       "skipped": false,
       "items": 100,
-      "newest": "2026-12-17T18:22:27.000Z",
+      "newest": "2026-12-17T22:11:46.000Z",
       "error": null
     },
     {

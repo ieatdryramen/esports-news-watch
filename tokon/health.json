@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:40:48.446Z",
+  "generatedAt": "2026-12-17T22:31:50.578Z",
   "sources": [
     {
       "name": "Steam: Marvel Tokon (official news + patch notes)",
@@ -14,16 +14,16 @@
       "ok": true,
       "skipped": false,
       "items": 50,
-      "newest": "2026-12-17T16:13:27.000Z",
+      "newest": "2026-12-17T21:16:43.000Z",
       "error": null
     },
     {
       "name": "esports.gg",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "items": 10,
-      "newest": "2026-12-17T18:21:45.000Z",
-      "error": null
+      "items": 0,
+      "newest": null,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "name": "Esports News UK",
@@ -46,7 +46,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-17T18:38:04.000Z",
+      "newest": "2026-12-17T21:53:28.000Z",
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-18T02:32:00.000Z",
+      "newest": "2026-12-18T04:56:00.000Z",
       "error": null
     },
     {
@@ -62,15 +62,15 @@
       "ok": true,
       "skipped": false,
       "items": 25,
-      "newest": "2026-12-17T18:30:00.000Z",
+      "newest": "2026-12-17T20:00:00.000Z",
       "error": null
     },
     {
       "name": "Google News: Tokon",
       "ok": true,
       "skipped": false,
-      "items": 10,
-      "newest": "2026-12-17T17:25:00.000Z",
+      "items": 9,
+      "newest": "2026-12-17T21:00:47.000Z",
       "error": null
     },
     {
@@ -85,7 +85,7 @@
       "name": "Google News: Tokon patches + DLC",
       "ok": true,
       "skipped": false,
-      "items": 6,
+      "items": 4,
       "newest": "2026-12-17T10:35:00.000Z",
       "error": null
     },
