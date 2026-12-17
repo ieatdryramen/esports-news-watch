@@ -1,33 +1,45 @@
 {
-  "generatedAt": "2026-12-17T00:30:47.040Z",
+  "generatedAt": "2026-12-17T06:31:09.663Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 6,
+      "storyCount": 8,
       "stories": [
+        {
+          "title": "MRC Season 9: The Mystery Of Thebes - EMEA PC",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZHZtVTlnenFtbU05N05odk1UeVpBRzAtUG12dUpFX3NQdFZXUmNOY0RvTms2cWV4cUNNQ0FVS2t4b2VkTmdlRXhlRy1YTnhiazFjSWh3M2NuMDFzVHFsak81UDdXQ3pyYzI0M0ljbmZfUTJfU3p2U1hDMkdDWG1LYl8tUkRQUQ?oc=5",
+          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
+          "published": "2026-12-17T01:00:16.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "season",
+            "mrc"
+          ]
+        },
+        {
+          "title": "MRC Season 3 - Seeding Tournament",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMXZFZU1lTklkXzE4eWhSSUxWMnU1Y2VLZloyUkcwaHI0WXIxWlQ0T3BTckVxam5HWVY1Q2hwWXRqWWU1VVBacWx4Ym9DeUV4NG1lWGd2cG1DcjRzeGE5cldORmJpdEw4cEdVX0oxMTJzQmdyLVNqcDQwZFlSbll2alUwQWx6SFVLZlRZWDhQYk4yVEstVFc3OWxDX1hBam5kUl91X2ptRjU3UFZYWEtjcXFwWkwzX3U0VXNINWdjR09OaF9sT1BVa1ZB?oc=5",
+          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
+          "published": "2026-12-16T22:56:26.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "season",
+            "mrc"
+          ]
+        },
         {
           "title": "Marvel Rivals Season 12: The Emperor Returns Arrives in January",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWlOXy1BOEEzTVQ5dGZtU1llUXlYV2NSSkN2Y2h5NkNfdmEtOXdnVTQ5Z2N5VFpabmZ5RGFkTVNJVE5HZEc5dk03azNENmFUNGNDZ0JRTUhBY25hNDNpYW1FVGc4ZGFsLW5DeWNFd0QwSzJSSkF3Z2ZfYm1mc0lab2tzd01WaDlBMnVmYlF2dXpjTHNDZU42eg?oc=5",
-          "source": "Google News: Rivals patches (Daps Magic)",
+          "source": "Google News: Rivals rosters (Daps Magic)",
           "published": "2026-12-16T18:43:52.000Z",
           "score": 4,
           "level": null,
           "why": [
             "returns",
             "season"
-          ]
-        },
-        {
-          "title": "MRC Season 10: Butcher's Blasphemy - EMEA PC",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdk9FTEhGblRaSFdKZmtBekRNVDhzOF9odjk4YmgtRnJLZWtnX0QyVGhKOHhzNTFuZGZwWlUtV05MYjdWZFpkcG1VbnN0Z0pQb19MNzIwWU1FYjFza0xsWlV6UGVyakViVGlUaFo1VVU1c0pSMjk0eUhZb3o3dC00ckJqbExpb2M?oc=5",
-          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
-          "published": "2026-12-16T05:07:38.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "season",
-            "mrc"
           ]
         },
         {
@@ -42,30 +54,37 @@
           ]
         },
         {
-          "title": "Marvel Rivals Ignite 2026: Mid Season Finals - MR - Schedule and Results",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSlVDZEVtTmhtVnNuV280Rkw4LTNseTNDc1JFZTV5eEhEN0haVFlGSVhPWmxJUTVWWVJ5b0Rtd2MyRUxaUk81SVJsLVhDWlhwSGZPLXlROWNtN3JPU3V2ZzVoU0tQLVpKMUxEUVRtZVQ3c3F4VHFWOXpUa3FybTg1NUpfbmVlNXdKbW54Ul9CanFIdw?oc=5",
-          "source": "Google News: Rivals esports (Esports Charts)",
-          "published": "2026-12-16T02:39:55.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "season"
-          ]
-        },
-        {
-          "title": "What Does Peeling Mean in Marvel Rivals",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzdVMnMybGw2QUtYSlFKN0VocU1TVks2M3RzS2EzZjFTV29ZUnY0bGpCMlNrRlI5WlBXVnFIdjY1WmctbHZiZmJwNnVRVzd3SE1iOW5PcC1HeDFqTnEzRGJxTU1zMjE1YkktM1ZQM21FXzBQVk9CcnFLNWZsaUQ5QWdiQlM?oc=5",
-          "source": "Google News: Rivals patches (games.gg)",
-          "published": "2026-12-16T22:45:59.000Z",
+          "title": "Marvel Rivals Offers Thor Thunderstorm Costume for Free",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50ZHBlSUt3dkdTWVMyS09ucHBZSXlONml5VmxzRllrV3Azd3FXYzg5SUpVVkFINEFIZlg5YmdfLUJXZjJTT0h4RC1YbWozU0RPcGtrY1ZmVHBzcWFsdkxmdnc1SF8xSm5hQVlReF9pSkhQVHA1bG9DQ1N2Yw?oc=5",
+          "source": "Google News: Rivals rosters (BeritaJejaring.co.id)",
+          "published": "2026-12-17T01:38:00.000Z",
           "score": 1,
           "level": null,
           "why": []
         },
         {
-          "title": "Marvel Rivals Is Giving Away a Free Nightcrawler Costume on December 17",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWGZGLWpEYkZUTmE3R094Tll0R3hkZmFDeXRzLTFidk5TLXIxRXg5YUQ1Y3VULWVCMVFYVjdPbjZ1MW1Cb1lNMWttZWpieS1PcmhtNjI2MTlfZTkxNUtSaFU2cUNKZWQ3dXpLUmNqdklNa1R3V0RTS2lPLW01TllocVdveW16Q0s4WWc?oc=5",
-          "source": "Google News: Rivals patches (Happy Gamer)",
-          "published": "2026-12-16T18:38:01.000Z",
+          "title": "Marvel Rivals Gives Away A Free Nightcrawler Costume As Its Avengers: Doomsday Countdown Begins",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbFBiWURROFNhNThoWEx1cTNYc2FKQ3E3NThnelVQY3NkQXBSdk5FNU5PSk1neUJQdXpWTmhDNlJ3SmpCRG1wa2U1SFl0c25feFFFaGhST2xjQkZNVmJXYS13WW1JZ0ptTFplR2o3VEJzWXVKaDFPNlQ0dklJWWhhRDRzNkxfNmxIUjlUV3k1M3Nrd1l6bEx6VHVuX2s0eUhCWFpScnplb1d3NkkxMnFieHZMMXB6NDU1WUJ0Q3lSUk1uMDBuTGY2OFhISDZDNFJNQnpMb2JHTk5RQjdwcnJ2UjJJWmNGM0RN?oc=5",
+          "source": "Google News: Rivals rosters (GameFragger.com)",
+          "published": "2026-12-17T01:30:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals: Best Character Face-Off",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MSmREdldXT3hkdVl6Z1E1UFBhS1d1eWQyOGI4OU05dXotWDNBVGRGMGk3ejE3TWxKNmNJUnhzZ3hCSi02UER6WFpWYk5ld04wdlE5Q05IcDZrVThITzNHR0tkM3hFMnJyenhzUWU3RVV6YXd5TzFTWk43TUlrTFE?oc=5",
+          "source": "Google News: Rivals rosters (IGN)",
+          "published": "2026-12-16T21:44:06.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals rolls out Robert Downey Jr. for Doctor Doom’s royal entrance",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16aUZzWVh1SVJlcl8wMlRHQUNvTXNpWGkwWFlfOGlDMTliWG1XbnYtWmliSmM4TGowUWpwd1d1dGRxUnpWVl9vWmhTN25EakRu?oc=5",
+          "source": "Google News: Rivals rosters (Digg)",
+          "published": "2026-12-16T09:13:00.000Z",
           "score": 1,
           "level": null,
           "why": []
