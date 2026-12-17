@@ -1,57 +1,37 @@
 {
-  "generatedAt": "2026-12-17T06:31:05.459Z",
+  "generatedAt": "2026-12-17T13:42:39.269Z",
   "windowHours": 24,
   "scenes": [
     {
-      "scene": "CS2",
-      "storyCount": 11,
+      "scene": "Tekken",
+      "storyCount": 1,
       "stories": [
         {
-          "title": "BLAST's teaser leaves Austin behind, and Las Vegas has already signed off $2 million for a CS2 Major",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CSXBzVmdaUlF6SDY1bVBRUXhaYkJDaWhLbUpXVmNLdFNtZm42UEFnV21qQkkySTl3VlZtaG9SczlXNkhZbUNyOTVNNjlvbXhqdHFWQUg4TjFfNjJPOGJ0aG5VaHBlNU5lOUlTd2xpbHJhdklFVkVhSVZIVHdhVjQ?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-16T19:38:00.000Z",
-          "score": 11,
-          "level": "breaking",
-          "why": [
-            "signed",
-            "leaves",
-            "blast",
-            "cs2 major"
-          ]
-        },
-        {
-          "title": "HLTV Conference returns during Awards weekend tackling the CS economy and match-fixing",
-          "url": "https://www.hltv.org/news/46263/hltv-conference-returns-during-awards-weekend-tackling-the-cs-economy-and-match-fixing",
-          "source": "HLTV news",
-          "published": "2026-12-16T13:55:00.000Z",
-          "score": 8,
-          "level": "breaking",
-          "why": [
-            "match-fixing",
-            "returns"
-          ]
-        },
-        {
-          "title": "A Counter-Strike legend of 22 years just got flagged by VAC: Patrik \"f0rest\" Lindberg",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNXVWTVZ2Q1ZUaFY4M0xhTFBxU1V3U0JuMHZ2a1pqRndLZDhINmtJam0tQnJYVUhiUVBzdjgxTlM3ekU2UVpMek1xVjhpQUVWQnpXWnV3ZGRxdWEtazF6VDV2bzh1NjRZakpMWUNnNnh5ckFUczBFSDFvMnJTdHZNSjJB?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-16T19:58:00.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "vac"
-          ]
-        },
-        {
-          "title": "Counter-Strike 2 Wins Esports Game of the Year as the Singapore Major Takes Over",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHhtQWhLOE9BWDVtdEpZdHk3VkhYeUpGQnlfSHJvVUIyOWk0THlwOV9DRi0zMTF5QXFvUEotSEM4VDk0YlhCMVo5aWMxV2tEeU9XcU10YU1WSkRQMzlEbXk3NS1mbkNHOVF6MW5JakJWS1dsTmdubXEzWDF2Y2RxNE1mOHVVLVBjRnJndjVpaW9OWXdZcmc?oc=5",
-          "source": "Google News: CS2 (EGamersWorld)",
-          "published": "2026-12-16T08:00:00.000Z",
+          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
+          "source": "Google News: Tekken (TechJuice)",
+          "published": "2026-12-16T17:57:52.000Z",
           "score": 4,
           "level": null,
           "why": [
             "wins"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "CS2",
+      "storyCount": 9,
+      "stories": [
+        {
+          "title": "The EVPs and All-Stars of PGL Major Singapore 2026",
+          "url": "https://www.hltv.org/news/46252/the-evps-and-all-stars-of-pgl-major-singapore-2026",
+          "source": "HLTV news",
+          "published": "2026-12-17T11:04:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "pgl"
           ]
         },
         {
@@ -89,15 +69,22 @@
           ]
         },
         {
-          "title": "Lucaozy announces free agency",
-          "url": "https://www.hltv.org/news/46269/lucaozy-announces-free-agency",
-          "source": "HLTV news",
-          "published": "2026-12-16T13:01:00.000Z",
-          "score": 3,
+          "title": "Counter-Strike Tops Esports Prize Money in 2026 With $36.53 Million",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lRzNlRWFTMnZHNHNld0tFOXRYMjJrZU5nYTRZWGtKTzNRS2FHZ1FPNUk3YnhsRlJ2MElRNmtwV0VleGNUNVd1TkxIdk5QQmRNaEhLLXI3ZkZIOE1pVTBGSHpSMW5fbC0yWFhqd0Vn?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-17T13:19:51.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "announces"
-          ]
+          "why": []
+        },
+        {
+          "title": "Sources: FOKUS open to offers for players",
+          "url": "https://www.hltv.org/news/46273/sources-fokus-open-to-offers-for-players",
+          "source": "HLTV news",
+          "published": "2026-12-17T12:58:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "Short news: Week 48",
@@ -129,23 +116,6 @@
       ]
     },
     {
-      "scene": "Tekken",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
-          "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-16T17:57:52.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "wins"
-          ]
-        }
-      ]
-    },
-    {
       "scene": "Dota",
       "storyCount": 3,
       "stories": [
@@ -168,13 +138,17 @@
           "why": []
         },
         {
-          "title": "Dota 2 Midway of Madness: All Aghanim boss rewards explained",
-          "url": "https://esports.gg/guides/dota-2/dota-2-midway-of-madness-aghanim-rewards/",
-          "source": "esports.gg",
-          "published": "2026-12-16T08:36:08.000Z",
-          "score": 1,
+          "title": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aaTg4TlRheVFtTkFCS091N0pqQVlBUUx3NkhPVEYtbHdLcjFRcDQxY09BWUczazUxX2lyMGgtV2w3NGE3SENkR3FXYllpeWQxUUNINko2RUVXNGxvaUYyWXl1MlpjV05JV2RwUg?oc=5",
+          "source": "Google News: Dota (Esports Charts)",
+          "published": "2026-12-16T20:28:33.000Z",
+          "score": 0,
           "level": null,
-          "why": []
+          "why": [
+            "prize pool",
+            "dreamleague",
+            "-viewership, overview"
+          ]
         }
       ]
     },

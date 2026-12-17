@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:30:56.713Z",
+  "generatedAt": "2026-12-17T13:42:30.343Z",
   "source": "start.gg",
   "completed": [
     {
@@ -144,15 +144,55 @@
       ]
     }
   ],
-  "live": [],
+  "live": [
+    {
+      "eventId": "1772617",
+      "scene": "streetfighter",
+      "game": "Street Fighter 6",
+      "tournament": "Paradise Cup #137",
+      "event": "SF6 1vs1",
+      "entrants": 128,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-17T11:00:00.000Z",
+      "endAt": "2026-12-17T13:30:00.000Z",
+      "url": "https://www.start.gg/tournament/paradise-cup-137/event/sf6-1vs1"
+    }
+  ],
   "upcoming": [
+    {
+      "eventId": "1746727",
+      "scene": "tekken",
+      "game": "Tekken 8",
+      "tournament": "DEFEAT.EXE #1",
+      "event": "Tekken - 1v1",
+      "entrants": 64,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-19T13:00:00.000Z",
+      "endAt": "2026-12-19T22:59:00.000Z",
+      "url": "https://www.start.gg/tournament/defeat-exe-1/event/tekken-1v1"
+    },
+    {
+      "eventId": "1764259",
+      "scene": "streetfighter",
+      "game": "Street Fighter III: 3rd Strike",
+      "tournament": "Keep Holding Forward: 12/19/26",
+      "event": "Street Fighter III: Third Strike",
+      "entrants": 16,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-19T17:30:00.000Z",
+      "endAt": "2026-12-20T01:30:00.000Z",
+      "url": "https://www.start.gg/tournament/keep-holding-forward-12-19-26/event/street-fighter-iii-third-strike"
+    },
     {
       "eventId": "1740399",
       "scene": "melee",
       "game": "Super Smash Bros. Melee",
       "tournament": "SUPER DED! Night of the Living DED #16",
       "event": "Melee Singles",
-      "entrants": 77,
+      "entrants": 78,
       "online": false,
       "major": false,
       "startAt": "2026-12-19T23:00:00.000Z",
