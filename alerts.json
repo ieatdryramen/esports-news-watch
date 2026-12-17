@@ -1,6 +1,26 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-17T00:30:31.548Z",
+      "level": "breaking",
+      "scene": "CS2",
+      "title": "BLAST's teaser leaves Austin behind, and Las Vegas has already signed off $2 million for a CS2 Major",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CSXBzVmdaUlF6SDY1bVBRUXhaYkJDaWhLbUpXVmNLdFNtZm42UEFnV21qQkkySTl3VlZtaG9SczlXNkhZbUNyOTVNNjlvbXhqdHFWQUg4TjFfNjJPOGJ0aG5VaHBlNU5lOUlTd2xpbHJhdklFVkVhSVZIVHdhVjQ?oc=5",
+      "source": "Google News: CS2 (TalkEsport)",
+      "outlets": [
+        "TalkEsport"
+      ],
+      "score": 11,
+      "why": [
+        "signed",
+        "leaves",
+        "blast",
+        "cs2 major"
+      ],
+      "summary": "",
+      "published": "2026-12-16T19:38:00.000Z"
+    },
+    {
       "alertedAt": "2026-12-16T18:24:18.250Z",
       "level": "breaking",
       "scene": "CS2",
@@ -35,25 +55,6 @@
       ],
       "summary": "",
       "published": "2026-12-16T05:50:00.000Z"
-    },
-    {
-      "alertedAt": "2026-12-14T22:00:31.309Z",
-      "level": "breaking",
-      "scene": "Dota",
-      "title": "Team Liquid Win DreamLeague Season 30 Grand Final 3-2",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTNNM21yOFo1NTFnOGc2cWUxcEJwZl9fMzQ2dXpOTkpSb2FRVkU1MFc1WHpQeWstLTc4NHZPMWk0SUVmNGMzUlE0ZDFfRWIzU0ZyLWtDZU4wNG5JUk1PeDJRbXZuRkFrb1VlVHlUSHFERnBaWEt6Z292YlVmMHcwUkxoYlRaWEFoaXlKa3dPWVowV091YTFYbnBn?oc=5",
-      "source": "Google News: Dota (destroy all fanboys!)",
-      "outlets": [
-        "destroy all fanboys!"
-      ],
-      "score": 7,
-      "why": [
-        "grand final",
-        "team liquid",
-        "dreamleague"
-      ],
-      "summary": "",
-      "published": "2026-12-14T19:00:26.000Z"
     }
   ]
 }
