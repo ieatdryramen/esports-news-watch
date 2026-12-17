@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:31:10.252Z",
+  "generatedAt": "2026-12-17T13:42:43.341Z",
   "sources": [
     {
       "name": "Steam: Marvel Tokon (official news + patch notes)",
@@ -14,7 +14,7 @@
       "ok": true,
       "skipped": false,
       "items": 50,
-      "newest": "2026-12-16T20:33:34.000Z",
+      "newest": "2026-12-17T12:17:15.000Z",
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-17T03:56:53.000Z",
+      "newest": "2026-12-17T09:18:29.000Z",
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-16T23:14:37.000Z",
+      "newest": "2026-12-17T13:15:22.000Z",
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-17T12:00:00.000Z",
+      "newest": "2026-12-17T16:59:00.000Z",
       "error": null
     },
     {
@@ -62,15 +62,15 @@
       "ok": true,
       "skipped": false,
       "items": 25,
-      "newest": "2026-12-17T00:00:00.000Z",
+      "newest": "2026-12-17T13:15:00.000Z",
       "error": null
     },
     {
       "name": "Google News: Tokon",
       "ok": true,
       "skipped": false,
-      "items": 9,
-      "newest": "2026-12-17T03:46:46.000Z",
+      "items": 10,
+      "newest": "2026-12-17T10:30:00.000Z",
       "error": null
     },
     {
@@ -85,17 +85,17 @@
       "name": "Google News: Tokon patches + DLC",
       "ok": true,
       "skipped": false,
-      "items": 10,
+      "items": 9,
       "newest": "2026-12-17T05:48:00.000Z",
       "error": null
     },
     {
       "name": "Google News: EventHubs/Dot/Dashfight",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "items": 0,
-      "newest": null,
-      "error": "HTTP 429"
+      "items": 1,
+      "newest": "2026-12-17T11:25:07.000Z",
+      "error": null
     },
     {
       "name": "Reddit (2 subs, public feed)",

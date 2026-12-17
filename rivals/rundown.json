@@ -1,11 +1,70 @@
 {
-  "generatedAt": "2026-12-17T06:31:09.663Z",
+  "generatedAt": "2026-12-17T13:42:42.673Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 8,
+      "storyCount": 15,
       "stories": [
+        {
+          "title": "Marvel Rivals Season 11.5 patch notes released, all buffs and nerfs explained",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdnpoOGczcGZMVVBfNmxnUEdseWliY3NuWTFyRWg5Z1BQRVhfVUFZdG12VFVUSFdNaHpTcF9INmZkZHJCS2JzNFJMMi1ZS0VXVm9IY0RXaGJQb2pqTnVjSzkyamZEQWZCTFQzVnY3SlBua01mZXpSNk9DTk01UTFfMEJmLXM2cXpGdG9lX01VNnRaVUdNR1E5OXJMMlhkS0N6QW9WNEVWUi1sZmF4VGpYYVN3T3VkcEsxZWxveDliTy1DVWRtSjZJ?oc=5",
+          "source": "Google News: Rivals patches (GosuGamers)",
+          "published": "2026-12-17T10:23:50.000Z",
+          "score": 7,
+          "level": "breaking",
+          "why": [
+            "released",
+            "patch notes",
+            "season"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Version 20261217 Patch Notes",
+          "url": "https://store.steampowered.com/news/app/2767030/view/204514440888975455",
+          "source": "Steam: Marvel Rivals (official news + patch notes)",
+          "published": "2026-12-17T07:53:34.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "patch notes",
+            "sentinels*"
+          ]
+        },
+        {
+          "title": "Marvel Rivals apologizes for Avengers: Doomsday event pricing error, issues refunds",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGVMUXc2MDAzM0xNampFYmdkSWQ2V0xhaFFob2otUDJWT2h3SU9iOEQxdFFjd2xkLWxZX1UyQmdyUm02d2g2UExuWW1NdEZnX0gzRVBhQ2xFWlpNVXlwNlNQemRvLU5vU3FOSUpwcDNJZkwyNVhkcTlXSWdLUnBJSTV1UTRKdFJjdlNFVl9BcGV5ZmZQS2NLVm1VRHVadUlwRmEzZVB2UFU1R2lYeU5YODU5YXFjb2tUaUE?oc=5",
+          "source": "Google News: Rivals esports (Sportskeeda)",
+          "published": "2026-12-17T11:32:00.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "apologizes"
+          ]
+        },
+        {
+          "title": "Marvel Rivals December 17 2026 Patch Notes",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTnlFTmFVOHJ5RU9VMmZvSEFWNVhDNlcyaVJMdVJ3N3pSLWxUcjBqdjBUeTQ2VWEyTEpBWERBQVM3enBVTU5WaXRJaDdyVFUxUEY4cUFKNXZlX3Bxa3p0OThCcm1sVURaYmlEaDJ1ampGNDBabWhrZEo3N3RiQ3FkLVlyNGpEcU00MGc?oc=5",
+          "source": "Google News: Rivals patches (IGN)",
+          "published": "2026-12-17T11:23:23.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "patch notes"
+          ]
+        },
+        {
+          "title": "Ver The Emperor Returns | Marvel Rivals Season 12 Trailer | Marvel Rivals",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcS1KamQxTHk1Zy1pY2JhVGJXZ2RIR2lWX1ZhMEFKSFdGdDdDZERJMzFMVkZVd25JZnlseC10d29BQUdSWEVLdE5LZU15RWVnMGhfRzdzMmlRTEN3SUJuMFZGakg0YkxJbHZpek9ZQzdQYUFBNVMxRVFHSmJqUTdZNXpBaGR5a1l6Z09R?oc=5",
+          "source": "Google News: Rivals patches (Disney+)",
+          "published": "2026-12-17T03:28:13.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "returns",
+            "season"
+          ]
+        },
         {
           "title": "MRC Season 9: The Mystery Of Thebes - EMEA PC",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZHZtVTlnenFtbU05N05odk1UeVpBRzAtUG12dUpFX3NQdFZXUmNOY0RvTms2cWV4cUNNQ0FVS2t4b2VkTmdlRXhlRy1YTnhiazFjSWh3M2NuMDFzVHFsak81UDdXQ3pyYzI0M0ljbmZfUTJfU3p2U1hDMkdDWG1LYl8tUkRQUQ?oc=5",
@@ -31,60 +90,48 @@
           ]
         },
         {
-          "title": "Marvel Rivals Season 12: The Emperor Returns Arrives in January",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWlOXy1BOEEzTVQ5dGZtU1llUXlYV2NSSkN2Y2h5NkNfdmEtOXdnVTQ5Z2N5VFpabmZ5RGFkTVNJVE5HZEc5dk03azNENmFUNGNDZ0JRTUhBY25hNDNpYW1FVGc4ZGFsLW5DeWNFd0QwSzJSSkF3Z2ZfYm1mc0lab2tzd01WaDlBMnVmYlF2dXpjTHNDZU42eg?oc=5",
-          "source": "Google News: Rivals rosters (Daps Magic)",
-          "published": "2026-12-16T18:43:52.000Z",
-          "score": 4,
+          "title": "Marvel Rivals Season 11.5 adds Dracula as Vanguard, Avengers Doomsday mode, and Christmas events",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQa2wyeF9JeWxyX3JvX0E5UEN6MkZHNVhYRGV5MHd1MTJvOUFvMWE0MzRKbFNBaEY3TDIzbXFRd1pvQkR3NWdySi1ha0R4WmNuaTdSY003Mi03UF9fUGlRMkJLclZsaUxTTW1xQ0l0UzdzNFRiS3otM0VLTHh2ZE14dHBLXzhNZXlXbE1ZelVWU2ZWVXAxWUxUT0xtcktLbGhQV3lPTjJvMms0eE5RZlUyVnNOY1pLQjBTcFBBVm5KU2NzMXJKUDFIeWlrLUQzNzdSUmNiX2VQM3V0enp1Y1c4?oc=5",
+          "source": "Google News: Rivals patches (GosuGamers)",
+          "published": "2026-12-17T09:04:45.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "returns",
             "season"
           ]
         },
         {
-          "title": "Marvel Rivals announces Doomsday’s dress code: free Magneto and Nightcrawler costumes",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBZcks3WHgyZW96YTVoeTRWM2RCRm5ydmN1dm1GQ202bXU5NmhXN2NmNFh0aWxzTmljVTlTU2o0SVZ0dlduM1Q4?oc=5",
-          "source": "Google News: Rivals rosters (Digg)",
-          "published": "2026-12-16T19:19:12.000Z",
-          "score": 3,
+          "title": "Marvel Rivals C9 Meaning: How to Avoid Objective Losses",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRUp4aEJFTWx5NEJvZE9pekZub1hYVGxIb2ZyX0dHa3RaREptTTg0RV90aTlpdERZTXVrREZGVmJvOTJKcVV0Z1JkY2ZjcHpLYV8yQTF6dkk5Snd1aVRfem94YVM3eHhYOUtoLU15Q1E2UkpKSFNkNlM3RXhRcUx1Z093?oc=5",
+          "source": "Google News: Rivals esports (games.gg)",
+          "published": "2026-12-17T08:11:10.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "announces"
-          ]
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals Zombies Blade Build: Best Picks",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV0VaMVJOS0lVc0lnajBXT3BzdE80UEtzdlJJcC0tTGVUYmtESUxrdFBtaGVVa2ZFUFdJWlZaaDBDcEtGa2xraWRscU1veGZXeV9BTlhzZElPSm9hWkRtbGpubTM2WDRMeEVBay1uZGZGczN6emUwRENtblpLMTlTeTVoVWhDQjF1SGIw?oc=5",
+          "source": "Google News: Rivals patches (games.gg)",
+          "published": "2026-12-17T07:44:18.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals 17 December patch adds Avengers Doomsday event and Jeff's Winter Splash Festival",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaGtVQ0tpUDJPMXJIVURVMXRzUURGRmhhU3pMbWwtUlNRNktjWlJ5VUhPSnExaU5oZjVpT2JfVnYxRzlFcWU2WGtWQXVTQkZUNUVfMnNIcVJLZjhxSlpINU9rUjR2N3BQRmhlSEJWRnhmbmlHR3FmQ2tXSzQ3S1B4MjBCZmtDMkkwYXJ5SkxJVU9tQ2tQTWN3WmdjLTdnQkc0VmpmdVd5X25KUUwxcW1JWk92c0FFUTJtaTdhM3UzZTJzel91QnNXbkFFbURvYm9ZaGZVUmZDaEtVMGEtLXVZ?oc=5",
+          "source": "Google News: Rivals patches (GosuGamers)",
+          "published": "2026-12-17T03:52:17.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "Marvel Rivals Offers Thor Thunderstorm Costume for Free",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50ZHBlSUt3dkdTWVMyS09ucHBZSXlONml5VmxzRllrV3Azd3FXYzg5SUpVVkFINEFIZlg5YmdfLUJXZjJTT0h4RC1YbWozU0RPcGtrY1ZmVHBzcWFsdkxmdnc1SF8xSm5hQVlReF9pSkhQVHA1bG9DQ1N2Yw?oc=5",
-          "source": "Google News: Rivals rosters (BeritaJejaring.co.id)",
-          "published": "2026-12-17T01:38:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals Gives Away A Free Nightcrawler Costume As Its Avengers: Doomsday Countdown Begins",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbFBiWURROFNhNThoWEx1cTNYc2FKQ3E3NThnelVQY3NkQXBSdk5FNU5PSk1neUJQdXpWTmhDNlJ3SmpCRG1wa2U1SFl0c25feFFFaGhST2xjQkZNVmJXYS13WW1JZ0ptTFplR2o3VEJzWXVKaDFPNlQ0dklJWWhhRDRzNkxfNmxIUjlUV3k1M3Nrd1l6bEx6VHVuX2s0eUhCWFpScnplb1d3NkkxMnFieHZMMXB6NDU1WUJ0Q3lSUk1uMDBuTGY2OFhISDZDNFJNQnpMb2JHTk5RQjdwcnJ2UjJJWmNGM0RN?oc=5",
-          "source": "Google News: Rivals rosters (GameFragger.com)",
-          "published": "2026-12-17T01:30:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals: Best Character Face-Off",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MSmREdldXT3hkdVl6Z1E1UFBhS1d1eWQyOGI4OU05dXotWDNBVGRGMGk3ejE3TWxKNmNJUnhzZ3hCSi02UER6WFpWYk5ld04wdlE5Q05IcDZrVThITzNHR0tkM3hFMnJyenhzUWU3RVV6YXd5TzFTWk43TUlrTFE?oc=5",
-          "source": "Google News: Rivals rosters (IGN)",
-          "published": "2026-12-16T21:44:06.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals rolls out Robert Downey Jr. for Doctor Doom’s royal entrance",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16aUZzWVh1SVJlcl8wMlRHQUNvTXNpWGkwWFlfOGlDMTliWG1XbnYtWmliSmM4TGowUWpwd1d1dGRxUnpWVl9vWmhTN25EakRu?oc=5",
-          "source": "Google News: Rivals rosters (Digg)",
-          "published": "2026-12-16T09:13:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rRWZFSXpEN2t4dXBodkMxMmgtRHM0cVZpNHVqMUJBLVVsejRGZGlaTm9xbUs2bWxZeE5PQ1BDMVBiZXpsNU81NnNtcWYzbW5Hd0VUcTBGSTdDTmxObjlYTjJKeDlaUUtLNmdCLTRpNEFyblVpM3c?oc=5",
+          "source": "Google News: Rivals patches (Demokratis.co.id)",
+          "published": "2026-12-17T01:41:41.000Z",
           "score": 1,
           "level": null,
           "why": []
