@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-17T22:31:51.987Z",
+  "generatedAt": "2026-12-18T01:43:24.521Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Tokon",
-      "storyCount": 2,
+      "storyCount": 3,
       "stories": [
+        {
+          "title": "Marvel Tokon: Fighting Souls Revealed 'Phoenix Cyclops' as DLC!",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU1FZa3I4WkFTMjAycEZ6YzFZWThkOWlyUllxOXh0Uzc4RjMtSGFUQ3lpaEFXUmRJX1FWbTNrVVFvdTllTWdTYUx3S3IydWI1WTJQV0Q2WnlvbFA2UGIwOHZjeFBfUVpMRi15N2ZBUjNlNnN5VGdPS0FFV1VrcVZWQ0pTZVI1alkwMmdWLUc5WUtLQjN3N2ZGTFFNQ1pKRmNkcWZN?oc=5",
+          "source": "Google News: Tokon (TechJuice)",
+          "published": "2026-12-17T16:56:53.000Z",
+          "score": 6,
+          "level": "possible",
+          "why": [
+            "revealed",
+            "dlc"
+          ]
+        },
         {
           "title": "NBA 2K27 Drops to $24.99 and Marvel Tōkon to $29.99 at Best Buy",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNazFPejVhT1RETUtzSUM2eTBxRW0tTnJUeTg5N0lRSnBuWjExWmlUNFBCaTJ4LURyaUlsYTNMTm41UDhOcmZRclFPM3p3T0RaZnFQbDZ5X2ljV3V5cy1UMlBuc21uX2ZYYWdvVk5Ocm9wdFR0LUl6UDJRY3NUdVdEeEpJdDhueElwb2xaY29US0hnN1ZKcVZF?oc=5",
