@@ -1,67 +1,22 @@
 {
-  "generatedAt": "2026-12-18T07:18:54.458Z",
+  "generatedAt": "2026-12-18T14:07:46.234Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 11,
+      "storyCount": 5,
       "stories": [
         {
           "title": "Marvel Rivals Season 11.5 patch notes released, all buffs and nerfs explained",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdnpoOGczcGZMVVBfNmxnUEdseWliY3NuWTFyRWg5Z1BQRVhfVUFZdG12VFVUSFdNaHpTcF9INmZkZHJCS2JzNFJMMi1ZS0VXVm9IY0RXaGJQb2pqTnVjSzkyamZEQWZCTFQzVnY3SlBua01mZXpSNk9DTk01UTFfMEJmLXM2cXpGdG9lX01VNnRaVUdNR1E5OXJMMlhkS0N6QW9WNEVWUi1sZmF4VGpYYVN3T3VkcEsxZWxveDliTy1DVWRtSjZJ?oc=5",
           "source": "Google News: Rivals patches (GosuGamers)",
-          "published": "2026-12-17T13:40:52.000Z",
+          "published": "2026-12-18T08:51:34.000Z",
           "score": 7,
           "level": "breaking",
           "why": [
             "released",
             "patch notes",
             "season"
-          ]
-        },
-        {
-          "title": "Marvel Rivals Version 20261217 Patch Notes",
-          "url": "https://store.steampowered.com/news/app/2767030/view/204514440888975455",
-          "source": "Steam: Marvel Rivals (official news + patch notes)",
-          "published": "2026-12-17T07:53:34.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "patch notes",
-            "sentinels*"
-          ]
-        },
-        {
-          "title": "Marvel Rivals apologizes for Avengers: Doomsday event pricing error, issues refunds",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGVMUXc2MDAzM0xNampFYmdkSWQ2V0xhaFFob2otUDJWT2h3SU9iOEQxdFFjd2xkLWxZX1UyQmdyUm02d2g2UExuWW1NdEZnX0gzRVBhQ2xFWlpNVXlwNlNQemRvLU5vU3FOSUpwcDNJZkwyNVhkcTlXSWdLUnBJSTV1UTRKdFJjdlNFVl9BcGV5ZmZQS2NLVm1VRHVadUlwRmEzZVB2UFU1R2lYeU5YODU5YXFjb2tUaUE?oc=5",
-          "source": "Google News: Rivals esports (Sportskeeda)",
-          "published": "2026-12-17T11:32:00.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "apologizes"
-          ]
-        },
-        {
-          "title": "Marvel Rivals December 17 2026 Patch Notes",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTnlFTmFVOHJ5RU9VMmZvSEFWNVhDNlcyaVJMdVJ3N3pSLWxUcjBqdjBUeTQ2VWEyTEpBWERBQVM3enBVTU5WaXRJaDdyVFUxUEY4cUFKNXZlX3Bxa3p0OThCcm1sVURaYmlEaDJ1ampGNDBabWhrZEo3N3RiQ3FkLVlyNGpEcU00MGc?oc=5",
-          "source": "Google News: Rivals patches (IGN)",
-          "published": "2026-12-17T11:23:23.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "patch notes"
-          ]
-        },
-        {
-          "title": "Marvel Rivals Patch Notes December 17: Doomsday Event and Winter Splash – Esports News Network",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaWY1NnEwLV9GTnRtbzBGd2ZjVFIwbERkb0R6VEtIMmVfYS1ybTlSQm53dXVlejluZlhwTUFIWDNGQWUwaXpmQXRfdkJka1hQaDlHOUNPVWNXdTVOQ3dfTXpYLWVUS3FPMTF2bi1GZ3A0bzdzd0JoQmFBZ05CWmUxd3JoZXlaRm40R1VFVmxn?oc=5",
-          "source": "Google News: Rivals esports (ESTNN)",
-          "published": "2026-12-17T10:37:00.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "patch notes"
           ]
         },
         {
@@ -91,24 +46,6 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWmhPZi1Sc1pUZnBxcGNRSkhKSXNCVHVUSWs5MzRDZ01KMFhmM3hMNkJJLXdVWHdLVmJfNXIweE12NGNPdHc0Xy05RnBRZ25HQVVwdTk0cFdvYmdDSGZULVpWLVZOclR3bnFxblRBLW1felJFc1ctNWcwNE1nNDhGaFpfdGx0N1NfVEZrTG1Wcw?oc=5",
           "source": "Google News: Rivals patches (Happy Gamer)",
           "published": "2026-12-17T23:52:13.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals C9 Meaning: How to Avoid Objective Losses",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRUp4aEJFTWx5NEJvZE9pekZub1hYVGxIb2ZyX0dHa3RaREptTTg0RV90aTlpdERZTXVrREZGVmJvOTJKcVV0Z1JkY2ZjcHpLYV8yQTF6dkk5Snd1aVRfem94YVM3eHhYOUtoLU15Q1E2UkpKSFNkNlM3RXhRcUx1Z093?oc=5",
-          "source": "Google News: Rivals esports (games.gg)",
-          "published": "2026-12-17T08:11:10.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals Zombies Blade Build: Best Picks",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV0VaMVJOS0lVc0lnajBXT3BzdE80UEtzdlJJcC0tTGVUYmtESUxrdFBtaGVVa2ZFUFdJWlZaaDBDcEtGa2xraWRscU1veGZXeV9BTlhzZElPSm9hWkRtbGpubTM2WDRMeEVBay1uZGZGczN6emUwRENtblpLMTlTeTVoVWhDQjF1SGIw?oc=5",
-          "source": "Google News: Rivals patches (games.gg)",
-          "published": "2026-12-17T07:44:18.000Z",
           "score": 1,
           "level": null,
           "why": []
