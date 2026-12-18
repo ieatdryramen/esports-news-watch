@@ -1,6 +1,23 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-18T18:52:30.717Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "Lekr0 retires and transitions to coaching",
+      "url": "https://www.hltv.org/news/46281/lekr0-retires-and-transitions-to-coaching",
+      "source": "HLTV news",
+      "outlets": [
+        "HLTV news"
+      ],
+      "score": 5,
+      "why": [
+        "retires"
+      ],
+      "summary": "The Swede hung up his mouse to pursue the next chapter in his career.",
+      "published": "2026-12-18T17:31:00.000Z"
+    },
+    {
       "alertedAt": "2026-12-18T07:18:41.589Z",
       "level": "possible",
       "scene": "CS2",
@@ -58,24 +75,6 @@
       ],
       "summary": "",
       "published": "2026-12-16T19:38:00.000Z"
-    },
-    {
-      "alertedAt": "2026-12-16T18:24:18.250Z",
-      "level": "breaking",
-      "scene": "CS2",
-      "title": "HLTV Conference returns during Awards weekend tackling the CS economy and match-fixing",
-      "url": "https://www.hltv.org/news/46263/hltv-conference-returns-during-awards-weekend-tackling-the-cs-economy-and-match-fixing",
-      "source": "HLTV news",
-      "outlets": [
-        "HLTV news"
-      ],
-      "score": 8,
-      "why": [
-        "match-fixing",
-        "returns"
-      ],
-      "summary": "Three discussions will be held at the second annual HLTV Conference with the aim of improving the Counter-Strike ecosystem.",
-      "published": "2026-12-16T13:55:00.000Z"
     }
   ]
 }

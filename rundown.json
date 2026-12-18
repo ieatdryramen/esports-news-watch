@@ -1,11 +1,22 @@
 {
-  "generatedAt": "2026-12-18T14:07:41.232Z",
+  "generatedAt": "2026-12-18T18:52:38.611Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 19,
+      "storyCount": 18,
       "stories": [
+        {
+          "title": "Lekr0 retires and transitions to coaching",
+          "url": "https://www.hltv.org/news/46281/lekr0-retires-and-transitions-to-coaching",
+          "source": "HLTV news",
+          "published": "2026-12-18T17:31:00.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "retires"
+          ]
+        },
         {
           "title": "CS2 Singapore Major Stage 3: Spirit, FURIA, FUT and The One Go 2-0",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTmhWMW1Cc1Z2V0pMWWp3ZWR6N2R1LWdxQ0FudVh6NXlqUHdXUlc3MGI3aG1GMzJPWnBYTVc0c29zalBMT1VKcWZsaGlZd0UwX1gtTDB1WHBsYVB0dkhON0phSl9mci1XeUdWZlgyOHFuajd5LW9sRkFfaXhURmdGaWtmZ2VGWjhVelJHVTJQV19mM2tFQ1pPM284cHU0Sk1OVE9aeU5rSVc5UWFIVURmVmdkd1Bieng5MnBaRXhseU9XdFdRalRLWHVJM2ZZVVNPZ0RkTkNsc0pMOF83alRFQQ?oc=5",
@@ -43,26 +54,26 @@
           ]
         },
         {
-          "title": "Opinion: FURIA’s PGL Singapore Major Triumph was one of Counter-Strike’s Most Romantic",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NS1dSQ05FYkpTNjdxNmpYdTQxdXA2c3hJTllvX1FLYmc1RDZpa0xRSk5NU1ZXR1V5WmluU2RmdDBPdEg4VHRnbzZZTkV3UktoWENCRmJhdkZBZlZRb1p6SVFuNDJ1NEplVk9jb2V6Y1cxUQ?oc=5",
-          "source": "Google News: CS2 (Insider Gaming)",
-          "published": "2026-12-17T16:22:20.000Z",
-          "score": 5,
+          "title": "Thunderpick World Championship 2027 details revealed",
+          "url": "https://www.hltv.org/news/46278/thunderpick-world-championship-2027-details-revealed",
+          "source": "HLTV news",
+          "published": "2026-12-18T15:29:00.000Z",
+          "score": 3.5,
           "level": null,
           "why": [
-            "furia",
-            "pgl"
+            "revealed",
+            "prize pool*"
           ]
         },
         {
-          "title": "ksloks' stand-in stint with Legacy concludes",
-          "url": "https://www.hltv.org/news/46274/ksloks-stand-in-stint-with-legacy-concludes",
-          "source": "HLTV news",
-          "published": "2026-12-17T16:23:00.000Z",
-          "score": 4,
+          "title": "LVCVA, MGM Esports and BLAST announce 2028 Counter-Strike major at A's ballpark",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdXVNTXNYLVplcHZqOENJU194a3BwRmR6b3ktbEhhdjhWaThxRmJpMXBDSWpXdTQ5c3A1YXEweWZZVndoMThrUDdCVEZvbkJLTDdMQUJ3ZUVreEt5WEtNcTN6bVRxcThhWms4WklMRTlTWWpxS3lXY0FNcEptNWlmWlp3bHFMMDdsOEwtblE4RXV5QVdpVUd1N0hpTHMzN0hCeExlSHo0dWFzQVdadUZVbGcwUkdsRHFqcmUxdzNCSkE0QQ?oc=5",
+          "source": "Google News: CS2 (KSNV)",
+          "published": "2026-12-18T16:07:11.000Z",
+          "score": 3,
           "level": null,
           "why": [
-            "stand-in"
+            "blast"
           ]
         },
         {
@@ -77,19 +88,8 @@
           ]
         },
         {
-          "title": "LVCVA, MGM Esports and BLAST announce 2028 Counter-Strike major at A's ballpark",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObjE5NHROSV9kWHF5Si1LZFNub3pZc0E4UTktVWw5aFlCczdqWDRmYy1qZ3RfZ1lBNURTQmt4bDNsZmxsWV8xQVNEa0t1ZnpUMXhpLWRhN05zWDUyOFZDMnMzVGxrY1p4a0Z2MUVEeGoyTDRTMkozanMtdmVIVm5QRzJqVkxBNERIT3N5T0s3WkEwWjNDZVRDS0lMYWNqMGIweVd5a19HcW53QUhjQk1XVjFrX09rTEE?oc=5",
-          "source": "Google News: CS2 (KSNV)",
-          "published": "2026-12-18T08:31:41.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "blast"
-          ]
-        },
-        {
           "title": "molodoy Says Neymar Has 20,000 Hours in CS and Watches Almost Every FURIA Match",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT2dmcWE4SFhMLU56WEh4RXZPS2ZNSVZIYnpEaXVaS1doU3NVNjQ0bUZaOTk1YmphX0E2ZkM0V3MxeVYxRTh1N1ZnSmVBMm55QThVaGczYWhHQlluOF84UHNqLTI3alFmYzJWTXliZHZNZkoydVRZNm1iUzdjRzA1eXBn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83RzdPQnNfeWZuWWRKc3l1TW5NdzZodW1rZy02WjJwVVVmcVhhRGdTb1NuWnB0LTNLN09ZaUtOR1AyWEcxSFBtMlk3YTFnS1ZHM094UWVCRU9VV3Fqdy1ZWF9qV19lRXEwUmxOWGc5bkthbEQ5cldXM2d2Z1U?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
           "published": "2026-12-18T05:09:00.000Z",
           "score": 3,
@@ -110,30 +110,54 @@
           ]
         },
         {
-          "title": "GamerLegion bid farewell to Snax",
-          "url": "https://www.hltv.org/news/46275/gamerlegion-bid-farewell-to-snax",
+          "title": "Short news: Week 48",
+          "url": "https://www.hltv.org/news/46254/short-news-week-48",
           "source": "HLTV news",
-          "published": "2026-12-17T18:50:00.000Z",
-          "score": 2.5,
-          "level": null,
-          "why": [
-            "bench*"
-          ]
-        },
-        {
-          "title": "Sources: Legacy set to unveil HUASOPEEK",
-          "url": "https://www.hltv.org/news/46277/sources-legacy-set-to-unveil-huasopeek",
-          "source": "HLTV news",
-          "published": "2026-12-18T12:23:00.000Z",
+          "published": "2026-12-18T18:26:00.000Z",
           "score": 1,
           "level": null,
           "why": []
         },
         {
-          "title": "OG CS ApS Placed Into Bankruptcy in Denmark: What It Means for OG’s CS2 Team",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jTzdxNjdIME9pQkctaGR2NG5WUEpjc3JMX0NJcTQzMkxHajJlcG11VHAyZFp6bllndGdYNmpZMkMyV2g3dm9ab1VVZGg4YmJpTGpWLTJnd21xSFhocjJaSVVlNUdOd1BYa1ZGNEU5MG9fWkp5c1ZxeQ?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-18T11:18:09.000Z",
+          "title": "vilga named Nemesis Academy head coach",
+          "url": "https://www.hltv.org/news/46279/vilga-named-nemesis-academy-head-coach",
+          "source": "HLTV news",
+          "published": "2026-12-18T16:33:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "LVCVA approves plans for Counter-Strike Major E-Sports Competition",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSi1fNEhpemppcW9sTktlVkowWE16OUhqOWNIdVV4VF83ZUJsTXFheUZBNU01MnBmaHZQTkpnaHBSQ0pYZHRrbFAxT1lwWUFzZXFyZFplaVAwelAyMUFUb2tpaGpjUWstNExjUjBjTnVrbjEyQVloNXNEZnZuMGJla2hKLXJkT1lXQnNnZlA4S3pULXVmRWJicHFFdjBJR3F0bm80U3hIUHlTZw?oc=5",
+          "source": "Google News: CS2 (FOX5 Vegas)",
+          "published": "2026-12-18T16:21:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
+    },
+    {
+      "scene": "Dota",
+      "storyCount": 2,
+      "stories": [
+        {
+          "title": "GG for OG: OG's CS Division Files for Bankruptcy",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WckFJQjVGaDVwdy1JZDk1N2dZQ2tFajNTal9GU0w0VWF6ekVHNlRkY1JwRHZhWUdZMDgzdTlIRTRzUFBjdXlhOXpfXzZZRTZUMjVvV0M2QjZDTWR2WEJ2enBpN1V0M1doNkozV3d2aFI3UEpjSk84YTc5azVZU3c?oc=5",
+          "source": "Google News: Dota (Insider Gaming)",
+          "published": "2026-12-18T15:18:34.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "og"
+          ]
+        },
+        {
+          "title": "Dota 2 2026 Season Review: All Tier-1 Winners & Best Team",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUk9Wc1Mya0RCWGtLU0FCQ191aFF3endaM2JxTVZ5aDNpVVp4RWdPWDdqV0dIaF9odDl2c3dSTDB3b0QwMHppZnVyN0xNajlrV1dwZXJqc3BqTW1yY2ZRNDdVVklEOUZGcDA2YmRDMUw2SFRDSUpEdWl6anIxZEVtU05wcXFMSEV0QmlOMlh3b2t4OTcx?oc=5",
+          "source": "Google News: Dota (EGamersWorld)",
+          "published": "2026-12-18T10:35:29.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -142,33 +166,13 @@
     },
     {
       "scene": "Tekken",
-      "storyCount": 3,
+      "storyCount": 1,
       "stories": [
-        {
-          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
-          "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-17T16:52:29.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "wins"
-          ]
-        },
         {
           "title": "Reina in FATAL FURY: TEKKEN power, with damaging pressure and combo potential",
           "url": "https://esports.gg/guides/fgc/reina-fatal-fury-guide-combos/",
           "source": "esports.gg",
           "published": "2026-12-18T14:00:05.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "TEKKEN 8's Reina enters FATAL FURY: City of the Wolves with animated trailer and cosplay collab",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzFhR21mN1M3eC1vV1JXY2luVmZBS2NWczc5YjlSTG55RlVBUmc4cEpNTl94RHVBSHBvOFVMQXExSWxqU05EV1hZUmw2RWZLc0o1N3FRcEpPZndxdGZsR0VRUHVfSWxUSzRqcXZGR0tKT0ttWC1IYjI3SkpQVDFHOVpfOC1HaXBMYWJYTXluWV9CR1hLWWs1eGRuNHVQaFo4ck5B?oc=5",
-          "source": "Google News: Tekken (Esports.gg)",
-          "published": "2026-12-17T18:23:03.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -179,7 +183,6 @@
   "quiet": [
     "Melee",
     "AoE2",
-    "Dota",
     "Classic Tetris",
     "Brood War",
     "Trackmania",
