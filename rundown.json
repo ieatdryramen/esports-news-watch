@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T22:31:17.302Z",
+  "generatedAt": "2026-12-18T01:43:16.673Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 13,
+      "storyCount": 14,
       "stories": [
         {
           "title": "CS2 Update Adds FURIA Champions Stickers, Major Sale and 2027 Service Medal",
@@ -51,6 +51,17 @@
           "level": null,
           "why": [
             "champion"
+          ]
+        },
+        {
+          "title": "CS2 Major Sticker Revenue Fight: 13 Teams Write to Valve",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSFJjNjJUYUhDVEVBY1NuVWs0UmZrQ1FWWDFfSV9VcUk3SzB1cEhPYlh4VE1BRWF6bUlPSVUzN0tYWFRkcHZpdzdPQ0xab3RjRkpQZkNJeWtEWVRGcHBnUzU3TVMzQ2tvSHJuQ1BPSUdTN1Q4QnpOeUVQNVYtSGNYSnVsVUNXVm1tLUdSYTZjMXRGMXk4R0E?oc=5",
+          "source": "Google News: CS2 (destroy all fanboys!)",
+          "published": "2026-12-17T12:17:40.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "cs2 major"
           ]
         },
         {
@@ -118,15 +129,6 @@
           "url": "https://www.hltv.org/news/46254/short-news-week-48",
           "source": "HLTV news",
           "published": "2026-12-17T14:19:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "2026 esports tournaments offered $280M in prize money, with CS2 leading rankings",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWU5WZFdVUndDT3ZGWUcyVm9oeUdna2hGM3E2WEcySmJRbG9oYVdMNFFxQl9idVE0dUZublVPN2FMNVdNdHJlcFRDU1NlR285U3otT2lUd043eW12S1R4dkhCcEZ1U0cxdzJDa0xHTVQ2MFBSaWlibHNXVjItSzMtUFZOcS1DOHdmWGVRYnRPWlpuMHJINDVTQ2RFbllNM2p5WFhURF9DM1RxOWs3TEV1bjlWNVZiNHM0cVdV?oc=5",
-          "source": "Google News: CS2 (Sheep Esports)",
-          "published": "2026-12-17T14:01:21.000Z",
           "score": 1,
           "level": null,
           "why": []

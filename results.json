@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:31:09.539Z",
+  "generatedAt": "2026-12-18T01:43:09.435Z",
   "source": "start.gg",
   "completed": [
     {
@@ -93,53 +93,6 @@
         {
           "placement": 7,
           "name": "Tails"
-        }
-      ]
-    },
-    {
-      "eventId": "1772102",
-      "scene": "legacyfgc",
-      "game": "Guilty Gear -Strive-",
-      "tournament": "TNS Guilty Gear Strive #235",
-      "event": "Guilty Gear Strive (Crossplay)",
-      "entrants": 128,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-15T01:00:00.000Z",
-      "endAt": "2026-12-15T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/tns-guilty-gear-strive-235/event/guilty-gear-strive-crossplay",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "ONi | RedIAmNot"
-        },
-        {
-          "placement": 2,
-          "name": "PAR | Jack"
-        },
-        {
-          "placement": 3,
-          "name": "39 | *Insert*"
-        },
-        {
-          "placement": 4,
-          "name": "OMG | Cloned"
-        },
-        {
-          "placement": 5,
-          "name": "Gamer Supps | FubukiVr"
-        },
-        {
-          "placement": 5,
-          "name": "totsubunger"
-        },
-        {
-          "placement": 7,
-          "name": "TF | CloverDragon"
-        },
-        {
-          "placement": 7,
-          "name": "OEMG | Kaneda"
         }
       ]
     }
