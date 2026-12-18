@@ -1,6 +1,25 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-18T22:37:14.836Z",
+      "level": "breaking",
+      "scene": "CS2",
+      "title": "Sources: NAVI in talks over Twistzz transfer",
+      "url": "https://www.hltv.org/news/46283/sources-navi-in-talks-over-twistzz-transfer",
+      "source": "HLTV news",
+      "outlets": [
+        "HLTV news"
+      ],
+      "score": 7,
+      "why": [
+        "transfer",
+        "navi",
+        "faze*"
+      ],
+      "summary": "The Canadian player's second FaZe stint could be coming to an end.",
+      "published": "2026-12-18T21:27:00.000Z"
+    },
+    {
       "alertedAt": "2026-12-18T18:52:30.717Z",
       "level": "possible",
       "scene": "CS2",

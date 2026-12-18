@@ -1,54 +1,7 @@
 {
-  "generatedAt": "2026-12-18T18:52:30.717Z",
+  "generatedAt": "2026-12-18T22:37:14.836Z",
   "source": "start.gg",
   "completed": [
-    {
-      "eventId": "1773221",
-      "scene": "legacyfgc",
-      "game": "Virtua Fighter 5",
-      "tournament": "CFG Tuesday Trials 271: Omega the Bubby Edge",
-      "event": "Virtua Fighter 5 R.E.V.O.",
-      "entrants": 16,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-16T00:00:00.000Z",
-      "endAt": "2026-12-16T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/cfg-tuesday-trials-271-omega-the-bubby-edge/event/virtua-fighter-5-r-e-v-o",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "Truly | Mangocopter"
-        },
-        {
-          "placement": 2,
-          "name": "Sente"
-        },
-        {
-          "placement": 3,
-          "name": "TRULY | JSwish"
-        },
-        {
-          "placement": 4,
-          "name": "Suna"
-        },
-        {
-          "placement": 5,
-          "name": "TRULy | Mag3r"
-        },
-        {
-          "placement": 5,
-          "name": "TRULY | NunchuckDog"
-        },
-        {
-          "placement": 7,
-          "name": "janitorsupreme"
-        },
-        {
-          "placement": 7,
-          "name": "Gotta Catch | Satan Shark"
-        }
-      ]
-    },
     {
       "eventId": "1772106",
       "scene": "tekken",
@@ -127,19 +80,6 @@
       "url": "https://www.start.gg/tournament/the-packages-cup-2026/event/tekken-8"
     },
     {
-      "eventId": "1746727",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "DEFEAT.EXE #1",
-      "event": "Tekken - 1v1",
-      "entrants": 64,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-19T13:00:00.000Z",
-      "endAt": "2026-12-19T22:59:00.000Z",
-      "url": "https://www.start.gg/tournament/defeat-exe-1/event/tekken-1v1"
-    },
-    {
       "eventId": "1764259",
       "scene": "streetfighter",
       "game": "Street Fighter III: 3rd Strike",
@@ -164,6 +104,19 @@
       "startAt": "2026-12-19T23:00:00.000Z",
       "endAt": "2026-12-20T04:58:00.000Z",
       "url": "https://www.start.gg/tournament/super-ded-night-of-the-living-ded-16/event/melee-singles"
+    },
+    {
+      "eventId": "1680532",
+      "scene": "streetfighter",
+      "game": "Street Fighter III: 3rd Strike",
+      "tournament": "Ranking #1411",
+      "event": "Ranking 3.3",
+      "entrants": 16,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-19T23:00:00.000Z",
+      "endAt": "2026-12-20T07:00:00.000Z",
+      "url": "https://www.start.gg/tournament/ranking-1411/event/ranking-3-3"
     }
   ],
   "games": {

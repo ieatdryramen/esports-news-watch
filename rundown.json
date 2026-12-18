@@ -1,11 +1,24 @@
 {
-  "generatedAt": "2026-12-18T18:52:38.611Z",
+  "generatedAt": "2026-12-18T22:37:23.510Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 18,
+      "storyCount": 21,
       "stories": [
+        {
+          "title": "Sources: NAVI in talks over Twistzz transfer",
+          "url": "https://www.hltv.org/news/46283/sources-navi-in-talks-over-twistzz-transfer",
+          "source": "HLTV news",
+          "published": "2026-12-18T21:27:00.000Z",
+          "score": 7,
+          "level": "breaking",
+          "why": [
+            "transfer",
+            "navi",
+            "faze*"
+          ]
+        },
         {
           "title": "Lekr0 retires and transitions to coaching",
           "url": "https://www.hltv.org/news/46281/lekr0-retires-and-transitions-to-coaching",
@@ -15,6 +28,18 @@
           "level": "possible",
           "why": [
             "retires"
+          ]
+        },
+        {
+          "title": "BLAST Las Vegas Major: CS2 Returns to the Strip in 2028",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVzgya3FMTk9uTGY2bGNvMW1qV0NiNE11eUZ2TzhHSzhOM0xpMFN4LXNuTGhZVnJOajl0cWNLS3drTnQ3dTgxcGNqbGNaZzZHR0E0VFIxakdXaURvdnNWYUVrSmJZNlZzdVBoNVd5eUFpWE9vVUhUM3JBV3hWMEJhbjJvYUFDLUhEQ3RN?oc=5",
+          "source": "Google News: CS2 (destroy all fanboys!)",
+          "published": "2026-12-18T12:03:24.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "returns",
+            "blast"
           ]
         },
         {
@@ -30,18 +55,6 @@
           ]
         },
         {
-          "title": "BLAST Confirms Las Vegas CS2 Major for 2028 With Finals at the A’s New Ballpark",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUU5LYXdrX0RPazhsNFdaUl9nVVFsYXFWWDM3MkxCdlF0WjBNdFVUVElFbXRsR09tQ0EwSVM2TEY3SXdJTkJfcnp3TUVDeEp6YnBQWG1QZ3JUd1hLZ0hrTVhUejhUU3JWb2FHWHZ5bWZaVUY0VVhVTWZfUXRGXzVjQ2cxMi1LZTFveHBSa3lCaw?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-18T04:00:00.000Z",
-          "score": 5,
-          "level": null,
-          "why": [
-            "blast",
-            "cs2 major"
-          ]
-        },
-        {
           "title": "Blast to Host Largest Esports Event in North American History in Las Vegas in 2028",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmthZU01N0ttb1V6aEVHZWhfX1ZNU096ai1MNWJYR3Y0WWt2NjA1TGl5TE1PLWdEQ2piWXowcDU5cEJ0ekFKbGdaNmlCNjQxOUxmeWhKSEw4b0xFNjY1VU5mOE00THdFVlZ3bThSbEY0T0Fad2Q2V3Q4a0dna09MMDNiMGMwYWpqUldTYQ?oc=5",
           "source": "Google News: CS2 (Variety)",
@@ -51,6 +64,17 @@
           "why": [
             "history",
             "blast"
+          ]
+        },
+        {
+          "title": "Media: Wildcard bench team amid contract renegotiation",
+          "url": "https://www.hltv.org/news/46284/media-wildcard-bench-team-amid-contract-renegotiation",
+          "source": "HLTV news",
+          "published": "2026-12-18T22:00:00.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "bench"
           ]
         },
         {
@@ -110,28 +134,10 @@
           ]
         },
         {
-          "title": "Short news: Week 48",
-          "url": "https://www.hltv.org/news/46254/short-news-week-48",
+          "title": "Why Falcons failed to recapture the Cologne magic in Singapore",
+          "url": "https://www.hltv.org/news/46217/why-falcons-failed-to-recapture-the-cologne-magic-in-singapore",
           "source": "HLTV news",
-          "published": "2026-12-18T18:26:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "vilga named Nemesis Academy head coach",
-          "url": "https://www.hltv.org/news/46279/vilga-named-nemesis-academy-head-coach",
-          "source": "HLTV news",
-          "published": "2026-12-18T16:33:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "LVCVA approves plans for Counter-Strike Major E-Sports Competition",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSi1fNEhpemppcW9sTktlVkowWE16OUhqOWNIdVV4VF83ZUJsTXFheUZBNU01MnBmaHZQTkpnaHBSQ0pYZHRrbFAxT1lwWUFzZXFyZFplaVAwelAyMUFUb2tpaGpjUWstNExjUjBjTnVrbjEyQVloNXNEZnZuMGJla2hKLXJkT1lXQnNnZlA4S3pULXVmRWJicHFFdjBJR3F0bm80U3hIUHlTZw?oc=5",
-          "source": "Google News: CS2 (FOX5 Vegas)",
-          "published": "2026-12-18T16:21:00.000Z",
+          "published": "2026-12-18T19:00:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -140,7 +146,7 @@
     },
     {
       "scene": "Dota",
-      "storyCount": 2,
+      "storyCount": 3,
       "stories": [
         {
           "title": "GG for OG: OG's CS Division Files for Bankruptcy",
@@ -158,6 +164,15 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUk9Wc1Mya0RCWGtLU0FCQ191aFF3endaM2JxTVZ5aDNpVVp4RWdPWDdqV0dIaF9odDl2c3dSTDB3b0QwMHppZnVyN0xNajlrV1dwZXJqc3BqTW1yY2ZRNDdVVklEOUZGcDA2YmRDMUw2SFRDSUpEdWl6anIxZEVtU05wcXFMSEV0QmlOMlh3b2t4OTcx?oc=5",
           "source": "Google News: Dota (EGamersWorld)",
           "published": "2026-12-18T10:35:29.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Belarus beat Greece in Dota 2 at IESF World Championship",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON3p6dEp5S0xrU3JQMGl2RUUzWGk0cFpzVWthUG4xaXlfZExGaUZUa1NqeE5EbEZfRVRFV2N3Mnh4SDl0SzBoUDlPRFNjVFpPYzg4RW5Pa3JoWHJNWU5MT2p5LWNWemEtVE5iUnVYMUhkNENUd3NLalRzTjdGYkFKSmIxSThJX3pxTVVHWHM4Yw?oc=5",
+          "source": "Google News: Dota (destroy all fanboys!)",
+          "published": "2026-12-17T23:52:18.000Z",
           "score": 1,
           "level": null,
           "why": []
