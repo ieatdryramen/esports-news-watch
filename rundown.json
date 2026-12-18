@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T01:43:16.673Z",
+  "generatedAt": "2026-12-18T07:18:49.570Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 14,
+      "storyCount": 19,
       "stories": [
         {
           "title": "CS2 Update Adds FURIA Champions Stickers, Major Sale and 2027 Service Medal",
@@ -17,6 +17,30 @@
             "update",
             "champions",
             "furia"
+          ]
+        },
+        {
+          "title": "BLAST Confirms Las Vegas CS2 Major for 2028 With Finals at the A’s New Ballpark",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUU5LYXdrX0RPazhsNFdaUl9nVVFsYXFWWDM3MkxCdlF0WjBNdFVUVElFbXRsR09tQ0EwSVM2TEY3SXdJTkJfcnp3TUVDeEp6YnBQWG1QZ3JUd1hLZ0hrTVhUejhUU3JWb2FHWHZ5bWZaVUY0VVhVTWZfUXRGXzVjQ2cxMi1LZTFveHBSa3lCaw?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-18T04:55:48.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "blast",
+            "cs2 major"
+          ]
+        },
+        {
+          "title": "Blast to Host Largest Esports Event in North American History in Las Vegas in 2028",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmthZU01N0ttb1V6aEVHZWhfX1ZNU096ai1MNWJYR3Y0WWt2NjA1TGl5TE1PLWdEQ2piWXowcDU5cEJ0ekFKbGdaNmlCNjQxOUxmeWhKSEw4b0xFNjY1VU5mOE00THdFVlZ3bThSbEY0T0Fad2Q2V3Q4a0dna09MMDNiMGMwYWpqUldTYQ?oc=5",
+          "source": "Google News: CS2 (Variety)",
+          "published": "2026-12-18T03:30:00.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "history",
+            "blast"
           ]
         },
         {
@@ -51,6 +75,28 @@
           "level": null,
           "why": [
             "champion"
+          ]
+        },
+        {
+          "title": "molodoy Says Neymar Has 20,000 Hours in CS and Watches Almost Every FURIA Match",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT2dmcWE4SFhMLU56WEh4RXZPS2ZNSVZIYnpEaXVaS1doU3NVNjQ0bUZaOTk1YmphX0E2ZkM0V3MxeVYxRTh1N1ZnSmVBMm55QThVaGczYWhHQlluOF84UHNqLTI3alFmYzJWTXliZHZNZkoydVRZNm1iUzdjRzA1eXBn?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-18T05:09:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "furia"
+          ]
+        },
+        {
+          "title": "BLAST to Host 2028 Counter-Strike Major in Las Vegas, Targets 100,000 Fans",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOamR2RVlRT0dOOEF4Vl9RdlpKTGxVYWp3QnZFNEZVRG1qQktCeTl6YVY5ZmxVM0xfVVdyd3BBNS1fNjlqQU1ra0xhTWF6dmlKMExpbHF4RnhlNVJsMFBoZVIwUnpUSG15WnZva3lKX1VrSWdzRzcwQWcwclRWSzQ5VUJUSQ?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-18T03:54:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "blast"
           ]
         },
         {
@@ -96,42 +142,6 @@
           "why": [
             "update"
           ]
-        },
-        {
-          "title": "Rostermania tracker: Winter 2026",
-          "url": "https://www.hltv.org/news/46270/rostermania-tracker-winter-2026",
-          "source": "HLTV news",
-          "published": "2026-12-17T17:51:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Counter-Strike tops 2026 esports prize money rankings",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXZfYTRlR3lOcEx6Y0lMZjhjOXJGYXpaTHYwdGJXY0VoMmZ3NGxKd1BHTU8xS0ZfUDY2N0RSdF9VWGlSU1l6RG5vaFBxdVVILThxbC1LNTRUeVpHM1g1Y1NwOVczWUVVTk5GVHdxRFUzMW1LVTk5eldOOVpoNHBxd1lyQ29EM2NGVXMyUGZXV1ZOOFU?oc=5",
-          "source": "Google News: CS2 (Skin.Club Community)",
-          "published": "2026-12-17T15:13:51.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Counter-Strike is the third most-watched esport of 2026",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTElLLUZFYXZQWF9zR2tIbEdyOU9TZjFmRVdMTG85OWpBUXMzZjJJVjg2TGtzUFFoVktDb2VOemJ3WnZQUDJqWUZrNy1ITnlGUlpVbUMwUmtFTWtFSkdEV0dtTkNmTFp3RU9kSFdrYXZ5NW9ROFFTeU5kR29RUjRrR2x3?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-17T14:30:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Short news: Week 48",
-          "url": "https://www.hltv.org/news/46254/short-news-week-48",
-          "source": "HLTV news",
-          "published": "2026-12-17T14:19:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
@@ -143,7 +153,7 @@
           "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
           "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-17T13:14:56.000Z",
+          "published": "2026-12-17T16:52:29.000Z",
           "score": 4,
           "level": null,
           "why": [
@@ -160,26 +170,12 @@
           "why": []
         }
       ]
-    },
-    {
-      "scene": "Dota",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Dota 2 Midway of Madness: What does Luck do?",
-          "url": "https://esports.gg/guides/dota-2/dota-2-midway-of-madness-what-does-luck-do/",
-          "source": "esports.gg",
-          "published": "2026-12-17T03:56:53.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
     }
   ],
   "quiet": [
     "Melee",
     "AoE2",
+    "Dota",
     "Classic Tetris",
     "Brood War",
     "Trackmania",
