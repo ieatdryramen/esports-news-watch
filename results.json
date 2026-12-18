@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:18:41.589Z",
+  "generatedAt": "2026-12-18T14:07:31.295Z",
   "source": "start.gg",
   "completed": [
     {
@@ -114,17 +114,17 @@
   ],
   "upcoming": [
     {
-      "eventId": "1746727",
+      "eventId": "1776844",
       "scene": "tekken",
       "game": "Tekken 8",
-      "tournament": "DEFEAT.EXE #1",
-      "event": "Tekken - 1v1",
-      "entrants": 64,
-      "online": true,
+      "tournament": "THE PACKAGES CUP 2026",
+      "event": "Tekken 8",
+      "entrants": 122,
+      "online": false,
       "major": false,
-      "startAt": "2026-12-19T13:00:00.000Z",
-      "endAt": "2026-12-19T22:59:00.000Z",
-      "url": "https://www.start.gg/tournament/defeat-exe-1/event/tekken-1v1"
+      "startAt": "2026-12-19T10:00:00.000Z",
+      "endAt": "2026-12-20T16:00:00.000Z",
+      "url": "https://www.start.gg/tournament/the-packages-cup-2026/event/tekken-8"
     },
     {
       "eventId": "1764259",
