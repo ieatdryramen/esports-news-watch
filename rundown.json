@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T01:41:06.632Z",
+  "generatedAt": "2026-12-19T07:00:11.375Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 22,
+      "storyCount": 20,
       "stories": [
         {
           "title": "Sources: NAVI in talks over Twistzz transfer",
@@ -17,6 +17,19 @@
             "transfer",
             "navi",
             "faze*"
+          ]
+        },
+        {
+          "title": "Twistzz to NAVI Talks Put FaZe Captain in Line to Replace Aleksib",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcUV4Q0ZhR2wwTnA1cWQyUTFGZC00TGNBaVYzbzl5bEpuZmNTUUQwRzRVbVgxMWxvUTEzWlBtUEVSM0tUMElPbTR2NXJXZWNQVWRpUWQzNGN1cmRaU0p5SHotWFFtWFY2SmhSLU1IekpxdGxZMkZnamMtLVNfRzNMX21kbw?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-19T05:10:00.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "aleksib",
+            "navi",
+            "faze"
           ]
         },
         {
@@ -43,6 +56,18 @@
           ]
         },
         {
+          "title": "Blast set to host largest esports event in North American history at the new A’s ballpark in Las Vegas in 2028",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQno5MWVSc0pUaHM0WG5NZ21McEMzQnZFeGlRQ0U0a3RsbTZTdVZIYklNUGpKR3RGYk9OZFdtdS1BYmdESk8tRnV5UzVFWVpGMklpMV9CbVU4Tjh6SDAxVC1JME1LM0dnaTRHVnZncXhiMTQ2UHlNUGlwQjhibFNDZjU5T2FlUVVOY05oeG1LdnFZYWVJMDNrRUZLdVBORGtqMUxObi1SMjNjZw?oc=5",
+          "source": "Google News: CS2 (GamesBeat)",
+          "published": "2026-12-18T11:18:18.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "history",
+            "blast"
+          ]
+        },
+        {
           "title": "CS2 Singapore Major Stage 3: Spirit, FURIA, FUT and The One Go 2-0",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTmhWMW1Cc1Z2V0pMWWp3ZWR6N2R1LWdxQ0FudVh6NXlqUHdXUlc3MGI3aG1GMzJPWnBYTVc0c29zalBMT1VKcWZsaGlZd0UwX1gtTDB1WHBsYVB0dkhON0phSl9mci1XeUdWZlgyOHFuajd5LW9sRkFfaXhURmdGaWtmZ2VGWjhVelJHVTJQV19mM2tFQ1pPM284cHU0Sk1OVE9aeU5rSVc5UWFIVURmVmdkd1Bieng5MnBaRXhseU9XdFdRalRLWHVJM2ZZVVNPZ0RkTkNsc0pMOF83alRFQQ?oc=5",
           "source": "Google News: CS2 (GosuGamers)",
@@ -52,18 +77,6 @@
           "why": [
             "spirit",
             "furia"
-          ]
-        },
-        {
-          "title": "Blast to Host Largest Esports Event in North American History in Las Vegas in 2028",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmthZU01N0ttb1V6aEVHZWhfX1ZNU096ai1MNWJYR3Y0WWt2NjA1TGl5TE1PLWdEQ2piWXowcDU5cEJ0ekFKbGdaNmlCNjQxOUxmeWhKSEw4b0xFNjY1VU5mOE00THdFVlZ3bThSbEY0T0Fad2Q2V3Q4a0dna09MMDNiMGMwYWpqUldTYQ?oc=5",
-          "source": "Google News: CS2 (Variety)",
-          "published": "2026-12-18T03:30:00.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "history",
-            "blast"
           ]
         },
         {
@@ -90,6 +103,17 @@
           ]
         },
         {
+          "title": "BLAST to hold 2028 Counter-Strike Major in Las Vegas with finals at the A’s new ballpark",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Xc3c5b0dBYmVfNUhpX2g2ZHBVTDlPNEEtd0xQbDZIbUpya1F2ZGFJVTRGV3pZQnpwM1ZNdTJEX1lHZEJOQU9NUEhBMzdxNXU0dWdxY3ZOcWxrcGxQUUk5blptOGdHZmFJU2Jvcldjc1NHdW5OYVpEb0podWs?oc=5",
+          "source": "Google News: CS2 (EsportsBets.com)",
+          "published": "2026-12-18T20:33:59.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "blast"
+          ]
+        },
+        {
           "title": "LVCVA, MGM Esports and BLAST announce 2028 Counter-Strike major at A's ballpark",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdXVNTXNYLVplcHZqOENJU194a3BwRmR6b3ktbEhhdjhWaThxRmJpMXBDSWpXdTQ5c3A1YXEweWZZVndoMThrUDdCVEZvbkJLTDdMQUJ3ZUVreEt5WEtNcTN6bVRxcThhWms4WklMRTlTWWpxS3lXY0FNcEptNWlmWlp3bHFMMDdsOEwtblE4RXV5QVdpVUd1N0hpTHMzN0hCeExlSHo0dWFzQVdadUZVbGcwUkdsRHFqcmUxdzNCSkE0QQ?oc=5",
           "source": "Google News: CS2 (KSNV)",
@@ -101,37 +125,13 @@
           ]
         },
         {
-          "title": "BLAST Confirms Las Vegas Counter-Strike 2028 Major; Playoffs at 33,000-Capacity Ballpark",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZlpiMXpKSHNlemZoRlpNOG9KZnNyWFFXdDhSS1pZc0tpUlNMQ193cVFsZ19RbFR6OGNuVVMzeDlfQjNzMlRIUUMxU2puUE5PbDhyTG5QS09sS1RNWWZsVUVPOFU1OVY5cmR5UU9Ia0dKUUM4RExFWFBieUMzaVF6UGN4Unlqd0ZaclE1Y3VNT2ozNThyN3pNdGdreTJYdk1iMkxMUFJHdGs0YUtrWjdWOG1fUG0?oc=5",
-          "source": "Google News: CS2 (Insider Gaming)",
-          "published": "2026-12-18T10:23:36.000Z",
-          "score": 3,
+          "title": "Counter-Strike: TTG Esports vs fish123 (BO3) - ESEA European Finals Playoffs",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWxfZjVyN2gxdlBYeWRZclA2S085NVoxVFZRV0ZIcHF6VjdxSVU4NGlRclpBMmY3U1gta2xRbFRjYy1oc3hJWFg4NmpKWGh1VEo1cFNscUFqSEs4NkxFYWE2Zkw1QVZ5cExOWi1ORkd1TmhkdDNGRWw2WVE3Ykx0OGxMUlREV3NkQWk1SkFrVGFPS0lMQTVwS21xVWt0TVB0ejV1dWxYSGQ?oc=5",
+          "source": "Google News: CS2 (Decrypt)",
+          "published": "2026-12-19T06:16:58.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "blast"
-          ]
-        },
-        {
-          "title": "molodoy Says Neymar Has 20,000 Hours in CS and Watches Almost Every FURIA Match",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83RzdPQnNfeWZuWWRKc3l1TW5NdzZodW1rZy02WjJwVVVmcVhhRGdTb1NuWnB0LTNLN09ZaUtOR1AyWEcxSFBtMlk3YTFnS1ZHM094UWVCRU9VV3Fqdy1ZWF9qV19lRXEwUmxOWGc5bkthbEQ5cldXM2d2Z1U?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-18T05:09:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "furia"
-          ]
-        },
-        {
-          "title": "BLAST to Host 2028 Counter-Strike Major in Las Vegas, Targets 100,000 Fans",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOamR2RVlRT0dOOEF4Vl9RdlpKTGxVYWp3QnZFNEZVRG1qQktCeTl6YVY5ZmxVM0xfVVdyd3BBNS1fNjlqQU1ra0xhTWF6dmlKMExpbHF4RnhlNVJsMFBoZVIwUnpUSG15WnZva3lKX1VrSWdzRzcwQWcwclRWSzQ5VUJUSQ?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-18T03:54:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "blast"
-          ]
+          "why": []
         },
         {
           "title": "OG’s Counter-Strike Company Goes Bankrupt Months After Saying It Could Pay Its Bills",
@@ -146,7 +146,7 @@
     },
     {
       "scene": "Dota",
-      "storyCount": 2,
+      "storyCount": 3,
       "stories": [
         {
           "title": "GG for OG: OG's CS Division Files for Bankruptcy",
@@ -158,6 +158,15 @@
           "why": [
             "og"
           ]
+        },
+        {
+          "title": "Dota 2 Bex & Bogg Midway of Madness build: Best items, skills, and Souvenirs",
+          "url": "https://esports.gg/guides/dota-2/bex-bogg-build-midway-of-madness-dota-2/",
+          "source": "esports.gg",
+          "published": "2026-12-19T02:04:26.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "Dota 2 2026 Season Review: All Tier-1 Winners & Best Team",
