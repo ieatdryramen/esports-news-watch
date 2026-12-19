@@ -1,34 +1,25 @@
 {
-  "generatedAt": "2026-12-19T13:06:36.421Z",
+  "generatedAt": "2026-12-19T17:36:27.249Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 4,
+      "storyCount": 3,
       "stories": [
+        {
+          "title": "Marvel Rivals rolls out Robert Downey Jr. for Doctor Doom’s royal entrance",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16aUZzWVh1SVJlcl8wMlRHQUNvTXNpWGkwWFlfOGlDMTliWG1XbnYtWmliSmM4TGowUWpwd1d1dGRxUnpWVl9vWmhTN25EakRu?oc=5",
+          "source": "Google News: Rivals patches (Digg)",
+          "published": "2026-12-19T11:56:16.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
         {
           "title": "How to Play Marvel Rivals on Chromebook",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rRE1ta1FrMllVT0tVWXBzUmN2SHdqVTdMbzV2VjljTWF2VTV0ajJ2djdnSDd0RVZQZ3RPM2ZGa3NuR08wdjlZRTZvWkI0c3gtd0RGcFpkQVlLdl9hZTlvaGlFUWtZUHBrSmc?oc=5",
           "source": "Google News: Rivals patches (About Chromebooks)",
           "published": "2026-12-19T11:15:39.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals Path to Doomsday: PvE Mode, Dates and Free Magneto Costume",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZNGdBQWlsSllZQzFZQ3dDQVNWbU5mdV85dWU0RDJwaGtGRlZFNnFIOWsybi1tYVZqZmJnblRTSzF1YWVsZjhUU0VRT2pfU2NlOXpJU3hPbTNlUDJvbXg1LVhzaDI3RzJZaU5JYkR3?oc=5",
-          "source": "Google News: Rivals patches (Happy Gamer)",
-          "published": "2026-12-18T17:33:49.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals rolls out Robert Downey Jr. for Doctor Doom’s royal entrance",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16aUZzWVh1SVJlcl8wMlRHQUNvTXNpWGkwWFlfOGlDMTliWG1XbnYtWmliSmM4TGowUWpwd1d1dGRxUnpWVl9vWmhTN25EakRu?oc=5",
-          "source": "Google News: Rivals patches (Digg)",
-          "published": "2026-12-18T15:56:16.000Z",
           "score": 1,
           "level": null,
           "why": []
