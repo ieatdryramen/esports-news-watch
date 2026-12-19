@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:06:26.419Z",
+  "generatedAt": "2026-12-19T17:36:17.404Z",
   "source": "start.gg",
   "completed": [],
   "live": [
@@ -19,19 +19,6 @@
   ],
   "upcoming": [
     {
-      "eventId": "1764259",
-      "scene": "streetfighter",
-      "game": "Street Fighter III: 3rd Strike",
-      "tournament": "Keep Holding Forward: 12/19/26",
-      "event": "Street Fighter III: Third Strike",
-      "entrants": 20,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-19T17:30:00.000Z",
-      "endAt": "2026-12-20T01:30:00.000Z",
-      "url": "https://www.start.gg/tournament/keep-holding-forward-12-19-26/event/street-fighter-iii-third-strike"
-    },
-    {
       "eventId": "1740399",
       "scene": "melee",
       "game": "Super Smash Bros. Melee",
@@ -50,7 +37,7 @@
       "game": "Street Fighter III: 3rd Strike",
       "tournament": "Ranking #1411",
       "event": "Ranking 3.3",
-      "entrants": 16,
+      "entrants": 20,
       "online": false,
       "major": false,
       "startAt": "2026-12-19T23:00:00.000Z",
