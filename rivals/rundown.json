@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T22:37:28.039Z",
+  "generatedAt": "2026-12-19T01:41:09.757Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 3,
+      "storyCount": 4,
       "stories": [
         {
           "title": "Marvel Rivals Season 11.5 patch notes released, all buffs and nerfs explained",
@@ -36,6 +36,17 @@
           "score": 1,
           "level": null,
           "why": []
+        },
+        {
+          "title": "Marvel Rivals Launches MCU Avengers: Doomsday Collection With Free Magneto Skin And Extends Anniversary Event",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNeXA0NEs2QzZxdUFmS3M1NWQ3alJNZFdYZl9VUDhLTnlsNzQzSENYQ09DQVFKdThIbmUzX1VOTTZoMDRzeXB3dlJKVEJNUW5OaXUwd2hXYWVEbjNENGhuaXVSdnBsMUU4UW5zc1pXdUtHQWx4dXNxd2prMGxHVHlvTF91M0RTNFR4dFR3amQ1TWo3OUNxOTlmaEw3ZHlPVUtvb0RSb1MtSGVtVWxuWE1lemRGSHVGSlFRVDZSUWF0ZmExX0RYS2V2UHZGeTM2SGxGNmRvTWxGMThOejNJYjIyOEhZRFU1OUozQmFKZG1WU3BoUlhfVERRV0dVMA?oc=5",
+          "source": "Google News: Rivals patches (GameFragger.com)",
+          "published": "2026-12-19T00:35:00.000Z",
+          "score": 0,
+          "level": null,
+          "why": [
+            "-skin"
+          ]
         }
       ]
     }
