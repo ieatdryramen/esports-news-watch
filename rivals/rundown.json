@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-19T20:31:12.553Z",
+  "generatedAt": "2026-12-19T23:27:51.177Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 4,
+      "storyCount": 6,
       "stories": [
+        {
+          "title": "Marvel Rivals Jeff's Winter Splash Festival 2026: Rewards",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZVBQZWtyZ29SZDhmbnNCUHc1Vk1pcDAxZGdoWHdYZU92UHhmU3VpVFVMV2Zic1FTcHY1WE1QRkQ4cFg2SFFvQmVISFFwY04wSUVNM3dpS2p1WjR3MkJ5cDlWMGtXUlNfdTRMVU52TVdBbzVXWERSUDBmRlBTSE1YRXlqWWIwQ05rOVpPUUppdzJHZFdNeDlR?oc=5",
+          "source": "Google News: Rivals patches (games.gg)",
+          "published": "2026-12-19T22:59:13.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
         {
           "title": "Counter-Strike 2 vs Marvel Rivals: Gameplay And Cost Compared",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42ZUxUMThpeVc1OXJ6aFE3WnlzWXdZeDZxemxZV0JpdUtTVGdFTWxKY2ZYczlRNy1RWHpFWVFhLUd0V1VjajVwSjNTV2ctMTgyU01va3lnbURPTGVWTHN6dEtOa05TX2FTMTU5NHBoY2Y3WVXSAXhBVV95cUxQX0l5czY0bzBvUjR0cnBSUTVjbEhRcFVNaHE5R0ZlYjZVWERtcHR0TTYzZzZxZDlWZExLR0xyYUh2eERDU1RtNFZRazczZEFLdHJSTi10NGh1OVVSWXFNY3NJaTNaa0QzMnBIX2QwYU5sLWpCQ1BHMTM?oc=5",
@@ -32,6 +41,17 @@
           "score": 1,
           "level": null,
           "why": []
+        },
+        {
+          "title": "Marvel Rivals Doomsday Event Pass: Free Nightcrawler Skin",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRmRzcWh4eDBZSHpUSDBUb1lZZ3Q2NV9ObXJNSGE5RzRVRWkzSGFUb29XRHBRX1V5amVBVjBmcXFjQzlKQ3hWaktkTncxUkJHQUxQVmNRVFRjTzh3cEViVUFMM25ybHFXUG0xemRlTFlDaWVjWFQ5VEpIaXBHSW1TcmU1VFd5ODdwczg3Yy1zV0dMYS1DN09QZENJNA?oc=5",
+          "source": "Google News: Rivals patches (games.gg)",
+          "published": "2026-12-19T22:39:13.000Z",
+          "score": 0,
+          "level": null,
+          "why": [
+            "-skin"
+          ]
         },
         {
           "title": "Marvel Rivals Launches MCU Avengers: Doomsday Collection With Free Magneto Skin And Extends Anniversary Event",

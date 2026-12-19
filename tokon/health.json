@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:31:12.948Z",
+  "generatedAt": "2026-12-19T23:27:51.813Z",
   "sources": [
     {
       "name": "Steam: Marvel Tokon (official news + patch notes)",
@@ -62,14 +62,14 @@
       "ok": true,
       "skipped": false,
       "items": 25,
-      "newest": "2026-12-19T20:00:00.000Z",
+      "newest": "2026-12-19T21:00:00.000Z",
       "error": null
     },
     {
       "name": "Google News: Tokon",
       "ok": true,
       "skipped": false,
-      "items": 3,
+      "items": 2,
       "newest": "2026-12-19T05:02:38.000Z",
       "error": null
     },
