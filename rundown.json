@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T07:00:11.375Z",
+  "generatedAt": "2026-12-19T13:06:32.764Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 20,
+      "storyCount": 18,
       "stories": [
         {
           "title": "Sources: NAVI in talks over Twistzz transfer",
@@ -44,42 +44,6 @@
           ]
         },
         {
-          "title": "BLAST Las Vegas Major: CS2 Returns to the Strip in 2028",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVzgya3FMTk9uTGY2bGNvMW1qV0NiNE11eUZ2TzhHSzhOM0xpMFN4LXNuTGhZVnJOajl0cWNLS3drTnQ3dTgxcGNqbGNaZzZHR0E0VFIxakdXaURvdnNWYUVrSmJZNlZzdVBoNVd5eUFpWE9vVUhUM3JBV3hWMEJhbjJvYUFDLUhEQ3RN?oc=5",
-          "source": "Google News: CS2 (destroy all fanboys!)",
-          "published": "2026-12-18T12:03:24.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "returns",
-            "blast"
-          ]
-        },
-        {
-          "title": "Blast set to host largest esports event in North American history at the new A’s ballpark in Las Vegas in 2028",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQno5MWVSc0pUaHM0WG5NZ21McEMzQnZFeGlRQ0U0a3RsbTZTdVZIYklNUGpKR3RGYk9OZFdtdS1BYmdESk8tRnV5UzVFWVpGMklpMV9CbVU4Tjh6SDAxVC1JME1LM0dnaTRHVnZncXhiMTQ2UHlNUGlwQjhibFNDZjU5T2FlUVVOY05oeG1LdnFZYWVJMDNrRUZLdVBORGtqMUxObi1SMjNjZw?oc=5",
-          "source": "Google News: CS2 (GamesBeat)",
-          "published": "2026-12-18T11:18:18.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "history",
-            "blast"
-          ]
-        },
-        {
-          "title": "CS2 Singapore Major Stage 3: Spirit, FURIA, FUT and The One Go 2-0",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTmhWMW1Cc1Z2V0pMWWp3ZWR6N2R1LWdxQ0FudVh6NXlqUHdXUlc3MGI3aG1GMzJPWnBYTVc0c29zalBMT1VKcWZsaGlZd0UwX1gtTDB1WHBsYVB0dkhON0phSl9mci1XeUdWZlgyOHFuajd5LW9sRkFfaXhURmdGaWtmZ2VGWjhVelJHVTJQV19mM2tFQ1pPM284cHU0Sk1OVE9aeU5rSVc5UWFIVURmVmdkd1Bieng5MnBaRXhseU9XdFdRalRLWHVJM2ZZVVNPZ0RkTkNsc0pMOF83alRFQQ?oc=5",
-          "source": "Google News: CS2 (GosuGamers)",
-          "published": "2026-12-18T07:44:07.000Z",
-          "score": 5,
-          "level": null,
-          "why": [
-            "spirit",
-            "furia"
-          ]
-        },
-        {
           "title": "Media: Wildcard bench team amid contract renegotiation",
           "url": "https://www.hltv.org/news/46284/media-wildcard-bench-team-amid-contract-renegotiation",
           "source": "HLTV news",
@@ -103,6 +67,17 @@
           ]
         },
         {
+          "title": "FaZe esports executive Kaysan on the CS2 team: “Trying to save it”",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQWpJVExjWm8zQlBod2xuTEpkZkVEWDZuS2gwam9JcTFQVG5EcmdBWlFFRnZ0MS1rY1F2YlVRMktudW1US192V3kyWnh3TXpEaDYzY0V4R1RhYlN3eXFXWFlZQWRQeUVpb1JPWnJYUmg4RUEyMWkxUDRrSkRleENDTU5vS1lEVk94U2d3MVdwbWxBcldncm1HZ0tneHFnV21t?oc=5",
+          "source": "Google News: CS2 (Skin.Club Community)",
+          "published": "2026-12-19T11:39:35.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "faze"
+          ]
+        },
+        {
           "title": "BLAST to hold 2028 Counter-Strike Major in Las Vegas with finals at the A’s new ballpark",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Xc3c5b0dBYmVfNUhpX2g2ZHBVTDlPNEEtd0xQbDZIbUpya1F2ZGFJVTRGV3pZQnpwM1ZNdTJEX1lHZEJOQU9NUEhBMzdxNXU0dWdxY3ZOcWxrcGxQUUk5blptOGdHZmFJU2Jvcldjc1NHdW5OYVpEb0podWs?oc=5",
           "source": "Google News: CS2 (EsportsBets.com)",
@@ -114,15 +89,22 @@
           ]
         },
         {
-          "title": "LVCVA, MGM Esports and BLAST announce 2028 Counter-Strike major at A's ballpark",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdXVNTXNYLVplcHZqOENJU194a3BwRmR6b3ktbEhhdjhWaThxRmJpMXBDSWpXdTQ5c3A1YXEweWZZVndoMThrUDdCVEZvbkJLTDdMQUJ3ZUVreEt5WEtNcTN6bVRxcThhWms4WklMRTlTWWpxS3lXY0FNcEptNWlmWlp3bHFMMDdsOEwtblE4RXV5QVdpVUd1N0hpTHMzN0hCeExlSHo0dWFzQVdadUZVbGcwUkdsRHFqcmUxdzNCSkE0QQ?oc=5",
-          "source": "Google News: CS2 (KSNV)",
-          "published": "2026-12-18T16:07:11.000Z",
-          "score": 3,
+          "title": "T1 Still Leads Most-watched Esports Teams Of 2026, But Counter-Strike Is Closing The Gap",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQelhvYWNZd3NNelF6d0J2MzRESldHYU5VYjRRQng5TkptLXNCREpIbkk2MXBxblJjRkZ3UHVmSktEZkhkUHFrVjVwQmMwTkdwXzRjSFhCSWh5MEp1amdNeHZMODF1Vjg1QU8zRVFKZmI2SEZwNUJydEZ5WDhFYjlfWWpNd2xkdw?oc=5",
+          "source": "Google News: CS2 (Hotspawn)",
+          "published": "2026-12-19T11:48:12.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "blast"
-          ]
+          "why": []
+        },
+        {
+          "title": "HLTV Awards 2026 panel: Who votes and how it works",
+          "url": "https://www.hltv.org/news/46258/hltv-awards-2026-panel-who-votes-and-how-it-works",
+          "source": "HLTV news",
+          "published": "2026-12-19T11:02:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "Counter-Strike: TTG Esports vs fish123 (BO3) - ESEA European Finals Playoffs",
@@ -141,23 +123,39 @@
           "score": 1,
           "level": null,
           "why": []
+        },
+        {
+          "title": "Why Falcons failed to recapture the Cologne magic in Singapore",
+          "url": "https://www.hltv.org/news/46217/why-falcons-failed-to-recapture-the-cologne-magic-in-singapore",
+          "source": "HLTV news",
+          "published": "2026-12-18T19:00:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     },
     {
       "scene": "Dota",
-      "storyCount": 3,
+      "storyCount": 4,
       "stories": [
         {
-          "title": "GG for OG: OG's CS Division Files for Bankruptcy",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WckFJQjVGaDVwdy1JZDk1N2dZQ2tFajNTal9GU0w0VWF6ekVHNlRkY1JwRHZhWUdZMDgzdTlIRTRzUFBjdXlhOXpfXzZZRTZUMjVvV0M2QjZDTWR2WEJ2enBpN1V0M1doNkozV3d2aFI3UEpjSk84YTc5azVZU3c?oc=5",
-          "source": "Google News: Dota (Insider Gaming)",
-          "published": "2026-12-18T15:18:34.000Z",
-          "score": 3,
+          "title": "Indonesia Faces Belarus in 2026 IESF Dota 2 Championship Final",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZzNZRHhqS0lxVlpfZEJDNS05c3dNQS1ORm1qeWE5S0Vhby1aSjFGOUwtcEY4Sm1qWmdCSXJhTVcxYXFxQ2wyQlRYQUpUdXhkLWdhWG9YWURaSXJfaVcwQ3ZFTGdKSHc2M1ZkTzJDRUQzTVBjaUZnMzhrRTBWZlVPZ2RZUi1KZFFWWHRtaDN2MXpmNlB6Qk1heVdTVQ?oc=5",
+          "source": "Google News: Dota (Tempo.co English)",
+          "published": "2026-12-19T09:17:55.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "og"
-          ]
+          "why": []
+        },
+        {
+          "title": "The Indonesian National Team qualified for the final of the DOTA 2 IESF WEC 2026",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHRSQmh1TWstVGZlbGptV1VGamw4QkN2TFFNWUktcy1ITkJ4UDZibEtpbXVPQXVwRU5rZ2IxSjRPdjFkc0p1RDB0ZnZfaTkxTUI4N2dUM3g0TEpKRkVBVXlYdnRUWlJoS3FkRkNGWlk1azM3UlJkc29Mb1p1ZUxrSjdJNFNuTmxKaVN2Wi1uTzRXXzVqeXlKbGJpbkpiRjdfWnVxd25HRVp3Z0FNSmkxVHNmc0JGbUU2ZlVIS9IBwgFBVV95cUxPdXdqQXoxYW1yUGFTOVFoUS1KQl9OOTROSzZrODNIUHNzb3FlRy01aWwtSnRiV0lQcDZiRzJXTTd4UER6U2ROMnFvU1NMQk1PdDJ5UXNVaWc4NWk4eG1mdmE2aHZfMTRjeC05WEcxV19HMXlfejdDTWNvbzNTMllVVXRUTHpWVXUyeDhRTmZSYXVUbjJDaE04U2dGMmNfaU9tZk4zT0toal9mcTV4YTQyX2o2aGp1LWU0NFJ2NGRRQnNRZw?oc=5",
+          "source": "Google News: Dota (ANTARA Foto)",
+          "published": "2026-12-19T06:34:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "Dota 2 Bex & Bogg Midway of Madness build: Best items, skills, and Souvenirs",
@@ -169,13 +167,17 @@
           "why": []
         },
         {
-          "title": "Dota 2 2026 Season Review: All Tier-1 Winners & Best Team",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUk9Wc1Mya0RCWGtLU0FCQ191aFF3endaM2JxTVZ5aDNpVVp4RWdPWDdqV0dIaF9odDl2c3dSTDB3b0QwMHppZnVyN0xNajlrV1dwZXJqc3BqTW1yY2ZRNDdVVklEOUZGcDA2YmRDMUw2SFRDSUpEdWl6anIxZEVtU05wcXFMSEV0QmlOMlh3b2t4OTcx?oc=5",
-          "source": "Google News: Dota (EGamersWorld)",
-          "published": "2026-12-18T10:35:29.000Z",
-          "score": 1,
+          "title": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aaTg4TlRheVFtTkFCS091N0pqQVlBUUx3NkhPVEYtbHdLcjFRcDQxY09BWUczazUxX2lyMGgtV2w3NGE3SENkR3FXYllpeWQxUUNINko2RUVXNGxvaUYyWXl1MlpjV05JV2RwUg?oc=5",
+          "source": "Google News: Dota (Esports Charts)",
+          "published": "2026-12-19T04:39:38.000Z",
+          "score": 0,
           "level": null,
-          "why": []
+          "why": [
+            "prize pool",
+            "dreamleague",
+            "-viewership, overview"
+          ]
         }
       ]
     },
@@ -195,14 +197,14 @@
       ]
     },
     {
-      "scene": "Melee",
+      "scene": "Brood War",
       "storyCount": 1,
       "stories": [
         {
-          "title": "Super Smash Bros. Melee: Yoshi’s Forest Screenshot 1",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lX3VvVGtfVlR6M01PckFCLVJUYmJSRlozeDBaUFJpclRzRFFHVW5JWGJPNzU3YVl3dlUwTjBRN0ZMN01TamtvLWpoZ2Y3LVZQLXJVYmF5aDlFZ2JQWFpjb0padGw1bkctV3ZxRVNYbXgzMm83U3g2SEFkOA?oc=5",
-          "source": "Google News: Melee (Kotaku)",
-          "published": "2026-12-18T10:37:49.000Z",
+          "title": "StarCraft: Remastered surges as ShieldBattery passes 500,000 games with new rollback networking online",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd0h4UWtVRkh6TThhZmZHY2tNYjZLbUstYUIyRlFKSmxhcW16bWFlMkRQQ2M4b2dDM2tlS2ZkbEtRVWk5VURYU1VWWnM2UWpQRFlwaXJ2UU5WTlRpRjFJemlLVkpQMnY2ak9tcFNDNnctX2VrXzJWRk9tOTJ6NUpyU1plTjlERjF5QTlxSjcwSzhReXZyVVdHMlM2UVJoVnBzU0ZQLTVyMldXREJ0bWpTdkxLYnlvNUFLOFJUdllB?oc=5",
+          "source": "Google News: Brood War (KarloBag.eu)",
+          "published": "2026-12-19T12:47:21.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -211,9 +213,9 @@
     }
   ],
   "quiet": [
+    "Melee",
     "AoE2",
     "Classic Tetris",
-    "Brood War",
     "Trackmania",
     "Warcraft III",
     "Street Fighter",
