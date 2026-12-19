@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:36:17.404Z",
+  "generatedAt": "2026-12-19T20:30:59.388Z",
   "source": "start.gg",
   "completed": [],
   "live": [
@@ -18,19 +18,6 @@
     }
   ],
   "upcoming": [
-    {
-      "eventId": "1740399",
-      "scene": "melee",
-      "game": "Super Smash Bros. Melee",
-      "tournament": "SUPER DED! Night of the Living DED #16",
-      "event": "Melee Singles",
-      "entrants": 91,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-19T23:00:00.000Z",
-      "endAt": "2026-12-20T04:58:00.000Z",
-      "url": "https://www.start.gg/tournament/super-ded-night-of-the-living-ded-16/event/melee-singles"
-    },
     {
       "eventId": "1680532",
       "scene": "streetfighter",
