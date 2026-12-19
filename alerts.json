@@ -1,6 +1,24 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-19T23:27:41.783Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "BLAST Vegas Major to become largest eSports event in North American History",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYm42enUwTXVNNGJKenBxRktzTG42T18wU2NSUzFuSjRhcG1QT2FtNU9tR3lqZTVKajZLdzBDbms3LUd6Nm0yV0FsZVc2U0stNlZKZGZGQ3FiZmVvcXYyQlJ3bjBYVXhhVDZ4RjZiQ1J4X2JjRVRwckNwRXJtdktqZ1diMW1Ka0pSLXViVEE2YWJwTWM5SVhqX3M4MWctU0g3U212dzFPVFk?oc=5",
+      "source": "Google News: CS2 (GamingTrend)",
+      "outlets": [
+        "GamingTrend"
+      ],
+      "score": 5,
+      "why": [
+        "history",
+        "blast"
+      ],
+      "summary": "",
+      "published": "2026-12-19T21:53:48.000Z"
+    },
+    {
       "alertedAt": "2026-12-18T22:37:14.836Z",
       "level": "breaking",
       "scene": "CS2",

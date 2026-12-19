@@ -1,11 +1,81 @@
 {
-  "generatedAt": "2026-12-19T20:31:06.907Z",
+  "generatedAt": "2026-12-19T23:27:47.996Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 1,
+      "storyCount": 16,
       "stories": [
+        {
+          "title": "BLAST Vegas Major to become largest eSports event in North American History",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYm42enUwTXVNNGJKenBxRktzTG42T18wU2NSUzFuSjRhcG1QT2FtNU9tR3lqZTVKajZLdzBDbms3LUd6Nm0yV0FsZVc2U0stNlZKZGZGQ3FiZmVvcXYyQlJ3bjBYVXhhVDZ4RjZiQ1J4X2JjRVRwckNwRXJtdktqZ1diMW1Ka0pSLXViVEE2YWJwTWM5SVhqX3M4MWctU0g3U212dzFPVFk?oc=5",
+          "source": "Google News: CS2 (GamingTrend)",
+          "published": "2026-12-19T21:53:48.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "history",
+            "blast"
+          ]
+        },
+        {
+          "title": "Twistzz to NAVI Talks Put FaZe Captain in Line to Replace Aleksib",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcUV4Q0ZhR2wwTnA1cWQyUTFGZC00TGNBaVYzbzl5bEpuZmNTUUQwRzRVbVgxMWxvUTEzWlBtUEVSM0tUMElPbTR2NXJXZWNQVWRpUWQzNGN1cmRaU0p5SHotWFFtWFY2SmhSLU1IekpxdGxZMkZnamMtLVNfRzNMX21kbw?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-19T05:10:00.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "aleksib",
+            "navi",
+            "faze"
+          ]
+        },
+        {
+          "title": "HLTV Awards: 2026 panel vote nominees revealed",
+          "url": "https://www.hltv.org/news/46285/hltv-awards-2026-panel-vote-nominees-revealed",
+          "source": "HLTV news",
+          "published": "2026-12-19T18:30:00.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "announced*",
+            "revealed"
+          ]
+        },
+        {
+          "title": "DENDELE set to bench maxxkor",
+          "url": "https://www.hltv.org/news/46287/dendele-set-to-bench-maxxkor",
+          "source": "HLTV news",
+          "published": "2026-12-19T17:53:00.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "bench"
+          ]
+        },
+        {
+          "title": "FaZe Kaysan Vows to Fix CS2 Team, Says He Never Made CS Decisions",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mRHdlUlhNXzNkVzdpZVN4VGh5dGpHQmx4NDhaaHlPQU9ZNWN0MElneU5fdmhTV1pRQlBnOThNaFg5ZTdaR056MTBYN0FkT1dRWl9KR1hLMFdxUWY4QlUzRWVzU19kelVpeGVmMDFEV1VnRmNNdFA2eGRTNkhEb0U?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-19T21:44:50.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "faze"
+          ]
+        },
+        {
+          "title": "FaZe esports executive Kaysan on the CS2 team: “Trying to save it”",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQWpJVExjWm8zQlBod2xuTEpkZkVEWDZuS2gwam9JcTFQVG5EcmdBWlFFRnZ0MS1rY1F2YlVRMktudW1US192V3kyWnh3TXpEaDYzY0V4R1RhYlN3eXFXWFlZQWRQeUVpb1JPWnJYUmg4RUEyMWkxUDRrSkRleENDTU5vS1lEVk94U2d3MVdwbWxBcldncm1HZ0tneHFnV21t?oc=5",
+          "source": "Google News: CS2 (Skin.Club Community)",
+          "published": "2026-12-19T11:39:35.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "faze"
+          ]
+        },
         {
           "title": "CS2 streamer makes his own Operation with it’s own battle pass while waiting for Valve’s first",
           "url": "https://www.dexerto.com/counter-strike-2/cs2-streamer-makes-his-own-operation-with-its-own-battle-pass-while-waiting-for-valves-first-3438215/",
@@ -16,6 +86,68 @@
           "why": [
             "released*"
           ]
+        },
+        {
+          "title": "Short news: Week 48",
+          "url": "https://www.hltv.org/news/46254/short-news-week-48",
+          "source": "HLTV news",
+          "published": "2026-12-19T18:08:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "XigN to Bring South Korea Back to the Tier-1 CS2 Scene",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYXpPcFVnY2FiRjk3M01FMHFKWnpKRC15V08zMnFyRHdqcVdTZVhETG55NGNGcUU1VV9jVld2QVBNZWhJR2h0Mk5YU2V2bjdwbkQ4alhRZ3lUSXFHRE5UUzVJWWxTQ1RTWmZSOWE3STRjRGNoMUFrcHVqM2hCcU9WSm56OW0xRnVBUUZHamh3YlE4N0F0?oc=5",
+          "source": "Google News: CS2 (Skin.Club Community)",
+          "published": "2026-12-19T18:06:54.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Media: MIBR target Nikodeon",
+          "url": "https://www.hltv.org/news/46286/media-mibr-target-nikodeon",
+          "source": "HLTV news",
+          "published": "2026-12-19T17:37:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Counter-Strike 2 vs Marvel Rivals: Gameplay And Cost Compared",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42ZUxUMThpeVc1OXJ6aFE3WnlzWXdZeDZxemxZV0JpdUtTVGdFTWxKY2ZYczlRNy1RWHpFWVFhLUd0V1VjajVwSjNTV2ctMTgyU01va3lnbURPTGVWTHN6dEtOa05TX2FTMTU5NHBoY2Y3WVXSAXhBVV95cUxQX0l5czY0bzBvUjR0cnBSUTVjbEhRcFVNaHE5R0ZlYjZVWERtcHR0TTYzZzZxZDlWZExLR0xyYUh2eERDU1RtNFZRazczZEFLdHJSTi10NGh1OVVSWXFNY3NJaTNaa0QzMnBIX2QwYU5sLWpCQ1BHMTM?oc=5",
+          "source": "Google News: CS2 (Sports Digest)",
+          "published": "2026-12-19T13:30:29.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "5 Things Valve Needs to Fix in CS2 Before Adding New Content in 2027",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdXhLYk1PTEFlaHRucHF0NXVQSl96RHM0Wm9uTkgyNW1yb3pRbGk5c0tMUTk0N3EyRmtGOFBacmtHZ1l5WDRBV0xUTkkzbnppb1VMdVNyV1VZUzNCbWxWc2RiSld0Y3RmRlh6RmZELURRX2xLNVhJNmYyX3hGSHFnT2tKRWpEZw?oc=5",
+          "source": "Google News: CS2 (Chase Your Sport)",
+          "published": "2026-12-19T12:10:57.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
+    },
+    {
+      "scene": "Tekken",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
+          "source": "Google News: Tekken (TechJuice)",
+          "published": "2026-12-19T11:31:57.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "wins"
+          ]
         }
       ]
     },
@@ -23,6 +155,17 @@
       "scene": "Dota",
       "storyCount": 4,
       "stories": [
+        {
+          "title": "Dota 2 DreamLeague Season 30 Results and Prize Money",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlhTMTRwY3hRWjBzcXYzOU9iMGtFcWd6T1ByUktOaDNqY3dlTUpRY3RXY2J1ekhocmE4aF9HSnQxOVIyeF83dUpteUVPWjhKd194MG9ERlJsRG9iMl94ZVZsTnZIMllrbHE0dHFnU0Ezdl9EaDRRVHRBMy1EMlJ5RHMxSExsZzA?oc=5",
+          "source": "Google News: Dota (games.gg)",
+          "published": "2026-12-19T22:58:16.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "dreamleague"
+          ]
+        },
         {
           "title": "Largo build in Dota 2 Midway of Madness: Best items, skills, and Souvenirs",
           "url": "https://esports.gg/guides/dota-2/largo-build-midway-of-madness-dota-2/",
@@ -49,19 +192,6 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aaTg4TlRheVFtTkFCS091N0pqQVlBUUx3NkhPVEYtbHdLcjFRcDQxY09BWUczazUxX2lyMGgtV2w3NGE3SENkR3FXYllpeWQxUUNINko2RUVXNGxvaUYyWXl1MlpjV05JV2RwUg?oc=5",
-          "source": "Google News: Dota (Esports Charts)",
-          "published": "2026-12-19T04:39:38.000Z",
-          "score": 0,
-          "level": null,
-          "why": [
-            "prize pool",
-            "dreamleague",
-            "-viewership, overview"
-          ]
         }
       ]
     },
@@ -79,6 +209,21 @@
           "why": []
         }
       ]
+    },
+    {
+      "scene": "Legacy FGC",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "BlazBlue's Ragna the Bloodedge crashes Guilty Gear -Strive- as Season Pass 5 DLC today",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdFFhcXRIcC1MU0ppMlpOYUVFcXVoUUlNOEd6QnNNOEp3aEVSbVRKQ0xWc1E5S2czZG9sbHAxcHpEd1o2TnVUd0JLdG9YLVh3VGhOa3JCUFBBRGdsTmgzY2VvUVR5QjBLSXRici1WWHRjY3Awbi12NmxSNVgyVEJqUm5xVW5ObXJEbzVOS2FxOU85SEpvakJseW9nejdiZ2VTVGp6cjktLTU1Mi1LLU5Cb0liQQ?oc=5",
+          "source": "Google News: Legacy FGC (GamingTrend)",
+          "published": "2026-12-19T17:23:48.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
     }
   ],
   "quiet": [
@@ -88,8 +233,6 @@
     "Trackmania",
     "Warcraft III",
     "Street Fighter",
-    "Tekken",
-    "Legacy FGC",
     "CoD",
     "Quake",
     "Halo"

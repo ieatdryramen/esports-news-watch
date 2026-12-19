@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:30:59.388Z",
+  "generatedAt": "2026-12-19T23:27:41.783Z",
   "source": "start.gg",
   "completed": [],
   "live": [
@@ -17,21 +17,7 @@
       "url": "https://www.start.gg/tournament/paradise-cup-137/event/sf6-1vs1"
     }
   ],
-  "upcoming": [
-    {
-      "eventId": "1680532",
-      "scene": "streetfighter",
-      "game": "Street Fighter III: 3rd Strike",
-      "tournament": "Ranking #1411",
-      "event": "Ranking 3.3",
-      "entrants": 20,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-19T23:00:00.000Z",
-      "endAt": "2026-12-20T07:00:00.000Z",
-      "url": "https://www.start.gg/tournament/ranking-1411/event/ranking-3-3"
-    }
-  ],
+  "upcoming": [],
   "games": {
     "Super Smash Bros. Melee": [
       {
