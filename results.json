@@ -1,55 +1,7 @@
 {
-  "generatedAt": "2026-12-18T22:37:14.836Z",
+  "generatedAt": "2026-12-19T01:41:00.546Z",
   "source": "start.gg",
-  "completed": [
-    {
-      "eventId": "1772106",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "TNS TEKKEN 8 #146",
-      "event": "Tekken 8",
-      "entrants": 172,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-16T01:00:00.000Z",
-      "endAt": "2026-12-16T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/tns-tekken-8-146/event/tekken-8",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "Kanme | Shadow 20z"
-        },
-        {
-          "placement": 2,
-          "name": "PAR | JoeCrush"
-        },
-        {
-          "placement": 3,
-          "name": "ONi | Tsuzoru"
-        },
-        {
-          "placement": 4,
-          "name": "pling"
-        },
-        {
-          "placement": 5,
-          "name": "THG | Soft & Wet"
-        },
-        {
-          "placement": 5,
-          "name": "TTVCAVEMANAT370"
-        },
-        {
-          "placement": 7,
-          "name": "TheKingOfFriendZone"
-        },
-        {
-          "placement": 7,
-          "name": "Tails"
-        }
-      ]
-    }
-  ],
+  "completed": [],
   "live": [
     {
       "eventId": "1772617",
@@ -98,7 +50,7 @@
       "game": "Super Smash Bros. Melee",
       "tournament": "SUPER DED! Night of the Living DED #16",
       "event": "Melee Singles",
-      "entrants": 89,
+      "entrants": 90,
       "online": false,
       "major": false,
       "startAt": "2026-12-19T23:00:00.000Z",

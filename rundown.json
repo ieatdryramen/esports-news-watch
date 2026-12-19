@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T22:37:23.510Z",
+  "generatedAt": "2026-12-19T01:41:06.632Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 21,
+      "storyCount": 22,
       "stories": [
         {
           "title": "Sources: NAVI in talks over Twistzz transfer",
@@ -134,10 +134,10 @@
           ]
         },
         {
-          "title": "Why Falcons failed to recapture the Cologne magic in Singapore",
-          "url": "https://www.hltv.org/news/46217/why-falcons-failed-to-recapture-the-cologne-magic-in-singapore",
-          "source": "HLTV news",
-          "published": "2026-12-18T19:00:00.000Z",
+          "title": "OG’s Counter-Strike Company Goes Bankrupt Months After Saying It Could Pay Its Bills",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FdUtZT0VEWEIzcTBvZG9KbmRwczRkUktJWEFnMi1oM3BiVEwxcklmYkdwWnVaMnRQdXR5ZllPUnNBM1N1cHdValNVeVlqVFlvaEdPNVFZckF0N3VPc2hwUU81QWNqNnpvdmtYWVlJbk5qZlAyS3FSdVNNNmFfdw?oc=5",
+          "source": "Google News: CS2 (The Esports Advocate)",
+          "published": "2026-12-18T23:53:22.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -146,7 +146,7 @@
     },
     {
       "scene": "Dota",
-      "storyCount": 3,
+      "storyCount": 2,
       "stories": [
         {
           "title": "GG for OG: OG's CS Division Files for Bankruptcy",
@@ -167,15 +167,6 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "Belarus beat Greece in Dota 2 at IESF World Championship",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON3p6dEp5S0xrU3JQMGl2RUUzWGk0cFpzVWthUG4xaXlfZExGaUZUa1NqeE5EbEZfRVRFV2N3Mnh4SDl0SzBoUDlPRFNjVFpPYzg4RW5Pa3JoWHJNWU5MT2p5LWNWemEtVE5iUnVYMUhkNENUd3NLalRzTjdGYkFKSmIxSThJX3pxTVVHWHM4Yw?oc=5",
-          "source": "Google News: Dota (destroy all fanboys!)",
-          "published": "2026-12-17T23:52:18.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
@@ -193,10 +184,24 @@
           "why": []
         }
       ]
+    },
+    {
+      "scene": "Melee",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Super Smash Bros. Melee: Yoshi’s Forest Screenshot 1",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lX3VvVGtfVlR6M01PckFCLVJUYmJSRlozeDBaUFJpclRzRFFHVW5JWGJPNzU3YVl3dlUwTjBRN0ZMN01TamtvLWpoZ2Y3LVZQLXJVYmF5aDlFZ2JQWFpjb0padGw1bkctV3ZxRVNYbXgzMm83U3g2SEFkOA?oc=5",
+          "source": "Google News: Melee (Kotaku)",
+          "published": "2026-12-18T10:37:49.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
     }
   ],
   "quiet": [
-    "Melee",
     "AoE2",
     "Classic Tetris",
     "Brood War",
