@@ -1,6 +1,24 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-20T22:12:24.777Z",
+      "level": "breaking",
+      "scene": "CS2",
+      "title": "Lithuania Crowned CS2 Champions at IESF WEC 2026",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmRBUUxaOWFqR3NUbnAyTWJXc3hCNFdvbkw1bFNFY0ZIVENJYktaNmFyOFNXYjc4azRkRF9jVk5GTFBoU2ZjQ2t1U3ZkcnRVYXFoZ2dDMmp5dFZtQnBzaXQ2SnZuRnFESGtUbzM5Q24yUUd1aHdzMV9ZNVlGRnVSSnhXdnhpY2lIV3hsbmtBWDBXQQ?oc=5",
+      "source": "Google News: CS2 (TechnoSports Media Group)",
+      "outlets": [
+        "TechnoSports Media Group"
+      ],
+      "score": 8,
+      "why": [
+        "champions",
+        "crowned"
+      ],
+      "summary": "",
+      "published": "2026-12-20T19:16:37.000Z"
+    },
+    {
       "alertedAt": "2026-12-19T23:27:41.783Z",
       "level": "possible",
       "scene": "CS2",
