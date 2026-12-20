@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T08:26:14.306Z",
+  "generatedAt": "2026-12-20T14:45:30.119Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 15,
+      "storyCount": 12,
       "stories": [
         {
           "title": "BLAST Vegas Major to become largest eSports event in North American History",
@@ -42,6 +42,29 @@
           ]
         },
         {
+          "title": "Sashi announce Anlelele sale",
+          "url": "https://www.hltv.org/news/46289/sashi-announce-anlelele-sale",
+          "source": "HLTV news",
+          "published": "2026-12-20T11:28:00.000Z",
+          "score": 3.5,
+          "level": null,
+          "why": [
+            "leaves*",
+            "astralis*"
+          ]
+        },
+        {
+          "title": "(SP)INDONESIA-TANGERANG-ESPORTS-WORLD CHAMPIONSHIP 2026-COUNTER-STRIKE 2-GRAND FINAL",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNXhnbnZLWDNSUnFOU1FEVWV0VXBlakRzZ2E2aUVnN1dKd3JMbTAtbFExQWtwUVMzZC1jMmpWN2R2UGFIZEJvMG1WMHkwSjRZV2ZQVmZaR1RQYzVHQVpPTlBDcTdlaU0yZjVlSmh3ZzNrbk9fS1h6NlBybVFIbjNBOXh3cjlMT0xoNUdqcXV1UU9RUVprRmgyOFFLU2pJdjVTUjU4aTZvNjRFc0ZPXzhJcE41UkxRcGRvb2ZsLUNPTTFVc0VsVXJN?oc=5",
+          "source": "Google News: CS2 (Big News Network.com)",
+          "published": "2026-12-20T12:27:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "grand final"
+          ]
+        },
+        {
           "title": "FaZe Kaysan Vows to Fix CS2 Team, Says He Never Made CS Decisions",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtcU5TdWZCb0YzcGdrV3BYbkJDd2ZYdTFSaVZ1RDJrVDNFSnNSVTcwVDJ5SEFYdDhDYXlQZndwS1pJekVNalUxZDE2dmVvR0Y5S2pDRFJiczBweWxuWXVLTW1TbjY5bXVIRUNFNC1wQWMyeDcxclZ5amd3?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
@@ -53,25 +76,14 @@
           ]
         },
         {
-          "title": "Mauisnake on m0NESY’s 2026: “One of the most wasted years we’ve seen from a star player ever”",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSF92TldmWFJGcTE5ZFJHSEpyZ2cwN0JSdno3R1ZFcFlBWjdXUFY3b05SOW5Qc1h3Q0tWVjlpYUE2Umo2SndfbzFSRDM2Mk5YcGp0eXV2OExEWVFWdmVKZE16eVJpMW15VWlnZFpkNHlabkhmeUpRb0UxQkJWT0FpRTdpUXJDVlhLWjBGTGg2MVUyQl9nWEtWX1ZvUmpZSTRXcDVoVXJSNWRleVJYUFE?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-19T12:30:00.000Z",
-          "score": 3,
+          "title": "BC.Game dominate TYLOO to win ZOWIE eXTREMESLAND Asia Open",
+          "url": "https://www.hltv.org/news/46290/bcgame-dominate-tyloo-to-win-zowie-extremesland-asia-open",
+          "source": "HLTV news",
+          "published": "2026-12-20T12:05:00.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "m0nesy"
-          ]
-        },
-        {
-          "title": "FaZe esports executive Kaysan on the CS2 team: “Trying to save it”",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQWpJVExjWm8zQlBod2xuTEpkZkVEWDZuS2gwam9JcTFQVG5EcmdBWlFFRnZ0MS1rY1F2YlVRMktudW1US192V3kyWnh3TXpEaDYzY0V4R1RhYlN3eXFXWFlZQWRQeUVpb1JPWnJYUmg4RUEyMWkxUDRrSkRleENDTU5vS1lEVk94U2d3MVdwbWxBcldncm1HZ0tneHFnV21t?oc=5",
-          "source": "Google News: CS2 (Skin.Club Community)",
-          "published": "2026-12-19T11:39:35.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "faze"
+            "s1mple*"
           ]
         },
         {
@@ -84,6 +96,15 @@
           "why": [
             "released*"
           ]
+        },
+        {
+          "title": "Short news: Week 48",
+          "url": "https://www.hltv.org/news/46254/short-news-week-48",
+          "source": "HLTV news",
+          "published": "2026-12-20T11:03:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "OG’s Counter-Strike company declared bankrupt months after €704,379 loss",
@@ -104,28 +125,10 @@
           "why": []
         },
         {
-          "title": "Short news: Week 48",
-          "url": "https://www.hltv.org/news/46254/short-news-week-48",
-          "source": "HLTV news",
-          "published": "2026-12-19T18:08:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
           "title": "Media: MIBR target Nikodeon",
           "url": "https://www.hltv.org/news/46286/media-mibr-target-nikodeon",
           "source": "HLTV news",
           "published": "2026-12-19T17:37:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Counter-Strike 2 vs Marvel Rivals: Gameplay And Cost Compared",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42ZUxUMThpeVc1OXJ6aFE3WnlzWXdZeDZxemxZV0JpdUtTVGdFTWxKY2ZYczlRNy1RWHpFWVFhLUd0V1VjajVwSjNTV2ctMTgyU01va3lnbURPTGVWTHN6dEtOa05TX2FTMTU5NHBoY2Y3WVXSAXhBVV95cUxQX0l5czY0bzBvUjR0cnBSUTVjbEhRcFVNaHE5R0ZlYjZVWERtcHR0TTYzZzZxZDlWZExLR0xyYUh2eERDU1RtNFZRazczZEFLdHJSTi10NGh1OVVSWXFNY3NJaTNaa0QzMnBIX2QwYU5sLWpCQ1BHMTM?oc=5",
-          "source": "Google News: CS2 (Sports Digest)",
-          "published": "2026-12-19T13:30:29.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -134,17 +137,28 @@
     },
     {
       "scene": "Dota",
-      "storyCount": 4,
+      "storyCount": 3,
       "stories": [
         {
           "title": "Indonesia Wins DOTA 2 Gold at IESF World Esports Championship 2026",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOa09TOUdNTTFhWnBybU0zSDlub0taZ1k2TGpMQkhVUWFNTmNnSkhkZmpsc1dCeWZHZklsLWprNHEzTEhSZlE4aFF2ak0xQWNuOWRacE02VlAzOXNnSnJIQzU3aXlXbzdqZTFuWUV5cVBxOTJRX25mc1F5Y3FmZVNiTU5PalJDMjJPbF82YXEwSWwzanpQb2FNN1VfNDB4QzdBMzFoV0hJUWh4TkJkeVJPLUFqLW5uelQzY1p1enhaMGR4UmhZV3VOZEEwYkk4cGphT2dyUlhsUGR3UWxPWXBR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbmhTblZ5a0tXZGJEeW96aXBvRlYwT3lYSEdVUFhhemlrbWo0WTZEcDI4UzhPWjJjSUYtSW1pRDUwRnQ1Q004RTA5bHhBMmkzdUJxa28tQzFUeHRHWmtJYmdqZUlGNl81WWJoV29fY1hOaEJ3ejI0RHBGTkFlSzRfc21sSGFfbjhLU1dQQkN1OE9wa0xOR0dMR3RuZncxSGNz?oc=5",
           "source": "Google News: Dota (Tempo.co English)",
           "published": "2026-12-20T06:49:23.000Z",
           "score": 4,
           "level": null,
           "why": [
             "wins"
+          ]
+        },
+        {
+          "title": "(SP)INDONESIA-TANGERANG-ESPORTS-WORLD CHAMPIONSHIP 2026-DOTA 2-GRAND FINAL",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEh4VldKbF80V3poQzkzSE16TEFVTXNIZDdhNXZHVER4VE1GYzdNQmtFTE1RQXlORlVlTHM0RlVwc0tPQy1FN3c2RnZaRTJrdjRVVFJxTjE2eVFPWHdsbkpXUWVDOFlWSHExd0IxNUlIWU5YYUZISWUtUkZmUWpEdWhvQzBjd040MW1PS2pFRXpVMTR4TFExSVdoSmw3VHVpUmFWbmFXV2pfclUtR3FsZ2xrcFFVTmhoMGc?oc=5",
+          "source": "Google News: Dota (Big News Network.com)",
+          "published": "2026-12-20T12:32:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "grand final"
           ]
         },
         {
@@ -157,24 +171,6 @@
           "why": [
             "dreamleague"
           ]
-        },
-        {
-          "title": "Largo build in Dota 2 Midway of Madness: Best items, skills, and Souvenirs",
-          "url": "https://esports.gg/guides/dota-2/largo-build-midway-of-madness-dota-2/",
-          "source": "esports.gg",
-          "published": "2026-12-19T14:19:58.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Indonesia Faces Belarus in 2026 IESF Dota 2 Championship Final",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZzNZRHhqS0lxVlpfZEJDNS05c3dNQS1ORm1qeWE5S0Vhby1aSjFGOUwtcEY4Sm1qWmdCSXJhTVcxYXFxQ2wyQlRYQUpUdXhkLWdhWG9YWURaSXJfaVcwQ3ZFTGdKSHc2M1ZkTzJDRUQzTVBjaUZnMzhrRTBWZlVPZ2RZUi1KZFFWWHRtaDN2MXpmNlB6Qk1heVdTVQ?oc=5",
-          "source": "Google News: Dota (Tempo.co English)",
-          "published": "2026-12-19T09:17:55.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
@@ -187,21 +183,6 @@
           "url": "https://tetrisinterest.com/my-first-impression-of-the-classic-tetris-world-championship/",
           "source": "Tetris Interest",
           "published": "2026-12-20T07:33:32.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Brood War",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "StarCraft: Remastered surges as ShieldBattery passes 500,000 games with new rollback networking online",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd0h4UWtVRkh6TThhZmZHY2tNYjZLbUstYUIyRlFKSmxhcW16bWFlMkRQQ2M4b2dDM2tlS2ZkbEtRVWk5VURYU1VWWnM2UWpQRFlwaXJ2UU5WTlRpRjFJemlLVkpQMnY2ak9tcFNDNnctX2VrXzJWRk9tOTJ6NUpyU1plTjlERjF5QTlxSjcwSzhReXZyVVdHMlM2UVJoVnBzU0ZQLTVyMldXREJ0bWpTdkxLYnlvNUFLOFJUdllB?oc=5",
-          "source": "Google News: Brood War (KarloBag.eu)",
-          "published": "2026-12-19T12:47:21.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -227,6 +208,7 @@
   "quiet": [
     "Melee",
     "AoE2",
+    "Brood War",
     "Trackmania",
     "Warcraft III",
     "Street Fighter",
