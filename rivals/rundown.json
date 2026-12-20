@@ -1,27 +1,15 @@
 {
-  "generatedAt": "2026-12-20T14:45:34.133Z",
+  "generatedAt": "2026-12-20T18:55:38.535Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 4,
+      "storyCount": 3,
       "stories": [
-        {
-          "title": "MRC Season 10: Butcher's Blasphemy - EMEA PC",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdk9FTEhGblRaSFdKZmtBekRNVDhzOF9odjk4YmgtRnJLZWtnX0QyVGhKOHhzNTFuZGZwWlUtV05MYjdWZFpkcG1VbnN0Z0pQb19MNzIwWU1FYjFza0xsWlV6UGVyakViVGlUaFo1VVU1c0pSMjk0eUhZb3o3dC00ckJqbExpb2M?oc=5",
-          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
-          "published": "2026-12-20T10:25:48.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "season",
-            "mrc"
-          ]
-        },
         {
           "title": "Marvel Rivals Ignite 2026: Mid Season Finals - MR - Schedule and Results",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSlVDZEVtTmhtVnNuV280Rkw4LTNseTNDc1JFZTV5eEhEN0haVFlGSVhPWmxJUTVWWVJ5b0Rtd2MyRUxaUk81SVJsLVhDWlhwSGZPLXlROWNtN3JPU3V2ZzVoU0tQLVpKMUxEUVRtZVQ3c3F4VHFWOXpUa3FybTg1NUpfbmVlNXdKbW54Ul9CanFIdw?oc=5",
-          "source": "Google News: Rivals esports (Esports Charts)",
+          "source": "Google News: Rivals patches (Esports Charts)",
           "published": "2026-12-20T03:33:58.000Z",
           "score": 2,
           "level": null,
