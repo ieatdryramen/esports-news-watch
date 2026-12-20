@@ -1,7 +1,55 @@
 {
-  "generatedAt": "2026-12-19T23:27:41.783Z",
+  "generatedAt": "2026-12-20T02:16:01.041Z",
   "source": "start.gg",
-  "completed": [],
+  "completed": [
+    {
+      "eventId": "1764259",
+      "scene": "streetfighter",
+      "game": "Street Fighter III: 3rd Strike",
+      "tournament": "Keep Holding Forward: 12/19/26",
+      "event": "Street Fighter III: Third Strike",
+      "entrants": 21,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-19T17:30:00.000Z",
+      "endAt": "2026-12-20T01:30:00.000Z",
+      "url": "https://www.start.gg/tournament/keep-holding-forward-12-19-26/event/street-fighter-iii-third-strike",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "VolcanicAkuma"
+        },
+        {
+          "placement": 2,
+          "name": "7"
+        },
+        {
+          "placement": 3,
+          "name": "Cattfish | WashedUpStreamer"
+        },
+        {
+          "placement": 4,
+          "name": "Dormancy207"
+        },
+        {
+          "placement": 5,
+          "name": "CGE | SonicBlade"
+        },
+        {
+          "placement": 5,
+          "name": "Cattfish | the smitch"
+        },
+        {
+          "placement": 7,
+          "name": "patchouli"
+        },
+        {
+          "placement": 7,
+          "name": "fancyhat"
+        }
+      ]
+    }
+  ],
   "live": [
     {
       "eventId": "1772617",
