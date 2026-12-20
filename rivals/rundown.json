@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-20T02:16:13.791Z",
+  "generatedAt": "2026-12-20T08:26:18.592Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 5,
+      "storyCount": 4,
       "stories": [
+        {
+          "title": "Marvel Rivals rolls out Robert Downey Jr. for Doctor Doom’s royal entrance",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16aUZzWVh1SVJlcl8wMlRHQUNvTXNpWGkwWFlfOGlDMTliWG1XbnYtWmliSmM4TGowUWpwd1d1dGRxUnpWVl9vWmhTN25EakRu?oc=5",
+          "source": "Google News: Rivals patches (Digg)",
+          "published": "2026-12-20T06:41:32.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
         {
           "title": "Marvel Rivals Jeff's Winter Splash Festival 2026: Rewards",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZVBQZWtyZ29SZDhmbnNCUHc1Vk1pcDAxZGdoWHdYZU92UHhmU3VpVFVMV2Zic1FTcHY1WE1QRkQ4cFg2SFFvQmVISFFwY04wSUVNM3dpS2p1WjR3MkJ5cDlWMGtXUlNfdTRMVU52TVdBbzVXWERSUDBmRlBTSE1YRXlqWWIwQ05rOVpPUUppdzJHZFdNeDlR?oc=5",
@@ -25,15 +34,6 @@
           "why": []
         },
         {
-          "title": "Marvel Rivals rolls out Robert Downey Jr. for Doctor Doom’s royal entrance",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16aUZzWVh1SVJlcl8wMlRHQUNvTXNpWGkwWFlfOGlDMTliWG1XbnYtWmliSmM4TGowUWpwd1d1dGRxUnpWVl9vWmhTN25EakRu?oc=5",
-          "source": "Google News: Rivals patches (Digg)",
-          "published": "2026-12-19T11:56:16.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
           "title": "How to Play Marvel Rivals on Chromebook",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rRE1ta1FrMllVT0tVWXBzUmN2SHdqVTdMbzV2VjljTWF2VTV0ajJ2djdnSDd0RVZQZ3RPM2ZGa3NuR08wdjlZRTZvWkI0c3gtd0RGcFpkQVlLdl9hZTlvaGlFUWtZUHBrSmc?oc=5",
           "source": "Google News: Rivals patches (About Chromebooks)",
@@ -41,17 +41,6 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "Marvel Rivals Doomsday Event Pass: Free Nightcrawler Skin",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRmRzcWh4eDBZSHpUSDBUb1lZZ3Q2NV9ObXJNSGE5RzRVRWkzSGFUb29XRHBRX1V5amVBVjBmcXFjQzlKQ3hWaktkTncxUkJHQUxQVmNRVFRjTzh3cEViVUFMM25ybHFXUG0xemRlTFlDaWVjWFQ5VEpIaXBHSW1TcmU1VFd5ODdwczg3Yy1zV0dMYS1DN09QZENJNA?oc=5",
-          "source": "Google News: Rivals patches (games.gg)",
-          "published": "2026-12-19T22:39:13.000Z",
-          "score": 0,
-          "level": null,
-          "why": [
-            "-skin"
-          ]
         }
       ]
     }
