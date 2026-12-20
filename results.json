@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2026-12-20T14:45:19.315Z",
+  "generatedAt": "2026-12-20T18:55:27.239Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1776844",
+      "scene": "tekken",
+      "game": "Tekken 8",
+      "tournament": "THE PACKAGES CUP 2026",
+      "event": "Tekken 8",
+      "entrants": 122,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-19T09:00:00.000Z",
+      "endAt": "2026-12-20T16:00:00.000Z",
+      "url": "https://www.start.gg/tournament/the-packages-cup-2026/event/tekken-8",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "THE JON"
+        },
+        {
+          "placement": 2,
+          "name": "Falcon farzeen"
+        },
+        {
+          "placement": 3,
+          "name": "Falcons | ATIF"
+        },
+        {
+          "placement": 4,
+          "name": "SWG| | Ahsan Ali"
+        },
+        {
+          "placement": 5,
+          "name": "Ali Qureshi"
+        },
+        {
+          "placement": 5,
+          "name": "Haris"
+        },
+        {
+          "placement": 7,
+          "name": "Faizan Butt"
+        },
+        {
+          "placement": 7,
+          "name": "Kashi Snake"
+        }
+      ]
+    },
     {
       "eventId": "1744798",
       "scene": "streetfighter",

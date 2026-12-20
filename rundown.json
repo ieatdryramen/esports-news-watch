@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T14:45:30.119Z",
+  "generatedAt": "2026-12-20T18:55:34.011Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 12,
+      "storyCount": 11,
       "stories": [
         {
           "title": "BLAST Vegas Major to become largest eSports event in North American History",
@@ -19,26 +19,14 @@
           ]
         },
         {
-          "title": "HLTV Awards: 2026 panel vote nominees revealed",
-          "url": "https://www.hltv.org/news/46285/hltv-awards-2026-panel-vote-nominees-revealed",
-          "source": "HLTV news",
-          "published": "2026-12-19T18:30:00.000Z",
+          "title": "Lithuania wins CS2 gold at IESF WEC26",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBldHlyTzcxVmpXWFpqcXhZUzlCMXZTdFlaWFFaamY4c0NBaEM3WVJDczNiOFRXNTlqX0VZOVhjVk90eDFqblp1UlRMY09GRl9hWTkyUDNVWFBDSFhkLWRMRHc2c3FNX3FYbzlRdmVMbVBxaGhIU1E?oc=5",
+          "source": "Google News: CS2 (عرب هاردوير)",
+          "published": "2026-12-20T17:13:24.000Z",
           "score": 4,
           "level": null,
           "why": [
-            "announced*",
-            "revealed"
-          ]
-        },
-        {
-          "title": "DENDELE set to bench maxxkor",
-          "url": "https://www.hltv.org/news/46287/dendele-set-to-bench-maxxkor",
-          "source": "HLTV news",
-          "published": "2026-12-19T17:53:00.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "bench"
+            "wins"
           ]
         },
         {
@@ -51,6 +39,17 @@
           "why": [
             "leaves*",
             "astralis*"
+          ]
+        },
+        {
+          "title": "BC.Game Win eXTREMESLAND Asia Open 2026 as s1mple Sinks TYLOO",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkNKM3E1RkFBMGZEVFo3ZWItVnhOWjFvN2NZMUpGbWtRdFpxR2poUlJ5RVlIbEtxZnFSYTAyeTlVM0t3MTI5LTc0UmdkVHpUTzZPMkQ3VE5tTGVPNGdvSnFQLUU4VV9RYlVQNmRSXzNJbjM4WERmREVqblY0ZlVpM0R3?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-20T15:12:59.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "s1mple"
           ]
         },
         {
@@ -76,32 +75,30 @@
           ]
         },
         {
-          "title": "BC.Game dominate TYLOO to win ZOWIE eXTREMESLAND Asia Open",
-          "url": "https://www.hltv.org/news/46290/bcgame-dominate-tyloo-to-win-zowie-extremesland-asia-open",
+          "title": "Media: dav1deuS to return to 9z",
+          "url": "https://www.hltv.org/news/46288/media-dav1deus-to-return-to-9z",
           "source": "HLTV news",
-          "published": "2026-12-20T12:05:00.000Z",
+          "published": "2026-12-20T16:54:00.000Z",
           "score": 2,
           "level": null,
           "why": [
-            "s1mple*"
-          ]
-        },
-        {
-          "title": "CS2 streamer makes his own Operation with it’s own battle pass while waiting for Valve’s first",
-          "url": "https://www.dexerto.com/counter-strike-2/cs2-streamer-makes-his-own-operation-with-its-own-battle-pass-while-waiting-for-valves-first-3438215/",
-          "source": "Dexerto",
-          "published": "2026-12-19T16:29:11.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "released*"
+            "return"
           ]
         },
         {
           "title": "Short news: Week 48",
           "url": "https://www.hltv.org/news/46254/short-news-week-48",
           "source": "HLTV news",
-          "published": "2026-12-20T11:03:00.000Z",
+          "published": "2026-12-20T18:16:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Top 20 players of 2026: Introduction",
+          "url": "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction",
+          "source": "HLTV news",
+          "published": "2026-12-20T17:38:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -120,15 +117,6 @@
           "url": "https://www.hltv.org/news/45991/zeros-road-from-local-lans-in-guangdong-to-the-big-stage",
           "source": "HLTV news",
           "published": "2026-12-19T23:45:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Media: MIBR target Nikodeon",
-          "url": "https://www.hltv.org/news/46286/media-mibr-target-nikodeon",
-          "source": "HLTV news",
-          "published": "2026-12-19T17:37:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -175,6 +163,23 @@
       ]
     },
     {
+      "scene": "Tekken",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
+          "source": "Google News: Tekken (TechJuice)",
+          "published": "2026-12-20T09:01:41.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "wins"
+          ]
+        }
+      ]
+    },
+    {
       "scene": "Classic Tetris",
       "storyCount": 1,
       "stories": [
@@ -183,21 +188,6 @@
           "url": "https://tetrisinterest.com/my-first-impression-of-the-classic-tetris-world-championship/",
           "source": "Tetris Interest",
           "published": "2026-12-20T07:33:32.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Legacy FGC",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "BlazBlue's Ragna the Bloodedge crashes Guilty Gear -Strive- as Season Pass 5 DLC today",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdFFhcXRIcC1MU0ppMlpOYUVFcXVoUUlNOEd6QnNNOEp3aEVSbVRKQ0xWc1E5S2czZG9sbHAxcHpEd1o2TnVUd0JLdG9YLVh3VGhOa3JCUFBBRGdsTmgzY2VvUVR5QjBLSXRici1WWHRjY3Awbi12NmxSNVgyVEJqUm5xVW5ObXJEbzVOS2FxOU85SEpvakJseW9nejdiZ2VTVGp6cjktLTU1Mi1LLU5Cb0liQQ?oc=5",
-          "source": "Google News: Legacy FGC (GamingTrend)",
-          "published": "2026-12-19T17:23:48.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -212,7 +202,7 @@
     "Trackmania",
     "Warcraft III",
     "Street Fighter",
-    "Tekken",
+    "Legacy FGC",
     "CoD",
     "Quake",
     "Halo"
