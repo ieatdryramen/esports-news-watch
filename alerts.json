@@ -53,45 +53,6 @@
       ],
       "summary": "The Swede hung up his mouse to pursue the next chapter in his career.",
       "published": "2026-12-18T17:31:00.000Z"
-    },
-    {
-      "alertedAt": "2026-12-18T07:18:41.589Z",
-      "level": "possible",
-      "scene": "CS2",
-      "title": "Blast to Host Largest Esports Event in North American History in Las Vegas in 2028",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmthZU01N0ttb1V6aEVHZWhfX1ZNU096ai1MNWJYR3Y0WWt2NjA1TGl5TE1PLWdEQ2piWXowcDU5cEJ0ekFKbGdaNmlCNjQxOUxmeWhKSEw4b0xFNjY1VU5mOE00THdFVlZ3bThSbEY0T0Fad2Q2V3Q4a0dna09MMDNiMGMwYWpqUldTYQ?oc=5",
-      "source": "Google News: CS2 (Variety)",
-      "outlets": [
-        "Variety"
-      ],
-      "score": 5,
-      "why": [
-        "history",
-        "blast"
-      ],
-      "summary": "",
-      "published": "2026-12-18T03:30:00.000Z"
-    },
-    {
-      "alertedAt": "2026-12-18T07:18:41.589Z",
-      "level": "breaking",
-      "scene": "CS2",
-      "title": "BLAST Confirms Las Vegas CS2 Major for 2028 With Finals at the A’s New Ballpark",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUU5LYXdrX0RPazhsNFdaUl9nVVFsYXFWWDM3MkxCdlF0WjBNdFVUVElFbXRsR09tQ0EwSVM2TEY3SXdJTkJfcnp3TUVDeEp6YnBQWG1QZ3JUd1hLZ0hrTVhUejhUU3JWb2FHWHZ5bWZaVUY0VVhVTWZfUXRGXzVjQ2cxMi1LZTFveHBSa3lCaw?oc=5",
-      "source": "Google News: CS2 (TalkEsport)",
-      "outlets": [
-        "HLTV news",
-        "GosuGamers",
-        "TalkEsport"
-      ],
-      "score": 8,
-      "why": [
-        "blast",
-        "cs2 major",
-        "3 outlets"
-      ],
-      "summary": "",
-      "published": "2026-12-18T04:55:48.000Z"
     }
   ]
 }

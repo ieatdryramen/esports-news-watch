@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2026-12-20T02:16:01.041Z",
+  "generatedAt": "2026-12-20T08:26:07.977Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1740399",
+      "scene": "melee",
+      "game": "Super Smash Bros. Melee",
+      "tournament": "SUPER DED! Night of the Living DED #16",
+      "event": "Melee Singles",
+      "entrants": 91,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-19T23:00:00.000Z",
+      "endAt": "2026-12-20T04:58:00.000Z",
+      "url": "https://www.start.gg/tournament/super-ded-night-of-the-living-ded-16/event/melee-singles",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "LuckyStats.gg | RapMonster"
+        },
+        {
+          "placement": 2,
+          "name": "SHED | Epoodle"
+        },
+        {
+          "placement": 3,
+          "name": "SHED | Sebas"
+        },
+        {
+          "placement": 4,
+          "name": "Swift"
+        },
+        {
+          "placement": 5,
+          "name": "Akir"
+        },
+        {
+          "placement": 5,
+          "name": "404Cray"
+        },
+        {
+          "placement": 7,
+          "name": "Adwan"
+        },
+        {
+          "placement": 7,
+          "name": "UMF | Agent"
+        }
+      ]
+    },
     {
       "eventId": "1764259",
       "scene": "streetfighter",
