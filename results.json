@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:29:16.498Z",
+  "generatedAt": "2026-12-21T17:08:31.457Z",
   "source": "start.gg",
   "completed": [
     {
@@ -140,53 +140,6 @@
         {
           "placement": 7,
           "name": "Kashi Snake"
-        }
-      ]
-    },
-    {
-      "eventId": "1744798",
-      "scene": "streetfighter",
-      "game": "Street Fighter 6",
-      "tournament": "Hi-tech SF6 #01",
-      "event": "12/20 Sun. Hi-tech SF6 1v1",
-      "entrants": 141,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-20T02:00:00.000Z",
-      "endAt": "2026-12-20T11:00:00.000Z",
-      "url": "https://www.start.gg/tournament/hi-tech-sf6-01/event/12-20-sun-hi-tech-sf6-1v1",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "RIDDLE ORDER | Shigematsu"
-        },
-        {
-          "placement": 2,
-          "name": "kosaku"
-        },
-        {
-          "placement": 3,
-          "name": "NORTHEPTION | ashumaru"
-        },
-        {
-          "placement": 4,
-          "name": "Sycom | Pipokun"
-        },
-        {
-          "placement": 5,
-          "name": "おMew"
-        },
-        {
-          "placement": 5,
-          "name": "Shimiso"
-        },
-        {
-          "placement": 7,
-          "name": "りきたく"
-        },
-        {
-          "placement": 7,
-          "name": "みすとめーる"
         }
       ]
     },
