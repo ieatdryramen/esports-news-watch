@@ -1,23 +1,11 @@
 {
-  "generatedAt": "2026-12-21T17:08:37.876Z",
+  "generatedAt": "2026-12-21T23:34:27.116Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 18,
+      "storyCount": 19,
       "stories": [
-        {
-          "title": "Lithuania Crowned CS2 Champions at IESF WEC 2026",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmRBUUxaOWFqR3NUbnAyTWJXc3hCNFdvbkw1bFNFY0ZIVENJYktaNmFyOFNXYjc4azRkRF9jVk5GTFBoU2ZjQ2t1U3ZkcnRVYXFoZ2dDMmp5dFZtQnBzaXQ2SnZuRnFESGtUbzM5Q24yUUd1aHdzMV9ZNVlGRnVSSnhXdnhpY2lIV3hsbmtBWDBXQQ?oc=5",
-          "source": "Google News: CS2 (TechnoSports Media Group)",
-          "published": "2026-12-20T19:16:37.000Z",
-          "score": 8,
-          "level": "breaking",
-          "why": [
-            "champions",
-            "crowned"
-          ]
-        },
         {
           "title": "HooXi Leaves Astralis Two Months After Losing His Place in the CS2 Lineup",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLaV9CeF9aTmpwRmpiUHlxTkY2bTh1ZHlscnlOVlY0M3QwOWtWX1FERGE1NXRqbGdLRHdRSWMzVldnUElFdi1oQjJqOGI3QVZfazBQMWJJc2hrZS1vcHBZdmxfUzB3SlV6cHc?oc=5",
@@ -53,6 +41,18 @@
           "why": [
             "bench",
             "record"
+          ]
+        },
+        {
+          "title": "Burmylov headlines new FaZe academy roster",
+          "url": "https://www.hltv.org/news/46293/burmylov-headlines-new-faze-academy-roster",
+          "source": "HLTV news",
+          "published": "2026-12-21T18:37:00.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "roster",
+            "faze"
           ]
         },
         {
@@ -111,28 +111,28 @@
           ]
         },
         {
-          "title": "Las Vegas Lands Three-Week Counter-Strike Major for 2028",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQk9fbVlfTko0dnd5NHRZMDJzM09CTUhhcWFVdHBnSF93d0Jqc3BaVmlYZTJ2M29mVGdSTzBHRTV2WFBBbmZhOVZ0aG54czdFdmFybWhwbHd1dWVDTkZRRnJaaFJNOVFFSExJUU05eVVuR3d4aXZ6MUt6OFVjTGRUblB3YmI0dVpUZFJKNGt3N2oxM2hhd0o0T1BoRVA?oc=5",
-          "source": "Google News: CS2 (102.7 Coyote Country)",
-          "published": "2026-12-21T15:25:15.000Z",
+          "title": "Anders Blume: Is Counter-Strike Facing a Financial Bubble?",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZVVnNnMtTFF5SEUtMy0yaDJway0zcU01b3pHYnp6eWxXZ09BUEJybzFaU2owVGVvdVQ3cnBmcG9GZnB6SjVsQUJSM0drdUh2T21XVFhrc01jNklhWmM5UGtDNVRCa3YtbVIwb09pVFk0UVVHT0x2SlI1NDIyWVNObUt5SGxURVFnSEVLQTlhUWxnSzRFbk1J?oc=5",
+          "source": "Google News: CS2 (Skin.Club Community)",
+          "published": "2026-12-21T23:09:25.000Z",
           "score": 1,
           "level": null,
           "why": []
         },
         {
-          "title": "Lithuania beats Kazakhstan 2-0 for IESF 2026 Counter-Strike 2 title",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vbG1JaWdwd3ctR0I0dWpVUHNjTG5MWXp2WW1FZXZwRG5lWGZ5VDBra3JVQjRJUXdnbnFyb2tMZWFWX1Z0aGdQankxRm85ZXllOTNPYUg3OG9zWUpBdHJGbmxyU1Nra09hWF8tNWpWR3o?oc=5",
-          "source": "Google News: CS2 (games.gg)",
-          "published": "2026-12-21T13:00:14.000Z",
+          "title": "CS2 Player Count Rises for the First Time Since February as Average Passes 780,000",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KLUxVSENlSzVfTVd4aVpqUktvNzk2bjJxclBKSktoUzdRWjNLN3hRcUJHTF9DTkgzR080U1lXc1F2cVduVU9uVHZacFJoTWdXd052OHJiaDJkaGVtVy1rQ2stZ0RHU19SWGdzNWhZVHliak14TXpYZE45TmpVZw?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-21T20:54:00.000Z",
           "score": 1,
           "level": null,
           "why": []
         },
         {
-          "title": "CS2 esports calendar 2027: All tier 1 tournaments, Major dates, and results tracker",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZjVMZkhpVWxkdTJ1dlBqX1A0NkJhdFNKQUZxYTBBWDkyaExCbEFLaTZEMHdsa3c4T2E4dnZCajM2eWJXdksyeWg1Y0ItaUlMR2hZU0h5NjlRbW5oMDFDT1pfRC1fYVQ1NXJsV1c1aUY0NUozdllEZEpzRVZ0c0x4VHlB?oc=5",
-          "source": "Google News: CS2 (Esports.gg)",
-          "published": "2026-12-21T11:58:50.000Z",
+          "title": "Short news: Week 48",
+          "url": "https://www.hltv.org/news/46254/short-news-week-48",
+          "source": "HLTV news",
+          "published": "2026-12-21T20:53:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -147,7 +147,7 @@
           "title": "Esports World Cup 2026: AG.AL create history as global competitive gaming reaches new heights",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTHJuakk4a2dCbk9nUGVWM2xoQUdyQk9fczdRbi00R2R4aTRkS1h4RVd6Q0V4aS1rYkdEMldDczZPS19Rek04NERLYmFBQTVNcGd2NHVxNnhUTWFzM1BucERRODJ4WjdIVWxJVnRxSERucGJaUlYwT0tUQjROQ1NPS2xzbC1FejNmTjBnQ0dzMk1wNmE0di15Xy12UVlTeTBjNFZFSGllT19iU0JhdWVyNWJtWXVEbm1QUGc5dG9IRTItbjRzTi1TZg?oc=5",
           "source": "Google News: Trackmania (Sports Tiger)",
-          "published": "2026-12-21T11:36:34.000Z",
+          "published": "2026-12-21T11:36:38.000Z",
           "score": 5,
           "level": "possible",
           "why": [
@@ -159,24 +159,13 @@
     },
     {
       "scene": "Dota",
-      "storyCount": 2,
+      "storyCount": 1,
       "stories": [
         {
           "title": "Mongolia wins bronze in Dota 2 at 2026 IESF World Esports Championship",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMERDU2VXWHlzUjEwSVpVeUh4TFNnSl96Q0h2UjJnOHdTYmFqejVUQmhOUnpHYWRTbU1TWWVhcC1aNm9WQnJqTnRwX241ZG5CbHdTblVuSEdySmV0VHZuWXBEbHRkNklocnFxcmNNWl9RSDMyWnhkQXRJaEdTRURDYVo5LUJLR2d6Q0Uxb2I2c2ZMc3FjWk85UVNDTnlhY3NYb3huWFBwcw?oc=5",
           "source": "Google News: Dota (AKIpress News Agency)",
           "published": "2026-12-21T04:44:00.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "wins"
-          ]
-        },
-        {
-          "title": "Indonesia Wins IESF Dota 2 Gold Beating Belarus 2-0",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV0FXOTVaaXBOSWxNYkd3X2pBa0VGWTRKaGh6YURrWE5sTHlNYVBnWTZYME9kUGJIc1dwdUVaN1BXYndCRmdJTzQ4R0dvRW9GbjBQR0xfSDllLVM0OVVPSk0tLWJTazUtRkRzRU1sTkhiZ040Q1VhRU9hNnFKRHEzQ3pOUQ?oc=5",
-          "source": "Google News: Dota (TechnoSports Media Group)",
-          "published": "2026-12-20T22:12:30.000Z",
           "score": 4,
           "level": null,
           "why": [
