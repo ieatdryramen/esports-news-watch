@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T01:19:54.263Z",
+  "generatedAt": "2026-12-21T07:29:25.591Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 3,
+      "storyCount": 4,
       "stories": [
         {
           "title": "MRC Season 10: Butcher's Blasphemy - EMEA PC",
@@ -19,10 +19,10 @@
           ]
         },
         {
-          "title": "LEGO x Marvel Rivals Brings Jeff the Land Shark to Bricks for the First Time on January 1",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObUtFTEwwcFF6YTR2c0ZFX29tbWkyY0lJT2M1NmR5LXMzQ3dZaDVtMWFKNWEzTnpTNTdaTG1pcnltcEI1OVRJV0F5MXRBUzBmQS15al9oZ0JIZ1IzTEVTTG9hT25jaE9vbFFpdkxkLUlBWlNJYVRHMEJmWHhVMDh4VXNmZ21BZTVLZHllWUhqNW5VNi1GMGdDRHZWZUVzNWo1eUE5X1V4Ti1pZkFweUphYVlHa1dpemhnT0haUnNR?oc=5",
-          "source": "Google News: Rivals patches (stupidDOPE)",
-          "published": "2026-12-20T23:17:48.000Z",
+          "title": "Marvel Rivals Reportedly Upgrades Storm’s Sacred Skies and Adds Holiday Skins",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR2treFJRdlRJdXVULWVWNWlydm9ic2hMcmttMmVEM1E5ZDUyRGxIc2tLQ2plQWplalAyVWxubDZyWDM2MVRkLU9IMlZnRnRPV2Q5aU9LZjBJSUdFUHl3blVmb1FBTjFXMkNVeThwM09VcXIxR05MeHhfNFZUOFBnRFQ2dGlyOE80SFhQYkxn?oc=5",
+          "source": "Google News: Rivals patches (Happy Gamer)",
+          "published": "2026-12-21T05:11:24.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -31,7 +31,16 @@
           "title": "Marvel Rivals rolls out Robert Downey Jr. for Doctor Doom’s royal entrance",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16aUZzWVh1SVJlcl8wMlRHQUNvTXNpWGkwWFlfOGlDMTliWG1XbnYtWmliSmM4TGowUWpwd1d1dGRxUnpWVl9vWmhTN25EakRu?oc=5",
           "source": "Google News: Rivals patches (Digg)",
-          "published": "2026-12-20T06:41:32.000Z",
+          "published": "2026-12-21T01:16:40.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "LEGO x Marvel Rivals Brings Jeff the Land Shark to Bricks for the First Time on January 1",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObUtFTEwwcFF6YTR2c0ZFX29tbWkyY0lJT2M1NmR5LXMzQ3dZaDVtMWFKNWEzTnpTNTdaTG1pcnltcEI1OVRJV0F5MXRBUzBmQS15al9oZ0JIZ1IzTEVTTG9hT25jaE9vbFFpdkxkLUlBWlNJYVRHMEJmWHhVMDh4VXNmZ21BZTVLZHllWUhqNW5VNi1GMGdDRHZWZUVzNWo1eUE5X1V4Ti1pZkFweUphYVlHa1dpemhnT0haUnNR?oc=5",
+          "source": "Google News: Rivals rosters (stupidDOPE)",
+          "published": "2026-12-20T23:17:48.000Z",
           "score": 1,
           "level": null,
           "why": []
