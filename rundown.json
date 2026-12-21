@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T22:12:32.587Z",
+  "generatedAt": "2026-12-21T01:19:49.711Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 6,
+      "storyCount": 11,
       "stories": [
         {
           "title": "Lithuania Crowned CS2 Champions at IESF WEC 2026",
@@ -30,6 +30,18 @@
           ]
         },
         {
+          "title": "Sashi announce Anlelele sale",
+          "url": "https://www.hltv.org/news/46289/sashi-announce-anlelele-sale",
+          "source": "HLTV news",
+          "published": "2026-12-20T11:28:00.000Z",
+          "score": 3.5,
+          "level": null,
+          "why": [
+            "leaves*",
+            "astralis*"
+          ]
+        },
+        {
           "title": "BC.Game Win eXTREMESLAND Asia Open 2026 as s1mple Sinks TYLOO",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkNKM3E1RkFBMGZEVFo3ZWItVnhOWjFvN2NZMUpGbWtRdFpxR2poUlJ5RVlIbEtxZnFSYTAyeTlVM0t3MTI5LTc0UmdkVHpUTzZPMkQ3VE5tTGVPNGdvSnFQLUU4VV9RYlVQNmRSXzNJbjM4WERmREVqblY0ZlVpM0R3?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
@@ -52,15 +64,51 @@
           ]
         },
         {
-          "title": "FaZe Kaysan Vows to Fix CS2 Team, Says He Never Made CS Decisions",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtcU5TdWZCb0YzcGdrV3BYbkJDd2ZYdTFSaVZ1RDJrVDNFSnNSVTcwVDJ5SEFYdDhDYXlQZndwS1pJekVNalUxZDE2dmVvR0Y5S2pDRFJiczBweWxuWXVLTW1TbjY5bXVIRUNFNC1wQWMyeDcxclZ5amd3?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-19T22:46:00.000Z",
-          "score": 3,
+          "title": "Media: dav1deuS to return to 9z",
+          "url": "https://www.hltv.org/news/46288/media-dav1deus-to-return-to-9z",
+          "source": "HLTV news",
+          "published": "2026-12-20T16:54:00.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "faze"
+            "return"
           ]
+        },
+        {
+          "title": "Brazil Women Win IESF CS2 World Title Beating Poland",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc3FQTDc4emdqa21fQVZEZU5mWlRkaGdNQ1NuVmkzS2tMVkJhOExhNE40a2ZXcGQyaC1GZjlKX19WVmNKeW1HclZKcEVwT2hybUVXZTJJYmNHbGJEWHk1cE4yMnhmVjJxT1pDWDlaVVl2RU1qRkZhOGp3WHZiUkVlUnd3RQ?oc=5",
+          "source": "Google News: CS2 (TechnoSports Media Group)",
+          "published": "2026-12-20T23:41:42.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "FISSURE Playground 5 to take place in China; four 2029 events unveiled",
+          "url": "https://www.hltv.org/news/46292/fissure-playground-5-to-take-place-in-china-four-2029-events-unveiled",
+          "source": "HLTV news",
+          "published": "2026-12-20T20:26:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Short news: Week 48",
+          "url": "https://www.hltv.org/news/46254/short-news-week-48",
+          "source": "HLTV news",
+          "published": "2026-12-20T18:16:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Top 20 players of 2026: Introduction",
+          "url": "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction",
+          "source": "HLTV news",
+          "published": "2026-12-20T17:38:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "OG’s Counter-Strike company declared bankrupt months after €704,379 loss",
@@ -75,8 +123,19 @@
     },
     {
       "scene": "Dota",
-      "storyCount": 4,
+      "storyCount": 5,
       "stories": [
+        {
+          "title": "Indonesia Wins IESF Dota 2 Gold Beating Belarus 2-0",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV0FXOTVaaXBOSWxNYkd3X2pBa0VGWTRKaGh6YURrWE5sTHlNYVBnWTZYME9kUGJIc1dwdUVaN1BXYndCRmdJTzQ4R0dvRW9GbjBQR0xfSDllLVM0OVVPSk0tLWJTazUtRkRzRU1sTkhiZ040Q1VhRU9hNnFKRHEzQ3pOUQ?oc=5",
+          "source": "Google News: Dota (TechnoSports Media Group)",
+          "published": "2026-12-20T22:12:30.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "wins"
+          ]
+        },
         {
           "title": "Indonesia Wins DOTA 2 Gold at IESF World Esports Championship 2026",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbmhTblZ5a0tXZGJEeW96aXBvRlYwT3lYSEdVUFhhemlrbWo0WTZEcDI4UzhPWjJjSUYtSW1pRDUwRnQ1Q004RTA5bHhBMmkzdUJxa28tQzFUeHRHWmtJYmdqZUlGNl81WWJoV29fY1hOaEJ3ejI0RHBGTkFlSzRfc21sSGFfbjhLU1dQQkN1OE9wa0xOR0dMR3RuZncxSGNz?oc=5",
@@ -100,21 +159,55 @@
           ]
         },
         {
-          "title": "Dota 2 DreamLeague Season 30 Results and Prize Money",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlhTMTRwY3hRWjBzcXYzOU9iMGtFcWd6T1ByUktOaDNqY3dlTUpRY3RXY2J1ekhocmE4aF9HSnQxOVIyeF83dUpteUVPWjhKd194MG9ERlJsRG9iMl94ZVZsTnZIMllrbHE0dHFnU0Ezdl9EaDRRVHRBMy1EMlJ5RHMxSExsZzA?oc=5",
-          "source": "Google News: Dota (games.gg)",
-          "published": "2026-12-19T22:58:16.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "dreamleague"
-          ]
-        },
-        {
           "title": "Whitemon And Team Indonesia Claim Dota 2 IESF WEC 2026 Title On Home Soil",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdm5oV3l0V0EtdUUzaElWSVgtYko2bE1JV1hmaWpDejRYU2EtdmFDcG1YSnc2aVVrNHIyaGRWd21jOE54ZjVxellIdjctMkYxWUVabHcweUEwUnZHbWRRX1ZJY29xcFJMeXQ1YXNYNTlrdTgza29wUjJmOVN4cHpDbVZqV3pCbUlSbkZqSWNucDdlc0k2ZVRiX2UwSzFLVDFBNmFkeFNfZW44dW8xZ3c?oc=5",
           "source": "Google News: Dota (Hotspawn)",
           "published": "2026-12-20T07:50:01.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aaTg4TlRheVFtTkFCS091N0pqQVlBUUx3NkhPVEYtbHdLcjFRcDQxY09BWUczazUxX2lyMGgtV2w3NGE3SENkR3FXYllpeWQxUUNINko2RUVXNGxvaUYyWXl1MlpjV05JV2RwUg?oc=5",
+          "source": "Google News: Dota (Esports Charts)",
+          "published": "2026-12-20T04:57:16.000Z",
+          "score": 0,
+          "level": null,
+          "why": [
+            "prize pool",
+            "dreamleague",
+            "-viewership, overview"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Tekken",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
+          "source": "Google News: Tekken (TechJuice)",
+          "published": "2026-12-20T09:01:41.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "wins"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Classic Tetris",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "My First Impression of the Classic Tetris World Championship",
+          "url": "https://tetrisinterest.com/my-first-impression-of-the-classic-tetris-world-championship/",
+          "source": "Tetris Interest",
+          "published": "2026-12-20T07:33:32.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -125,12 +218,10 @@
   "quiet": [
     "Melee",
     "AoE2",
-    "Classic Tetris",
     "Brood War",
     "Trackmania",
     "Warcraft III",
     "Street Fighter",
-    "Tekken",
     "Legacy FGC",
     "CoD",
     "Quake",
