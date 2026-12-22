@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2026-12-22T04:11:18.043Z",
+  "generatedAt": "2026-12-22T11:41:44.615Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1775617",
+      "scene": "legacyfgc",
+      "game": "Guilty Gear -Strive-",
+      "tournament": "TNS Guilty Gear Strive #236",
+      "event": "Guilty Gear Strive (Crossplay)",
+      "entrants": 126,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-22T01:00:00.000Z",
+      "endAt": "2026-12-22T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/tns-guilty-gear-strive-236/event/guilty-gear-strive-crossplay",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Classified"
+        },
+        {
+          "placement": 2,
+          "name": "TF | CloverDragon"
+        },
+        {
+          "placement": 3,
+          "name": "mixyous"
+        },
+        {
+          "placement": 4,
+          "name": "totsubunger"
+        },
+        {
+          "placement": 5,
+          "name": "PAR | Jack"
+        },
+        {
+          "placement": 5,
+          "name": "CCK | Night Persona"
+        },
+        {
+          "placement": 7,
+          "name": "39 | *Insert*"
+        },
+        {
+          "placement": 7,
+          "name": "CHD | QueenKoa"
+        }
+      ]
+    },
     {
       "eventId": "1777606",
       "scene": "legacyfgc",
@@ -93,53 +140,6 @@
         {
           "placement": 7,
           "name": "Jindeathwalk"
-        }
-      ]
-    },
-    {
-      "eventId": "1776844",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "THE PACKAGES CUP 2026",
-      "event": "Tekken 8",
-      "entrants": 122,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-19T09:00:00.000Z",
-      "endAt": "2026-12-20T16:00:00.000Z",
-      "url": "https://www.start.gg/tournament/the-packages-cup-2026/event/tekken-8",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "THE JON"
-        },
-        {
-          "placement": 2,
-          "name": "Falcon farzeen"
-        },
-        {
-          "placement": 3,
-          "name": "Falcons | ATIF"
-        },
-        {
-          "placement": 4,
-          "name": "SWG| | Ahsan Ali"
-        },
-        {
-          "placement": 5,
-          "name": "Ali Qureshi"
-        },
-        {
-          "placement": 5,
-          "name": "Haris"
-        },
-        {
-          "placement": 7,
-          "name": "Faizan Butt"
-        },
-        {
-          "placement": 7,
-          "name": "Kashi Snake"
         }
       ]
     },
@@ -239,7 +239,21 @@
     }
   ],
   "live": [],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "eventId": "1776579",
+      "scene": "streetfighter",
+      "game": "Street Fighter 6",
+      "tournament": "takeraCUP〈グラマス以下限定〉 #1",
+      "event": "takeraCUP〈グラマス以下限定〉",
+      "entrants": 150,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-22T12:00:00.000Z",
+      "endAt": "2026-12-22T15:00:00.000Z",
+      "url": "https://www.start.gg/tournament/takeracup-1-2/event/takeracup"
+    }
+  ],
   "games": {
     "Super Smash Bros. Melee": [
       {

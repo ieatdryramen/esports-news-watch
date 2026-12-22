@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T04:11:23.954Z",
+  "generatedAt": "2026-12-22T11:41:51.098Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 18,
+      "storyCount": 13,
       "stories": [
         {
           "title": "HooXi Leaves Astralis Two Months After Losing His Place in the CS2 Lineup",
@@ -16,43 +16,6 @@
           "why": [
             "leaves",
             "astralis"
-          ]
-        },
-        {
-          "title": "HooXi departs Astralis",
-          "url": "https://www.hltv.org/news/46295/hooxi-departs-astralis",
-          "source": "HLTV news",
-          "published": "2026-12-21T13:48:00.000Z",
-          "score": 6,
-          "level": "possible",
-          "why": [
-            "bench*",
-            "free agent*",
-            "astralis"
-          ]
-        },
-        {
-          "title": "VALORANT Teams Got a Record $96 Million in 2026 as CS2 Organisations Bench Rosters",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbVVHX1MzWXpaUUE5QVpaN0psSWpZRlZPSzVEWEE5Wl9XdktJbXZ0Zndva0lFNUdpNHVPX2FBMjdPeFU0TS1LeHpmNUZsT2YxSVJpdkJPdDhsV2NyTkNrOVBDVVl3ekhGLXlZS2laeXdJSzVMQk84aWRwaG9Wc1hrakZHaXdhZmZH?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-21T09:55:47.000Z",
-          "score": 6,
-          "level": "possible",
-          "why": [
-            "bench",
-            "record"
-          ]
-        },
-        {
-          "title": "Burmylov headlines new FaZe academy roster",
-          "url": "https://www.hltv.org/news/46293/burmylov-headlines-new-faze-academy-roster",
-          "source": "HLTV news",
-          "published": "2026-12-21T18:37:00.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "roster",
-            "faze"
           ]
         },
         {
@@ -78,17 +41,6 @@
           ]
         },
         {
-          "title": "karrigan interview: Reflecting on Falcons stint, regrets, and future",
-          "url": "https://www.hltv.org/news/46280/karrigan-interview-reflecting-on-falcons-stint-regrets-and-future",
-          "source": "HLTV news",
-          "published": "2026-12-21T16:30:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "karrigan"
-          ]
-        },
-        {
           "title": "SINNERS Esports Debt Hit $1.38 Million Before Cologne Major, Accounts Show",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HeWtIdE11X2pKdDNqaThUaXZfZlVnYmIyY25vZHdZUHo0dWFSYmh4QTJneUlzYldXY3dBdV9qUjBXUmVYcHU3dngtdFFMRUEzN2JuaWhiQV9RN2hBNkdmNHVTUXAwN0ZoX0o1OW9UZ2llbk1kUjBpVVF3?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
@@ -100,15 +52,34 @@
           ]
         },
         {
-          "title": "T1 Tops the Most Popular Esports Teams of 2026 Ranking, NAVI Make the Top 10",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1Z2SDc0TzVvMk1LeFlNQXR5RTlwXzJSQ2NZN2x1eDlWUjBuN3NmT2RFck5TTEgwYkJoMUMwVEdscjRuNUlTOWw4Wko2WmdCc2Z6Tm1YeURUZm9ieXA3U2dsM0NFVk1UV3Q5WUhaUDN0YVljeF9qUEZIR19JTEoweE1DeUVJdDdlMlVyb0dmbFYxOVhIV2tKeTlLbzBESjNtSmRqZk9aTUlnUDTSAbMBQVVfeXFMUFFsbVQ2N296OGpDU2s0THd6Z19IV2xoRHE2VjQ3UE1acUtaVmU2bVN0T2lCYlB0YVlad3pncUhnQnJrUkhkVGQtczB5YUlicUNWdnRlc0ZId0tRa0V3OEthOHNaQk4yTkJYOEtkME5lSXNUTU93MXZSTWttTDIybDhOaUhOX2dYNnA2ZHN0NjlHdl8wRmxFaGJCb2lmMnBZQ1NyVDVURkxfb0tEWHpIMEVmbDg?oc=5",
-          "source": "Google News: CS2 (Players)",
-          "published": "2026-12-21T09:49:45.000Z",
-          "score": 3,
+          "title": "Top 5 Highest-Earning CS2 Teams in 2026: Prize Money Rankings",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVQ1R1E3SjBzS0lobWRSS3MtRkZaOFN6bnFQTURFbk1OdkZrUmZxS2NfODY2cEllV0pqVFFXRHprR3I1dmtLSmt4YkFxVmp0RHkwSW9iVWFLTnhWVExFNTgzYVAwekdlb09QMTZ6ejc1T3JxZmV6QWFlNXdwS1ZUWA?oc=5",
+          "source": "Google News: CS2 (Chase Your Sport)",
+          "published": "2026-12-22T09:55:08.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "PGL CS2 2029 and 2030 Schedule: All 13 Tournaments and Dates",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TMEdIUFVVcFZHRjFoUzRzcG12cFVxcXQ3YzAyYW1QeWZpS2JudW1pM2VyNzdIb1lMTmZzQnJWYjlidWJBTm5hY09FNFkxem94dEhUelAwZHBNYjdsYlprMV9CUmp4YXR3azI5ZGdYMzRycUU4VFJmU29wSQ?oc=5",
+          "source": "Google News: CS2 (Chase Your Sport)",
+          "published": "2026-12-22T09:00:51.000Z",
+          "score": 1,
           "level": null,
           "why": [
-            "navi"
+            "pgl",
+            "-schedule"
           ]
+        },
+        {
+          "title": "How Counter-Strike's open tournament model created a global spectator sport",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yTEs0UFFabjRwOFVrc096dXNRY2VzMnNGZ05EYmtsYk1EUzNKdmktbUNLSkpYNGRXQTVFdlZlNTV0S0Y2OS1OdGRQTUVGYktoalpiLTBR?oc=5",
+          "source": "Google News: CS2 (The Jerusalem Post)",
+          "published": "2026-12-22T08:21:53.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "Anders Blume: Is Counter-Strike Facing a Financial Bubble?",
@@ -129,48 +100,31 @@
           "why": []
         },
         {
-          "title": "Short news: Week 48",
-          "url": "https://www.hltv.org/news/46254/short-news-week-48",
-          "source": "HLTV news",
-          "published": "2026-12-21T20:53:00.000Z",
+          "title": "ESIC Launches VRS Insight Open CS2 Rankings Tracker",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQnFnSV9uT1F0VnIwU0p6enpsUzhBZkU5X2dYR3EtT0JvVmowMFVuY1lNbzR0dUxmd0U0cml5WGI4VXJJV3BwZzBYSkVxMXFQUHh0VmF0VVpDTDFNWlpyVW5CMXBXUkswUmUyUkRxNXZQTlkza2pCSnMzVHBQcFlIZ3ZJWk1PbUcwN1NRTzdETV9nZ28?oc=5",
+          "source": "Google News: CS2 (RG.org)",
+          "published": "2026-12-21T17:31:52.000Z",
           "score": 1,
           "level": null,
           "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Trackmania",
-      "storyCount": 1,
-      "stories": [
+        },
         {
-          "title": "Esports World Cup 2026: AG.AL create history as global competitive gaming reaches new heights",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTHJuakk4a2dCbk9nUGVWM2xoQUdyQk9fczdRbi00R2R4aTRkS1h4RVd6Q0V4aS1rYkdEMldDczZPS19Rek04NERLYmFBQTVNcGd2NHVxNnhUTWFzM1BucERRODJ4WjdIVWxJVnRxSERucGJaUlYwT0tUQjROQ1NPS2xzbC1FejNmTjBnQ0dzMk1wNmE0di15Xy12UVlTeTBjNFZFSGllT19iU0JhdWVyNWJtWXVEbm1QUGc5dG9IRTItbjRzTi1TZg?oc=5",
-          "source": "Google News: Trackmania (Sports Tiger)",
-          "published": "2026-12-21T11:36:38.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "history",
-            "esports world cup"
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "Dota",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Mongolia wins bronze in Dota 2 at 2026 IESF World Esports Championship",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMERDU2VXWHlzUjEwSVpVeUh4TFNnSl96Q0h2UjJnOHdTYmFqejVUQmhOUnpHYWRTbU1TWWVhcC1aNm9WQnJqTnRwX241ZG5CbHdTblVuSEdySmV0VHZuWXBEbHRkNklocnFxcmNNWl9RSDMyWnhkQXRJaEdTRURDYVo5LUJLR2d6Q0Uxb2I2c2ZMc3FjWk85UVNDTnlhY3NYb3huWFBwcw?oc=5",
-          "source": "Google News: Dota (AKIpress News Agency)",
-          "published": "2026-12-21T04:44:00.000Z",
-          "score": 4,
+          "title": "Las Vegas Lands Three-Week Counter-Strike Major for 2028",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXA2WnViRVh5blBnT1hPdlphckNjUDJFTUNBSk9ySFhVZk9nenVmMjJfRHBfZDB6MERIZHZkUVExWi1uWTlUNW1SSUZXQWU2czN0WmhEaG1WWG9wY2dObVlpUFpiOTBQTUlBTVI1d19zWnFJSzltLWFGZXViVlFfWktUTWhtZDJXSHB2dmZ6Y3JFQQ?oc=5",
+          "source": "Google News: CS2 (96.3 KKLZ)",
+          "published": "2026-12-21T15:25:15.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "wins"
-          ]
+          "why": []
+        },
+        {
+          "title": "Lithuania beats Kazakhstan 2-0 for IESF 2026 Counter-Strike 2 title",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vbG1JaWdwd3ctR0I0dWpVUHNjTG5MWXp2WW1FZXZwRG5lWGZ5VDBra3JVQjRJUXdnbnFyb2tMZWFWX1Z0aGdQankxRm85ZXllOTNPYUg3OG9zWUpBdHJGbmxyU1Nra09hWF8tNWpWR3o?oc=5",
+          "source": "Google News: CS2 (games.gg)",
+          "published": "2026-12-21T13:00:14.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     },
@@ -195,8 +149,10 @@
   "quiet": [
     "Melee",
     "AoE2",
+    "Dota",
     "Classic Tetris",
     "Brood War",
+    "Trackmania",
     "Warcraft III",
     "Street Fighter",
     "Legacy FGC",
