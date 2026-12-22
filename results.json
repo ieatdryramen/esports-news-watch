@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2026-12-22T11:41:44.615Z",
+  "generatedAt": "2026-12-22T18:18:51.112Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1776579",
+      "scene": "streetfighter",
+      "game": "Street Fighter 6",
+      "tournament": "takeraCUP〈グラマス以下限定〉 #1",
+      "event": "takeraCUP〈グラマス以下限定〉",
+      "entrants": 151,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-22T12:00:00.000Z",
+      "endAt": "2026-12-22T15:00:00.000Z",
+      "url": "https://www.start.gg/tournament/takeracup-1-2/event/takeracup",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Santa"
+        },
+        {
+          "placement": 2,
+          "name": "まる"
+        },
+        {
+          "placement": 3,
+          "name": "まっく"
+        },
+        {
+          "placement": 4,
+          "name": "虎の子"
+        },
+        {
+          "placement": 5,
+          "name": "HIGEkinoko"
+        },
+        {
+          "placement": 5,
+          "name": "チョコボウズ"
+        },
+        {
+          "placement": 7,
+          "name": "泉野(いずみの)あきら"
+        },
+        {
+          "placement": 7,
+          "name": "イインチョー"
+        }
+      ]
+    },
     {
       "eventId": "1775617",
       "scene": "legacyfgc",
@@ -189,71 +236,10 @@
           "name": "UMF | Agent"
         }
       ]
-    },
-    {
-      "eventId": "1764259",
-      "scene": "streetfighter",
-      "game": "Street Fighter III: 3rd Strike",
-      "tournament": "Keep Holding Forward: 12/19/26",
-      "event": "Street Fighter III: Third Strike",
-      "entrants": 21,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-19T17:30:00.000Z",
-      "endAt": "2026-12-20T01:30:00.000Z",
-      "url": "https://www.start.gg/tournament/keep-holding-forward-12-19-26/event/street-fighter-iii-third-strike",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "VolcanicAkuma"
-        },
-        {
-          "placement": 2,
-          "name": "7"
-        },
-        {
-          "placement": 3,
-          "name": "Cattfish | WashedUpStreamer"
-        },
-        {
-          "placement": 4,
-          "name": "Dormancy207"
-        },
-        {
-          "placement": 5,
-          "name": "CGE | SonicBlade"
-        },
-        {
-          "placement": 5,
-          "name": "Cattfish | the smitch"
-        },
-        {
-          "placement": 7,
-          "name": "patchouli"
-        },
-        {
-          "placement": 7,
-          "name": "fancyhat"
-        }
-      ]
     }
   ],
   "live": [],
-  "upcoming": [
-    {
-      "eventId": "1776579",
-      "scene": "streetfighter",
-      "game": "Street Fighter 6",
-      "tournament": "takeraCUP〈グラマス以下限定〉 #1",
-      "event": "takeraCUP〈グラマス以下限定〉",
-      "entrants": 150,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-22T12:00:00.000Z",
-      "endAt": "2026-12-22T15:00:00.000Z",
-      "url": "https://www.start.gg/tournament/takeracup-1-2/event/takeracup"
-    }
-  ],
+  "upcoming": [],
   "games": {
     "Super Smash Bros. Melee": [
       {
