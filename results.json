@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:18:51.112Z",
+  "generatedAt": "2026-12-22T23:22:56.214Z",
   "source": "start.gg",
   "completed": [
     {
@@ -189,57 +189,37 @@
           "name": "Jindeathwalk"
         }
       ]
-    },
-    {
-      "eventId": "1740399",
-      "scene": "melee",
-      "game": "Super Smash Bros. Melee",
-      "tournament": "SUPER DED! Night of the Living DED #16",
-      "event": "Melee Singles",
-      "entrants": 91,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-19T23:00:00.000Z",
-      "endAt": "2026-12-20T04:58:00.000Z",
-      "url": "https://www.start.gg/tournament/super-ded-night-of-the-living-ded-16/event/melee-singles",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "LuckyStats.gg | RapMonster"
-        },
-        {
-          "placement": 2,
-          "name": "SHED | Epoodle"
-        },
-        {
-          "placement": 3,
-          "name": "SHED | Sebas"
-        },
-        {
-          "placement": 4,
-          "name": "Swift"
-        },
-        {
-          "placement": 5,
-          "name": "Akir"
-        },
-        {
-          "placement": 5,
-          "name": "404Cray"
-        },
-        {
-          "placement": 7,
-          "name": "Adwan"
-        },
-        {
-          "placement": 7,
-          "name": "UMF | Agent"
-        }
-      ]
     }
   ],
   "live": [],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "eventId": "1776248",
+      "scene": "tekken",
+      "game": "Tekken 8",
+      "tournament": "TNS TEKKEN 8 #147",
+      "event": "Tekken 8",
+      "entrants": 112,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-23T01:00:00.000Z",
+      "endAt": "2026-12-23T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/tns-tekken-8-147/event/tekken-8"
+    },
+    {
+      "eventId": "1778873",
+      "scene": "legacyfgc",
+      "game": "The King of Fighters XV",
+      "tournament": "TORNEO DE LA HONESTIDAD 7",
+      "event": "The King of Fighters XV",
+      "entrants": 35,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-27T00:00:00.000Z",
+      "endAt": "2026-12-28T05:00:00.000Z",
+      "url": "https://www.start.gg/tournament/torneo-de-la-honestidad-7/event/the-king-of-fighters-xv"
+    }
+  ],
   "games": {
     "Super Smash Bros. Melee": [
       {

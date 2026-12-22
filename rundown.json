@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:18:56.224Z",
+  "generatedAt": "2026-12-22T23:23:00.407Z",
   "windowHours": 24,
   "scenes": [
     {
@@ -7,10 +7,10 @@
       "storyCount": 20,
       "stories": [
         {
-          "title": "Burmylov headlines new FaZe academy roster",
-          "url": "https://www.hltv.org/news/46293/burmylov-headlines-new-faze-academy-roster",
-          "source": "HLTV news",
-          "published": "2026-12-21T18:37:00.000Z",
+          "title": "FaZe Unveil Revamped FaZe Up Next CS2 Academy Roster",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSEFuTkJfcnlDMXhwUDlqeGdEcVRvRmZWbUUwbkdxb0FWTV9KZXI4d2RUdTRtZHB3RjRZd1pTblR4T05PQUtDdllqTE5IRFpPNVFiX1hWb0RVblhac09CNzNtVVZVUk9XbGJjeVUwT2loQWpTV0cwbUxvdnpYN0lQa1Y1QS12c3c?oc=5",
+          "source": "Google News: CS2 (Insider Gaming)",
+          "published": "2026-12-22T13:50:26.000Z",
           "score": 5,
           "level": "possible",
           "why": [
@@ -19,10 +19,10 @@
           ]
         },
         {
-          "title": "ESIC's new daily VRS tracker puts FURIA at No. 1 before Valve's January rankings update",
+          "title": "ESIC’s New Daily VRS Tracker Already Has FURIA as World No. 1, Weeks Before Valve’s Update",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONUl4ZWg1UjUxRF9Td1F5N0Q5cmplTHYybm4wUlZUUDFVS3FCVXRWUDhlWHV6OTQ2MzBtREJkalBzZU9yM0pmX3l6ZXI2TlQ1enRRaHc5NmNiUFFQVjVGZzNDaUVRd282TUlfZTJJbTJfaWVLbkJMM0RRQTZmSDh5ZDVWZ0E?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-22T16:59:58.000Z",
+          "published": "2026-12-22T16:59:27.000Z",
           "score": 4,
           "level": null,
           "why": [
@@ -52,6 +52,28 @@
           "why": [
             "return",
             "announces"
+          ]
+        },
+        {
+          "title": "G2 just finished third at a Major for the first time. Now the analyst behind the scenes is leaving",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZFU2SHBKTUdBbDBKUTV0bGoycEJJMVA3bmVrR1QwWGNSRVliNk0zc2dMUVA3NENmRU5LSjQxeVpiUnRpZHBOV0J5M0lUaWhQUlFvMXhuQmlMOUpvY0d0b3FOM1lKNnlhQXZVT2xDZkZKamx0VHR4M2RNbWNPbU84YkNnN3JZNl91YkE?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-22T19:24:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "g2"
+          ]
+        },
+        {
+          "title": "Astralis are about to field a CS2 team with no Danes, as Staehr plays one last event in Bucharest",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX0YyWTdUZThRODNzcWJjeldZa2xSNmRoQ2NVUnM2YW1tamQwcWxXUkpaSHUzZXhHa3Q0OHVCX0R3aTBFZkkyUThxSWtiUzR0dmZDcExBcERqVzBkT0VOd0t1Tk1CcXBfN2hhTGdHMWlYYUZQLTZHd0p4dGdKS1RsMERJclBJVkltUGlXMzFzbw?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-22T18:29:49.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "astralis"
           ]
         },
         {
@@ -88,6 +110,17 @@
           ]
         },
         {
+          "title": "NAVI entered the TOP 10 most popular esports teams in the world",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVc2aF80eHkwaENTN0R5VVFCM1lYSGgyckhFeG9jXy1BVjhHMEtSQ3F4RGNpbThBLXB0N2hiLU9seDBlR19UQUZaNWlFUlZ6MzBOLUYwV0NwT1p2Y2IteUxjeXdvaWx1SjE0WktUcElvdXM3VnBwdkVqM2g5dEZFVzVJaVhKaDRycUo1MHhQWQ?oc=5",
+          "source": "Google News: CS2 (dev.ua)",
+          "published": "2026-12-22T12:32:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "navi"
+          ]
+        },
+        {
           "title": "BIG one place above the cut for IEM Kraków 2027",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IUDFBWGZWU0R4cUFoY2VzUWhzU2Q0bjNqdFNlU2lhUG0xTVlTS05sN1JCakZld3Fld0pwNm4yM2lzTUpLdkpoeWdQQ1JfUV9ad3kxXy1jMS1jSnVqSGx6RFJITkRtZ2I2OHhnYTRjLTVXUWtibFE?oc=5",
           "source": "Google News: CS2 (Pley.gg)",
@@ -96,17 +129,6 @@
           "level": null,
           "why": [
             "iem"
-          ]
-        },
-        {
-          "title": "NAVI Makes the Top 10 Most-Watched Esports Teams in the World",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUkZtVnFTeVRXTkFHOVNHZUZvNElrdE5PSEtYVHNqZDJCOHk0N0R5SWdkWF8wVUZuMW9td1QxUEFybVhFeUZfa21YZ2pjdThRb2ZCSHlLSXA0cktxdVFLblZZaGxrSVZVVll3OE5GQUdmNEFoSDZmdzJQZlZJTlJ1UWJZTDd0UdIBiwFBVV95cUxOWk8xMlFmUnZPN2hUZ1Fwa2RldmtPdmtDOHY0VUNaOHhBSUUzU0U2WTV3YTdfeVhpYTd3SG5lWWUwOGxMWklXV3JoeWlLTjYwc3hsbDhGdFNrNk9vN1lJRTV4YkVTbUhCeGxaZk5KMjN6c0VjWGgyUFFuNk5XZ20wMGVnM2x1N2s4ZDFR?oc=5",
-          "source": "Google News: CS2 (Mezha)",
-          "published": "2026-12-22T11:24:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "navi"
           ]
         },
         {
@@ -119,50 +141,18 @@
           "why": [
             "history"
           ]
-        },
-        {
-          "title": "CS2: S1mple Leads BC.Game To ZOWIE EXTREMESLAND 2026 Championship",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEhfN3NGRmc4UnB4NTJNdzBFdVdBWXoxRm1vY21ydnJQM0NJclpUblJzU01wbGtjeE9TbXpTbHhKNFZQYnRVUFMySW1BRzFHd2tUcFl2djVtNURZUVV0YXA2N2hqcVMyaXpmT3lMVm81NDVZb1RfeUVvMWhHSUpWRQ?oc=5",
-          "source": "Google News: CS2 (Stadium Rant)",
-          "published": "2026-12-21T23:04:10.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "s1mple"
-          ]
-        },
-        {
-          "title": "CS2 Tracker Makes Voice Chat From Matches Publicly Playable",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWDRmRGIxZ2haUWp2UUJja2lvbFBQbldtWVpGcUVmT1VVV2hpdmtFZ1hqQk1GSGhoQU5LU0QzY3lTSUpYTktxbDJjY2x2S3VyUDMxNjBFa1FQZmlBM0JIMFlTc1dxOGZZYVhXNkdObTBzbEhlcjc3dFhsNHdjY2F4emRXYzk?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-22T13:50:10.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
     {
       "scene": "Tekken",
-      "storyCount": 2,
+      "storyCount": 1,
       "stories": [
-        {
-          "title": "Atif Butt Won His Third Tekken 8 Championship at CEO 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbjU4N3BLY0xtOENIUGVYSTQ3X1IxZ2Z0MEFIUjdCdnNDN3lfdUJUblhFc25CN0hndHZGYllCSkNqekpheVk4ckxVcWFtWEh4YWRHR3E5TjJwNWVKZlVHSmNZajg5M0NBb0NUYW1UOFpqTkUzVnJCUnZrWFRHakVRRktjVVBsWkZGbGNz?oc=5",
-          "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-22T06:07:03.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "won",
-            "atif"
-          ]
-        },
         {
           "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
           "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-21T18:35:53.000Z",
+          "published": "2026-12-22T17:55:34.000Z",
           "score": 4,
           "level": null,
           "why": [
