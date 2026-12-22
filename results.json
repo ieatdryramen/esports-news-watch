@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:34:20.595Z",
+  "generatedAt": "2026-12-22T04:11:18.043Z",
   "source": "start.gg",
   "completed": [
     {
@@ -239,21 +239,7 @@
     }
   ],
   "live": [],
-  "upcoming": [
-    {
-      "eventId": "1775617",
-      "scene": "legacyfgc",
-      "game": "Guilty Gear -Strive-",
-      "tournament": "TNS Guilty Gear Strive #236",
-      "event": "Guilty Gear Strive (Crossplay)",
-      "entrants": 103,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-22T01:00:00.000Z",
-      "endAt": "2026-12-22T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/tns-guilty-gear-strive-236/event/guilty-gear-strive-crossplay"
-    }
-  ],
+  "upcoming": [],
   "games": {
     "Super Smash Bros. Melee": [
       {

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T23:34:27.116Z",
+  "generatedAt": "2026-12-22T04:11:23.954Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 19,
+      "storyCount": 18,
       "stories": [
         {
           "title": "HooXi Leaves Astralis Two Months After Losing His Place in the CS2 Lineup",
@@ -67,14 +67,14 @@
           ]
         },
         {
-          "title": "Brazil wins CS2 Women gold at IESF WEC26",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15R2NITXJSTFFiUXdCN3VOSXV3c0NkQXhfTDRrc2tqS1lfcXFRS2JFbEZYTWkwZ0p0c2pBajVqcFQ4TkpiQmlTT1lMb2tEZmtWbzNDU3g0OFljalhCTFR1YnhlVWIzdW9rYzhRaVkwTHJNZ0U?oc=5",
-          "source": "Google News: CS2 (عرب هاردوير)",
-          "published": "2026-12-21T01:13:53.000Z",
-          "score": 4,
+          "title": "CS2: S1mple Leads BC.Game To ZOWIE EXTREMESLAND 2026 Championship",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEhfN3NGRmc4UnB4NTJNdzBFdVdBWXoxRm1vY21ydnJQM0NJclpUblJzU01wbGtjeE9TbXpTbHhKNFZQYnRVUFMySW1BRzFHd2tUcFl2djVtNURZUVV0YXA2N2hqcVMyaXpmT3lMVm81NDVZb1RfeUVvMWhHSUpWRQ?oc=5",
+          "source": "Google News: CS2 (Stadium Rant)",
+          "published": "2026-12-21T23:04:10.000Z",
+          "score": 3,
           "level": null,
           "why": [
-            "wins"
+            "s1mple"
           ]
         },
         {
@@ -173,6 +173,23 @@
           ]
         }
       ]
+    },
+    {
+      "scene": "Tekken",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
+          "source": "Google News: Tekken (TechJuice)",
+          "published": "2026-12-21T18:35:53.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "wins"
+          ]
+        }
+      ]
     }
   ],
   "quiet": [
@@ -182,7 +199,6 @@
     "Brood War",
     "Warcraft III",
     "Street Fighter",
-    "Tekken",
     "Legacy FGC",
     "CoD",
     "Quake",
