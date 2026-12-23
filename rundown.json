@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T23:23:00.407Z",
+  "generatedAt": "2026-12-23T03:29:37.550Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 20,
+      "storyCount": 16,
       "stories": [
         {
           "title": "FaZe Unveil Revamped FaZe Up Next CS2 Academy Roster",
@@ -99,17 +99,6 @@
           ]
         },
         {
-          "title": "FURIA end 2026 as No. 1 with the most big-event maps played",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOXJfY1RQZUV5U2Y4bkFvQXZDc1hMOW5xcFNIYlNwd3NDUGZWc2Ntek1jNlRCZzI1X1dzN25XR0piRTQ4QXI1bUZTNlZiSFllX2ZsOEZFOG5lVWt6YTZ3MHF4aHJjNnhGZHdUVGJZaUt0SmdBY1h3OXY4YTJRNkhfY1hHNjd2Zw?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-22T13:30:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "furia"
-          ]
-        },
-        {
           "title": "NAVI entered the TOP 10 most popular esports teams in the world",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVc2aF80eHkwaENTN0R5VVFCM1lYSGgyckhFeG9jXy1BVjhHMEtSQ3F4RGNpbThBLXB0N2hiLU9seDBlR19UQUZaNWlFUlZ6MzBOLUYwV0NwT1p2Y2IteUxjeXdvaWx1SjE0WktUcElvdXM3VnBwdkVqM2g5dEZFVzVJaVhKaDRycUo1MHhQWQ?oc=5",
           "source": "Google News: CS2 (dev.ua)",
@@ -118,17 +107,6 @@
           "level": null,
           "why": [
             "navi"
-          ]
-        },
-        {
-          "title": "BIG one place above the cut for IEM Kraków 2027",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IUDFBWGZWU0R4cUFoY2VzUWhzU2Q0bjNqdFNlU2lhUG0xTVlTS05sN1JCakZld3Fld0pwNm4yM2lzTUpLdkpoeWdQQ1JfUV9ad3kxXy1jMS1jSnVqSGx6RFJITkRtZ2I2OHhnYTRjLTVXUWtibFE?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-22T12:00:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "iem"
           ]
         },
         {
@@ -141,6 +119,26 @@
           "why": [
             "history"
           ]
+        },
+        {
+          "title": "Media: n1ssim set for paiN return",
+          "url": "https://www.hltv.org/news/46301/media-n1ssim-set-for-pain-return",
+          "source": "HLTV news",
+          "published": "2026-12-22T20:50:00.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "return"
+          ]
+        },
+        {
+          "title": "Short news: Week 49",
+          "url": "https://www.hltv.org/news/46302/short-news-week-49",
+          "source": "HLTV news",
+          "published": "2026-12-22T21:32:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     },
@@ -160,6 +158,21 @@
           ]
         }
       ]
+    },
+    {
+      "scene": "Street Fighter",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Overwatch Street Fighter 6 event 2026: Earn free voice lines, sprays, and more",
+          "url": "https://esports.gg/news/overwatch/overwatch-street-fighter-6-event-2026-earn-free-voice-lines-sprays-and-more/",
+          "source": "esports.gg",
+          "published": "2026-12-22T23:43:58.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
     }
   ],
   "quiet": [
@@ -170,7 +183,6 @@
     "Brood War",
     "Trackmania",
     "Warcraft III",
-    "Street Fighter",
     "Legacy FGC",
     "CoD",
     "Quake",
