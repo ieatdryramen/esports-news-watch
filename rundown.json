@@ -1,10 +1,51 @@
 {
-  "generatedAt": "2026-12-23T10:47:55.591Z",
+  "generatedAt": "2026-12-23T17:38:53.104Z",
   "windowHours": 24,
   "scenes": [
     {
+      "scene": "Dota",
+      "storyCount": 3,
+      "stories": [
+        {
+          "title": "Team Liquid Reverse Sweep Yandex to Win DreamLeague S30",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSC1iLUtkSUV6Ynh2anQ2dUx4elVualhxT1NFVmNPTXB2WUExVzRiMWFkQ3RzUTFSaW15V1F2M09Ob09uTlpJLW1VOEpqUzhnQ0ExQ2hFMmlzakFBN0poeUlSQWdPR19oTENFejNJMGdKX3hoTDlGUncyTkVsVDg3UjZn?oc=5",
+          "source": "Google News: Dota (TechnoSports Media Group)",
+          "published": "2026-12-23T17:32:13.000Z",
+          "score": 9,
+          "level": "breaking",
+          "why": [
+            "reverse sweep",
+            "team liquid",
+            "dreamleague"
+          ]
+        },
+        {
+          "title": "Dota 2: Team Synapse vs Spirit Academy (BO3) - Esports Pro Circuit Seed Stage Group A",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaEtUQl9Fa2lfV3ZIcTZMU1J6d2d3UVVYbUcxVHRRQ3dKaEFMLWdUXzlKX2l0SlpKYVBSQ1daaFVRQkZ3Qkg2WEt0bHB4NzJwYjJXNnQ0bnJEMC1ER29ySXFRTWtDYjhjbU1lZ2k3Q2std3dub1JhekJ5YkJkRU5KeDhXQ0taektrY0Z5ZElzemM0am5sZm04R1BKSEp6XzdpSnF3aS00MmNZbF9CVjF6M3Y0X2k?oc=5",
+          "source": "Google News: Dota (Decrypt)",
+          "published": "2026-12-22T22:19:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aaTg4TlRheVFtTkFCS091N0pqQVlBUUx3NkhPVEYtbHdLcjFRcDQxY09BWUczazUxX2lyMGgtV2w3NGE3SENkR3FXYllpeWQxUUNINko2RUVXNGxvaUYyWXl1MlpjV05JV2RwUg?oc=5",
+          "source": "Google News: Dota (Esports Charts)",
+          "published": "2026-12-23T04:45:08.000Z",
+          "score": 0,
+          "level": null,
+          "why": [
+            "prize pool",
+            "dreamleague",
+            "-viewership, overview"
+          ]
+        }
+      ]
+    },
+    {
       "scene": "CS2",
-      "storyCount": 14,
+      "storyCount": 7,
       "stories": [
         {
           "title": "Staehr to leave Astralis after PGL Bucharest, leaving its CS2 roster without a Dane",
@@ -20,39 +61,26 @@
           ]
         },
         {
-          "title": "FaZe Unveil Revamped FaZe Up Next CS2 Academy Roster",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSEFuTkJfcnlDMXhwUDlqeGdEcVRvRmZWbUUwbkdxb0FWTV9KZXI4d2RUdTRtZHB3RjRZd1pTblR4T05PQUtDdllqTE5IRFpPNVFiX1hWb0RVblhac09CNzNtVVZVUk9XbGJjeVUwT2loQWpTV0cwbUxvdnpYN0lQa1Y1QS12c3c?oc=5",
-          "source": "Google News: CS2 (Insider Gaming)",
-          "published": "2026-12-22T13:50:26.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "roster",
-            "faze"
-          ]
-        },
-        {
-          "title": "ESIC’s New Daily VRS Tracker Already Has FURIA as World No. 1, Weeks Before Valve’s Update",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONUl4ZWg1UjUxRF9Td1F5N0Q5cmplTHYybm4wUlZUUDFVS3FCVXRWUDhlWHV6OTQ2MzBtREJkalBzZU9yM0pmX3l6ZXI2TlQ1enRRaHc5NmNiUFFQVjVGZzNDaUVRd282TUlfZTJJbTJfaWVLbkJMM0RRQTZmSDh5ZDVWZ0E?oc=5",
+          "title": "Did NAVI Hire a Psychologist for Its Players Because of S1mple?",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NZFVtaW9DUWRObm93ZVFJdERMVlZnb3hCczg2Rzl0eGhXYzhlLTNUUEZnalJ3V3ItYVBOS2dQNnBpNXpYS2JvQ2tXSHlkb3QtUnVXVFhvMGZBTDlUX0xCRnZLU3lJclBRRmJlOUQ1Tk9wTUZwcUJYbDN3?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-22T16:59:27.000Z",
-          "score": 4,
+          "published": "2026-12-23T15:09:21.000Z",
+          "score": 5,
           "level": null,
           "why": [
-            "update",
-            "furia"
+            "s1mple",
+            "navi"
           ]
         },
         {
-          "title": "Staehr departs Astralis",
-          "url": "https://www.hltv.org/news/46298/staehr-departs-astralis",
-          "source": "HLTV news",
-          "published": "2026-12-22T14:21:00.000Z",
-          "score": 4,
+          "title": "Most-watched esports teams of 2026: FURIA second to T1",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcDRCZmprQWJGM0J6MnpLb0ZqZUV6TmxRX1NKNVBaQnZHVzM1b1BoaDY0Q3RKSGFuS0YxR0t1UUJPbFRxQkhHeFpTb3YxZjlUck5vdmVmdERULVJKRGp6SGJTam9feTdtTkNRcm1sTl80bkJFZDV4VXl4cll5WXRoQQ?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-23T11:32:19.000Z",
+          "score": 3,
           "level": null,
           "why": [
-            "astralis",
-            "pgl*"
+            "furia"
           ]
         },
         {
@@ -67,75 +95,30 @@
           ]
         },
         {
-          "title": "Most-watched esports organizations of 2026: Team Vitality leads",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wckk1b0ZzeGg4NHZkYkQzbm5BVVZ5b3d1Zkk0cURaSDQ1SGY2T0NOVy1fdDgyNW5TR0ZCVHQzN2ZqVzZQYkplSFJMWVpVbjg0VWRiZG1jTm5OVnA1c3F6cEE5cTBDd3lUckZTeGFnRW83Z3c?oc=5",
-          "source": "Google News: CS2 (Esports Charts)",
-          "published": "2026-12-22T15:53:35.000Z",
+          "title": "Astralis are about to field a CS2 team with no Danes, as Staehr plays one last event in Bucharest",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX0YyWTdUZThRODNzcWJjeldZa2xSNmRoQ2NVUnM2YW1tamQwcWxXUkpaSHUzZXhHa3Q0OHVCX0R3aTBFZkkyUThxSWtiUzR0dmZDcExBcERqVzBkT0VOd0t1Tk1CcXBfN2hhTGdHMWlYYUZQLTZHd0p4dGdKS1RsMERJclBJVkltUGlXMzFzbw?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-22T18:29:49.000Z",
           "score": 3,
           "level": null,
           "why": [
-            "vitality"
+            "astralis"
           ]
         },
         {
-          "title": "Media: 9z to complete roster with ivz",
-          "url": "https://www.hltv.org/news/46299/media-9z-to-complete-roster-with-ivz",
-          "source": "HLTV news",
-          "published": "2026-12-22T15:52:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "roster"
-          ]
-        },
-        {
-          "title": "NAVI entered the TOP 10 most popular esports teams in the world",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVc2aF80eHkwaENTN0R5VVFCM1lYSGgyckhFeG9jXy1BVjhHMEtSQ3F4RGNpbThBLXB0N2hiLU9seDBlR19UQUZaNWlFUlZ6MzBOLUYwV0NwT1p2Y2IteUxjeXdvaWx1SjE0WktUcElvdXM3VnBwdkVqM2g5dEZFVzVJaVhKaDRycUo1MHhQWQ?oc=5",
+          "title": "Ukrainian-language esports garnered 24.29 million hours of viewing in 2026. Three-quarters were for Counter-Strike",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU01JekJCNS1FbEVjaVROZklKRnpSOVRkUkRnMTY5dERIcW9iaGxfVVpkdFZwT28xWFFXRTdzMnBWMEFtbjg3M2U1UTkyYXN4VFN6ckFWMzJDSTd0dHU1NFB4OFNRdEtfaU9xMUlXWEFfMGFLR1kyUkZmNUpKNlRjOXdMdUx4UGNFVlFybTdidVdHNmg2X3lTa1NSSQ?oc=5",
           "source": "Google News: CS2 (dev.ua)",
-          "published": "2026-12-22T12:32:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "navi"
-          ]
-        },
-        {
-          "title": "Media: n1ssim set for paiN return",
-          "url": "https://www.hltv.org/news/46301/media-n1ssim-set-for-pain-return",
-          "source": "HLTV news",
-          "published": "2026-12-22T20:50:00.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "return"
-          ]
-        },
-        {
-          "title": "Short news: Week 49",
-          "url": "https://www.hltv.org/news/46302/short-news-week-49",
-          "source": "HLTV news",
-          "published": "2026-12-22T21:32:00.000Z",
+          "published": "2026-12-23T16:22:00.000Z",
           "score": 1,
           "level": null,
           "why": []
         },
         {
-          "title": "PGL CS2 2029 and 2030 Schedule: All 13 Tournaments and Dates",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TMEdIUFVVcFZHRjFoUzRzcG12cFVxcXQ3YzAyYW1QeWZpS2JudW1pM2VyNzdIb1lMTmZzQnJWYjlidWJBTm5hY09FNFkxem94dEhUelAwZHBNYjdsYlprMV9CUmp4YXR3azI5ZGdYMzRycUU4VFJmU29wSQ?oc=5",
-          "source": "Google News: CS2 (Chase Your Sport)",
-          "published": "2026-12-22T13:59:59.000Z",
-          "score": 1,
-          "level": null,
-          "why": [
-            "pgl",
-            "-schedule"
-          ]
-        },
-        {
-          "title": "Top 5 Highest-Earning CS2 Teams in 2026: Prize Money Rankings",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVQ1R1E3SjBzS0lobWRSS3MtRkZaOFN6bnFQTURFbk1OdkZrUmZxS2NfODY2cEllV0pqVFFXRHprR3I1dmtLSmt4YkFxVmp0RHkwSW9iVWFLTnhWVExFNTgzYVAwekdlb09QMTZ6ejc1T3JxZmV6QWFlNXdwS1ZUWA?oc=5",
-          "source": "Google News: CS2 (Chase Your Sport)",
-          "published": "2026-12-22T13:59:59.000Z",
+          "title": "Counter-Strike 2 World Esports Championship 2026: Lithuania defeat Kazakhstan to win world title",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYkx0aThrMnlSRzVTcVVYMXJncDg3RzJON2xFal9UN0FZVEdaalhISHNXVUVCRVpnM3EzT01ldTY3SFB0R1NxbHo2YkdKVEF2WENlemFma2tQamRJckpVR1FxTk1xSFVsN0dpaHY3UWNuMjNGSlJtd0V4UUVQQ3QzamN1YUxEUXZDYVh1bEhMRWJCdVVXaS1sTl9mZUFkRk5HdEhwM2ZXUUZGTXN2S2I3dFhsNTRfNnZLaVlnTWJuWGs0dG9TZW94eEoyQ0c?oc=5",
+          "source": "Google News: CS2 (Sports Tiger)",
+          "published": "2026-12-23T09:50:22.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -150,7 +133,7 @@
           "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
           "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-22T17:55:34.000Z",
+          "published": "2026-12-23T08:23:05.000Z",
           "score": 4,
           "level": null,
           "why": [
@@ -189,7 +172,7 @@
     },
     {
       "scene": "Melee",
-      "storyCount": 1,
+      "storyCount": 2,
       "stories": [
         {
           "title": "Super Smash Bros Melee Unlocked 1.1 - The Wii Crossplay Update - YouTube",
@@ -201,6 +184,15 @@
           "why": [
             "update"
           ]
+        },
+        {
+          "title": "25 Years Later, Super Smash Bros. Melee Is Still The Perfect Sequel",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1YxcnA1VjFMa1JYLVJvdHphTXJYeHJyM0F3ZE9ReE4zakREQjBIaXc1Y29heDd0NGpVWTNjdVExNzRnWlNTV09LWk9HZmtFLWYwSWJnbC1mLWdFTndXdnNYaFVKSVJZdEVUOVEtTm9IckpRNmtPdXpYRklQUXpZd1dtQ1pGbjFCaWFsdXh3?oc=5",
+          "source": "Google News: Melee (GameSpot)",
+          "published": "2026-12-23T10:30:51.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     },
@@ -213,21 +205,6 @@
           "url": "https://esports.gg/news/overwatch/overwatch-street-fighter-6-event-2026-earn-free-voice-lines-sprays-and-more/",
           "source": "esports.gg",
           "published": "2026-12-22T23:43:58.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Dota",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Dota 2: Team Synapse vs Spirit Academy (BO3) - Esports Pro Circuit Seed Stage Group A",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaEtUQl9Fa2lfV3ZIcTZMU1J6d2d3UVVYbUcxVHRRQ3dKaEFMLWdUXzlKX2l0SlpKYVBSQ1daaFVRQkZ3Qkg2WEt0bHB4NzJwYjJXNnQ0bnJEMC1ER29ySXFRTWtDYjhjbU1lZ2k3Q2std3dub1JhekJ5YkJkRU5KeDhXQ0taektrY0Z5ZElzemM0am5sZm04R1BKSEp6XzdpSnF3aS00MmNZbF9CVjF6M3Y0X2k?oc=5",
-          "source": "Google News: Dota (Decrypt)",
-          "published": "2026-12-22T22:19:00.000Z",
           "score": 1,
           "level": null,
           "why": []

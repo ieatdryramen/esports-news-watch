@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:47:51.173Z",
+  "generatedAt": "2026-12-23T17:38:48.019Z",
   "source": "start.gg",
   "completed": [
     {
@@ -142,100 +142,6 @@
           "name": "CHD | QueenKoa"
         }
       ]
-    },
-    {
-      "eventId": "1777606",
-      "scene": "legacyfgc",
-      "game": "Virtua Fighter 5",
-      "tournament": "Defensores Virtuosos #40",
-      "event": "Defensores Virtuosos #40",
-      "entrants": 16,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-20T17:00:00.000Z",
-      "endAt": "2026-12-20T20:30:00.000Z",
-      "url": "https://www.start.gg/tournament/defensores-virtuosos-40/event/defensores-virtuosos-40",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "GNS | Grovile"
-        },
-        {
-          "placement": 2,
-          "name": "KGC | Nuclear"
-        },
-        {
-          "placement": 3,
-          "name": "VFBR | Ryzn"
-        },
-        {
-          "placement": 4,
-          "name": "FFF | HotRod666"
-        },
-        {
-          "placement": 5,
-          "name": "GNS | SoyElKai"
-        },
-        {
-          "placement": 5,
-          "name": "GNS | Shoho"
-        },
-        {
-          "placement": 7,
-          "name": "DesertMonkey"
-        },
-        {
-          "placement": 7,
-          "name": "LuKe."
-        }
-      ]
-    },
-    {
-      "eventId": "1680532",
-      "scene": "streetfighter",
-      "game": "Street Fighter III: 3rd Strike",
-      "tournament": "Ranking #1411",
-      "event": "Ranking 3.3",
-      "entrants": 21,
-      "online": false,
-      "major": false,
-      "startAt": "2026-12-19T23:00:00.000Z",
-      "endAt": "2026-12-20T19:00:00.000Z",
-      "url": "https://www.start.gg/tournament/ranking-1411/event/ranking-3-3",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "Scuderia Kiwi | daolicious"
-        },
-        {
-          "placement": 2,
-          "name": "Bonnet"
-        },
-        {
-          "placement": 3,
-          "name": "Toubon"
-        },
-        {
-          "placement": 4,
-          "name": "SayaZian"
-        },
-        {
-          "placement": 5,
-          "name": "Bansheebot"
-        },
-        {
-          "placement": 5,
-          "name": "LaDOSE.net | ISIMORN"
-        },
-        {
-          "placement": 7,
-          "name": "Akage"
-        },
-        {
-          "placement": 7,
-          "name": "Jindeathwalk"
-        }
-      ]
     }
   ],
   "live": [],
@@ -246,12 +152,25 @@
       "game": "The King of Fighters XV",
       "tournament": "TORNEO DE LA HONESTIDAD 7",
       "event": "The King of Fighters XV",
-      "entrants": 41,
+      "entrants": 43,
       "online": true,
       "major": false,
       "startAt": "2026-12-27T00:00:00.000Z",
       "endAt": "2026-12-28T05:00:00.000Z",
       "url": "https://www.start.gg/tournament/torneo-de-la-honestidad-7/event/the-king-of-fighters-xv"
+    },
+    {
+      "eventId": "1777987",
+      "scene": "legacyfgc",
+      "game": "Virtua Fighter 5",
+      "tournament": "BREAKOUT Series: Virtua Fighter 5 R.E.V.O | Prelude",
+      "event": "Virtua Fighter 5 R.E.V.O World Stage | Prelude",
+      "entrants": 17,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-30T01:00:00.000Z",
+      "endAt": "2026-12-30T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/breakout-series-virtua-fighter-5-r-e-v-o-prelude/event/virtua-fighter-5-r-e-v-o-world-stage-prelude"
     }
   ],
   "games": {

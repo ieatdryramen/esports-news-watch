@@ -1,6 +1,25 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-23T17:38:48.019Z",
+      "level": "breaking",
+      "scene": "Dota",
+      "title": "Team Liquid Reverse Sweep Yandex to Win DreamLeague S30",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSC1iLUtkSUV6Ynh2anQ2dUx4elVualhxT1NFVmNPTXB2WUExVzRiMWFkQ3RzUTFSaW15V1F2M09Ob09uTlpJLW1VOEpqUzhnQ0ExQ2hFMmlzakFBN0poeUlSQWdPR19oTENFejNJMGdKX3hoTDlGUncyTkVsVDg3UjZn?oc=5",
+      "source": "Google News: Dota (TechnoSports Media Group)",
+      "outlets": [
+        "TechnoSports Media Group"
+      ],
+      "score": 9,
+      "why": [
+        "reverse sweep",
+        "team liquid",
+        "dreamleague"
+      ],
+      "summary": "",
+      "published": "2026-12-23T17:32:13.000Z"
+    },
+    {
       "alertedAt": "2026-12-23T10:47:51.173Z",
       "level": "breaking",
       "scene": "CS2",
@@ -36,61 +55,6 @@
       ],
       "summary": "The North American organization has also landed two ex-Falcons Force players.",
       "published": "2026-12-21T18:37:00.000Z"
-    },
-    {
-      "alertedAt": "2026-12-21T17:08:31.457Z",
-      "level": "possible",
-      "scene": "CS2",
-      "title": "HooXi departs Astralis",
-      "url": "https://www.hltv.org/news/46295/hooxi-departs-astralis",
-      "source": "HLTV news",
-      "outlets": [
-        "HLTV news"
-      ],
-      "score": 6,
-      "why": [
-        "bench*",
-        "free agent*",
-        "astralis"
-      ],
-      "summary": "After two months on Astralis' bench, HooXi is now a free agent.",
-      "published": "2026-12-21T13:48:00.000Z"
-    },
-    {
-      "alertedAt": "2026-12-21T17:08:31.457Z",
-      "level": "possible",
-      "scene": "CS2",
-      "title": "HooXi Leaves Astralis Two Months After Losing His Place in the CS2 Lineup",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLaV9CeF9aTmpwRmpiUHlxTkY2bTh1ZHlscnlOVlY0M3QwOWtWX1FERGE1NXRqbGdLRHdRSWMzVldnUElFdi1oQjJqOGI3QVZfazBQMWJJc2hrZS1vcHBZdmxfUzB3SlV6cHc?oc=5",
-      "source": "Google News: CS2 (TalkEsport)",
-      "outlets": [
-        "TalkEsport"
-      ],
-      "score": 6,
-      "why": [
-        "leaves",
-        "astralis"
-      ],
-      "summary": "",
-      "published": "2026-12-21T13:48:40.000Z"
-    },
-    {
-      "alertedAt": "2026-12-21T17:08:31.457Z",
-      "level": "possible",
-      "scene": "Trackmania",
-      "title": "Esports World Cup 2026: AG.AL create history as global competitive gaming reaches new heights",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTHJuakk4a2dCbk9nUGVWM2xoQUdyQk9fczdRbi00R2R4aTRkS1h4RVd6Q0V4aS1rYkdEMldDczZPS19Rek04NERLYmFBQTVNcGd2NHVxNnhUTWFzM1BucERRODJ4WjdIVWxJVnRxSERucGJaUlYwT0tUQjROQ1NPS2xzbC1FejNmTjBnQ0dzMk1wNmE0di15Xy12UVlTeTBjNFZFSGllT19iU0JhdWVyNWJtWXVEbm1QUGc5dG9IRTItbjRzTi1TZg?oc=5",
-      "source": "Google News: Trackmania (Sports Tiger)",
-      "outlets": [
-        "Sports Tiger"
-      ],
-      "score": 5,
-      "why": [
-        "history",
-        "esports world cup"
-      ],
-      "summary": "",
-      "published": "2026-12-21T11:36:34.000Z"
     }
   ]
 }
