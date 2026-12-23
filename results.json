@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2026-12-23T03:29:34.206Z",
+  "generatedAt": "2026-12-23T10:47:51.173Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1776248",
+      "scene": "tekken",
+      "game": "Tekken 8",
+      "tournament": "TNS TEKKEN 8 #147",
+      "event": "Tekken 8",
+      "entrants": 149,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-23T01:00:00.000Z",
+      "endAt": "2026-12-23T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/tns-tekken-8-147/event/tekken-8",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "STG | SYRAXSLAYER"
+        },
+        {
+          "placement": 2,
+          "name": "Kanme | Shadow 20z"
+        },
+        {
+          "placement": 3,
+          "name": "STG | LighScrap"
+        },
+        {
+          "placement": 4,
+          "name": "ThuhRealMak"
+        },
+        {
+          "placement": 5,
+          "name": "DXCorp | PhiDX"
+        },
+        {
+          "placement": 5,
+          "name": "Kelvaro"
+        },
+        {
+          "placement": 7,
+          "name": "King S3rvbot"
+        },
+        {
+          "placement": 7,
+          "name": "Menk"
+        }
+      ]
+    },
     {
       "eventId": "1776579",
       "scene": "streetfighter",
@@ -199,7 +246,7 @@
       "game": "The King of Fighters XV",
       "tournament": "TORNEO DE LA HONESTIDAD 7",
       "event": "The King of Fighters XV",
-      "entrants": 39,
+      "entrants": 41,
       "online": true,
       "major": false,
       "startAt": "2026-12-27T00:00:00.000Z",

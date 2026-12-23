@@ -1,6 +1,25 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-23T10:47:51.173Z",
+      "level": "breaking",
+      "scene": "CS2",
+      "title": "Staehr to leave Astralis after PGL Bucharest, leaving its CS2 roster without a Dane",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenUwNUxSN2JNYTltdHh4dENDQWQ3XzZhbU5VNk1QNWkyYWpJU3d2RnlwSmd5N0ZtekdCZVp4NV9GOXhpSmNCa3hlSzA2bXRheTN0WFB3dUJaYzVQUEF1azB0ZlU5bzQ3NFotbExib2h0bThGVDlzNjh3am1QSFhtNnNPZUtteUdIZmVrT0NBcTNnaHdaYk0yc2dFQXoxUEloVHBjaGVHMU1CcENhQk1GdVRCYlJmMTNhT29r?oc=5",
+      "source": "Google News: CS2 (Esports.net)",
+      "outlets": [
+        "Esports.net"
+      ],
+      "score": 7,
+      "why": [
+        "roster",
+        "astralis",
+        "pgl"
+      ],
+      "summary": "",
+      "published": "2026-12-23T07:24:35.000Z"
+    },
+    {
       "alertedAt": "2026-12-21T23:34:20.595Z",
       "level": "possible",
       "scene": "CS2",
