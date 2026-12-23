@@ -1,3 +1,24 @@
 {
-  "alerts": []
+  "alerts": [
+    {
+      "alertedAt": "2026-12-23T17:38:58.996Z",
+      "level": "breaking",
+      "scene": "Marvel Rivals",
+      "title": "Marvel Rivals Season 12 Release Date: Doctor Doom Joins the Roster on January 8 in The Emperor Returns",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ1hna1JXRWJKZEFqTDY5VHVNWDMyeWl5RnFuSEVRdVFXUXhXMHNUVXNxLW5iWnFvOFFXQ05IbVVHME12M2QzWUllV3J5RW1rb0xkOWgybWxyOFMyV1h3dmJjb0E2WXZVMjJGemdRZm11WjhSVFpHU2NyRUJmbktoc2h1RjdRblVTQXhudHZXSExpV09ReFY4dVQ4X25yd2tGXy00SVIyV2pfc1JDWGUzczVlUXpDLWVHellrWg?oc=5",
+      "source": "Google News: Rivals patches (stupidDOPE)",
+      "outlets": [
+        "stupidDOPE"
+      ],
+      "score": 9,
+      "why": [
+        "returns",
+        "joins",
+        "roster",
+        "season"
+      ],
+      "summary": "",
+      "published": "2026-12-23T12:10:23.000Z"
+    }
+  ]
 }

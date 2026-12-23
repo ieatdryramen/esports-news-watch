@@ -1,11 +1,25 @@
 {
-  "generatedAt": "2026-12-23T10:47:59.136Z",
+  "generatedAt": "2026-12-23T17:38:59.154Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 5,
+      "storyCount": 4,
       "stories": [
+        {
+          "title": "Marvel Rivals Season 12 Release Date: Doctor Doom Joins the Roster on January 8 in The Emperor Returns",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ1hna1JXRWJKZEFqTDY5VHVNWDMyeWl5RnFuSEVRdVFXUXhXMHNUVXNxLW5iWnFvOFFXQ05IbVVHME12M2QzWUllV3J5RW1rb0xkOWgybWxyOFMyV1h3dmJjb0E2WXZVMjJGemdRZm11WjhSVFpHU2NyRUJmbktoc2h1RjdRblVTQXhudHZXSExpV09ReFY4dVQ4X25yd2tGXy00SVIyV2pfc1JDWGUzczVlUXpDLWVHellrWg?oc=5",
+          "source": "Google News: Rivals patches (stupidDOPE)",
+          "published": "2026-12-23T12:10:23.000Z",
+          "score": 9,
+          "level": "breaking",
+          "why": [
+            "returns",
+            "joins",
+            "roster",
+            "season"
+          ]
+        },
         {
           "title": "Marvel Rivals Announces Free Legendary Upgrade For Storm's Sacred Skies Costume",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRjRGSTZ3bGtqdWlYazYyWThCZjVLR0JfZ0xtZ1BHZ1MzSGZNQlpsay1ybkpLVjBDZTVFSTFQZFhUdzJTVm50b2pyWFhWbl8tTlRVZkVoOEJhNlg5dUhPNmtFTm9vT3N6WWdMajVIYlBSWUJpazhXNUJ0ZGlIbFZKN2FBN0RCNmdpUEZ3NHRrSWNvYjhYd1JWdVpEcmx3NGNyWGJVNVJ0aG5GM3RrN1B4NnM1U0xYRGp3YzdpUFBxVUFBSllhUWpBallWWHF6aFpoODRB?oc=5",
@@ -18,21 +32,10 @@
           ]
         },
         {
-          "title": "Avengers: Secret Wars: A Marvel Rivals Fan-Favorite Is Seemingly Confirmed For Battleworld",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWlNCUTljb1FfWFhUWjdObXJMX253T3pkajNxaXEzcHBEWjBDeC1JNm93a25hbVRtYTNLbnNicU05aVNCZ2dDaUR0MzZKaFUwRjI2UWpKb0h1R3FiR2hoOXlSaUpiVEpGM0hKMzgzQVlPVXNDcHl5aXU4aG45VGFnQjh0VTdGN1UwcmhvdDJNeGVHUENNbDZOX2xPaHFILXp4M0tKNzRkTUd3cU1IUFNaSEJSVG5uQzNNMzlPdGxXbkI5OVo2aGU1ZHlQMzFNcXJWQU9iTEpiSmJyRENveWd5aDZGRGxOamZZ?oc=5",
-          "source": "Google News: Rivals patches (ComicBookMovie.com)",
-          "published": "2026-12-22T13:00:00.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "confirmed"
-          ]
-        },
-        {
           "title": "NetEase Games",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oTmxiQ1JvWVd6R05aZzRyUkJKc1lwNmFGY2Y5dngxWHR4UEJKN0E3Q0pBSHhTYVR2NnBHNlhQUkE2Wk9UUlFybXJNc3hUdnBVRkYwbE5LNHY0dG4xSmR1MXJyUi1mNTBiczVyaWZ3?oc=5",
           "source": "Google News: Rivals patches (NetEase Games)",
-          "published": "2026-12-23T06:47:05.000Z",
+          "published": "2026-12-23T06:46:42.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -42,15 +45,6 @@
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aU2ZXWWNvVk8tam55X1ZhVGx4VmRHVG83LU95Sk5wMEFsZ2FLeWk3VjNWMEkwTU9kbjVHZ0xJVUhGdURZelFhOWlsMlZ3clUwSmJJSFBWN3h3SVFsNTYzMzMyQXRfdlZpMWV0OVJmenFScE1OR01XNWlldw?oc=5",
           "source": "Google News: Rivals patches (Happy Gamer)",
           "published": "2026-12-22T18:35:25.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Avengers Doomsday Game Tie-Ins: Fortnite, Marvel Rivals and More",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVkxU00yZkRvM05LbFk2aUpTbE9EZGZhMEsyZ0FxQ1NQQnZ3Ynp4OHJyblZQWVRWa1FZa0c1U3FBQTcycG1mUXE3V29GN2xPS0J1MGVJY3IzV1I4NUE0MHNkb3FROUdDdmtJLW10TFZFdkIxaDIybmFJRW1YY1NGcU9VQVFkUTM2YjkxLXpWeTlEaVlTcW42Ny1zNV95SEQ3TFBZMg?oc=5",
-          "source": "Google News: Rivals patches (Variety)",
-          "published": "2026-12-22T16:06:00.000Z",
           "score": 1,
           "level": null,
           "why": []
