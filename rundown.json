@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:38:53.104Z",
+  "generatedAt": "2026-12-23T22:13:55.586Z",
   "windowHours": 24,
   "scenes": [
     {
@@ -20,8 +20,8 @@
           ]
         },
         {
-          "title": "Dota 2: Team Synapse vs Spirit Academy (BO3) - Esports Pro Circuit Seed Stage Group A",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaEtUQl9Fa2lfV3ZIcTZMU1J6d2d3UVVYbUcxVHRRQ3dKaEFMLWdUXzlKX2l0SlpKYVBSQ1daaFVRQkZ3Qkg2WEt0bHB4NzJwYjJXNnQ0bnJEMC1ER29ySXFRTWtDYjhjbU1lZ2k3Q2std3dub1JhekJ5YkJkRU5KeDhXQ0taektrY0Z5ZElzemM0am5sZm04R1BKSEp6XzdpSnF3aS00MmNZbF9CVjF6M3Y0X2k?oc=5",
+          "title": "Dota 2: Eclipse vs potn9ki (BO3) - Esports Pro Circuit Seed Stage Group B",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlhaOUlWNHJTUzhTaDdvMzBkcVNYVS1oWnVtYmsyQW9kM056aGhMTUw4TlNqNUxDdWVoeXp5WVpLYzh6cGhkRUNsSHEwcmg4OWpQZ3h5QjdRUkFrc3hrRnVMdHNQbUdCcC1xa3FUQ25NcF80aXNxaDJDVFBnQ3NPa3QwZS1OdWRtdFlQQjh5VHA0ZHdicWlzZVljVkQ4TGZxV1pUMw?oc=5",
           "source": "Google News: Dota (Decrypt)",
           "published": "2026-12-22T22:19:00.000Z",
           "score": 1,
@@ -45,7 +45,7 @@
     },
     {
       "scene": "CS2",
-      "storyCount": 7,
+      "storyCount": 10,
       "stories": [
         {
           "title": "Staehr to leave Astralis after PGL Bucharest, leaving its CS2 roster without a Dane",
@@ -84,26 +84,24 @@
           ]
         },
         {
-          "title": "G2 just finished third at a Major for the first time. Now the analyst behind the scenes is leaving",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZFU2SHBKTUdBbDBKUTV0bGoycEJJMVA3bmVrR1QwWGNSRVliNk0zc2dMUVA3NENmRU5LSjQxeVpiUnRpZHBOV0J5M0lUaWhQUlFvMXhuQmlMOUpvY0d0b3FOM1lKNnlhQXZVT2xDZkZKamx0VHR4M2RNbWNPbU84YkNnN3JZNl91YkE?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-22T19:24:00.000Z",
-          "score": 3,
+          "title": "StarLadder announce StarSeries 21 in China",
+          "url": "https://www.hltv.org/news/46305/starladder-announce-starseries-21-in-china",
+          "source": "HLTV news",
+          "published": "2026-12-23T18:17:00.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "g2"
+            "announced*"
           ]
         },
         {
-          "title": "Astralis are about to field a CS2 team with no Danes, as Staehr plays one last event in Bucharest",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX0YyWTdUZThRODNzcWJjeldZa2xSNmRoQ2NVUnM2YW1tamQwcWxXUkpaSHUzZXhHa3Q0OHVCX0R3aTBFZkkyUThxSWtiUzR0dmZDcExBcERqVzBkT0VOd0t1Tk1CcXBfN2hhTGdHMWlYYUZQLTZHd0p4dGdKS1RsMERJclBJVkltUGlXMzFzbw?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-22T18:29:49.000Z",
-          "score": 3,
+          "title": "Short news: Week 49",
+          "url": "https://www.hltv.org/news/46302/short-news-week-49",
+          "source": "HLTV news",
+          "published": "2026-12-23T20:32:00.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "astralis"
-          ]
+          "why": []
         },
         {
           "title": "Ukrainian-language esports garnered 24.29 million hours of viewing in 2026. Three-quarters were for Counter-Strike",
@@ -115,10 +113,37 @@
           "why": []
         },
         {
+          "title": "Top 20 Players of 2026: dem0n (20)",
+          "url": "https://www.hltv.org/news/46300/top-20-players-of-2026-dem0n-20",
+          "source": "HLTV news",
+          "published": "2026-12-23T16:00:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "0SAMAS departs JiJieHao",
+          "url": "https://www.hltv.org/news/46303/0samas-departs-jijiehao",
+          "source": "HLTV news",
+          "published": "2026-12-23T11:32:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
           "title": "Counter-Strike 2 World Esports Championship 2026: Lithuania defeat Kazakhstan to win world title",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYkx0aThrMnlSRzVTcVVYMXJncDg3RzJON2xFal9UN0FZVEdaalhISHNXVUVCRVpnM3EzT01ldTY3SFB0R1NxbHo2YkdKVEF2WENlemFma2tQamRJckpVR1FxTk1xSFVsN0dpaHY3UWNuMjNGSlJtd0V4UUVQQ3QzamN1YUxEUXZDYVh1bEhMRWJCdVVXaS1sTl9mZUFkRk5HdEhwM2ZXUUZGTXN2S2I3dFhsNTRfNnZLaVlnTWJuWGs0dG9TZW94eEoyQ0c?oc=5",
           "source": "Google News: CS2 (Sports Tiger)",
           "published": "2026-12-23T09:50:22.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Mirage Tops FACEIT Map List as CS2 Matches Rise 33% in 2026",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWcyMGhYNHVaVTVka0RHcFFZVmNOVUhOdDNUYXhPMmF1S0V3U1NtV2VPMTFvVk44ZjBJX2swZlRsNjBsb0JxVlphWEdlUnpxV19IN242bjhUNk9SeVBWb3JHanp3RExyRGxRN2dKTGVFYnlBQUJpYi1MNmJ4TUtKSGVxRnhSY3BBMkFEcnVMUlUxZw?oc=5",
+          "source": "Google News: CS2 (RG.org)",
+          "published": "2026-12-23T07:34:20.000Z",
           "score": 1,
           "level": null,
           "why": []
