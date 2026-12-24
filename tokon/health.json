@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:49:19.855Z",
+  "generatedAt": "2026-12-24T21:42:47.566Z",
   "sources": [
     {
       "name": "Steam: Marvel Tokon (official news + patch notes)",
@@ -14,7 +14,7 @@
       "ok": true,
       "skipped": false,
       "items": 50,
-      "newest": "2026-12-24T15:30:32.000Z",
+      "newest": "2026-12-24T21:31:56.000Z",
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-24T14:44:01.000Z",
+      "newest": "2026-12-24T21:30:30.000Z",
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-24T16:00:00.000Z",
+      "newest": "2026-12-24T20:00:00.000Z",
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-25T00:00:00.000Z",
+      "newest": "2026-12-25T05:30:00.000Z",
       "error": null
     },
     {
@@ -62,40 +62,40 @@
       "ok": true,
       "skipped": false,
       "items": 25,
-      "newest": "2026-12-24T16:00:00.000Z",
+      "newest": "2026-12-24T20:00:00.000Z",
       "error": null
     },
     {
       "name": "Google News: Tokon",
-      "ok": true,
-      "skipped": false,
-      "items": 2,
-      "newest": "2026-12-24T09:01:58.000Z",
-      "error": null
-    },
-    {
-      "name": "Google News: Tokon competitive",
-      "ok": true,
+      "ok": false,
       "skipped": false,
       "items": 0,
       "newest": null,
-      "error": null
+      "error": "HTTP 503"
+    },
+    {
+      "name": "Google News: Tokon competitive",
+      "ok": false,
+      "skipped": false,
+      "items": 0,
+      "newest": null,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: Tokon patches + DLC",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "items": 6,
-      "newest": "2026-12-24T13:41:24.000Z",
-      "error": null
+      "items": 0,
+      "newest": null,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: EventHubs/Dot/Dashfight",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "items": 2,
-      "newest": "2026-12-23T20:41:21.000Z",
-      "error": null
+      "items": 0,
+      "newest": null,
+      "error": "HTTP 503"
     },
     {
       "name": "Reddit (2 subs, public feed)",

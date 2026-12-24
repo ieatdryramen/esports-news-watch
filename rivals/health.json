@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:49:18.789Z",
+  "generatedAt": "2026-12-24T21:42:38.529Z",
   "sources": [
     {
       "name": "Steam: Marvel Rivals (official news + patch notes)",
@@ -14,7 +14,7 @@
       "ok": true,
       "skipped": false,
       "items": 50,
-      "newest": "2026-12-24T15:30:32.000Z",
+      "newest": "2026-12-24T21:31:56.000Z",
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-24T14:44:01.000Z",
+      "newest": "2026-12-24T21:30:30.000Z",
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-24T16:00:00.000Z",
+      "newest": "2026-12-24T20:00:00.000Z",
       "error": null
     },
     {
@@ -54,40 +54,40 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-25T00:00:00.000Z",
+      "newest": "2026-12-25T05:30:00.000Z",
       "error": null
     },
     {
       "name": "Google News: Rivals esports",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "items": 2,
-      "newest": "2026-12-24T11:56:20.000Z",
-      "error": null
+      "items": 0,
+      "newest": null,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: Rivals patches",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "items": 20,
-      "newest": "2026-12-24T15:26:12.000Z",
-      "error": null
+      "items": 0,
+      "newest": null,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: Rivals rosters",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "items": 3,
-      "newest": "2026-12-24T14:14:59.000Z",
-      "error": null
+      "items": 0,
+      "newest": null,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: Sheep/Dot/Liquipedia",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "items": 100,
-      "newest": "2026-12-24T16:47:03.000Z",
-      "error": null
+      "items": 0,
+      "newest": null,
+      "error": "HTTP 503"
     },
     {
       "name": "Reddit (3 subs, public feed)",
