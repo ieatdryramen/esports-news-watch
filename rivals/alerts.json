@@ -1,6 +1,42 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-24T16:49:18.789Z",
+      "level": "possible",
+      "scene": "Marvel Rivals",
+      "title": "Doctor Doom joins Marvel Rivals Season 12 as new playable character",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWjBZYlBBRGFZa1c3MmFLUVhOZUtJR1h1My1sa0pOWkFJalZKTXFULTNzeXhJYWNpeTZvM1VWUWpBTFhhTUlTaXZrUVk1Wnd0eDhpX2VSVWJod1lkWVNwM3ROYy1CbHVhWE5vazF5dktiUU9TWDBMajB6NTA5RDl6THA5eXM0cTVGS3RTcGsxQVVGb3dmZzlwWE5FYTdaUFJjSDBseUpueGNQWDNicXFmQ3AzdTZyU3V3TkdR?oc=5",
+      "source": "Google News: Rivals patches (GosuGamers)",
+      "outlets": [
+        "GosuGamers"
+      ],
+      "score": 5,
+      "why": [
+        "joins",
+        "season"
+      ],
+      "summary": "",
+      "published": "2026-12-24T10:54:09.000Z"
+    },
+    {
+      "alertedAt": "2026-12-24T16:49:18.789Z",
+      "level": "possible",
+      "scene": "Marvel Rivals",
+      "title": "Marvel Rivals Update 1.000.125 Patch Notes (v1.90)",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sd2l5QnhHd3QtNTFLWkJ4cjJMQ01qZmhxVWFheXk2OW50TjRJTnl6YVFDQVpJYlVxelNMZm8xaXhqWk1lc1Q2Ymo5WHhxNGVoYzZuMC1TRkU2NW1ROUNiX1ctandPR0Z0aXVEMFdVczRDNVo5QS1sUjRRT3N5UQ?oc=5",
+      "source": "Google News: Rivals patches (UpdateCrazy)",
+      "outlets": [
+        "UpdateCrazy"
+      ],
+      "score": 5,
+      "why": [
+        "update",
+        "patch notes"
+      ],
+      "summary": "",
+      "published": "2026-12-24T14:14:59.000Z"
+    },
+    {
       "alertedAt": "2026-12-24T09:30:17.015Z",
       "level": "possible",
       "scene": "Marvel Rivals",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:30:18.056Z",
+  "generatedAt": "2026-12-24T16:49:19.855Z",
   "sources": [
     {
       "name": "Steam: Marvel Tokon (official news + patch notes)",
@@ -14,7 +14,7 @@
       "ok": true,
       "skipped": false,
       "items": 50,
-      "newest": "2026-12-24T09:01:15.000Z",
+      "newest": "2026-12-24T15:30:32.000Z",
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-24T05:14:44.000Z",
+      "newest": "2026-12-24T14:44:01.000Z",
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-24T09:00:00.000Z",
+      "newest": "2026-12-24T16:00:00.000Z",
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-24T09:30:00.000Z",
+      "newest": "2026-12-25T00:00:00.000Z",
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "skipped": false,
       "items": 25,
-      "newest": "2026-12-24T00:30:00.000Z",
+      "newest": "2026-12-24T16:00:00.000Z",
       "error": null
     },
     {
@@ -70,7 +70,7 @@
       "ok": true,
       "skipped": false,
       "items": 2,
-      "newest": "2026-12-24T06:17:19.000Z",
+      "newest": "2026-12-24T09:01:58.000Z",
       "error": null
     },
     {
@@ -85,15 +85,15 @@
       "name": "Google News: Tokon patches + DLC",
       "ok": true,
       "skipped": false,
-      "items": 5,
-      "newest": "2026-12-23T20:33:23.000Z",
+      "items": 6,
+      "newest": "2026-12-24T13:41:24.000Z",
       "error": null
     },
     {
       "name": "Google News: EventHubs/Dot/Dashfight",
       "ok": true,
       "skipped": false,
-      "items": 3,
+      "items": 2,
       "newest": "2026-12-23T20:41:21.000Z",
       "error": null
     },
