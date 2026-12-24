@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T22:13:55.586Z",
+  "generatedAt": "2026-12-24T02:44:49.124Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Dota",
-      "storyCount": 3,
+      "storyCount": 2,
       "stories": [
         {
           "title": "Team Liquid Reverse Sweep Yandex to Win DreamLeague S30",
@@ -18,15 +18,6 @@
             "team liquid",
             "dreamleague"
           ]
-        },
-        {
-          "title": "Dota 2: Eclipse vs potn9ki (BO3) - Esports Pro Circuit Seed Stage Group B",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlhaOUlWNHJTUzhTaDdvMzBkcVNYVS1oWnVtYmsyQW9kM056aGhMTUw4TlNqNUxDdWVoeXp5WVpLYzh6cGhkRUNsSHEwcmg4OWpQZ3h5QjdRUkFrc3hrRnVMdHNQbUdCcC1xa3FUQ25NcF80aXNxaDJDVFBnQ3NPa3QwZS1OdWRtdFlQQjh5VHA0ZHdicWlzZVljVkQ4TGZxV1pUMw?oc=5",
-          "source": "Google News: Dota (Decrypt)",
-          "published": "2026-12-22T22:19:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         },
         {
           "title": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
@@ -45,7 +36,7 @@
     },
     {
       "scene": "CS2",
-      "storyCount": 10,
+      "storyCount": 12,
       "stories": [
         {
           "title": "Staehr to leave Astralis after PGL Bucharest, leaving its CS2 roster without a Dane",
@@ -84,6 +75,17 @@
           ]
         },
         {
+          "title": "PGL Major Singapore 2026 CS2 players stats - Age & Country",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrdmFPQkIxWFlDdWpyQTBuaXVuMjhpVy02S0c1cDUyRDczUzFPaGZBWEpaNUNwOGhZOWtnQzRZVk5LT0N2WXJiS1cyekdQSjA1MjJFWTQ0d1pJLVlTLVZfRDVoYktTc2VkaDJodW5Cb19pYkNYb2JxREx3?oc=5",
+          "source": "Google News: CS2 (Esports Charts)",
+          "published": "2026-12-23T04:16:54.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "pgl"
+          ]
+        },
+        {
           "title": "StarLadder announce StarSeries 21 in China",
           "url": "https://www.hltv.org/news/46305/starladder-announce-starseries-21-in-china",
           "source": "HLTV news",
@@ -104,6 +106,15 @@
           "why": []
         },
         {
+          "title": "HLTV Top 20 Players of 2026: FUT's dem0n Ranks 20th",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSXBkbFRVRk13U0lMSTRPcmp0SVA1ZE0xTmpfbzNES2hVcWRPZmFTRlJKZjUyU0RzN19xbWtibXR6clZRSVc4OFJNQ09HU01lX190N250VHVkVWsyV2hManRIb3I2TDkwWnYxUlhjRkxxTnlmdkltVVV6RXV5RGh5bEVxXzl6UnZFN3ZDZ1NwSWZSa1RBaTcyWG9CN0VjN1AzYjU3ejR3eEJiTm5OTVE?oc=5",
+          "source": "Google News: CS2 (EGamersWorld)",
+          "published": "2026-12-23T19:08:40.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
           "title": "Ukrainian-language esports garnered 24.29 million hours of viewing in 2026. Three-quarters were for Counter-Strike",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU01JekJCNS1FbEVjaVROZklKRnpSOVRkUkRnMTY5dERIcW9iaGxfVVpkdFZwT28xWFFXRTdzMnBWMEFtbjg3M2U1UTkyYXN4VFN6ckFWMzJDSTd0dHU1NFB4OFNRdEtfaU9xMUlXWEFfMGFLR1kyUkZmNUpKNlRjOXdMdUx4UGNFVlFybTdidVdHNmg2X3lTa1NSSQ?oc=5",
           "source": "Google News: CS2 (dev.ua)",
@@ -113,10 +124,10 @@
           "why": []
         },
         {
-          "title": "Top 20 Players of 2026: dem0n (20)",
-          "url": "https://www.hltv.org/news/46300/top-20-players-of-2026-dem0n-20",
-          "source": "HLTV news",
-          "published": "2026-12-23T16:00:00.000Z",
+          "title": "Kazakhstan CS2 team honored with silver at World Championship",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fTGZfbVR6T2lPQy1IcXhTLTlvWDZLZ3BVUktlWlIzdnpDdDU1dHUzZU5zdlFpQ1IzUWpsYjV2UVJZaWJXUUQ4dVFmRWhlRmhGelpfZ2M4WFdad0FkUVVwWURRNzF6cEhoUzBWdHRFWTBQNEdSN1RnYnJB?oc=5",
+          "source": "Google News: CS2 (infohub.kz)",
+          "published": "2026-12-23T15:33:16.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -152,7 +163,7 @@
     },
     {
       "scene": "Tekken",
-      "storyCount": 2,
+      "storyCount": 1,
       "stories": [
         {
           "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
@@ -163,17 +174,6 @@
           "level": null,
           "why": [
             "wins"
-          ]
-        },
-        {
-          "title": "Evo Singapore 2027: 15-17 Jan Dates, Lineup, TWT Finals",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEQ4RkViUGZ1MVVUUno0MVdtZ05LMGVjQ0ZqSnRSX1phblB6ZTBOaU56S1hOUFRRaFJZdkJBZVZKWElSVTFvbE55VEM1dWZMRVlkTlJPLWtBa3I4cXYwblRHamxteHJqX2NVS3V2WV9xeUtYbTdPcHVJZXpjSXpTS185U0xsMjN5Y3ZBNnltdGNUM2d6eTJXLUFVRUI?oc=5",
-          "source": "Google News: Tekken (GameTrader.SG)",
-          "published": "2026-12-23T02:11:40.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "evo"
           ]
         }
       ]
@@ -197,39 +197,13 @@
     },
     {
       "scene": "Melee",
-      "storyCount": 2,
+      "storyCount": 1,
       "stories": [
-        {
-          "title": "Super Smash Bros Melee Unlocked 1.1 - The Wii Crossplay Update - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5BbnFRV1pwdmw5OFNzRUVnbERkMFd2VU5SVXBOWWdwcHZPNXVWXzZPTHQwN2M5MC1vZ3g0?oc=5",
-          "source": "Google News: Melee (Howl.link)",
-          "published": "2026-12-23T01:45:34.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "update"
-          ]
-        },
         {
           "title": "25 Years Later, Super Smash Bros. Melee Is Still The Perfect Sequel",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1YxcnA1VjFMa1JYLVJvdHphTXJYeHJyM0F3ZE9ReE4zakREQjBIaXc1Y29heDd0NGpVWTNjdVExNzRnWlNTV09LWk9HZmtFLWYwSWJnbC1mLWdFTndXdnNYaFVKSVJZdEVUOVEtTm9IckpRNmtPdXpYRklQUXpZd1dtQ1pGbjFCaWFsdXh3?oc=5",
           "source": "Google News: Melee (GameSpot)",
           "published": "2026-12-23T10:30:51.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Street Fighter",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Overwatch Street Fighter 6 event 2026: Earn free voice lines, sprays, and more",
-          "url": "https://esports.gg/news/overwatch/overwatch-street-fighter-6-event-2026-earn-free-voice-lines-sprays-and-more/",
-          "source": "esports.gg",
-          "published": "2026-12-22T23:43:58.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -243,6 +217,7 @@
     "Brood War",
     "Trackmania",
     "Warcraft III",
+    "Street Fighter",
     "Legacy FGC",
     "CoD",
     "Halo"

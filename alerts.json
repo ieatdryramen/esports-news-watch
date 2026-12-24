@@ -37,24 +37,6 @@
       ],
       "summary": "",
       "published": "2026-12-23T07:24:35.000Z"
-    },
-    {
-      "alertedAt": "2026-12-21T23:34:20.595Z",
-      "level": "possible",
-      "scene": "CS2",
-      "title": "Burmylov headlines new FaZe academy roster",
-      "url": "https://www.hltv.org/news/46293/burmylov-headlines-new-faze-academy-roster",
-      "source": "HLTV news",
-      "outlets": [
-        "HLTV news"
-      ],
-      "score": 5,
-      "why": [
-        "roster",
-        "faze"
-      ],
-      "summary": "The North American organization has also landed two ex-Falcons Force players.",
-      "published": "2026-12-21T18:37:00.000Z"
     }
   ]
 }
