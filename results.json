@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2026-12-24T02:44:45.869Z",
+  "generatedAt": "2026-12-24T09:30:07.931Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1776078",
+      "scene": "streetfighter",
+      "game": "Street Fighter 6",
+      "tournament": "TNS Street Fighter 6 #177",
+      "event": "Street Fighter 6",
+      "entrants": 140,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-24T01:00:00.000Z",
+      "endAt": "2026-12-24T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/tns-street-fighter-6-177-1/event/street-fighter-6",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Bandits | Enzo"
+        },
+        {
+          "placement": 2,
+          "name": "HUNG"
+        },
+        {
+          "placement": 3,
+          "name": "Shine"
+        },
+        {
+          "placement": 4,
+          "name": "SR NuckleDu"
+        },
+        {
+          "placement": 5,
+          "name": "STG | big mo dilly"
+        },
+        {
+          "placement": 5,
+          "name": "Sledge"
+        },
+        {
+          "placement": 7,
+          "name": "ECHT | Kharsonist"
+        },
+        {
+          "placement": 7,
+          "name": "Elryonsof"
+        }
+      ]
+    },
     {
       "eventId": "1776248",
       "scene": "tekken",
@@ -152,7 +199,7 @@
       "game": "The King of Fighters XV",
       "tournament": "TORNEO DE LA HONESTIDAD 7",
       "event": "The King of Fighters XV",
-      "entrants": 45,
+      "entrants": 49,
       "online": true,
       "major": false,
       "startAt": "2026-12-27T00:00:00.000Z",

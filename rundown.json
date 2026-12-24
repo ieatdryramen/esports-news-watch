@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T02:44:49.124Z",
+  "generatedAt": "2026-12-24T09:30:11.604Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Dota",
-      "storyCount": 2,
+      "storyCount": 1,
       "stories": [
         {
           "title": "Team Liquid Reverse Sweep Yandex to Win DreamLeague S30",
@@ -18,39 +18,13 @@
             "team liquid",
             "dreamleague"
           ]
-        },
-        {
-          "title": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aaTg4TlRheVFtTkFCS091N0pqQVlBUUx3NkhPVEYtbHdLcjFRcDQxY09BWUczazUxX2lyMGgtV2w3NGE3SENkR3FXYllpeWQxUUNINko2RUVXNGxvaUYyWXl1MlpjV05JV2RwUg?oc=5",
-          "source": "Google News: Dota (Esports Charts)",
-          "published": "2026-12-23T04:45:08.000Z",
-          "score": 0,
-          "level": null,
-          "why": [
-            "prize pool",
-            "dreamleague",
-            "-viewership, overview"
-          ]
         }
       ]
     },
     {
       "scene": "CS2",
-      "storyCount": 12,
+      "storyCount": 7,
       "stories": [
-        {
-          "title": "Staehr to leave Astralis after PGL Bucharest, leaving its CS2 roster without a Dane",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenUwNUxSN2JNYTltdHh4dENDQWQ3XzZhbU5VNk1QNWkyYWpJU3d2RnlwSmd5N0ZtekdCZVp4NV9GOXhpSmNCa3hlSzA2bXRheTN0WFB3dUJaYzVQUEF1azB0ZlU5bzQ3NFotbExib2h0bThGVDlzNjh3am1QSFhtNnNPZUtteUdIZmVrT0NBcTNnaHdaYk0yc2dFQXoxUEloVHBjaGVHMU1CcENhQk1GdVRCYlJmMTNhT29r?oc=5",
-          "source": "Google News: CS2 (Esports.net)",
-          "published": "2026-12-23T07:24:35.000Z",
-          "score": 7,
-          "level": "breaking",
-          "why": [
-            "roster",
-            "astralis",
-            "pgl"
-          ]
-        },
         {
           "title": "Did NAVI Hire a Psychologist for Its Players Because of S1mple?",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NZFVtaW9DUWRObm93ZVFJdERMVlZnb3hCczg2Rzl0eGhXYzhlLTNUUEZnalJ3V3ItYVBOS2dQNnBpNXpYS2JvQ2tXSHlkb3QtUnVXVFhvMGZBTDlUX0xCRnZLU3lJclBRRmJlOUQ1Tk9wTUZwcUJYbDN3?oc=5",
@@ -64,6 +38,18 @@
           ]
         },
         {
+          "title": "Gaules announces G3X return to Counter-Strike with academy project",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3BCSTI0YUNEekkxOUZnT0otZlYzcU5HNUVJV29DVVdwTlQ2TlpvSXUwRnF4V1dJVVhTTXBFWTd0Qlo0N1BmNU9xaEFNRW9KV2xyRFN4cXA4RWkxOVhjV0ZTZFpUcGJpRjdHcW5yVDdmR0t3RlZ1ODhpYTNfTHFkdFZJd2JxTkVLeUlnZ1BLaURja1ZFT3B5eVZKVXBnaWRVUUdUSFZQdkZmYXRBREZj?oc=5",
+          "source": "Google News: CS2 (Sheep Esports)",
+          "published": "2026-12-24T05:30:47.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "return",
+            "announces"
+          ]
+        },
+        {
           "title": "Most-watched esports teams of 2026: FURIA second to T1",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcDRCZmprQWJGM0J6MnpLb0ZqZUV6TmxRX1NKNVBaQnZHVzM1b1BoaDY0Q3RKSGFuS0YxR0t1UUJPbFRxQkhHeFpTb3YxZjlUck5vdmVmdERULVJKRGp6SGJTam9feTdtTkNRcm1sTl80bkJFZDV4VXl4cll5WXRoQQ?oc=5",
           "source": "Google News: CS2 (Pley.gg)",
@@ -73,37 +59,6 @@
           "why": [
             "furia"
           ]
-        },
-        {
-          "title": "PGL Major Singapore 2026 CS2 players stats - Age & Country",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrdmFPQkIxWFlDdWpyQTBuaXVuMjhpVy02S0c1cDUyRDczUzFPaGZBWEpaNUNwOGhZOWtnQzRZVk5LT0N2WXJiS1cyekdQSjA1MjJFWTQ0d1pJLVlTLVZfRDVoYktTc2VkaDJodW5Cb19pYkNYb2JxREx3?oc=5",
-          "source": "Google News: CS2 (Esports Charts)",
-          "published": "2026-12-23T04:16:54.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
-          ]
-        },
-        {
-          "title": "StarLadder announce StarSeries 21 in China",
-          "url": "https://www.hltv.org/news/46305/starladder-announce-starseries-21-in-china",
-          "source": "HLTV news",
-          "published": "2026-12-23T18:17:00.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "announced*"
-          ]
-        },
-        {
-          "title": "Short news: Week 49",
-          "url": "https://www.hltv.org/news/46302/short-news-week-49",
-          "source": "HLTV news",
-          "published": "2026-12-23T20:32:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         },
         {
           "title": "HLTV Top 20 Players of 2026: FUT's dem0n Ranks 20th",
@@ -133,15 +88,6 @@
           "why": []
         },
         {
-          "title": "0SAMAS departs JiJieHao",
-          "url": "https://www.hltv.org/news/46303/0samas-departs-jijiehao",
-          "source": "HLTV news",
-          "published": "2026-12-23T11:32:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
           "title": "Counter-Strike 2 World Esports Championship 2026: Lithuania defeat Kazakhstan to win world title",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYkx0aThrMnlSRzVTcVVYMXJncDg3RzJON2xFal9UN0FZVEdaalhISHNXVUVCRVpnM3EzT01ldTY3SFB0R1NxbHo2YkdKVEF2WENlemFma2tQamRJckpVR1FxTk1xSFVsN0dpaHY3UWNuMjNGSlJtd0V4UUVQQ3QzamN1YUxEUXZDYVh1bEhMRWJCdVVXaS1sTl9mZUFkRk5HdEhwM2ZXUUZGTXN2S2I3dFhsNTRfNnZLaVlnTWJuWGs0dG9TZW94eEoyQ0c?oc=5",
           "source": "Google News: CS2 (Sports Tiger)",
@@ -149,49 +95,41 @@
           "score": 1,
           "level": null,
           "why": []
+        }
+      ]
+    },
+    {
+      "scene": "Street Fighter",
+      "storyCount": 3,
+      "stories": [
+        {
+          "title": "Suzuki x \"Street Fighter 6\" Hayabusa Tuned by JURI Revealed, Limited to 30 Bikes in Japan With an Exclusive Numbered Jacket",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Bb2JtMkdCdnA3M3I3c0M2VHgycDRNU3R6aE5tTVhoOTEwR1NkbG1ERGE2ZWEtb0pLR0Nwck12TktEZDJnazR6c1Rpak1CVjRU?oc=5",
+          "source": "Google News: Street Fighter (玩具人 TOY PEOPLE)",
+          "published": "2026-12-24T07:57:20.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "revealed"
+          ]
         },
         {
-          "title": "Mirage Tops FACEIT Map List as CS2 Matches Rise 33% in 2026",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWcyMGhYNHVaVTVka0RHcFFZVmNOVUhOdDNUYXhPMmF1S0V3U1NtV2VPMTFvVk44ZjBJX2swZlRsNjBsb0JxVlphWEdlUnpxV19IN242bjhUNk9SeVBWb3JHanp3RExyRGxRN2dKTGVFYnlBQUJpYi1MNmJ4TUtKSGVxRnhSY3BBMkFEcnVMUlUxZw?oc=5",
-          "source": "Google News: CS2 (RG.org)",
-          "published": "2026-12-23T07:34:20.000Z",
+          "title": "\"Stapark 2027,\" an esports event co-hosted by four municipalities, is set to take place! \"Street Fighter VI\" matches will be held online, connecting Yokosuka, Izumisano, Asahikawa, and Hakui.",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzWV9YQkFMVGVCWU0xWHZlWGgwb09zVVk1MkpGeERiaGh2WFl3RV9Ea2ZQR0lQNUxTWThMcEdYWmNPalR4UU1pSjNvQjBzZ3RoQWo4WDhEaldsb21RSmJ6b2w1ZTV0dFo2MUHSAW9BVV95cUxQOThNQmxKWnlDQ0F0UU1lNnBxWllrbTNBV29VWXFMNWJvR1dzTjZxRGRSTHRleFptV25UUjRVZGxLSExTQmkxc2MzX1NYbFp5akVma2ZXcjdfU0hIOEd5TjNpMTJ1NzFpRmlvanFQRkk?oc=5",
+          "source": "Google News: Street Fighter (Saiga NAK)",
+          "published": "2026-12-24T08:03:42.000Z",
           "score": 1,
           "level": null,
           "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Tekken",
-      "storyCount": 1,
-      "stories": [
+        },
         {
-          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
-          "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-23T08:23:05.000Z",
-          "score": 4,
+          "title": "Street Fighter 6 Juri-Themed Collaboration Motorcycle Hayabusa Tuned by JURI Arrives! 30 Limited Units Set for Sale Exclusively in Japan!",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmVKaTRBWGpLcGVUR3JYaXZKSE9lT0tJY3pkd0ZManN0QkhzdXEwZ2lHcXBQX1VkOE5Sc0hwX1RESm9qZFNNakdEZms5NXhwQXl0ejlYc05PZUVPOERYV3VOMmY2NjBmb1dIS2ZsNVJsX3NNaDVxM3FmeUpGNndxZ2hmV1FFeTZkbDBaQ9IBkgFBVV95cUxNZXBxQnRaSkJ3VHBwV1dNMXByQjc3dGE1VnlFeWdaNTBITldzUUQwdVRxSXBvbjg3WWZZcHlHOTlZR1paTTRpYktNc0JXdk9pWEVULUQ3SGFKYUpBa1Z6emZYWWd0TVZWNGZsc0FZaExFVHdjWkxNVjZjTGpKLS01LUlvUnhQZ3RmU29QRFhRR3NiQQ?oc=5",
+          "source": "Google News: Street Fighter (Saiga NAK)",
+          "published": "2026-12-24T03:14:35.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "wins"
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "Quake",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "New BFG 10K, Grenade Launcher, & Q3:Team Arena Weapons Mod for Quake Champions",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5IcDBzUUFkQXBtSzVnMFRZSXFVWDA2d1JVMjU5aVNnd24tN2RTQlhyeVlzS001RTdCMWd4WlJ2M1lDdw?oc=5",
-          "source": "Google News: Quake (YouTube)",
-          "published": "2026-12-23T05:05:37.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "champions"
-          ]
+          "why": []
         }
       ]
     },
@@ -217,9 +155,10 @@
     "Brood War",
     "Trackmania",
     "Warcraft III",
-    "Street Fighter",
+    "Tekken",
     "Legacy FGC",
     "CoD",
+    "Quake",
     "Halo"
   ]
 }
