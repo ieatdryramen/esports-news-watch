@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T09:30:11.604Z",
+  "generatedAt": "2026-12-24T16:49:13.067Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Dota",
-      "storyCount": 1,
+      "storyCount": 2,
       "stories": [
         {
           "title": "Team Liquid Reverse Sweep Yandex to Win DreamLeague S30",
@@ -18,25 +18,22 @@
             "team liquid",
             "dreamleague"
           ]
+        },
+        {
+          "title": "Dota 2 Ranks in Order: Medals, MMR and How Ranked Works",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TazQwNGFTcWZTWmtMaHU4UVBWcUFoWm16MnhuVUIxV25fOGJuTVBHeTN0dWY1SC1TYVVJQkRnMDhRU0V3REFGTTVYaw?oc=5",
+          "source": "Google News: Dota (The Loadout)",
+          "published": "2026-12-24T12:43:33.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     },
     {
       "scene": "CS2",
-      "storyCount": 7,
+      "storyCount": 6,
       "stories": [
-        {
-          "title": "Did NAVI Hire a Psychologist for Its Players Because of S1mple?",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NZFVtaW9DUWRObm93ZVFJdERMVlZnb3hCczg2Rzl0eGhXYzhlLTNUUEZnalJ3V3ItYVBOS2dQNnBpNXpYS2JvQ2tXSHlkb3QtUnVXVFhvMGZBTDlUX0xCRnZLU3lJclBRRmJlOUQ1Tk9wTUZwcUJYbDN3?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-23T15:09:21.000Z",
-          "score": 5,
-          "level": null,
-          "why": [
-            "s1mple",
-            "navi"
-          ]
-        },
         {
           "title": "Gaules announces G3X return to Counter-Strike with academy project",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3BCSTI0YUNEekkxOUZnT0otZlYzcU5HNUVJV29DVVdwTlQ2TlpvSXUwRnF4V1dJVVhTTXBFWTd0Qlo0N1BmNU9xaEFNRW9KV2xyRFN4cXA4RWkxOVhjV0ZTZFpUcGJpRjdHcW5yVDdmR0t3RlZ1ODhpYTNfTHFkdFZJd2JxTkVLeUlnZ1BLaURja1ZFT3B5eVZKVXBnaWRVUUdUSFZQdkZmYXRBREZj?oc=5",
@@ -50,14 +47,36 @@
           ]
         },
         {
-          "title": "Most-watched esports teams of 2026: FURIA second to T1",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcDRCZmprQWJGM0J6MnpLb0ZqZUV6TmxRX1NKNVBaQnZHVzM1b1BoaDY0Q3RKSGFuS0YxR0t1UUJPbFRxQkhHeFpTb3YxZjlUck5vdmVmdERULVJKRGp6SGJTam9feTdtTkNRcm1sTl80bkJFZDV4VXl4cll5WXRoQQ?oc=5",
+          "title": "Did Karrigan Betray Frozen and Twistzz During His Move to Falcons?",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42ZGYyQ2tQX2lRNFN6WnplZk1XN2VJWEJBZEhYaFR0MzVOTmF0ZXJyMkRCZ0JpNUtSbm9MY19XVWZVQVdzbnFtZ2ROS3M4cHJ2LXJCYVV2cHo0bWpidG5BTmE3TUFqOC04Z0VLQmpJeElucG1tdFNKZjVteDFuVGs?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-24T13:32:58.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "karrigan"
+          ]
+        },
+        {
+          "title": "Valve flip molodoy’s name on FURIA’s in-game Major trophy",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM2xuaGQ3YzJXbGtRT19VU3p0ZGN2LWxhM0tPRUo4WGdnZ0pBcDhRMGl5aWMtOHlrRmdJaDl6QmZreHpGSXhBSzlLSG02aWtEeXpmVFo2aURTeldDZTdfdmxjTTUxRWc3Q3JGYXM1WjZ3QzNkVGk0b2ZXd1VEMmN3Z2pn?oc=5",
           "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-23T11:32:19.000Z",
+          "published": "2026-12-24T11:19:21.000Z",
           "score": 3,
           "level": null,
           "why": [
             "furia"
+          ]
+        },
+        {
+          "title": "PGL Major Singapore 2026 CS2 players stats - Age & Country",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrdmFPQkIxWFlDdWpyQTBuaXVuMjhpVy02S0c1cDUyRDczUzFPaGZBWEpaNUNwOGhZOWtnQzRZVk5LT0N2WXJiS1cyekdQSjA1MjJFWTQ0d1pJLVlTLVZfRDVoYktTc2VkaDJodW5Cb19pYkNYb2JxREx3?oc=5",
+          "source": "Google News: CS2 (Esports Charts)",
+          "published": "2026-12-24T04:33:19.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "pgl"
           ]
         },
         {
@@ -70,28 +89,10 @@
           "why": []
         },
         {
-          "title": "Ukrainian-language esports garnered 24.29 million hours of viewing in 2026. Three-quarters were for Counter-Strike",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU01JekJCNS1FbEVjaVROZklKRnpSOVRkUkRnMTY5dERIcW9iaGxfVVpkdFZwT28xWFFXRTdzMnBWMEFtbjg3M2U1UTkyYXN4VFN6ckFWMzJDSTd0dHU1NFB4OFNRdEtfaU9xMUlXWEFfMGFLR1kyUkZmNUpKNlRjOXdMdUx4UGNFVlFybTdidVdHNmg2X3lTa1NSSQ?oc=5",
-          "source": "Google News: CS2 (dev.ua)",
-          "published": "2026-12-23T16:22:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Kazakhstan CS2 team honored with silver at World Championship",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fTGZfbVR6T2lPQy1IcXhTLTlvWDZLZ3BVUktlWlIzdnpDdDU1dHUzZU5zdlFpQ1IzUWpsYjV2UVJZaWJXUUQ4dVFmRWhlRmhGelpfZ2M4WFdad0FkUVVwWURRNzF6cEhoUzBWdHRFWTBQNEdSN1RnYnJB?oc=5",
-          "source": "Google News: CS2 (infohub.kz)",
-          "published": "2026-12-23T15:33:16.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Counter-Strike 2 World Esports Championship 2026: Lithuania defeat Kazakhstan to win world title",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYkx0aThrMnlSRzVTcVVYMXJncDg3RzJON2xFal9UN0FZVEdaalhISHNXVUVCRVpnM3EzT01ldTY3SFB0R1NxbHo2YkdKVEF2WENlemFma2tQamRJckpVR1FxTk1xSFVsN0dpaHY3UWNuMjNGSlJtd0V4UUVQQ3QzamN1YUxEUXZDYVh1bEhMRWJCdVVXaS1sTl9mZUFkRk5HdEhwM2ZXUUZGTXN2S2I3dFhsNTRfNnZLaVlnTWJuWGs0dG9TZW94eEoyQ0c?oc=5",
-          "source": "Google News: CS2 (Sports Tiger)",
-          "published": "2026-12-23T09:50:22.000Z",
+          "title": "Counter-Strike: Team Aunkere vs Team Shadowkek (BO3) - BetBoom Streamers Battle Playoffs",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWkhTQzVvNWp1MFVad2xncWlZME9hRDdxZTN6T2NVcHBYckNwQm1nSjhUVThreERnU3M3cGZ5RFNPX0I1WS1tNXMyNGpwSDVoSFZfM0hXeEFVdlFRQmhucGg2TEg1OXI0WHlVaEd6RjAtbFVpcWdTUUJ3TTVKVmdVTHBheWhnMHlYUVQzZ0ZDeVJ6V2daZ3BzNnZ4LVFRTWR4bXdNZl84MjRfU3lCcXdCNWFUdDU?oc=5",
+          "source": "Google News: CS2 (Decrypt)",
+          "published": "2026-12-23T18:15:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -132,24 +133,10 @@
           "why": []
         }
       ]
-    },
-    {
-      "scene": "Melee",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "25 Years Later, Super Smash Bros. Melee Is Still The Perfect Sequel",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1YxcnA1VjFMa1JYLVJvdHphTXJYeHJyM0F3ZE9ReE4zakREQjBIaXc1Y29heDd0NGpVWTNjdVExNzRnWlNTV09LWk9HZmtFLWYwSWJnbC1mLWdFTndXdnNYaFVKSVJZdEVUOVEtTm9IckpRNmtPdXpYRklQUXpZd1dtQ1pGbjFCaWFsdXh3?oc=5",
-          "source": "Google News: Melee (GameSpot)",
-          "published": "2026-12-23T10:30:51.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
     }
   ],
   "quiet": [
+    "Melee",
     "AoE2",
     "Classic Tetris",
     "Brood War",
