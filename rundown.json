@@ -1,68 +1,103 @@
 {
-  "generatedAt": "2026-12-24T21:42:24.554Z",
+  "generatedAt": "2026-12-25T01:54:50.329Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 5,
+      "storyCount": 4,
       "stories": [
         {
-          "title": "Official: HUASOPEEK joins Legacy",
-          "url": "https://www.hltv.org/news/46309/official-huasopeek-joins-legacy",
-          "source": "HLTV news",
-          "published": "2026-12-24T15:34:00.000Z",
-          "score": 5.5,
-          "level": "possible",
-          "why": [
-            "joins",
-            "confirmed*",
-            "official"
-          ]
-        },
-        {
-          "title": "TYLOO bench Jee",
-          "url": "https://www.hltv.org/news/46307/tyloo-bench-jee",
-          "source": "HLTV news",
-          "published": "2026-12-24T10:04:00.000Z",
+          "title": "Gaules announces G3X return to Counter-Strike with academy project",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3BCSTI0YUNEekkxOUZnT0otZlYzcU5HNUVJV29DVVdwTlQ2TlpvSXUwRnF4V1dJVVhTTXBFWTd0Qlo0N1BmNU9xaEFNRW9KV2xyRFN4cXA4RWkxOVhjV0ZTZFpUcGJpRjdHcW5yVDdmR0t3RlZ1ODhpYTNfTHFkdFZJd2JxTkVLeUlnZ1BLaURja1ZFT3B5eVZKVXBnaWRVUUdUSFZQdkZmYXRBREZj?oc=5",
+          "source": "Google News: CS2 (Sheep Esports)",
+          "published": "2026-12-24T05:30:47.000Z",
           "score": 4,
           "level": null,
           "why": [
-            "bench"
-          ]
-        },
-        {
-          "title": "MPKBK announces four LANs for Spring 2027, including $100,000 arena final",
-          "url": "https://www.hltv.org/news/46311/mpkbk-announces-four-lans-for-spring-2027-including-100000-arena-final",
-          "source": "HLTV news",
-          "published": "2026-12-24T19:30:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
+            "return",
             "announces"
           ]
         },
         {
-          "title": "GenOne overhaul roster with Ex3rcice, Chucky, and JACKZ as new coach",
-          "url": "https://www.hltv.org/news/46310/genone-overhaul-roster-with-ex3rcice-chucky-and-jackz-as-new-coach",
-          "source": "HLTV news",
-          "published": "2026-12-24T18:06:00.000Z",
+          "title": "Did Karrigan Betray Frozen and Twistzz During His Move to Falcons?",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42ZGYyQ2tQX2lRNFN6WnplZk1XN2VJWEJBZEhYaFR0MzVOTmF0ZXJyMkRCZ0JpNUtSbm9MY19XVWZVQVdzbnFtZ2ROS3M4cHJ2LXJCYVV2cHo0bWpidG5BTmE3TUFqOC04Z0VLQmpJeElucG1tdFNKZjVteDFuVGs?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-24T13:32:58.000Z",
           "score": 3,
           "level": null,
           "why": [
-            "roster"
+            "karrigan"
           ]
         },
         {
-          "title": "Top 20 players of 2026: YEKINDAR (19)",
-          "url": "https://www.hltv.org/news/46306/top-20-players-of-2026-yekindar-19",
-          "source": "HLTV news",
-          "published": "2026-12-24T16:00:00.000Z",
+          "title": "Valve flip molodoy’s name on FURIA’s in-game Major trophy",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM2xuaGQ3YzJXbGtRT19VU3p0ZGN2LWxhM0tPRUo4WGdnZ0pBcDhRMGl5aWMtOHlrRmdJaDl6QmZreHpGSXhBSzlLSG02aWtEeXpmVFo2aURTeldDZTdfdmxjTTUxRWc3Q3JGYXM1WjZ3QzNkVGk0b2ZXd1VEMmN3Z2pn?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-24T11:19:21.000Z",
           "score": 3,
           "level": null,
           "why": [
-            "returns*",
-            "furia*"
+            "furia"
           ]
+        },
+        {
+          "title": "Counter-Strike: Team chopper vs Team OverDrive (BO3) - BetBoom Streamers Battle Playoffs",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOEFwbkZUdkVXRGhxOHBxMmNUWXExd3lydDU0Y2tlMW8yeldEd00zOHhhLWNyMTRxb1FZNkpVN0pfWmo3Zy00Y0JRbVFtQkhCQjE1US1SNmI3YUd5cUhYMVVfRW1ZeTROMmJLMmJJNTAtUGdaTlkyTkt0dWZ6RUxGY2IyYkJLM2Y2aXByb28xUmYwcExEdDJOYThhSHNxOXdZWVlzbzhQTFFLX1NaMWNKZjk2bGg?oc=5",
+          "source": "Google News: CS2 (Decrypt)",
+          "published": "2026-12-24T13:15:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
+    },
+    {
+      "scene": "Street Fighter",
+      "storyCount": 3,
+      "stories": [
+        {
+          "title": "Suzuki x \"Street Fighter 6\" Hayabusa Tuned by JURI Revealed, Limited to 30 Bikes in Japan With an Exclusive Numbered Jacket",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Bb2JtMkdCdnA3M3I3c0M2VHgycDRNU3R6aE5tTVhoOTEwR1NkbG1ERGE2ZWEtb0pLR0Nwck12TktEZDJnazR6c1Rpak1CVjRU?oc=5",
+          "source": "Google News: Street Fighter (玩具人 TOY PEOPLE)",
+          "published": "2026-12-24T07:57:20.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "revealed"
+          ]
+        },
+        {
+          "title": "\"Stapark 2027,\" an esports event co-hosted by four municipalities, is set to take place! \"Street Fighter VI\" matches will be held online, connecting Yokosuka, Izumisano, Asahikawa, and Hakui.",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzWV9YQkFMVGVCWU0xWHZlWGgwb09zVVk1MkpGeERiaGh2WFl3RV9Ea2ZQR0lQNUxTWThMcEdYWmNPalR4UU1pSjNvQjBzZ3RoQWo4WDhEaldsb21RSmJ6b2w1ZTV0dFo2MUHSAW9BVV95cUxQOThNQmxKWnlDQ0F0UU1lNnBxWllrbTNBV29VWXFMNWJvR1dzTjZxRGRSTHRleFptV25UUjRVZGxLSExTQmkxc2MzX1NYbFp5akVma2ZXcjdfU0hIOEd5TjNpMTJ1NzFpRmlvanFQRkk?oc=5",
+          "source": "Google News: Street Fighter (Saiga NAK)",
+          "published": "2026-12-24T08:03:42.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Street Fighter 6 Juri-Themed Collaboration Motorcycle Hayabusa Tuned by JURI Arrives! 30 Limited Units Set for Sale Exclusively in Japan!",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmVKaTRBWGpLcGVUR3JYaXZKSE9lT0tJY3pkd0ZManN0QkhzdXEwZ2lHcXBQX1VkOE5Sc0hwX1RESm9qZFNNakdEZms5NXhwQXl0ejlYc05PZUVPOERYV3VOMmY2NjBmb1dIS2ZsNVJsX3NNaDVxM3FmeUpGNndxZ2hmV1FFeTZkbDBaQ9IBkgFBVV95cUxNZXBxQnRaSkJ3VHBwV1dNMXByQjc3dGE1VnlFeWdaNTBITldzUUQwdVRxSXBvbjg3WWZZcHlHOTlZR1paTTRpYktNc0JXdk9pWEVULUQ3SGFKYUpBa1Z6emZYWWd0TVZWNGZsc0FZaExFVHdjWkxNVjZjTGpKLS01LUlvUnhQZ3RmU29QRFhRR3NiQQ?oc=5",
+          "source": "Google News: Street Fighter (Saiga NAK)",
+          "published": "2026-12-24T03:14:35.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
+    },
+    {
+      "scene": "Dota",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Dota 2 Ranks in Order: Medals, MMR and How Ranked Works",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TazQwNGFTcWZTWmtMaHU4UVBWcUFoWm16MnhuVUIxV25fOGJuTVBHeTN0dWY1SC1TYVVJQkRnMDhRU0V3REFGTTVYaw?oc=5",
+          "source": "Google News: Dota (The Loadout)",
+          "published": "2026-12-24T12:43:33.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     }
@@ -70,12 +105,10 @@
   "quiet": [
     "Melee",
     "AoE2",
-    "Dota",
     "Classic Tetris",
     "Brood War",
     "Trackmania",
     "Warcraft III",
-    "Street Fighter",
     "Tekken",
     "Legacy FGC",
     "CoD",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:42:19.785Z",
+  "generatedAt": "2026-12-25T01:54:46.386Z",
   "source": "start.gg",
   "completed": [
     {
@@ -142,53 +142,6 @@
           "name": "イインチョー"
         }
       ]
-    },
-    {
-      "eventId": "1775617",
-      "scene": "legacyfgc",
-      "game": "Guilty Gear -Strive-",
-      "tournament": "TNS Guilty Gear Strive #236",
-      "event": "Guilty Gear Strive (Crossplay)",
-      "entrants": 126,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-22T01:00:00.000Z",
-      "endAt": "2026-12-22T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/tns-guilty-gear-strive-236/event/guilty-gear-strive-crossplay",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "Classified"
-        },
-        {
-          "placement": 2,
-          "name": "TF | CloverDragon"
-        },
-        {
-          "placement": 3,
-          "name": "mixyous"
-        },
-        {
-          "placement": 4,
-          "name": "totsubunger"
-        },
-        {
-          "placement": 5,
-          "name": "PAR | Jack"
-        },
-        {
-          "placement": 5,
-          "name": "CCK | Night Persona"
-        },
-        {
-          "placement": 7,
-          "name": "39 | *Insert*"
-        },
-        {
-          "placement": 7,
-          "name": "CHD | QueenKoa"
-        }
-      ]
     }
   ],
   "live": [],
@@ -199,7 +152,7 @@
       "game": "The King of Fighters XV",
       "tournament": "TORNEO DE LA HONESTIDAD 7",
       "event": "The King of Fighters XV",
-      "entrants": 53,
+      "entrants": 54,
       "online": true,
       "major": false,
       "startAt": "2026-12-27T00:00:00.000Z",
