@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T16:00:22.249Z",
+  "generatedAt": "2026-12-25T21:16:00.811Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 9,
+      "storyCount": 10,
       "stories": [
         {
           "title": "Spirit bench zont1x",
@@ -28,6 +28,18 @@
           "why": [
             "joins",
             "esl pro league"
+          ]
+        },
+        {
+          "title": "Vitality leads the top of 10 most-watched esports orgs in 2026, ending T1's four-year reign",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYmlCbGFuZnZ4S1VsN0FKTzFrQzNtQmFaOWlBV2NMV3RxLXhGTVd6aUZQc1owMXo3YW5LXzVSTTR5MUxDTWptU3doY1VVc0RUeTdXOWF5TUVWSVV1REFBT1BRblJxWDlId3ZsNC1jMGpGU3NLTVhsU2hCVnd3dXVwTTgwYVk0bFpHMUNXbzU1eVhIaEdjTWUzYTF1NGotX3FoUzlhSFBIQldqSVNVb09aa25nemI5eGJNeTYtZkd6WFg0RkpJNVZSVTEzcHg?oc=5",
+          "source": "Google News: CS2 (escorenews.com)",
+          "published": "2026-12-25T10:24:00.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "ending",
+            "vitality"
           ]
         },
         {
@@ -64,28 +76,6 @@
           ]
         },
         {
-          "title": "MPKBK announces four LANs for Spring 2027, including $100,000 arena final",
-          "url": "https://www.hltv.org/news/46311/mpkbk-announces-four-lans-for-spring-2027-including-100000-arena-final",
-          "source": "HLTV news",
-          "published": "2026-12-24T19:30:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "announces"
-          ]
-        },
-        {
-          "title": "GenOne overhaul roster with Ex3rcice, Chucky, and JACKZ as new coach",
-          "url": "https://www.hltv.org/news/46310/genone-overhaul-roster-with-ex3rcice-chucky-and-jackz-as-new-coach",
-          "source": "HLTV news",
-          "published": "2026-12-24T18:06:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "roster"
-          ]
-        },
-        {
           "title": "CS2 Cobblestone Return: Why Classic Maps Matter so Much?",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iNzZiMk5FZ3FQTHo2ZkpuQTRLb2xEUHZVZjR5M3B0NzdRTzRvOThDYXNCUkM3YzU0SVM1YlVtSlZ1ZGU2dlU5LXVXSF9lM1FJZEJST2h4WVBMNVY1SXByMkhoOHZQczE2dHhyM1dXa1QwaVNZb0HSAXtBVV95cUxQYW9Ra2ktNFp0aEZxcDB6NzZNT3FIUVk0NkNKb2JtOV9Nd1IzN1BXZlA3Vm1QSzgwQ1p2bnBpWHpGaC1XMTlMUTVXU3U5OEVJQ0ZVMXNPMFZDV0t1dFNWX0NMRXRTaWdrQ2ZXZVZMUDh5SVJlZVdkWE85NEU?oc=5",
           "source": "Google News: CS2 (Sports Digest)",
@@ -95,6 +85,24 @@
           "why": [
             "return"
           ]
+        },
+        {
+          "title": "Short news: Week 49",
+          "url": "https://www.hltv.org/news/46302/short-news-week-49",
+          "source": "HLTV news",
+          "published": "2026-12-25T18:59:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Top 20 players of 2026: xertioN (18)",
+          "url": "https://www.hltv.org/news/46313/top-20-players-of-2026-xertion-18",
+          "source": "HLTV news",
+          "published": "2026-12-25T16:00:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "CS2 Player Count Drops for Nine Straight Months: Why?",
@@ -109,8 +117,17 @@
     },
     {
       "scene": "Tekken",
-      "storyCount": 1,
+      "storyCount": 2,
       "stories": [
+        {
+          "title": "The best fighting game DLC characters of 2026: SF6, TEKKEN 8, FATAL FURY, and more",
+          "url": "https://esports.gg/news/fgc/best-fighting-game-dlc-characters-2026/",
+          "source": "esports.gg",
+          "published": "2026-12-25T16:54:19.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
         {
           "title": "New Year Gaming Lucky Bag Festival at Nagoya PARCO! Tekken 8 Tournament Also Scheduled",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sNFBpNmI2TWhFNlpMbEFqZ1J4ZHRESnZ3TzNHNENTLTF3aDdUY25PWFNQSlhReGVaWEVKN2thcUMzS0RuVjhCWmhUbVRFajIwYnFSOWhsbGg?oc=5",
