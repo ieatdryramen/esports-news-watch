@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-25T08:42:19.421Z",
+  "generatedAt": "2026-12-25T16:00:22.249Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 10,
+      "storyCount": 9,
       "stories": [
         {
-          "title": "Official: HUASOPEEK joins Legacy",
-          "url": "https://www.hltv.org/news/46309/official-huasopeek-joins-legacy",
+          "title": "Spirit bench zont1x",
+          "url": "https://www.hltv.org/news/46312/spirit-bench-zont1x",
           "source": "HLTV news",
-          "published": "2026-12-24T15:34:00.000Z",
-          "score": 5.5,
+          "published": "2026-12-25T15:09:00.000Z",
+          "score": 6,
           "level": "possible",
           "why": [
-            "joins",
-            "confirmed*",
-            "official"
+            "bench",
+            "spirit"
           ]
         },
         {
-          "title": "TYLOO bench Jee",
-          "url": "https://www.hltv.org/news/46307/tyloo-bench-jee",
-          "source": "HLTV news",
-          "published": "2026-12-24T10:04:00.000Z",
-          "score": 4,
-          "level": null,
+          "title": "shadiy Joins PURE Days After Taking Ex-Alter Ego to ESL Pro League",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWV9mN1YyYmFQOFlpaDFkTlNhMVVTcUhVRjk3WjAyOF9oUkVubVBQc3BocnlSaElVUkFtNkc3d1NYOGlyaHhKMVFUX29GU3lCZUl5SmJKZ2ZYUE9XbVk2ZmQ4Sjh6aC1WZk9xbmd3SXNoZXcwS0NXbDFBbzVGeWJaVTBubW95UDRKbHc?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-25T14:50:16.000Z",
+          "score": 6,
+          "level": "possible",
           "why": [
-            "bench"
+            "joins",
+            "esl pro league"
           ]
         },
         {
@@ -53,6 +53,17 @@
           ]
         },
         {
+          "title": "PGL Major Singapore 2026 CS2 players stats - Age & Country",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrdmFPQkIxWFlDdWpyQTBuaXVuMjhpVy02S0c1cDUyRDczUzFPaGZBWEpaNUNwOGhZOWtnQzRZVk5LT0N2WXJiS1cyekdQSjA1MjJFWTQ0d1pJLVlTLVZfRDVoYktTc2VkaDJodW5Cb19pYkNYb2JxREx3?oc=5",
+          "source": "Google News: CS2 (Esports Charts)",
+          "published": "2026-12-25T04:27:01.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "pgl"
+          ]
+        },
+        {
           "title": "MPKBK announces four LANs for Spring 2027, including $100,000 arena final",
           "url": "https://www.hltv.org/news/46311/mpkbk-announces-four-lans-for-spring-2027-including-100000-arena-final",
           "source": "HLTV news",
@@ -75,44 +86,21 @@
           ]
         },
         {
-          "title": "Top 20 players of 2026: YEKINDAR (19)",
-          "url": "https://www.hltv.org/news/46306/top-20-players-of-2026-yekindar-19",
-          "source": "HLTV news",
-          "published": "2026-12-24T16:00:00.000Z",
-          "score": 3,
+          "title": "CS2 Cobblestone Return: Why Classic Maps Matter so Much?",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iNzZiMk5FZ3FQTHo2ZkpuQTRLb2xEUHZVZjR5M3B0NzdRTzRvOThDYXNCUkM3YzU0SVM1YlVtSlZ1ZGU2dlU5LXVXSF9lM1FJZEJST2h4WVBMNVY1SXByMkhoOHZQczE2dHhyM1dXa1QwaVNZb0HSAXtBVV95cUxQYW9Ra2ktNFp0aEZxcDB6NzZNT3FIUVk0NkNKb2JtOV9Nd1IzN1BXZlA3Vm1QSzgwQ1p2bnBpWHpGaC1XMTlMUTVXU3U5OEVJQ0ZVMXNPMFZDV0t1dFNWX0NMRXRTaWdrQ2ZXZVZMUDh5SVJlZVdkWE85NEU?oc=5",
+          "source": "Google News: CS2 (Sports Digest)",
+          "published": "2026-12-25T06:30:54.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "returns*",
-            "furia*"
+            "return"
           ]
         },
         {
-          "title": "Did Karrigan Betray Frozen and Twistzz During His Move to Falcons?",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42ZGYyQ2tQX2lRNFN6WnplZk1XN2VJWEJBZEhYaFR0MzVOTmF0ZXJyMkRCZ0JpNUtSbm9MY19XVWZVQVdzbnFtZ2ROS3M4cHJ2LXJCYVV2cHo0bWpidG5BTmE3TUFqOC04Z0VLQmpJeElucG1tdFNKZjVteDFuVGs?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-24T13:32:58.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "karrigan"
-          ]
-        },
-        {
-          "title": "Valve flip molodoy’s name on FURIA’s in-game Major trophy",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM2xuaGQ3YzJXbGtRT19VU3p0ZGN2LWxhM0tPRUo4WGdnZ0pBcDhRMGl5aWMtOHlrRmdJaDl6QmZreHpGSXhBSzlLSG02aWtEeXpmVFo2aURTeldDZTdfdmxjTTUxRWc3Q3JGYXM1WjZ3QzNkVGk0b2ZXd1VEMmN3Z2pn?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-24T11:19:21.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "furia"
-          ]
-        },
-        {
-          "title": "Counter-Strike: Team chopper vs Team OverDrive (BO3) - BetBoom Streamers Battle Playoffs",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOEFwbkZUdkVXRGhxOHBxMmNUWXExd3lydDU0Y2tlMW8yeldEd00zOHhhLWNyMTRxb1FZNkpVN0pfWmo3Zy00Y0JRbVFtQkhCQjE1US1SNmI3YUd5cUhYMVVfRW1ZeTROMmJLMmJJNTAtUGdaTlkyTkt0dWZ6RUxGY2IyYkJLM2Y2aXByb28xUmYwcExEdDJOYThhSHNxOXdZWVlzbzhQTFFLX1NaMWNKZjk2bGg?oc=5",
-          "source": "Google News: CS2 (Decrypt)",
-          "published": "2026-12-24T13:15:00.000Z",
+          "title": "CS2 Player Count Drops for Nine Straight Months: Why?",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DZzB2SnZFbVJGdThpXzM5SkozUmJUekM2NXRXRV9DdUgxVUlZS2xWR3RreDdZOW5rel9ZS0Y4UFVrc2REVlF3Q2Z0R0VPNmR4bEE4d2QzTzN5WnNzaEkzY3BxMmF0QVJ5ZENjRGlQWXExVElkOHfSAXtBVV95cUxPbnJwUHFIVjVUckZkYUx1RzN0R3dPR0FkdmktVFUwUHFKa3p5OVNIUVJOemk3WW44N3owWDhRaFJ3UXFHaEhJbEVQcWJScVR0Z1BrNnVuUXRTelUwc2tzZ3pNX3ZTRlVSQUNjYi1YeXdsYnJucVVXSEFIZzA?oc=5",
+          "source": "Google News: CS2 (Sports Digest)",
+          "published": "2026-12-25T03:30:06.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -121,19 +109,8 @@
     },
     {
       "scene": "Tekken",
-      "storyCount": 2,
+      "storyCount": 1,
       "stories": [
-        {
-          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
-          "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-24T09:28:33.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "wins"
-          ]
-        },
         {
           "title": "New Year Gaming Lucky Bag Festival at Nagoya PARCO! Tekken 8 Tournament Also Scheduled",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sNFBpNmI2TWhFNlpMbEFqZ1J4ZHRESnZ3TzNHNENTLTF3aDdUY25PWFNQSlhReGVaWEVKN2thcUMzS0RuVjhCWmhUbVRFajIwYnFSOWhsbGg?oc=5",
@@ -144,26 +121,12 @@
           "why": []
         }
       ]
-    },
-    {
-      "scene": "Dota",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Dota 2 Ranks in Order: Medals, MMR and How Ranked Works",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TazQwNGFTcWZTWmtMaHU4UVBWcUFoWm16MnhuVUIxV25fOGJuTVBHeTN0dWY1SC1TYVVJQkRnMDhRU0V3REFGTTVYaw?oc=5",
-          "source": "Google News: Dota (The Loadout)",
-          "published": "2026-12-24T12:43:33.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
     }
   ],
   "quiet": [
     "Melee",
     "AoE2",
+    "Dota",
     "Classic Tetris",
     "Brood War",
     "Trackmania",

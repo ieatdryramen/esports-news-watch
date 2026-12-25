@@ -1,6 +1,42 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-25T16:00:17.178Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "Spirit bench zont1x",
+      "url": "https://www.hltv.org/news/46312/spirit-bench-zont1x",
+      "source": "HLTV news",
+      "outlets": [
+        "HLTV news"
+      ],
+      "score": 6,
+      "why": [
+        "bench",
+        "spirit"
+      ],
+      "summary": "The Ukrainian's second stint with Spirit comes to an end after a year.",
+      "published": "2026-12-25T15:09:00.000Z"
+    },
+    {
+      "alertedAt": "2026-12-25T16:00:17.178Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "shadiy Joins PURE Days After Taking Ex-Alter Ego to ESL Pro League",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWV9mN1YyYmFQOFlpaDFkTlNhMVVTcUhVRjk3WjAyOF9oUkVubVBQc3BocnlSaElVUkFtNkc3d1NYOGlyaHhKMVFUX29GU3lCZUl5SmJKZ2ZYUE9XbVk2ZmQ4Sjh6aC1WZk9xbmd3SXNoZXcwS0NXbDFBbzVGeWJaVTBubW95UDRKbHc?oc=5",
+      "source": "Google News: CS2 (TalkEsport)",
+      "outlets": [
+        "TalkEsport"
+      ],
+      "score": 6,
+      "why": [
+        "joins",
+        "esl pro league"
+      ],
+      "summary": "",
+      "published": "2026-12-25T14:50:16.000Z"
+    },
+    {
       "alertedAt": "2026-12-23T17:38:48.019Z",
       "level": "breaking",
       "scene": "Dota",
@@ -18,25 +54,6 @@
       ],
       "summary": "",
       "published": "2026-12-23T17:32:13.000Z"
-    },
-    {
-      "alertedAt": "2026-12-23T10:47:51.173Z",
-      "level": "breaking",
-      "scene": "CS2",
-      "title": "Staehr to leave Astralis after PGL Bucharest, leaving its CS2 roster without a Dane",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenUwNUxSN2JNYTltdHh4dENDQWQ3XzZhbU5VNk1QNWkyYWpJU3d2RnlwSmd5N0ZtekdCZVp4NV9GOXhpSmNCa3hlSzA2bXRheTN0WFB3dUJaYzVQUEF1azB0ZlU5bzQ3NFotbExib2h0bThGVDlzNjh3am1QSFhtNnNPZUtteUdIZmVrT0NBcTNnaHdaYk0yc2dFQXoxUEloVHBjaGVHMU1CcENhQk1GdVRCYlJmMTNhT29r?oc=5",
-      "source": "Google News: CS2 (Esports.net)",
-      "outlets": [
-        "Esports.net"
-      ],
-      "score": 7,
-      "why": [
-        "roster",
-        "astralis",
-        "pgl"
-      ],
-      "summary": "",
-      "published": "2026-12-23T07:24:35.000Z"
     }
   ]
 }
