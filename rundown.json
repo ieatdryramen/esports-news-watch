@@ -1,21 +1,89 @@
 {
-  "generatedAt": "2026-12-25T01:54:50.329Z",
+  "generatedAt": "2026-12-25T08:42:19.421Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 4,
+      "storyCount": 10,
       "stories": [
         {
-          "title": "Gaules announces G3X return to Counter-Strike with academy project",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3BCSTI0YUNEekkxOUZnT0otZlYzcU5HNUVJV29DVVdwTlQ2TlpvSXUwRnF4V1dJVVhTTXBFWTd0Qlo0N1BmNU9xaEFNRW9KV2xyRFN4cXA4RWkxOVhjV0ZTZFpUcGJpRjdHcW5yVDdmR0t3RlZ1ODhpYTNfTHFkdFZJd2JxTkVLeUlnZ1BLaURja1ZFT3B5eVZKVXBnaWRVUUdUSFZQdkZmYXRBREZj?oc=5",
-          "source": "Google News: CS2 (Sheep Esports)",
-          "published": "2026-12-24T05:30:47.000Z",
+          "title": "Official: HUASOPEEK joins Legacy",
+          "url": "https://www.hltv.org/news/46309/official-huasopeek-joins-legacy",
+          "source": "HLTV news",
+          "published": "2026-12-24T15:34:00.000Z",
+          "score": 5.5,
+          "level": "possible",
+          "why": [
+            "joins",
+            "confirmed*",
+            "official"
+          ]
+        },
+        {
+          "title": "TYLOO bench Jee",
+          "url": "https://www.hltv.org/news/46307/tyloo-bench-jee",
+          "source": "HLTV news",
+          "published": "2026-12-24T10:04:00.000Z",
           "score": 4,
           "level": null,
           "why": [
-            "return",
+            "bench"
+          ]
+        },
+        {
+          "title": "Team Vitality tops Esports Charts' most-watched esports organizations of 2026",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVRSbi1MczQ3R1NWbm04RTZGWkQ5RkpOd0xzUS1YbGZJb2hiMUhFZkhvWE92TGlZSVVTUjlocmpMbDhLVU0wS090OXNiNEYyQXFOMTFSM0lOeVA3THJTeUpMdHo5UTVzUzNIQUhUZGpDbkF1ZndBU0xYM25HeTcyWDZWOVlVSTdoaGhoZUY2RmpJU3VkVjZRdW1vdlVQVE5wTkFiRGFhTGwzS1lWMnlnRGxrOVhFS08zZlpHMA?oc=5",
+          "source": "Google News: CS2 (Sheep Esports)",
+          "published": "2026-12-25T08:30:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "vitality"
+          ]
+        },
+        {
+          "title": "Gaules brings g3x back to CS2 as an academy that won’t block moves to bigger teams",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX1dYcEc1RnQ5UXV4SGpjdXZZNExCMldXLWNCQnMyeHJFS0g4NThIeU5KYjczTGhjSUFQTGxGbFZodHRXYTI5OW15M1FLNEQtcE05YTZnTnVHbjZvelloT2k5T3F6UGtiY01QdmsyYVItblhFZnI4QVlyMk94bDllV18xWDBkbXQ0U0tMRnl0azhGZEYta0VkNzdFS25uVU1Xbl8tenFkenVjR08tWDBNaGMyMW5jWTQ?oc=5",
+          "source": "Google News: CS2 (Esports Insider)",
+          "published": "2026-12-25T07:20:53.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "won"
+          ]
+        },
+        {
+          "title": "MPKBK announces four LANs for Spring 2027, including $100,000 arena final",
+          "url": "https://www.hltv.org/news/46311/mpkbk-announces-four-lans-for-spring-2027-including-100000-arena-final",
+          "source": "HLTV news",
+          "published": "2026-12-24T19:30:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
             "announces"
+          ]
+        },
+        {
+          "title": "GenOne overhaul roster with Ex3rcice, Chucky, and JACKZ as new coach",
+          "url": "https://www.hltv.org/news/46310/genone-overhaul-roster-with-ex3rcice-chucky-and-jackz-as-new-coach",
+          "source": "HLTV news",
+          "published": "2026-12-24T18:06:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "roster"
+          ]
+        },
+        {
+          "title": "Top 20 players of 2026: YEKINDAR (19)",
+          "url": "https://www.hltv.org/news/46306/top-20-players-of-2026-yekindar-19",
+          "source": "HLTV news",
+          "published": "2026-12-24T16:00:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "returns*",
+            "furia*"
           ]
         },
         {
@@ -52,34 +120,25 @@
       ]
     },
     {
-      "scene": "Street Fighter",
-      "storyCount": 3,
+      "scene": "Tekken",
+      "storyCount": 2,
       "stories": [
         {
-          "title": "Suzuki x \"Street Fighter 6\" Hayabusa Tuned by JURI Revealed, Limited to 30 Bikes in Japan With an Exclusive Numbered Jacket",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Bb2JtMkdCdnA3M3I3c0M2VHgycDRNU3R6aE5tTVhoOTEwR1NkbG1ERGE2ZWEtb0pLR0Nwck12TktEZDJnazR6c1Rpak1CVjRU?oc=5",
-          "source": "Google News: Street Fighter (玩具人 TOY PEOPLE)",
-          "published": "2026-12-24T07:57:20.000Z",
-          "score": 3,
+          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
+          "source": "Google News: Tekken (TechJuice)",
+          "published": "2026-12-24T09:28:33.000Z",
+          "score": 4,
           "level": null,
           "why": [
-            "revealed"
+            "wins"
           ]
         },
         {
-          "title": "\"Stapark 2027,\" an esports event co-hosted by four municipalities, is set to take place! \"Street Fighter VI\" matches will be held online, connecting Yokosuka, Izumisano, Asahikawa, and Hakui.",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzWV9YQkFMVGVCWU0xWHZlWGgwb09zVVk1MkpGeERiaGh2WFl3RV9Ea2ZQR0lQNUxTWThMcEdYWmNPalR4UU1pSjNvQjBzZ3RoQWo4WDhEaldsb21RSmJ6b2w1ZTV0dFo2MUHSAW9BVV95cUxQOThNQmxKWnlDQ0F0UU1lNnBxWllrbTNBV29VWXFMNWJvR1dzTjZxRGRSTHRleFptV25UUjRVZGxLSExTQmkxc2MzX1NYbFp5akVma2ZXcjdfU0hIOEd5TjNpMTJ1NzFpRmlvanFQRkk?oc=5",
-          "source": "Google News: Street Fighter (Saiga NAK)",
-          "published": "2026-12-24T08:03:42.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Street Fighter 6 Juri-Themed Collaboration Motorcycle Hayabusa Tuned by JURI Arrives! 30 Limited Units Set for Sale Exclusively in Japan!",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmVKaTRBWGpLcGVUR3JYaXZKSE9lT0tJY3pkd0ZManN0QkhzdXEwZ2lHcXBQX1VkOE5Sc0hwX1RESm9qZFNNakdEZms5NXhwQXl0ejlYc05PZUVPOERYV3VOMmY2NjBmb1dIS2ZsNVJsX3NNaDVxM3FmeUpGNndxZ2hmV1FFeTZkbDBaQ9IBkgFBVV95cUxNZXBxQnRaSkJ3VHBwV1dNMXByQjc3dGE1VnlFeWdaNTBITldzUUQwdVRxSXBvbjg3WWZZcHlHOTlZR1paTTRpYktNc0JXdk9pWEVULUQ3SGFKYUpBa1Z6emZYWWd0TVZWNGZsc0FZaExFVHdjWkxNVjZjTGpKLS01LUlvUnhQZ3RmU29QRFhRR3NiQQ?oc=5",
-          "source": "Google News: Street Fighter (Saiga NAK)",
-          "published": "2026-12-24T03:14:35.000Z",
+          "title": "New Year Gaming Lucky Bag Festival at Nagoya PARCO! Tekken 8 Tournament Also Scheduled",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sNFBpNmI2TWhFNlpMbEFqZ1J4ZHRESnZ3TzNHNENTLTF3aDdUY25PWFNQSlhReGVaWEVKN2thcUMzS0RuVjhCWmhUbVRFajIwYnFSOWhsbGg?oc=5",
+          "source": "Google News: Tekken (ASCII.jp)",
+          "published": "2026-12-25T03:00:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -109,7 +168,7 @@
     "Brood War",
     "Trackmania",
     "Warcraft III",
-    "Tekken",
+    "Street Fighter",
     "Legacy FGC",
     "CoD",
     "Quake",
