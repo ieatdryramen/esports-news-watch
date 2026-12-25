@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:00:28.630Z",
+  "generatedAt": "2026-12-25T21:16:06.977Z",
   "sources": [
     {
       "name": "Steam: Marvel Tokon (official news + patch notes)",
@@ -22,7 +22,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-25T15:02:28.000Z",
+      "newest": "2026-12-25T19:54:07.000Z",
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-25T14:00:00.000Z",
+      "newest": "2026-12-25T20:00:00.000Z",
       "error": null
     },
     {
@@ -62,15 +62,15 @@
       "ok": true,
       "skipped": false,
       "items": 25,
-      "newest": "2026-12-25T13:30:00.000Z",
+      "newest": "2026-12-25T20:00:00.000Z",
       "error": null
     },
     {
       "name": "Google News: Tokon",
       "ok": true,
       "skipped": false,
-      "items": 2,
-      "newest": "2026-12-25T10:27:39.000Z",
+      "items": 4,
+      "newest": "2026-12-25T20:00:00.000Z",
       "error": null
     },
     {
@@ -85,7 +85,7 @@
       "name": "Google News: Tokon patches + DLC",
       "ok": true,
       "skipped": false,
-      "items": 7,
+      "items": 4,
       "newest": "2026-12-25T10:57:36.000Z",
       "error": null
     },

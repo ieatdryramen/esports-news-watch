@@ -1,11 +1,22 @@
 {
-  "generatedAt": "2026-12-25T16:00:27.725Z",
+  "generatedAt": "2026-12-25T21:16:06.073Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 6,
+      "storyCount": 3,
       "stories": [
+        {
+          "title": "Marvel Rivals Winter Gift Event: Free Cool-Headed Emote, Dates, and Version 20261224 Patch Notes",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNW1YM2JobG8zdjA2UkxzNTNzclBNaDZKQ1VFQnh0SUZTMG82YnVUQm9pakI2U2RYRV9OZm42ZWZIOGlqR3Z0NGMwbjJEQ2hxd3hPcFNYZXBtdEE5Wmg4bGVwalBIM3AyaDFaVFFoaFpUdTNCUUFTcEZEYU1UYmZjWHoxckp3Z2JnaHZrUjZxMEhUQlVKa2NPNXIzei01NTBjb2hjR3VOMGNxRFE?oc=5",
+          "source": "Google News: Rivals patches (stupidDOPE)",
+          "published": "2026-12-25T20:48:45.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "patch notes"
+          ]
+        },
         {
           "title": "Storm’s Sacred Skies Returns to Marvel Rivals at the Same Price",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNE9qSXZHMERFVE1YSFhOcnhNcGd6SjdiUk5abGZ5U01kc0tYSGxIdGRkUWhDWlBkclVLSkVjYzRZOWNpRkVlbVVoS3JVeWt6UjJSRXJ2X2NGRUNFcFZ5YzhSUUpJT2JMcUFtaHJKdlg4cVZYNDBHZ3hzNVZxdWNWSUxKZw?oc=5",
@@ -18,48 +29,10 @@
           ]
         },
         {
-          "title": "Marvel Rivals Doctor Doom Date, Season 11.5 Free Rewards",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUXZlU1ZVZkI0Nk1MZGZ0X29nRmk3TDI3bUJyZVhEZ3lVVnRuNkRDYW1DWVVXcnNZcDBRWm9Jc3pTRXZXNllvaDNDTWJOaWFraEtEbkF0QUtjUk1oamNKbXBWTXJGMHVoaFV1aWIwNGwyaEliN2wzRWpmMS10WmdGZzd6SlhfeGRqVlE?oc=5",
-          "source": "Google News: Rivals patches (Kazi Magazine)",
-          "published": "2026-12-24T20:16:08.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "season"
-          ]
-        },
-        {
           "title": "Marvel Rivals rolls out Robert Downey Jr. for Doctor Doom’s royal entrance",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16aUZzWVh1SVJlcl8wMlRHQUNvTXNpWGkwWFlfOGlDMTliWG1XbnYtWmliSmM4TGowUWpwd1d1dGRxUnpWVl9vWmhTN25EakRu?oc=5",
           "source": "Google News: Rivals patches (Digg)",
           "published": "2026-12-25T06:02:57.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals’ Doomsday Event Hands Out a Free Nightcrawler Costume Until January 28",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWDExY1JzWGtJMWVzbE5JMWdUU0JZVk1jcW9va1owZ21tS0U4aTUxLXIzOE1FcTBLUVpiWU1nMFdkTEtqQXVMRWxnVENkWnhFbFFHQ1YxUmFqczZ5aFF6WmhiZURFOFBZYnlzYS04Ql9JeHd0LUZLdm9QWVJnWC1RSm80SVl1QkdIVnltTmowWkdGXzlNcDhXRThDVU9XdWwtQVpVWFRNUHhtbG10Z2o5UnNYdTR1QQ?oc=5",
-          "source": "Google News: Rivals patches (stupidDOPE)",
-          "published": "2026-12-24T20:25:04.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "This is a PERFECT Game of Marvel Rivals",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nRWVUNGhlc2ZrTVlhUzc5V3Q4YVNkS2VGU3Z2Y3l1MS1LcHZsN1lKMEZCMGVzREV6dEp3NHQwV0hYaVRaS2dQczFlbGQ5eGdKRktvV3V6NlRoZE5Z?oc=5",
-          "source": "Google News: Rivals esports (YouTube)",
-          "published": "2026-12-24T20:15:39.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals Winter Gift: Start by December 28 to Open All Three Free Presents – Esports News Network",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JSlY1aVJmME1la2loZ2otaHRKSUppaEpnYWtKT2JVQ0tRbXZJXzN0cXhxTnVmNFFEa0VKaTl3eWsxV3BIdzdEdnRlZGppLWNfZThfYy1oQVhSVDNHbjBBOG1qQVNyVlkzd1ZsbHRR?oc=5",
-          "source": "Google News: Rivals esports (ESTNN)",
-          "published": "2026-12-24T17:27:00.000Z",
           "score": 1,
           "level": null,
           "why": []
