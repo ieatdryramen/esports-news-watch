@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T21:42:38.674Z",
+  "generatedAt": "2026-12-25T01:54:55.887Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 1,
+      "storyCount": 14,
       "stories": [
         {
           "title": "Marvel Rivals Version 20261224 Patch Notes",
@@ -18,6 +18,115 @@
             "return*",
             "patch notes"
           ]
+        },
+        {
+          "title": "Marvel Rivals Update 1.000.125 Patch Notes (v1.90)",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sd2l5QnhHd3QtNTFLWkJ4cjJMQ01qZmhxVWFheXk2OW50TjRJTnl6YVFDQVpJYlVxelNMZm8xaXhqWk1lc1Q2Ymo5WHhxNGVoYzZuMC1TRkU2NW1ROUNiX1ctandPR0Z0aXVEMFdVczRDNVo5QS1sUjRRT3N5UQ?oc=5",
+          "source": "Google News: Rivals patches (UpdateCrazy)",
+          "published": "2026-12-24T14:14:59.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "update",
+            "patch notes"
+          ]
+        },
+        {
+          "title": "Doctor Doom joins Marvel Rivals Season 12 as new playable character",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWjBZYlBBRGFZa1c3MmFLUVhOZUtJR1h1My1sa0pOWkFJalZKTXFULTNzeXhJYWNpeTZvM1VWUWpBTFhhTUlTaXZrUVk1Wnd0eDhpX2VSVWJod1lkWVNwM3ROYy1CbHVhWE5vazF5dktiUU9TWDBMajB6NTA5RDl6THA5eXM0cTVGS3RTcGsxQVVGb3dmZzlwWE5FYTdaUFJjSDBseUpueGNQWDNicXFmQ3AzdTZyU3V3TkdR?oc=5",
+          "source": "Google News: Rivals patches (GosuGamers)",
+          "published": "2026-12-24T10:54:09.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "joins",
+            "season"
+          ]
+        },
+        {
+          "title": "Storm’s Sacred Skies Returns to Marvel Rivals at the Same Price",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNE9qSXZHMERFVE1YSFhOcnhNcGd6SjdiUk5abGZ5U01kc0tYSGxIdGRkUWhDWlBkclVLSkVjYzRZOWNpRkVlbVVoS3JVeWt6UjJSRXJ2X2NGRUNFcFZ5YzhSUUpJT2JMcUFtaHJKdlg4cVZYNDBHZ3hzNVZxdWNWSUxKZw?oc=5",
+          "source": "Google News: Rivals patches (Happy Gamer)",
+          "published": "2026-12-24T21:35:53.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "returns"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Doctor Doom Date, Season 11.5 Free Rewards",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUXZlU1ZVZkI0Nk1MZGZ0X29nRmk3TDI3bUJyZVhEZ3lVVnRuNkRDYW1DWVVXcnNZcDBRWm9Jc3pTRXZXNllvaDNDTWJOaWFraEtEbkF0QUtjUk1oamNKbXBWTXJGMHVoaFV1aWIwNGwyaEliN2wzRWpmMS10WmdGZzd6SlhfeGRqVlE?oc=5",
+          "source": "Google News: Rivals patches (Kazi Magazine)",
+          "published": "2026-12-24T20:16:08.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "season"
+          ]
+        },
+        {
+          "title": "Marvel Rivals’ Doomsday Event Hands Out a Free Nightcrawler Costume Until January 28",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWDExY1JzWGtJMWVzbE5JMWdUU0JZVk1jcW9va1owZ21tS0U4aTUxLXIzOE1FcTBLUVpiWU1nMFdkTEtqQXVMRWxnVENkWnhFbFFHQ1YxUmFqczZ5aFF6WmhiZURFOFBZYnlzYS04Ql9JeHd0LUZLdm9QWVJnWC1RSm80SVl1QkdIVnltTmowWkdGXzlNcDhXRThDVU9XdWwtQVpVWFRNUHhtbG10Z2o5UnNYdTR1QQ?oc=5",
+          "source": "Google News: Rivals patches (stupidDOPE)",
+          "published": "2026-12-24T20:25:04.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "This is a PERFECT Game of Marvel Rivals",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nRWVUNGhlc2ZrTVlhUzc5V3Q4YVNkS2VGU3Z2Y3l1MS1LcHZsN1lKMEZCMGVzREV6dEp3NHQwV0hYaVRaS2dQczFlbGQ5eGdKRktvV3V6NlRoZE5Z?oc=5",
+          "source": "Google News: Rivals esports (YouTube)",
+          "published": "2026-12-24T20:15:39.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals Winter Gift: Start by December 28 to Open All Three Free Presents – Esports News Network",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JSlY1aVJmME1la2loZ2otaHRKSUppaEpnYWtKT2JVQ0tRbXZJXzN0cXhxTnVmNFFEa0VKaTl3eWsxV3BIdzdEdnRlZGppLWNfZThfYy1oQVhSVDNHbjBBOG1qQVNyVlkzd1ZsbHRR?oc=5",
+          "source": "Google News: Rivals esports (ESTNN)",
+          "published": "2026-12-24T17:27:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals adds Winter Gift event in Times Square",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qdkxZdWdpRWNoU3dHUVJhWGFPRDNydkJSeWxaM3FUZlNyaTNZRl9uOFNXdWNKUFpRQkJpQ0o5R3N1bkhUTXl2Mi05X0o4UUp0RU94WnB0UWw2NC0xTDRDUk5UYXk?oc=5",
+          "source": "Google News: Rivals patches (games.gg)",
+          "published": "2026-12-24T13:13:33.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals Christmas 2026: Winter Gift and All Skins",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRNmFabEJOdEhDQW5MTVdIZ3JPN1d3SjhXcXNESF9mcHd1cjNJd3RKUTNlSldEeWFIRVVZNC02a29GYnNqVUZmeVdhbGYtV0FEMlpOU2x3MmZjQzhzdTJWMmNBRFdBeVNCbkNVdVhDVmFGWkU4Z0JDM2tPT0NXNmc?oc=5",
+          "source": "Google News: Rivals esports (Everything Edinburgh)",
+          "published": "2026-12-24T11:56:20.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals Patch 20261224 Arrives Dec. 24 With No Server Downtime",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdzNtNkJJdlgwZ25JckM3M1FCZk92SlZfU3U1cFpkbXJfaWZYXy1aaHRDcHB2ellyRTg2TGNkYi02ZnBicEdwMDFMb2J2OTJEWHg3THpJX0N6YXpEbTlpek92LWtPSlBLT2JZMkNYNTlqTFlxU19tWW1IMEhyTk8xeTBna00?oc=5",
+          "source": "Google News: Rivals patches (Happy Gamer)",
+          "published": "2026-12-24T08:03:31.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals 24 December patch adds winter skins, free Units, and Storm's Sacred Skies upgrade",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMHVpTURDVGpPYUV4c2NEQVdxYmhZQkpPdzhEVmxuTVE0dTNLa2RpNzEzU2RHV0s2bVdjWjJkZnBLV2FNUjhheWZ2ck9PRjdwcF80cWU0Nng4S2JMaGRoQWQxemRjZEZFRkdJcHNudlB3N0RUTUtvb0k5VkpnQjNIRlY0X2J3aXRiTGN2UE91aXJ0emh1aXpmU0hQTDB1N3JHSVZEZlB0UDM4LTZwUlpoV1B2czhZVWkzbmI3aWxxVEhjX0V2VjV3cDJySEtRUm5nUnYzclhkYU5HN2JLd0E?oc=5",
+          "source": "Google News: Rivals patches (GosuGamers)",
+          "published": "2026-12-24T02:07:52.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     }
