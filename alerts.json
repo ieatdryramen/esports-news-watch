@@ -1,6 +1,25 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-26T01:22:44.747Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "Team Spirit say goodbye to zont1x and head into 2027 with four CS2 players",
+      "url": "https://esports-news.co.uk/2026/12/25/team-spirit-zont1x-leaves-cs2-line-up-2027/",
+      "source": "Esports News UK",
+      "outlets": [
+        "Esports News UK"
+      ],
+      "score": 5,
+      "why": [
+        "removed*",
+        "return*",
+        "spirit"
+      ],
+      "summary": "Team Spirit have removed zont1x from their Counter-Strike 2 line-up a year after his return. The club has not named a replacement. Continue reading Team Spirit say goodbye to zont1x and head into 2027 with four CS2 players",
+      "published": "2026-12-25T21:44:00.000Z"
+    },
+    {
       "alertedAt": "2026-12-25T16:00:17.178Z",
       "level": "possible",
       "scene": "CS2",
