@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2026-12-26T07:35:55.924Z",
+  "generatedAt": "2026-12-26T14:26:57.911Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1779427",
+      "scene": "streetfighter",
+      "game": "Street Fighter 6",
+      "tournament": "第9回若人杯",
+      "event": "Street Fighter 6 2on2",
+      "entrants": 143,
+      "online": false,
+      "major": false,
+      "startAt": "2026-12-26T02:00:00.000Z",
+      "endAt": "2026-12-26T12:00:00.000Z",
+      "url": "https://www.start.gg/tournament/9-63/event/street-fighter-6-2on2",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "ヤマひぐ"
+        },
+        {
+          "placement": 2,
+          "name": "新生若手OW部（村長不在）"
+        },
+        {
+          "placement": 3,
+          "name": "ワンワンボタンダック"
+        },
+        {
+          "placement": 4,
+          "name": "NORTHEPTION年長組"
+        },
+        {
+          "placement": 5,
+          "name": "☠️超最恐ANNA軍団☠️"
+        },
+        {
+          "placement": 5,
+          "name": "ごっつぁんマーシレス"
+        },
+        {
+          "placement": 7,
+          "name": "パワーホール"
+        },
+        {
+          "placement": 7,
+          "name": "うい☆らお"
+        }
+      ]
+    },
     {
       "eventId": "1776078",
       "scene": "streetfighter",
@@ -58,7 +105,7 @@
       "game": "The King of Fighters XV",
       "tournament": "TORNEO DE LA HONESTIDAD 7",
       "event": "The King of Fighters XV",
-      "entrants": 70,
+      "entrants": 72,
       "online": true,
       "major": false,
       "startAt": "2026-12-27T00:00:00.000Z",
