@@ -1,20 +1,43 @@
 {
-  "generatedAt": "2026-12-26T07:36:03.586Z",
+  "generatedAt": "2026-12-26T14:27:06.252Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 1,
+      "storyCount": 3,
       "stories": [
+        {
+          "title": "Marvel Rivals Ignite 2026: Grand Finals - MR - Schedule and Results",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN0NlUWlibDdSTDJHWnRDa2tuc2lfMkpUbmpGRlFlbEU0UlpDMVFWaU50d2hsSmtLRzJEQVFLMlFBZHRDU2JMUHpSXzlTY0h0ZWZwWjE3am5ONG5scUttclc5SDR1alNOWVdibmE4TGQwX3VmZy1qWFNYQmMzUjJWQjAyaFlIa2dsT0I0?oc=5",
+          "source": "Google News: Rivals esports (Esports Charts)",
+          "published": "2026-12-26T06:38:26.000Z",
+          "score": 6,
+          "level": "possible",
+          "why": [
+            "grand finals",
+            "grand finals"
+          ]
+        },
         {
           "title": "Marvel Rivals Winter Gift Event: Free Cool-Headed Emote, Dates, and Version 20261224 Patch Notes",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNW1YM2JobG8zdjA2UkxzNTNzclBNaDZKQ1VFQnh0SUZTMG82YnVUQm9pakI2U2RYRV9OZm42ZWZIOGlqR3Z0NGMwbjJEQ2hxd3hPcFNYZXBtdEE5Wmg4bGVwalBIM3AyaDFaVFFoaFpUdTNCUUFTcEZEYU1UYmZjWHoxckp3Z2JnaHZrUjZxMEhUQlVKa2NPNXIzei01NTBjb2hjR3VOMGNxRFE?oc=5",
-          "source": "Google News: Rivals rosters (stupidDOPE)",
+          "source": "Google News: Rivals patches (stupidDOPE)",
           "published": "2026-12-25T20:49:04.000Z",
           "score": 4,
           "level": null,
           "why": [
             "patch notes"
+          ]
+        },
+        {
+          "title": "Official Marvel Rivals Nintendo Switch 2 accessory kits spotted suggesting imminent release",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVmhLREtNZHBwWU1VTzl0bHpVaHhZWTY4THB6V3NnRGNWN19mc2cwX0RIWHRvUk4xQW9QTno4ZFhtdC1wTGhsU2xia3NUaThpMmplYmxmbGIzLVVVMUFrcHVucENMazIyVWpuOVdpOXRyTzNQR1JkLXZvQk85aGVORU9JaWlwUVhnRHFhRXBJMUZIR2NMUkh2OUxEbkRqVHcwSHV5RGRDZ19qU29OUzVpbVVCM2RJZllDcjVpc1BqOG15V29GdnFkTVp3?oc=5",
+          "source": "Google News: Rivals patches (My Nintendo News)",
+          "published": "2026-12-26T12:51:34.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "official"
           ]
         }
       ]
