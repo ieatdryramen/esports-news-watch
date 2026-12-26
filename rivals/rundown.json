@@ -1,30 +1,21 @@
 {
-  "generatedAt": "2026-12-26T01:22:53.822Z",
+  "generatedAt": "2026-12-26T07:36:03.586Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 2,
+      "storyCount": 1,
       "stories": [
         {
           "title": "Marvel Rivals Winter Gift Event: Free Cool-Headed Emote, Dates, and Version 20261224 Patch Notes",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNW1YM2JobG8zdjA2UkxzNTNzclBNaDZKQ1VFQnh0SUZTMG82YnVUQm9pakI2U2RYRV9OZm42ZWZIOGlqR3Z0NGMwbjJEQ2hxd3hPcFNYZXBtdEE5Wmg4bGVwalBIM3AyaDFaVFFoaFpUdTNCUUFTcEZEYU1UYmZjWHoxckp3Z2JnaHZrUjZxMEhUQlVKa2NPNXIzei01NTBjb2hjR3VOMGNxRFE?oc=5",
-          "source": "Google News: Rivals patches (stupidDOPE)",
-          "published": "2026-12-25T20:48:45.000Z",
+          "source": "Google News: Rivals rosters (stupidDOPE)",
+          "published": "2026-12-25T20:49:04.000Z",
           "score": 4,
           "level": null,
           "why": [
             "patch notes"
           ]
-        },
-        {
-          "title": "Marvel Rivals rolls out Robert Downey Jr. for Doctor Doom’s royal entrance",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16aUZzWVh1SVJlcl8wMlRHQUNvTXNpWGkwWFlfOGlDMTliWG1XbnYtWmliSmM4TGowUWpwd1d1dGRxUnpWVl9vWmhTN25EakRu?oc=5",
-          "source": "Google News: Rivals patches (Digg)",
-          "published": "2026-12-25T06:02:57.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     }
