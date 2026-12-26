@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T19:02:46.450Z",
+  "generatedAt": "2026-12-26T22:44:36.908Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 9,
+      "storyCount": 7,
       "stories": [
         {
           "title": "VALORANT Is Going Up Against a CS2 Major Final Again, and the Last One Was Not Close",
@@ -31,28 +31,14 @@
           ]
         },
         {
-          "title": "Team Spirit say goodbye to zont1x and head into 2027 with four CS2 players",
-          "url": "https://esports-news.co.uk/2026/12/25/team-spirit-zont1x-leaves-cs2-line-up-2027/",
-          "source": "Esports News UK",
-          "published": "2026-12-25T21:44:00.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "removed*",
-            "return*",
-            "spirit"
-          ]
-        },
-        {
-          "title": "Team Spirit part with zont1x a year after his CS2 return",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONWRqQ3l4LV9HZWdzVW9lNG1SMkhaR1pHQkpTV3d6Z0txc0U0bjFkanotcXE1MGZsYTBONUVoeGNNTDYtRVVRQkxuSUxiczFRNFFwZFM2SlBvQjBzOEZHc2UyeDc1VmttOHJnQWdGUzNHRXNvR2ViNm5GOXMyRHV6YjFMVGlEX202?oc=5",
-          "source": "Google News: CS2 (Esports News UK)",
-          "published": "2026-12-25T21:50:10.000Z",
+          "title": "CS2 Bans Top 16,000 in 30 Days as Daily VAC and Game Bans Jump Before Christmas",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsSklENkRtR0F3Q0RfRUpadGVyYk1SZ05nanpCWlNQaUdfSGhWRk9xNVRJWk5aMjhLb0RaVnZUM2U5UGxGMlA3Q0Nxa05EQVZ2aGRkZEpJTFEyLURXdUVEd0ZWYUVjbkhyYllsRDhqTmVESzA?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-26T14:57:11.000Z",
           "score": 4,
           "level": null,
           "why": [
-            "return",
-            "spirit"
+            "vac"
           ]
         },
         {
@@ -65,6 +51,15 @@
           "why": [
             "released"
           ]
+        },
+        {
+          "title": "North American CS2 gets a $100,000 circuit in 2027, but most of the money comes with a catch",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVlwbHhzX1RtT0Rndkl6ZVVpeS1aRW5ud05tamlNMXJsb19fWHE1ckdWdzhqT1JnOTYxaGtpM1dlOVgwVWRFdGZoYnpMdXA2aVFDNkdkV3dGekRUT0VjaFBwUTYwbVh0YWU4emJQYmtMQ29BOWQ0dFJaeUhBemhtUm5mbw?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-26T18:54:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
           "title": "Short news: Week 49",
@@ -80,24 +75,6 @@
           "url": "https://www.hltv.org/news/46315/top-20-players-of-2026-latto-17",
           "source": "HLTV news",
           "published": "2026-12-26T16:00:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Lithuania add IESF world CS2 title after toppling Romania and Kazakhstan at WEC26",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb05kcjFDT3ZkS3J2a1JRcjQyRXBZNlNBZjFjY2xqU1NkR1lCSW95OFdiOG5BTUE1NHBsd0VlUWdvckUwcG05V2xsdHhDTHhNOTFIZ2VrTnR4aHo0Q1ZOblZGdVNpQ09ncTFtanJ5aEdFcnR1MTIzZnRDOVAtcWNoREt3Q3RvNVExT2c4VDA2eVFtd0Z3SlN0aTZaZjR4Y1VadkRhZmZIem81UlREU3ZNUDFrNEs0VTg?oc=5",
-          "source": "Google News: CS2 (Esports Insider)",
-          "published": "2026-12-25T22:10:15.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Kazakhstan rewards CS2 team with $64,800 after IESF silver medal",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZGtHWWpCb29ydjAtMGF3N0VoRVFJTlRhZTBMYy1Pc2ZzTlRSZFNqNkNPSkI0alhCdFprd2RwS0N1cVJaeUg4R3BHSlVfTDRXdWlmTWptbmU5ZWIwaWlvc0tCZEJBX0tHVDlJc2ZxLVZTc2hwOE5FTWxJY2ZabzlQNnFQOEcxOTd4NFMyQXotelhoT05yUWNLWmFuZU5rOWFXeEdyM2xZcjNmNFhVQXd1Sw?oc=5",
-          "source": "Google News: CS2 (Skin.Club Community)",
-          "published": "2026-12-25T21:41:13.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -132,13 +109,17 @@
           ]
         },
         {
-          "title": "Dota 2: Spirit Academy vs Eclipse (BO3) - Esports Pro Circuit Decider stage A",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdnhzN0F4QjVfRF9DaTVNb0tDZmdfRmUtMVpxbUxMUlZYRFBJYlpKZEtuLU9DOUpIQzVRcTVhOUxKNENfMFZOak4tLThma2JzeXFsWGFwZ015ckYxWGVqT1J1OGdLSi1wcGduMWtmZkFZd0xfTXkyOFV0VWVwTG9rOTgxU0VzRnU2VUFvd2JGTXV6VlQwdFUyRW53blBmYzljRTFDcHFQWUhTUQ?oc=5",
-          "source": "Google News: Dota (Decrypt)",
-          "published": "2026-12-25T20:29:00.000Z",
-          "score": 1,
+          "title": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aaTg4TlRheVFtTkFCS091N0pqQVlBUUx3NkhPVEYtbHdLcjFRcDQxY09BWUczazUxX2lyMGgtV2w3NGE3SENkR3FXYllpeWQxUUNINko2RUVXNGxvaUYyWXl1MlpjV05JV2RwUg?oc=5",
+          "source": "Google News: Dota (Esports Charts)",
+          "published": "2026-12-26T05:01:56.000Z",
+          "score": 0,
           "level": null,
-          "why": []
+          "why": [
+            "prize pool",
+            "dreamleague",
+            "-viewership, overview"
+          ]
         }
       ]
     },
