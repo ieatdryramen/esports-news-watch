@@ -1,6 +1,24 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-26T19:02:42.046Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "VALORANT Is Going Up Against a CS2 Major Final Again, and the Last One Was Not Close",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnY2RnJhZ1B4dG5XaXRqMzRzOGhUd2c5Tk94NzBrWlZ6eWFOX19zLXFucXRqNldtNEVoaVUxajlCWk1mUlpYWXJDeEVtYnpLMFhMOXYtaHljUVJhTXlHanY1eF9WZVFRTzhGZ3dscloxaDJvaFBHSDVFcXcxWVIxOUdZNjZlU2J6?oc=5",
+      "source": "Google News: CS2 (TalkEsport)",
+      "outlets": [
+        "TalkEsport"
+      ],
+      "score": 5,
+      "why": [
+        "the last",
+        "cs2 major"
+      ],
+      "summary": "",
+      "published": "2026-12-26T18:26:12.000Z"
+    },
+    {
       "alertedAt": "2026-12-26T01:22:44.747Z",
       "level": "possible",
       "scene": "CS2",
