@@ -1,167 +1,18 @@
 {
-  "generatedAt": "2026-12-27T20:07:45.264Z",
+  "generatedAt": "2026-12-27T23:51:16.275Z",
   "windowHours": 24,
-  "scenes": [
-    {
-      "scene": "CS2",
-      "storyCount": 10,
-      "stories": [
-        {
-          "title": "syph0 promoted to main Spirit roster",
-          "url": "https://www.hltv.org/news/46316/syph0-promoted-to-main-spirit-roster",
-          "source": "HLTV news",
-          "published": "2026-12-27T12:11:00.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "roster",
-            "spirit"
-          ]
-        },
-        {
-          "title": "HLTV Awards 2026: Community Award finalists revealed",
-          "url": "https://www.hltv.org/news/46314/hltv-awards-2026-community-award-finalists-revealed",
-          "source": "HLTV news",
-          "published": "2026-12-27T18:30:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "revealed"
-          ]
-        },
-        {
-          "title": "NSTLGA announces 2027 Counter-Strike circuit worth up to $100,000 for North America",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjZmWFlMTlhGWVNBN3p3RGdNME9TOWpMdmU4RTFiVmh1ajRBdjVlLTlvSFJlWlg1dGtGTGNlTThIOHFlYjFYM2FaMXJ2dnZxZnZxTDBMU01ZbmxnNXdDVTlKVml5d3lZdktOclRaSlNMaEk4aFJtZ3dXOHZRVUFwWlZqQ1owNHotcVdVOWl5SHVNRVU?oc=5",
-          "source": "Google News: CS2 (EsportsBets.com)",
-          "published": "2026-12-27T11:10:40.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "announces"
-          ]
-        },
-        {
-          "title": "Legacy fills open CS2 spot with 9z’s HUASOPEEK ahead of PGL Bucharest debut",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWGFDeUJ2eXJUaGJ4c0tpUFdpRFhlNTc5TjB0aVdhUzFEdFc4ZHgwanVoelhFTmVHZ0hfSVZhY0hWcGhEcUxIMG1rQjRfaVJKLVRJZTV3eHpZeGk2cXZwN1pUNTZNVkdDVDM0U3VNWGV0ZHV0TU1QN1JZTUxQOE1KLWxteEZTendPYlpOSVp0eWxGbzY1UlFhTDBKaS1vY3RVaTc1ZGdpaVRLSVNTanh6Zg?oc=5",
-          "source": "Google News: CS2 (Esports.net)",
-          "published": "2026-12-27T06:14:39.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
-          ]
-        },
-        {
-          "title": "Creator of the Year 2026 - Finalists Voting",
-          "url": "https://www.hltv.org/news/46323/creator-of-the-year-2026-finalists-voting",
-          "source": "HLTV news",
-          "published": "2026-12-27T19:09:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Samsung's new OLED runs at 1,100Hz. Even a top gaming PC can't keep up in CS2",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMzZNMFVCMWZOWXhGWlhyWXZhY3p1MjVMS0t4cG5pcGpZeUw3Nno2aTJuV3VLWU1EaHZoTDRERHVUT2Q3d3pKZ05UZ2tOS1VZUFdiaHJnT1JIbUllMzlBY2t6aktOQXVxRjROZ2o2dmFNZ241ZWVpSmhEQnpCT1NDdlFR?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-27T18:50:11.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Short news: Week 49",
-          "url": "https://www.hltv.org/news/46302/short-news-week-49",
-          "source": "HLTV news",
-          "published": "2026-12-27T17:14:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Top 20 players of 2026: Wicadia (16)",
-          "url": "https://www.hltv.org/news/46318/top-20-players-of-2026-wicadia-16",
-          "source": "HLTV news",
-          "published": "2026-12-27T16:00:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Dataminer finds LateWarp code in CS2, links it to Nvidia Reflex 2",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaXE3U1ZHQ0J5Z3RlMmFTTmtkazN0eEgyRklqNXVoM21RSWxjQVlMZXRkWW1nYXlhN1V2VVZXVnRUQUpXOG1IQUhjTlYyOTlZcE9EazFkbTh3RDJKcnlwTW9ZSHNIM3JlekZGYjVyU0ZZVFpnbHZxWU9KcG9VVk5KVlZMRUZRZHdBbkxiTVdR?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-27T11:00:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "ESL events had the lowest FPS at big CS2 LANs in 2026",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIdGpEeG5UZ3ZlTjRRaGpmZHdYbFFHYnpsa3hvaHlGYzlEOTFrVU56TklzdGticjJIN3BwV09pX1JaU216RFNFWFh4eTFZYl81bVdmamxXMHIxc1FReWVnNThOelpndFVFQXRMc1NPakZoVjRzX1lIcThWYUt6U00?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-27T09:30:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Tekken",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
-          "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-27T08:13:53.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "wins"
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "Dota",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Dota 2: V vs Pandilo Brothers (BO3) - Esports Pro Circuit Decider Stage B",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWS05ZzYwNzI1bmlLQVl0N3ZQdWhvT1dTTVI1ck5ZSUVzYXpDT0ExcU1pMTloWENhY01Fa0dlZ09FRWtoUHdFcjNRMmpmLThjejBhSnlvd0o4QmJDaU5wN05DdWwxRXZTa2I2VVY0clV4QzVNWGJ4NlNYbjBDWlNQYTNodnR1d3Ixb3BLRUUtcEdCYTQwbEpCcTdHSTF5bmx6M1JSSA?oc=5",
-          "source": "Google News: Dota (Decrypt)",
-          "published": "2026-12-27T01:57:20.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Street Fighter",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Razer’s Street Fighter 6 Kitsune Ryu Edition Is $110 Off at Woot",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXhYTElpZUU3LTZiYzI4TThZQ0pVUjFuZmgzRFRrQUtlRGZOaWlYYlBiUXU5el9STUpmVW5UaktPWllXaXNwTFk0WWF0bHl4MlB5dWNrZ1RjRGkzR2s3NG16b01VQkpnNjd4Nk9ldnRYLS1WNUQ5UldnSU5uWWtQQW9ad3lJa3M0dDJlSVVaNGFoekNGT05GXw?oc=5",
-          "source": "Google News: Street Fighter (FullCleared)",
-          "published": "2026-12-26T22:50:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    }
-  ],
+  "scenes": [],
   "quiet": [
+    "CS2",
     "Melee",
     "AoE2",
+    "Dota",
     "Classic Tetris",
     "Brood War",
     "Trackmania",
     "Warcraft III",
+    "Street Fighter",
+    "Tekken",
     "Legacy FGC",
     "CoD",
     "Quake",
