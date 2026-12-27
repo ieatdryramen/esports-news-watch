@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:44:36.908Z",
+  "generatedAt": "2026-12-27T01:59:19.001Z",
   "windowHours": 24,
   "scenes": [
     {
@@ -109,17 +109,13 @@
           ]
         },
         {
-          "title": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aaTg4TlRheVFtTkFCS091N0pqQVlBUUx3NkhPVEYtbHdLcjFRcDQxY09BWUczazUxX2lyMGgtV2w3NGE3SENkR3FXYllpeWQxUUNINko2RUVXNGxvaUYyWXl1MlpjV05JV2RwUg?oc=5",
-          "source": "Google News: Dota (Esports Charts)",
-          "published": "2026-12-26T05:01:56.000Z",
-          "score": 0,
+          "title": "Dota 2: V vs Pandilo Brothers (BO3) - Esports Pro Circuit Decider Stage B",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWS05ZzYwNzI1bmlLQVl0N3ZQdWhvT1dTTVI1ck5ZSUVzYXpDT0ExcU1pMTloWENhY01Fa0dlZ09FRWtoUHdFcjNRMmpmLThjejBhSnlvd0o4QmJDaU5wN05DdWwxRXZTa2I2VVY0clV4QzVNWGJ4NlNYbjBDWlNQYTNodnR1d3Ixb3BLRUUtcEdCYTQwbEpCcTdHSTF5bmx6M1JSSA?oc=5",
+          "source": "Google News: Dota (Decrypt)",
+          "published": "2026-12-27T01:57:20.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "prize pool",
-            "dreamleague",
-            "-viewership, overview"
-          ]
+          "why": []
         }
       ]
     },
@@ -137,6 +133,21 @@
           "why": []
         }
       ]
+    },
+    {
+      "scene": "Street Fighter",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Razer’s Street Fighter 6 Kitsune Ryu Edition Is $110 Off at Woot",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXhYTElpZUU3LTZiYzI4TThZQ0pVUjFuZmgzRFRrQUtlRGZOaWlYYlBiUXU5el9STUpmVW5UaktPWllXaXNwTFk0WWF0bHl4MlB5dWNrZ1RjRGkzR2s3NG16b01VQkpnNjd4Nk9ldnRYLS1WNUQ5UldnSU5uWWtQQW9ad3lJa3M0dDJlSVVaNGFoekNGT05GXw?oc=5",
+          "source": "Google News: Street Fighter (FullCleared)",
+          "published": "2026-12-26T22:50:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
     }
   ],
   "quiet": [
@@ -145,7 +156,6 @@
     "Brood War",
     "Trackmania",
     "Warcraft III",
-    "Street Fighter",
     "Tekken",
     "Legacy FGC",
     "CoD",
