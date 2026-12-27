@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:59:19.001Z",
+  "generatedAt": "2026-12-27T08:40:10.812Z",
   "windowHours": 24,
   "scenes": [
     {
@@ -42,6 +42,17 @@
           ]
         },
         {
+          "title": "Legacy fills open CS2 spot with 9z’s HUASOPEEK ahead of PGL Bucharest debut",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWGFDeUJ2eXJUaGJ4c0tpUFdpRFhlNTc5TjB0aVdhUzFEdFc4ZHgwanVoelhFTmVHZ0hfSVZhY0hWcGhEcUxIMG1rQjRfaVJKLVRJZTV3eHpZeGk2cXZwN1pUNTZNVkdDVDM0U3VNWGV0ZHV0TU1QN1JZTUxQOE1KLWxteEZTendPYlpOSVp0eWxGbzY1UlFhTDBKaS1vY3RVaTc1ZGdpaVRLSVNTanh6Zg?oc=5",
+          "source": "Google News: CS2 (Esports.net)",
+          "published": "2026-12-27T06:14:39.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "pgl"
+          ]
+        },
+        {
           "title": "The best CS2 skins released in 2026: Standout finishes for meta weapons",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ISkhESEQ1a09uSEVwSkdLeTNZSTQ0NzFDdTFLXzhTaW5jdmNuR0lrZmE4UHI2ajBVQzlxaHlxNnhOc1NtNFZUVW9pOXlDODQ1VVZiWi10Uk1UTWpWMEszSEl0NEc0Tm9SOE84Uk9XVk9rUzZaSlJLUjZSVQ?oc=5",
           "source": "Google News: CS2 (Esports.gg)",
@@ -51,15 +62,6 @@
           "why": [
             "released"
           ]
-        },
-        {
-          "title": "North American CS2 gets a $100,000 circuit in 2027, but most of the money comes with a catch",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVlwbHhzX1RtT0Rndkl6ZVVpeS1aRW5ud05tamlNMXJsb19fWHE1ckdWdzhqT1JnOTYxaGtpM1dlOVgwVWRFdGZoYnpMdXA2aVFDNkdkV3dGekRUT0VjaFBwUTYwbVh0YWU4emJQYmtMQ29BOWQ0dFJaeUhBemhtUm5mbw?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-26T18:54:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         },
         {
           "title": "Short news: Week 49",
@@ -120,21 +122,6 @@
       ]
     },
     {
-      "scene": "Melee",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "25 Years Later, Super Smash Bros. Melee Is Still The Perfect Sequel",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1YxcnA1VjFMa1JYLVJvdHphTXJYeHJyM0F3ZE9ReE4zakREQjBIaXc1Y29heDd0NGpVWTNjdVExNzRnWlNTV09LWk9HZmtFLWYwSWJnbC1mLWdFTndXdnNYaFVKSVJZdEVUOVEtTm9IckpRNmtPdXpYRklQUXpZd1dtQ1pGbjFCaWFsdXh3?oc=5",
-          "source": "Google News: Melee (GameSpot)",
-          "published": "2026-12-26T08:32:28.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
       "scene": "Street Fighter",
       "storyCount": 1,
       "stories": [
@@ -151,6 +138,7 @@
     }
   ],
   "quiet": [
+    "Melee",
     "AoE2",
     "Classic Tetris",
     "Brood War",
