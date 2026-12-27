@@ -1,21 +1,32 @@
 {
-  "generatedAt": "2026-12-27T15:41:29.054Z",
+  "generatedAt": "2026-12-27T20:07:45.264Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 7,
+      "storyCount": 10,
       "stories": [
         {
-          "title": "VALORANT Is Going Up Against a CS2 Major Final Again, and the Last One Was Not Close",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnY2RnJhZ1B4dG5XaXRqMzRzOGhUd2c5Tk94NzBrWlZ6eWFOX19zLXFucXRqNldtNEVoaVUxajlCWk1mUlpYWXJDeEVtYnpLMFhMOXYtaHljUVJhTXlHanY1eF9WZVFRTzhGZ3dscloxaDJvaFBHSDVFcXcxWVIxOUdZNjZlU2J6?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-26T18:26:12.000Z",
+          "title": "syph0 promoted to main Spirit roster",
+          "url": "https://www.hltv.org/news/46316/syph0-promoted-to-main-spirit-roster",
+          "source": "HLTV news",
+          "published": "2026-12-27T12:11:00.000Z",
           "score": 5,
           "level": "possible",
           "why": [
-            "the last",
-            "cs2 major"
+            "roster",
+            "spirit"
+          ]
+        },
+        {
+          "title": "HLTV Awards 2026: Community Award finalists revealed",
+          "url": "https://www.hltv.org/news/46314/hltv-awards-2026-community-award-finalists-revealed",
+          "source": "HLTV news",
+          "published": "2026-12-27T18:30:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "revealed"
           ]
         },
         {
@@ -41,63 +52,55 @@
           ]
         },
         {
+          "title": "Creator of the Year 2026 - Finalists Voting",
+          "url": "https://www.hltv.org/news/46323/creator-of-the-year-2026-finalists-voting",
+          "source": "HLTV news",
+          "published": "2026-12-27T19:09:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Samsung's new OLED runs at 1,100Hz. Even a top gaming PC can't keep up in CS2",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMzZNMFVCMWZOWXhGWlhyWXZhY3p1MjVMS0t4cG5pcGpZeUw3Nno2aTJuV3VLWU1EaHZoTDRERHVUT2Q3d3pKZ05UZ2tOS1VZUFdiaHJnT1JIbUllMzlBY2t6aktOQXVxRjROZ2o2dmFNZ241ZWVpSmhEQnpCT1NDdlFR?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-27T18:50:11.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Short news: Week 49",
+          "url": "https://www.hltv.org/news/46302/short-news-week-49",
+          "source": "HLTV news",
+          "published": "2026-12-27T17:14:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Top 20 players of 2026: Wicadia (16)",
+          "url": "https://www.hltv.org/news/46318/top-20-players-of-2026-wicadia-16",
+          "source": "HLTV news",
+          "published": "2026-12-27T16:00:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Dataminer finds LateWarp code in CS2, links it to Nvidia Reflex 2",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaXE3U1ZHQ0J5Z3RlMmFTTmtkazN0eEgyRklqNXVoM21RSWxjQVlMZXRkWW1nYXlhN1V2VVZXVnRUQUpXOG1IQUhjTlYyOTlZcE9EazFkbTh3RDJKcnlwTW9ZSHNIM3JlekZGYjVyU0ZZVFpnbHZxWU9KcG9VVk5KVlZMRUZRZHdBbkxiTVdR?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-27T11:00:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
           "title": "ESL events had the lowest FPS at big CS2 LANs in 2026",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIdGpEeG5UZ3ZlTjRRaGpmZHdYbFFHYnpsa3hvaHlGYzlEOTFrVU56TklzdGticjJIN3BwV09pX1JaU216RFNFWFh4eTFZYl81bVdmamxXMHIxc1FReWVnNThOelpndFVFQXRMc1NPakZoVjRzX1lIcThWYUt6U00?oc=5",
           "source": "Google News: CS2 (Pley.gg)",
           "published": "2026-12-27T09:30:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "The Shameful End of OG in Counter-Strike",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdUJWbzVNSUMyTW12eVJCQ0lKdUxjWFdEd05wZTVwUHl2MjVwSzhIRkM4dUxCM0hGT2Z2eGROdWc1OFZoV1ZuUzRUQjQ2NVZGZVE3TDlBVnBIUy1Ic0tzajBVTV9oaWFnRGwwUmpURUhPMFlwUFRVZ05DT2RvMXI3QmN3?oc=5",
-          "source": "Google News: CS2 (Skin.Club Community)",
-          "published": "2026-12-26T19:06:11.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "North American CS2 gets a $100,000 circuit in 2027, but most of the money comes with a catch",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVlwbHhzX1RtT0Rndkl6ZVVpeS1aRW5ud05tamlNMXJsb19fWHE1ckdWdzhqT1JnOTYxaGtpM1dlOVgwVWRFdGZoYnpMdXA2aVFDNkdkV3dGekRUT0VjaFBwUTYwbVh0YWU4emJQYmtMQ29BOWQ0dFJaeUhBemhtUm5mbw?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-26T18:54:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "HLTV Top 20 Players of 2026: Legacy's latto Ranks 17th",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnVzRDFscVZVUzBDaHluV2dza1NINUlvNzVwZFVEOHZvZTRTNlJlQlJRZ1ZVd2FHZXdQWnlhUGZRVmRoVkw0d0RKYkp5TXMzS2d4M2ctUHZPR0ktU1dST3ZlYUNkSW9EckR6T1pKMHd1LV9RN242SVlJNFZ6ejJkVVplaE9sM1MyRFRuVFdNSHIzVkpBaHVZTEhlVEZUc25vTi1CNlp3bmdwT0gt?oc=5",
-          "source": "Google News: CS2 (EGamersWorld)",
-          "published": "2026-12-26T18:52:26.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Dota",
-      "storyCount": 2,
-      "stories": [
-        {
-          "title": "Dota 2 Tournament Winners 2026: Every Major Champion",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPWFRUMWY2d19zVHMyZUMtNFprM2VrM1l6TW5yTzUzblpYSHNnU2FpLTVuUG9nak1QVlgyUktsWURWRWlEZEdMZURJUFVqa3Rwd3RNaEMyZUh5OGJ0NGZJZW5tcTg5eVdueFZENmtvNA?oc=5",
-          "source": "Google News: Dota (games.gg)",
-          "published": "2026-12-26T15:55:17.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "champion"
-          ]
-        },
-        {
-          "title": "Dota 2: V vs Pandilo Brothers (BO3) - Esports Pro Circuit Decider Stage B",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWS05ZzYwNzI1bmlLQVl0N3ZQdWhvT1dTTVI1ck5ZSUVzYXpDT0ExcU1pMTloWENhY01Fa0dlZ09FRWtoUHdFcjNRMmpmLThjejBhSnlvd0o4QmJDaU5wN05DdWwxRXZTa2I2VVY0clV4QzVNWGJ4NlNYbjBDWlNQYTNodnR1d3Ixb3BLRUUtcEdCYTQwbEpCcTdHSTF5bmx6M1JSSA?oc=5",
-          "source": "Google News: Dota (Decrypt)",
-          "published": "2026-12-27T01:57:20.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -118,6 +121,21 @@
           "why": [
             "wins"
           ]
+        }
+      ]
+    },
+    {
+      "scene": "Dota",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Dota 2: V vs Pandilo Brothers (BO3) - Esports Pro Circuit Decider Stage B",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWS05ZzYwNzI1bmlLQVl0N3ZQdWhvT1dTTVI1ck5ZSUVzYXpDT0ExcU1pMTloWENhY01Fa0dlZ09FRWtoUHdFcjNRMmpmLThjejBhSnlvd0o4QmJDaU5wN05DdWwxRXZTa2I2VVY0clV4QzVNWGJ4NlNYbjBDWlNQYTNodnR1d3Ixb3BLRUUtcEdCYTQwbEpCcTdHSTF5bmx6M1JSSA?oc=5",
+          "source": "Google News: Dota (Decrypt)",
+          "published": "2026-12-27T01:57:20.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     },
