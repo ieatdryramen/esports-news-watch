@@ -1,6 +1,25 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-28T12:58:39.180Z",
+      "level": "breaking",
+      "scene": "Brood War",
+      "title": "StarCraft legend Flash lost to Jaedong again, then told fans his comeback is getting close",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNTgyYUdiYVk5RzBMSXlaN0Jkc0dJZkY0WDF3ZkktWXgzcnVPc3VXMEk0Q3p2WXZwQjA0MUdFbzRyalc0aFBtenF5VGFEYmtYRXRHUU44R3lsZU9QRU1ZRi1XSXROSkV2ekFYd2VidE9fQ2dkOFpneEZWb3hhZXRCLXNEOXQ3NWRveVYzWldzQjlmQVVDUGV0QTd6MFNIMjFRcC1XNg?oc=5",
+      "source": "Google News: Brood War (TalkEsport)",
+      "outlets": [
+        "TalkEsport"
+      ],
+      "score": 8,
+      "why": [
+        "comeback",
+        "flash",
+        "jaedong"
+      ],
+      "summary": "",
+      "published": "2026-12-28T10:38:32.000Z"
+    },
+    {
       "alertedAt": "2026-12-28T04:04:56.380Z",
       "level": "possible",
       "scene": "Brood War",

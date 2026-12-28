@@ -1,11 +1,64 @@
 {
-  "generatedAt": "2026-12-28T04:04:59.632Z",
+  "generatedAt": "2026-12-28T12:58:43.265Z",
   "windowHours": 24,
   "scenes": [
     {
-      "scene": "CS2",
-      "storyCount": 12,
+      "scene": "Brood War",
+      "storyCount": 3,
       "stories": [
+        {
+          "title": "StarCraft legend Flash lost to Jaedong again, then told fans his comeback is getting close",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNTgyYUdiYVk5RzBMSXlaN0Jkc0dJZkY0WDF3ZkktWXgzcnVPc3VXMEk0Q3p2WXZwQjA0MUdFbzRyalc0aFBtenF5VGFEYmtYRXRHUU44R3lsZU9QRU1ZRi1XSXROSkV2ekFYd2VidE9fQ2dkOFpneEZWb3hhZXRCLXNEOXQ3NWRveVYzWldzQjlmQVVDUGV0QTd6MFNIMjFRcC1XNg?oc=5",
+          "source": "Google News: Brood War (TalkEsport)",
+          "published": "2026-12-28T10:38:32.000Z",
+          "score": 8,
+          "level": "breaking",
+          "why": [
+            "comeback",
+            "flash",
+            "jaedong"
+          ]
+        },
+        {
+          "title": "SOOP and Google Play expand esports partnership through brand building",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hRzh0R2lPdmZIM2FrRTExazVKZFk1NXk2Qk1jbTk3bUFDWkktVGh3cW9QQTNvTFhKZk81N3pITUxXNDkxeTlVNmNINy1FMmlteVpka1JrWm9jUQ?oc=5",
+          "source": "Google News: Brood War (게임메카)",
+          "published": "2026-12-28T03:51:52.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "soop"
+          ]
+        },
+        {
+          "title": "SOOP and Google Play Launch Starlight to Expand Esports Across Three Games",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pSkdUSmROZWdtQ2k0bzdTTXFEY0hNR05GY0FmSFhDVmFJbThXLUdGdGtJTzZuYjdwWVl6NHdQUEVYSmF0WGluekVMamVsdnExSEQ5ZmhtbWM?oc=5",
+          "source": "Google News: Brood War (파이낸셜뉴스)",
+          "published": "2026-12-28T01:37:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "soop"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "CS2",
+      "storyCount": 13,
+      "stories": [
+        {
+          "title": "BC.Game CEO rules out s1mple and kyousuke duo at FaZe",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRXRTWExyb1JkeFNvU0hIR0FrNy1KTE1CTWtIQVplWmUzbExqY0M2ai1xZWhXZFVLdnF3Ti1ld2xNQS1sLVFIRUgtZEFpMVMtS0FZNHJwTVNSVVV6eWVaQUxnLTRMbW9HRUpVYzE5d1N5UUhXZkVXdmw5V3pUV3c?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-28T09:22:54.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "s1mple",
+            "faze"
+          ]
+        },
         {
           "title": "ESL ranks behind PGL and BLAST in CS2 FPS rankings for 2026",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXlEVGVGRE83VURMdmpGQkpiQ3JreXFCc2J3TjhFX3RfN3RvYnJkYzBVS1Y4NkJ1REQxc3BRcVR2SmpLMWJPZm9IRnZHOUYzTXFoaURNVHVtV2ZoYXdDNUN4Z3ZuVW85S25hMm43N0lzOEMyOFZNLVFFQjVVVFVkUVJBQzg3cVlUeEd0aTM4MGVYb1JKRDU5aWkyLVloMWxs?oc=5",
@@ -19,26 +72,49 @@
           ]
         },
         {
-          "title": "syph0 promoted to main Spirit roster",
-          "url": "https://www.hltv.org/news/46316/syph0-promoted-to-main-spirit-roster",
-          "source": "HLTV news",
-          "published": "2026-12-27T12:11:00.000Z",
-          "score": 5,
-          "level": "possible",
+          "title": "PGL Lodz 2027: Invited Teams, Dates, Prize Pool and Format",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWDY2UXNxSmFHUk8tV1NGYXhkTFVPUTRBTDlNazEtVTIzVHhOdV94aW1OaXBnUURaMV85RXhKV0p6dGhuLUhBendyemhseW1wN3lYVGVJai1iVUVhenZDMTg5aVI2LXFvOHBfVmZ4MnhUNHBoNW5CY3RseTN6MGs2SzBsMzVKVm8?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-28T10:40:55.000Z",
+          "score": 4,
+          "level": null,
           "why": [
-            "roster",
-            "spirit"
+            "prize pool",
+            "pgl"
           ]
         },
         {
-          "title": "HLTV Top 20 Players of 2026 Rankings Allegedly Leaked",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SVEpWdm94M0o1RGJHdUlBN0V2MlNhbTVhcDh5WnI3eFFxeVFvV2tJYzFTdTVrVUY1WWszQnRnRjBxNFFUeW1EUUFVWjYtUDNabm9XT2xSNU83ZnlfNC12Sm1mdGZuQU1CbGtFNEJjUldDZjJKREY1MQ?oc=5",
+          "title": "PGL unveils teams invited to PGL Lodz",
+          "url": "https://www.hltv.org/news/46324/pgl-unveils-teams-invited-to-pgl-lodz",
+          "source": "HLTV news",
+          "published": "2026-12-28T09:30:00.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "spirit*",
+            "pgl"
+          ]
+        },
+        {
+          "title": "Valve Has Not Released a New CS2 Case in Nearly 21 Months, the Longest Wait Ever",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS2VsdE5zSlJLTjg4TG5MR2ZwVHRYbWJ0UW1EYVJGclhFYWJubk83QkgtdmFrbDhLdGdfcUcwbDZ0R3ZBZWVwcjk4UE9WOTVtWGNMb3hFRHd6cXF6U0w2MnFFZVo1dlRnN0IxVWh2YVBVQzE2dmpRUkVsN2lLUEtFZENZTQ?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-27T20:30:00.000Z",
+          "published": "2026-12-28T11:20:54.000Z",
           "score": 3,
           "level": null,
           "why": [
-            "leaked"
+            "released"
+          ]
+        },
+        {
+          "title": "For a third June running, CS2 Major and VALORANT Masters finals land on the same day",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFh3Rlo4T0dIMGUtdUlhdWtVT05tVnd6cTJyMERPWWUxSU1xVG1JSVRjcG1GTnVuYkJNcUJoTUl2M1ZyM0Y0T1M3T04zZHJrRjhJZzdWOFlwOWR4Q0hHTTZQNkFfU1BrWXI0SHpuajhJaFdqbkxVNkRKN0hsTnlOUm5xUy05N1dTR3JOdXQxTGFpTUNmZmZOc0JVd0hTOXFRNS1XUndLV0FhVTA3QW5MVHdfMjZJSWJoTEE?oc=5",
+          "source": "Google News: CS2 (Esports Insider)",
+          "published": "2026-12-28T07:30:43.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "cs2 major"
           ]
         },
         {
@@ -53,32 +129,30 @@
           ]
         },
         {
-          "title": "NSTLGA announces 2027 Counter-Strike circuit worth up to $100,000 for North America",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjZmWFlMTlhGWVNBN3p3RGdNME9TOWpMdmU4RTFiVmh1ajRBdjVlLTlvSFJlWlg1dGtGTGNlTThIOHFlYjFYM2FaMXJ2dnZxZnZxTDBMU01ZbmxnNXdDVTlKVml5d3lZdktOclRaSlNMaEk4aFJtZ3dXOHZRVUFwWlZqQ1owNHotcVdVOWl5SHVNRVU?oc=5",
-          "source": "Google News: CS2 (EsportsBets.com)",
-          "published": "2026-12-27T11:10:40.000Z",
-          "score": 3,
+          "title": "HLTV Prospects spotlight: syph0",
+          "url": "https://www.hltv.org/news/46317/hltv-prospects-spotlight-syph0",
+          "source": "HLTV news",
+          "published": "2026-12-28T11:01:00.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "announces"
-          ]
-        },
-        {
-          "title": "Legacy fills open CS2 spot with 9z’s HUASOPEEK ahead of PGL Bucharest debut",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWGFDeUJ2eXJUaGJ4c0tpUFdpRFhlNTc5TjB0aVdhUzFEdFc4ZHgwanVoelhFTmVHZ0hfSVZhY0hWcGhEcUxIMG1rQjRfaVJKLVRJZTV3eHpZeGk2cXZwN1pUNTZNVkdDVDM0U3VNWGV0ZHV0TU1QN1JZTUxQOE1KLWxteEZTendPYlpOSVp0eWxGbzY1UlFhTDBKaS1vY3RVaTc1ZGdpaVRLSVNTanh6Zg?oc=5",
-          "source": "Google News: CS2 (Esports.net)",
-          "published": "2026-12-27T06:14:39.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
+            "spirit*"
           ]
         },
         {
           "title": "Short news: Week 49",
           "url": "https://www.hltv.org/news/46302/short-news-week-49",
           "source": "HLTV news",
-          "published": "2026-12-27T20:23:00.000Z",
+          "published": "2026-12-28T12:35:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "The Best Counter-Strike Moments of 2026",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RX0lQWkU5a25yQ3VLSDV6N3B2VEtRZVdrcVUtRWlLSVNfT2YwclV2Nzg1My05N3dvV1VxV19IZXN5djFHRHM4LUhvNHlqbzhOMUJZT2xHRDNEb1ozdmRoSGdKdloyaXk5aTducVFPbVJVVndaVkMyWkpR?oc=5",
+          "source": "Google News: CS2 (Insider Gaming)",
+          "published": "2026-12-28T12:00:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -100,67 +174,6 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "Top 20 players of 2026: Wicadia (16)",
-          "url": "https://www.hltv.org/news/46318/top-20-players-of-2026-wicadia-16",
-          "source": "HLTV news",
-          "published": "2026-12-27T16:00:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Dataminer finds LateWarp code in CS2, links it to Nvidia Reflex 2",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaXE3U1ZHQ0J5Z3RlMmFTTmtkazN0eEgyRklqNXVoM21RSWxjQVlMZXRkWW1nYXlhN1V2VVZXVnRUQUpXOG1IQUhjTlYyOTlZcE9EazFkbTh3RDJKcnlwTW9ZSHNIM3JlekZGYjVyU0ZZVFpnbHZxWU9KcG9VVk5KVlZMRUZRZHdBbkxiTVdR?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-27T11:00:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "ESL events had the lowest FPS at big CS2 LANs in 2026",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIdGpEeG5UZ3ZlTjRRaGpmZHdYbFFHYnpsa3hvaHlGYzlEOTFrVU56TklzdGticjJIN3BwV09pX1JaU216RFNFWFh4eTFZYl81bVdmamxXMHIxc1FReWVnNThOelpndFVFQXRMc1NPakZoVjRzX1lIcThWYUt6U00?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-27T09:30:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Tekken",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
-          "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-27T08:13:53.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "wins"
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "Brood War",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "SOOP and Google Play Expand Esports Partnership With New STARLIGHT Brand",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYTZZeWtCUzRDY21yZWRJRG1OME1sN2p1bGN5bmxzRkRCbGJhQUZ2a25LSWdSU2l5ZjRVNFJFem1QTzhmWE9tWEZGSEdFSDFoU3pHWG0xYVp5cXFuTExacjlTbDVjenV1VEZpcE9od0dxTmNKbFhUdmJ2QW9WYVo2Q3pwNTNKdw?oc=5",
-          "source": "Google News: Brood War (조선일보)",
-          "published": "2026-12-28T01:54:58.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "soop"
-          ]
         }
       ]
     }
@@ -173,6 +186,7 @@
     "Trackmania",
     "Warcraft III",
     "Street Fighter",
+    "Tekken",
     "Legacy FGC",
     "CoD",
     "Quake",
