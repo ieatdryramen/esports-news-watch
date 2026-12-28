@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:58:43.265Z",
+  "generatedAt": "2026-12-28T23:18:13.472Z",
   "windowHours": 24,
   "scenes": [
     {
@@ -60,20 +60,20 @@
           ]
         },
         {
-          "title": "ESL ranks behind PGL and BLAST in CS2 FPS rankings for 2026",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXlEVGVGRE83VURMdmpGQkpiQ3JreXFCc2J3TjhFX3RfN3RvYnJkYzBVS1Y4NkJ1REQxc3BRcVR2SmpLMWJPZm9IRnZHOUYzTXFoaURNVHVtV2ZoYXdDNUN4Z3ZuVW85S25hMm43N0lzOEMyOFZNLVFFQjVVVFVkUVJBQzg3cVlUeEd0aTM4MGVYb1JKRDU5aWkyLVloMWxs?oc=5",
-          "source": "Google News: CS2 (Skin.Club Community)",
-          "published": "2026-12-28T01:42:48.000Z",
-          "score": 5,
+          "title": "Top 20 players of 2026: NiKo (15)",
+          "url": "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
+          "source": "HLTV news",
+          "published": "2026-12-28T16:00:00.000Z",
+          "score": 4,
           "level": null,
           "why": [
-            "blast",
-            "pgl"
+            "record*",
+            "niko"
           ]
         },
         {
           "title": "PGL Lodz 2027: Invited Teams, Dates, Prize Pool and Format",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWDY2UXNxSmFHUk8tV1NGYXhkTFVPUTRBTDlNazEtVTIzVHhOdV94aW1OaXBnUURaMV85RXhKV0p6dGhuLUhBendyemhseW1wN3lYVGVJai1iVUVhenZDMTg5aVI2LXFvOHBfVmZ4MnhUNHBoNW5CY3RseTN6MGs2SzBsMzVKVm8?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeC0tM1hpMnIzNXV2WE9LLTl0UVZvdTdZV0tIYTNMMXIxa05fWDUxMnFUbC1pQ3BxaENieGgtXzNoZVkwMlNnOHVua3pCR0s1cFBaaXJtRWNFVERtWUZlMHp0eVlZZS1YMVlOeHBPRmp6VGNGeUswR0NTaktWS3JybmVmeW5qUQ?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
           "published": "2026-12-28T10:40:55.000Z",
           "score": 4,
@@ -118,17 +118,6 @@
           ]
         },
         {
-          "title": "HLTV Awards 2026: Community Award finalists revealed",
-          "url": "https://www.hltv.org/news/46314/hltv-awards-2026-community-award-finalists-revealed",
-          "source": "HLTV news",
-          "published": "2026-12-27T18:30:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "revealed"
-          ]
-        },
-        {
           "title": "HLTV Prospects spotlight: syph0",
           "url": "https://www.hltv.org/news/46317/hltv-prospects-spotlight-syph0",
           "source": "HLTV news",
@@ -140,10 +129,28 @@
           ]
         },
         {
-          "title": "Short news: Week 49",
-          "url": "https://www.hltv.org/news/46302/short-news-week-49",
+          "title": "Counter-Strike 2 Pro FPS: 2026 LAN Events Ranked",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdkxDc09xM243a24xRUZsd1hwbDhxT2lTUWVWVEFvd0QwdXRmX0txREpxWXM2a3NGM2ZuVGxBNlphZFZLSFQ4N0tlU0dhLWhpTUFiNVFhcHVuNHM2dG9xTDVuSG1nb1RENksycFhpUGFJSzNVemE0OFUzWURNMzlCV0ZHemRNc0tNbDhpdkdmMA?oc=5",
+          "source": "Google News: CS2 (games.gg)",
+          "published": "2026-12-28T18:17:16.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Esports prize money 2026: Counter-Strike is first",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NNzRucmhJeDg0MlBlaGkyVG9WS3BGUEltNkxwa2Z0aHVTcUtkWHVaNzZYazZyaGlNNGdReThSVmplRk5qcHRUaUxXZUxpMkludVJUOVNIMTRCXzllcEFjb3RQWG5JUFFKMXFWRA?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-28T15:15:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Short news: Week 50",
+          "url": "https://www.hltv.org/news/46325/short-news-week-50",
           "source": "HLTV news",
-          "published": "2026-12-28T12:35:00.000Z",
+          "published": "2026-12-28T15:07:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -158,22 +165,30 @@
           "why": []
         },
         {
-          "title": "Creator of the Year 2026 - Finalists Voting",
-          "url": "https://www.hltv.org/news/46323/creator-of-the-year-2026-finalists-voting",
-          "source": "HLTV news",
-          "published": "2026-12-27T19:09:00.000Z",
+          "title": "No new Counter-Strike case in 2026, first time since 2013",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnJtY2JsME55MmVpVnRPQVZPV1Mta3B1NENOMm9CQjlyQ05iV2Ywc1MzcEdRbWVoQnNYMGY4MU5wQk53YjJza2hZbVVzNkpwTWZ5cWR5NllxRUtjdzhBRkFiVjRWaVNEajR6X1pmblpxWDB3R2hnUTRpbWtJcVk3cklNVV9iRVE?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-28T10:50:00.000Z",
           "score": 1,
           "level": null,
           "why": []
-        },
+        }
+      ]
+    },
+    {
+      "scene": "Tekken",
+      "storyCount": 1,
+      "stories": [
         {
-          "title": "Samsung's new OLED runs at 1,100Hz. Even a top gaming PC can't keep up in CS2",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMzZNMFVCMWZOWXhGWlhyWXZhY3p1MjVMS0t4cG5pcGpZeUw3Nno2aTJuV3VLWU1EaHZoTDRERHVUT2Q3d3pKZ05UZ2tOS1VZUFdiaHJnT1JIbUllMzlBY2t6aktOQXVxRjROZ2o2dmFNZ241ZWVpSmhEQnpCT1NDdlFR?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-27T18:52:56.000Z",
-          "score": 1,
+          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
+          "source": "Google News: Tekken (TechJuice)",
+          "published": "2026-12-28T07:40:06.000Z",
+          "score": 4,
           "level": null,
-          "why": []
+          "why": [
+            "wins"
+          ]
         }
       ]
     }
@@ -186,7 +201,6 @@
     "Trackmania",
     "Warcraft III",
     "Street Fighter",
-    "Tekken",
     "Legacy FGC",
     "CoD",
     "Quake",
