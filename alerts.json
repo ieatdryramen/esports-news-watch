@@ -1,6 +1,26 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-28T04:04:56.380Z",
+      "level": "possible",
+      "scene": "Brood War",
+      "title": "SOOP and Google Play Expand Esports Partnership With New STARLIGHT Brand",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYTZZeWtCUzRDY21yZWRJRG1OME1sN2p1bGN5bmxzRkRCbGJhQUZ2a25LSWdSU2l5ZjRVNFJFem1QTzhmWE9tWEZGSEdFSDFoU3pHWG0xYVp5cXFuTExacjlTbDVjenV1VEZpcE9od0dxTmNKbFhUdmJ2QW9WYVo2Q3pwNTNKdw?oc=5",
+      "source": "Google News: Brood War (조선일보)",
+      "outlets": [
+        "조선일보",
+        "파이낸셜뉴스",
+        "Chosunbiz"
+      ],
+      "score": 6,
+      "why": [
+        "soop",
+        "3 outlets"
+      ],
+      "summary": "",
+      "published": "2026-12-28T01:54:58.000Z"
+    },
+    {
       "alertedAt": "2026-12-26T19:02:42.046Z",
       "level": "possible",
       "scene": "CS2",
@@ -17,25 +37,6 @@
       ],
       "summary": "",
       "published": "2026-12-26T18:26:12.000Z"
-    },
-    {
-      "alertedAt": "2026-12-26T01:22:44.747Z",
-      "level": "possible",
-      "scene": "CS2",
-      "title": "Team Spirit say goodbye to zont1x and head into 2027 with four CS2 players",
-      "url": "https://esports-news.co.uk/2026/12/25/team-spirit-zont1x-leaves-cs2-line-up-2027/",
-      "source": "Esports News UK",
-      "outlets": [
-        "Esports News UK"
-      ],
-      "score": 5,
-      "why": [
-        "removed*",
-        "return*",
-        "spirit"
-      ],
-      "summary": "Team Spirit have removed zont1x from their Counter-Strike 2 line-up a year after his return. The club has not named a replacement. Continue reading Team Spirit say goodbye to zont1x and head into 2027 with four CS2 players",
-      "published": "2026-12-25T21:44:00.000Z"
     }
   ]
 }
