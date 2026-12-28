@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:51:28.702Z",
+  "generatedAt": "2026-12-28T04:05:03.886Z",
   "sources": [
     {
       "name": "Steam: Marvel Rivals (official news + patch notes)",
@@ -59,35 +59,35 @@
     },
     {
       "name": "Google News: Rivals esports",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "items": 0,
-      "newest": null,
-      "error": "HTTP 503"
+      "items": 4,
+      "newest": "2026-12-28T01:48:00.000Z",
+      "error": null
     },
     {
       "name": "Google News: Rivals patches",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "items": 0,
-      "newest": null,
-      "error": "HTTP 503"
+      "items": 8,
+      "newest": "2026-12-28T01:48:00.000Z",
+      "error": null
     },
     {
       "name": "Google News: Rivals rosters",
-      "ok": false,
+      "ok": true,
       "skipped": false,
       "items": 0,
       "newest": null,
-      "error": "HTTP 503"
+      "error": null
     },
     {
       "name": "Google News: Sheep/Dot/Liquipedia",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "items": 0,
-      "newest": null,
-      "error": "HTTP 503"
+      "items": 100,
+      "newest": "2026-12-28T03:02:20.000Z",
+      "error": null
     },
     {
       "name": "Reddit (3 subs, public feed)",
