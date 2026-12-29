@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:46:00.055Z",
+  "generatedAt": "2026-12-29T13:09:27.766Z",
   "sources": [
     {
       "name": "Steam: Marvel Rivals (official news + patch notes)",
@@ -14,7 +14,7 @@
       "ok": true,
       "skipped": false,
       "items": 50,
-      "newest": "2026-12-28T19:29:31.000Z",
+      "newest": "2026-12-29T11:26:25.000Z",
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-28T14:22:39.000Z",
+      "newest": "2026-12-29T07:18:33.000Z",
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "skipped": false,
       "items": 15,
-      "newest": "2026-12-27T12:07:04.000Z",
+      "newest": "2026-12-29T10:12:00.000Z",
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-28T20:00:00.000Z",
+      "newest": "2026-12-29T12:00:40.000Z",
       "error": null
     },
     {
@@ -54,39 +54,39 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-29T03:00:00.000Z",
+      "newest": "2026-12-29T18:30:00.000Z",
       "error": null
     },
     {
       "name": "Google News: Rivals esports",
       "ok": true,
       "skipped": false,
-      "items": 3,
-      "newest": "2026-12-29T00:13:33.000Z",
+      "items": 6,
+      "newest": "2026-12-29T06:40:54.000Z",
       "error": null
     },
     {
       "name": "Google News: Rivals patches",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "items": 0,
-      "newest": null,
-      "error": "HTTP 429"
+      "items": 10,
+      "newest": "2026-12-29T09:56:40.000Z",
+      "error": null
     },
     {
       "name": "Google News: Rivals rosters",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "items": 0,
-      "newest": null,
-      "error": "HTTP 429"
+      "items": 3,
+      "newest": "2026-12-29T09:56:40.000Z",
+      "error": null
     },
     {
       "name": "Google News: Sheep/Dot/Liquipedia",
       "ok": true,
       "skipped": false,
       "items": 100,
-      "newest": "2026-12-29T04:01:58.000Z",
+      "newest": "2026-12-29T11:38:46.000Z",
       "error": null
     },
     {

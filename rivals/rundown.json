@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-29T04:46:00.261Z",
+  "generatedAt": "2026-12-29T13:09:28.040Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 2,
+      "storyCount": 4,
       "stories": [
         {
-          "title": "Marvel Rivals Ignite 2026: Grand Finals MR players stats - Age & Country",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMk1SQWVjUkJiTTd0NWs3UXlSMEkyWGIwVUtKWHhJMmFfUUpUbkpXeEdNNnFDR2RwbzRPUXdCeHB3bVh2QlJXREVZWndta3YyZEJPbFNQcVBJeW1Rbzh5N3pnSm1xZEREU053Y0ZKU3NBdm4yQjg1UGdnZjlZZlpCaDZuOUV6MVRQRFE?oc=5",
+          "title": "Marvel Rivals Ignite 2026: Grand Finals - MR - Schedule and Results",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN0NlUWlibDdSTDJHWnRDa2tuc2lfMkpUbmpGRlFlbEU0UlpDMVFWaU50d2hsSmtLRzJEQVFLMlFBZHRDU2JMUHpSXzlTY0h0ZWZwWjE3am5ONG5scUttclc5SDR1alNOWVdibmE4TGQwX3VmZy1qWFNYQmMzUjJWQjAyaFlIa2dsT0I0?oc=5",
           "source": "Google News: Rivals esports (Esports Charts)",
-          "published": "2026-12-28T05:39:25.000Z",
+          "published": "2026-12-29T05:48:58.000Z",
           "score": 6,
           "level": "possible",
           "why": [
@@ -19,15 +19,32 @@
           ]
         },
         {
-          "title": "MRC Season 10: Butcher's Blasphemy - EMEA Console",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNVVPaDV4bEgwbXFhbjBENG9pTm5pTG9tY3UyUndYU2hTVTNDOUFBb3dIdl9sUzFaQUwwRGZPZGRQa1p5MzMxOWZGWl92RjVVTC05LVdiWjF5cUVIQmtvYkJaWGNNSVFwOC0tLUtKSHNzLVVYSko3Q0I1WUdOTGt2bmg1R1pMY0hjaVJWZDFn?oc=5",
-          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
-          "published": "2026-12-28T11:09:12.000Z",
-          "score": 4,
+          "title": "How to Claim the Marvel Rivals Winter Gift Before December 31: The Daily Tree Route in Patch 20261224",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObXFvLUFWd3FPMzcxWE1xb0xYR0h5Y3VFY0JMcV9CZDBTY1pzbU9mVVNtT2MzVHVmN1hhNVZsTVZhUEYyQ2VXTmM1eXFYSDFuVmNTcDY4aVctcC1pSG9uS3ZvWjFhWGlWUWNXWjREUkNYX245Umk0X1hPTXQ5cFlmU1ZHcUpQRVBWMVppLWtDZ25iUEptNGVRX1dESnVZMkt0MXRCY3l5em95ZEJjMDhsZGhuSlVXSlV2TFdsbWdvVGlON2lsdC1vM1JwNkU?oc=5",
+          "source": "Google News: Rivals patches (stupidDOPE)",
+          "published": "2026-12-29T09:56:40.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals’ UK Publisher Made $402 Million From Game Sales in 2025, and $182 Million Went on Royalties",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmdfZXhTdUkxYW5nbnkyanhJRXJvWjlYck5DZUtXUW01VlhOOGRYeFRlYjhRS0lWcURXXzUxUzNTTG9FVDV1YnYzUmxqNzUtMXpoeHltUjB2a29BSUl5b2JCTFJ1NkNldUZnWEFZa0ptUDNXUTBGdVYxY3hELTJSaEdCQkN3c25mVEU5Rjc0bE9VZTJlcmc?oc=5",
+          "source": "Google News: Rivals esports (TalkEsport)",
+          "published": "2026-12-29T06:40:54.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Cosplayer Recreates Loki’s Envious Emerald Skin From Marvel Rivals",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcmRtT3RZNXRRNWhKOW8yZ253NTJNWVRZQi1PdXpiYUtaR294VW9NbHdPNUxiM1VzZ2ZNXzRsV2xhVWZlRkFzVlN4aktkZzV5WmYtNXFjWFpPWHYtQXFxRXZtdUV5OFpjUlppQUNzWk5DMVh2LUVJc09TRW9YRVY1RkNudFVzSzlkbHB4VjNYalRNajZmVmc?oc=5",
+          "source": "Google News: Rivals patches (se7en.ws)",
+          "published": "2026-12-29T00:28:39.000Z",
+          "score": 0,
           "level": null,
           "why": [
-            "season",
-            "mrc"
+            "-skin"
           ]
         }
       ]
