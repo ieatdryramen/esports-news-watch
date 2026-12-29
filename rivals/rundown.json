@@ -1,24 +1,11 @@
 {
-  "generatedAt": "2026-12-28T23:18:19.808Z",
+  "generatedAt": "2026-12-29T04:46:00.261Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 7,
+      "storyCount": 2,
       "stories": [
-        {
-          "title": "Marvel Rivals Championship Season 11: Elimination Stage Week 2 on December 26-27, Rounds 7-11, and the January 3 Grand Finals",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSldGVUdiNGZ5XzhMb2dIU2ZLREtmZmRHclZTdTc2VHJqVXRVdzE4WGFISjNXZ2gzUmdnOW1tZ0FiX1JEd2V2RUxxdlMxUDJ3RGxtUWJlYUhpX0ZxRXJ3U1lOU1ZTUWwyTHJWcHBNd2tHcmVHdWk1Ul8tdWV0cXdQa2xhU3d3cEJ2RUFCQlR2RlY0WVFaaV9uTlBud0JZRE5hbzNfTEluSHVrd1oyXzlZYjloZHM2YzNpRjZXMk5RVmNBMmhGX3U2YjNpUC12QUNFcWRUUXBFNXIwWUh0?oc=5",
-          "source": "Google News: Rivals esports (stupidDOPE)",
-          "published": "2026-12-28T01:48:00.000Z",
-          "score": 7,
-          "level": "breaking",
-          "why": [
-            "grand finals",
-            "season",
-            "grand finals"
-          ]
-        },
         {
           "title": "Marvel Rivals Ignite 2026: Grand Finals MR players stats - Age & Country",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMk1SQWVjUkJiTTd0NWs3UXlSMEkyWGIwVUtKWHhJMmFfUUpUbkpXeEdNNnFDR2RwbzRPUXdCeHB3bVh2QlJXREVZWndta3YyZEJPbFNQcVBJeW1Rbzh5N3pnSm1xZEREU053Y0ZKU3NBdm4yQjg1UGdnZjlZZlpCaDZuOUV6MVRQRFE?oc=5",
@@ -32,53 +19,15 @@
           ]
         },
         {
-          "title": "MRC Season 10: Butcher's Blasphemy - Pacific Console",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3FSRTRvNEhzT2p3cDNwdFZUR3VSc0hQVEJoOFdPMzJPVmhGUzRkQmJlWE9xQmM5cDRMaHdZclhjeGgyQXdxVzk4N2NqNFlicnFLckZKa1FWLTJpSkxoeF9pd3FoYU12enIyR0cxU09YZjV3UWoxWEFab05WUVZNU1B5eFRia056WEk3TGo5ZlJqdw?oc=5",
+          "title": "MRC Season 10: Butcher's Blasphemy - EMEA Console",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNVVPaDV4bEgwbXFhbjBENG9pTm5pTG9tY3UyUndYU2hTVTNDOUFBb3dIdl9sUzFaQUwwRGZPZGRQa1p5MzMxOWZGWl92RjVVTC05LVdiWjF5cUVIQmtvYkJaWGNNSVFwOC0tLUtKSHNzLVVYSko3Q0I1WUdOTGt2bmg1R1pMY0hjaVJWZDFn?oc=5",
           "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
-          "published": "2026-12-27T23:47:37.000Z",
+          "published": "2026-12-28T11:09:12.000Z",
           "score": 4,
           "level": null,
           "why": [
             "season",
             "mrc"
-          ]
-        },
-        {
-          "title": "Marvel Rivals Hulk Switch 2 Accessory Kit Shows Up at Ross Stores Before Any Port Date",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MRGFRTUFpMExHNjlNS0xCUjVKYUo5cWltRVFneFdUbkxFLVVnRmkyaFpkWjJfVzFFaTVoWUZkUXdwZldZS2haSFFpMTBkbzdTLTFxQ1JqaUhLOFkzMGEtd3llU2V5enN6WGc?oc=5",
-          "source": "Google News: Rivals patches (New Game Network)",
-          "published": "2026-12-28T08:55:05.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals Switch 2 Kit: 4 Items Seen, 0 Prices",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUE5qUDVHaGZORXNFTlExbkpfckEwNUd5TDg0RVc1b01RZVdxbGY0OHJPdnBCNVlQcnM2OVRPa3NzamhvSVJ2a1NLZzczRUxfNGg2TFB2LW1IVDEtVDI3QkgzRTlxWHNzVzZSY0J6WVRiUjItMnBNeldrSzQ3YkhyUzVJVGVubDh5UG5PaHR2dFg0bU9TTWp4MzZlMFY?oc=5",
-          "source": "Google News: Rivals patches (shattered.io)",
-          "published": "2026-12-28T06:38:53.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals rolls out Robert Downey Jr. for Doctor Doom’s royal entrance",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16aUZzWVh1SVJlcl8wMlRHQUNvTXNpWGkwWFlfOGlDMTliWG1XbnYtWmliSmM4TGowUWpwd1d1dGRxUnpWVl9vWmhTN25EakRu?oc=5",
-          "source": "Google News: Rivals patches (Digg)",
-          "published": "2026-12-28T02:42:22.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Phoenix Reportedly Gets a Queen in Black Skin in Marvel Rivals",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uWHJ1eTBRaUpWQTNPcEJtWk9GZ25CdWRUQVM4X0RIMllsT2J1VmpDN1pKc1lGQVVSX08wVjFSQkdFTmxQWHhtd3lzaHJIdGZzOW9vd1F3T0ZSNkJXRTA2a0drSFhPd005Wnozc00ydTVMc1ZXMmU0QjF4LXE?oc=5",
-          "source": "Google News: Rivals patches (Happy Gamer)",
-          "published": "2026-12-28T01:01:12.000Z",
-          "score": 0,
-          "level": null,
-          "why": [
-            "-skin"
           ]
         }
       ]

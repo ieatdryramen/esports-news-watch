@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:18:20.772Z",
+  "generatedAt": "2026-12-29T04:46:00.956Z",
   "sources": [
     {
       "name": "Steam: Marvel Tokon (official news + patch notes)",
@@ -69,8 +69,8 @@
       "name": "Google News: Tokon",
       "ok": true,
       "skipped": false,
-      "items": 1,
-      "newest": "2026-12-28T07:47:46.000Z",
+      "items": 3,
+      "newest": "2026-12-28T19:40:54.000Z",
       "error": null
     },
     {
@@ -93,8 +93,8 @@
       "name": "Google News: EventHubs/Dot/Dashfight",
       "ok": true,
       "skipped": false,
-      "items": 0,
-      "newest": null,
+      "items": 1,
+      "newest": "2026-12-28T22:50:27.000Z",
       "error": null
     },
     {
