@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T13:09:28.040Z",
+  "generatedAt": "2026-12-29T20:47:21.586Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 4,
+      "storyCount": 7,
       "stories": [
         {
           "title": "Marvel Rivals Ignite 2026: Grand Finals - MR - Schedule and Results",
@@ -16,6 +16,41 @@
           "why": [
             "grand finals",
             "grand finals"
+          ]
+        },
+        {
+          "title": "MRC Season 11: Doomsday - Americas PC",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOWtvSmo3cVM3cGprcUlMbHpUVUl2b3o3RExTdHR4SXp1WjVFdWpuQUxPandvdF9IaVR1ZTJ4aHhGUjZSbVJrdWJiVW4yY3k2WDNpamI1X3BKU3F0blhYTkkyeFU5MUw4NGk2djVoWXM3VmdaUmlTRmstR3N3dWNyTksyRnpTRi1hOXhXMQ?oc=5",
+          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
+          "published": "2026-12-29T19:55:05.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "season",
+            "mrc"
+          ]
+        },
+        {
+          "title": "MRC Season 10: Butcher's Blasphemy - Pacific Console",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3FSRTRvNEhzT2p3cDNwdFZUR3VSc0hQVEJoOFdPMzJPVmhGUzRkQmJlWE9xQmM5cDRMaHdZclhjeGgyQXdxVzk4N2NqNFlicnFLckZKa1FWLTJpSkxoeF9pd3FoYU12enIyR0cxU09YZjV3UWoxWEFab05WUVZNU1B5eFRia056WEk3TGo5ZlJqdw?oc=5",
+          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
+          "published": "2026-12-29T05:24:07.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "season",
+            "mrc"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Season 12: Release Date And Everything We Know About Doctor Doom",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYk9maUg0MVlFbDEzd0VGZjFqa05oblRsX0dTMWI3WmlpdndBb1BMZmlvakczUjVHTktWWVMybkhXVm1SYzR0ZG9FdDZfQ2dFLURPVmFyMGN2NkkxMDlmNmJ2Z1QzN3FrRDZVRTY3OW04NF9zSzdkNERtQXNxakhwSVB1bw?oc=5",
+          "source": "Google News: Rivals patches (Geek Vibes Nation)",
+          "published": "2026-12-29T14:41:07.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "season"
           ]
         },
         {
