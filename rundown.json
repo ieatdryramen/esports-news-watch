@@ -1,40 +1,58 @@
 {
-  "generatedAt": "2026-12-29T04:45:56.293Z",
+  "generatedAt": "2026-12-29T13:09:22.631Z",
   "windowHours": 24,
   "scenes": [
     {
-      "scene": "Brood War",
-      "storyCount": 1,
+      "scene": "CS2",
+      "storyCount": 12,
       "stories": [
         {
-          "title": "StarCraft legend Flash lost to Jaedong again, then told fans his comeback is getting close",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNTgyYUdiYVk5RzBMSXlaN0Jkc0dJZkY0WDF3ZkktWXgzcnVPc3VXMEk0Q3p2WXZwQjA0MUdFbzRyalc0aFBtenF5VGFEYmtYRXRHUU44R3lsZU9QRU1ZRi1XSXROSkV2ekFYd2VidE9fQ2dkOFpneEZWb3hhZXRCLXNEOXQ3NWRveVYzWldzQjlmQVVDUGV0QTd6MFNIMjFRcC1XNg?oc=5",
-          "source": "Google News: Brood War (TalkEsport)",
-          "published": "2026-12-28T10:38:32.000Z",
-          "score": 8,
+          "title": "apEX on ZywOo: “We might expect to have an early retirement”",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02SEpGMGpYdVRYQnVIZVlVTTZRbVVrdHdFZG1UcklSWXpxa2RqZ3F3emQyZGh3dzM5MUF5MWtiUzdJTi13MUVOcHptbHBzRUxuYVY1c2FYR2hObDJxSjl4TjVVdzdjNW8?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-29T10:35:00.000Z",
+          "score": 7,
           "level": "breaking",
           "why": [
-            "comeback",
-            "flash",
-            "jaedong"
+            "retirement",
+            "zywoo"
           ]
-        }
-      ]
-    },
-    {
-      "scene": "CS2",
-      "storyCount": 13,
-      "stories": [
+        },
         {
-          "title": "BC.Game CEO rules out s1mple and kyousuke duo at FaZe",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRXRTWExyb1JkeFNvU0hIR0FrNy1KTE1CTWtIQVplWmUzbExqY0M2ai1xZWhXZFVLdnF3Ti1ld2xNQS1sLVFIRUgtZEFpMVMtS0FZNHJwTVNSVVV6eWVaQUxnLTRMbW9HRUpVYzE5d1N5UUhXZkVXdmw5V3pUV3c?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-28T09:22:54.000Z",
+          "title": "Spirit, Aurora and The MongolZ missing as PGL names 14 teams for Łódź CS2 event",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRXhGeXdubklxdENDV3BjRGxYcHI2d3RyNUtaVlZIWEN4SlVSNnVra1NLSTcyZXRXQVZaeUstenlwY3RpWlZHeWRTRngyczFhZVVNdFhOekg3TkdFS0pxMnpvZzJSc2w4Z28tUEpFWXFlUmplNVNVT3dqN3F4OFplRjgxSndpTFNKaU9ibGJOTGtFWEt1?oc=5",
+          "source": "Google News: CS2 (Esports News UK)",
+          "published": "2026-12-29T10:31:55.000Z",
           "score": 5,
           "level": null,
           "why": [
-            "s1mple",
-            "faze"
+            "spirit",
+            "pgl"
+          ]
+        },
+        {
+          "title": "Spirit, Aurora and The MongolZ decline PGL Łódź as FURIA and NAVI lead 14 invited teams",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2ZCYUdzMnBCS3FiaU5PMUVCOG1MNlJKRVYzM0hETnlrZTF5T2owTUVGejVHY1RBYWFRNTdLRHhUZlhsOTVTeEZkcXZkVllGVWt1TUU1X0p2WmFyZy1TRF9aajlmemZQWkxiZ0h2OUNVVm1YSDU0R1hvdXR3aGVLN1ZacHk0bHhrVDBWVGVLZWgtUldrNVJmU1hMUm8zdHlGRWFLOGhTMzYxU0g1ZWxVOENNUWN1TVBTU3p1MkxhOVk?oc=5",
+          "source": "Google News: CS2 (Esports.net)",
+          "published": "2026-12-29T06:14:46.000Z",
+          "score": 5,
+          "level": null,
+          "why": [
+            "navi",
+            "spirit",
+            "furia",
+            "pgl"
+          ]
+        },
+        {
+          "title": "Counter-Strike 2 Tournament Winners 2026: All Champions",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVEozekhSN2M4ejhYSUNxRGZyZTdLSmVBSUtQcTVreEhreFZncGlUUDFrVXpUUVEzZVBnVDFxbmpNdVp2ZElIRHlIem9HOGswMnF3cnVGcFd0dUxKdThGZklVSE0xVVhSdGw5NkRHR0ZVLW54aThWUmdlUVJ6aUxjcFBMVmkxMHpuSkE?oc=5",
+          "source": "Google News: CS2 (games.gg)",
+          "published": "2026-12-28T22:23:19.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "champions"
           ]
         },
         {
@@ -50,34 +68,32 @@
           ]
         },
         {
-          "title": "PGL Lodz 2027: Invited Teams, Dates, Prize Pool and Format",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeC0tM1hpMnIzNXV2WE9LLTl0UVZvdTdZV0tIYTNMMXIxa05fWDUxMnFUbC1pQ3BxaENieGgtXzNoZVkwMlNnOHVua3pCR0s1cFBaaXJtRWNFVERtWUZlMHp0eVlZZS1YMVlOeHBPRmp6VGNGeUswR0NTaktWS3JybmVmeW5qUQ?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-28T10:40:55.000Z",
-          "score": 4,
+          "title": "NiKo as IGL: What's next for Team Falcons in 2027?",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT0JWX3d1MWJpdWkwcTZ1TE8yNEhTaElmR2FiQXdEWDZfcUpoZU1FejF3eDQ1LVpiNHlxZlNKTVpId1M2NWZHdHk2OEo3emY1SGF0ak5UcGt3OWNOMFhUUS1GOW1kMnZLMkpKSEtrN2NheXRpbEFEUDRYU0IyQTRRai1ZR0V0U2JJWFhPbHFndmZNYTZmXzNJ?oc=5",
+          "source": "Google News: CS2 (Sheep Esports)",
+          "published": "2026-12-29T11:18:30.000Z",
+          "score": 3,
           "level": null,
           "why": [
-            "prize pool",
-            "pgl"
+            "niko"
           ]
         },
         {
-          "title": "PGL unveils teams invited to PGL Lodz",
-          "url": "https://www.hltv.org/news/46324/pgl-unveils-teams-invited-to-pgl-lodz",
-          "source": "HLTV news",
-          "published": "2026-12-28T09:30:00.000Z",
-          "score": 4,
+          "title": "Spirit fall to fifth in HLTV's final 2026 ranking",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VQ2dtNVBLMmhUMWhrTFpQQU9najdNTkJGbm9kbjJHR09ES08xMFRXeGJRQm1kREw4QUx4TVJRdi1vLVl2UWdRRUs0ZGpjeXczeW0tdmFMb3ExVW1nNlFONzJ4T1NXcDZv?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-29T09:18:09.000Z",
+          "score": 3,
           "level": null,
           "why": [
-            "spirit*",
-            "pgl"
+            "spirit"
           ]
         },
         {
           "title": "PGL Łódź Invite List Shows How Tight CS2’s 2027 Calendar Has Become",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc1VuUmRJTkhxU0xSWGV1UWV4RmpmM0I1bTdRc1J4Wng4Uk5QQ056MG0zWTYtemtaamxNMkxIdjk3LWlnU3NFbEJYVko2MDJQWDc4eDBRd1dweUhzekp1NTRIYmtpYUZLWGhQYkFVYTNON195VDd4emQ4dVhmVUtOUDJMbVh2WEQxMXNjcG1wbkdvWUVmU2RhLUN6VVpLbUdFeTJZ?oc=5",
           "source": "Google News: CS2 (Spiel Times)",
-          "published": "2026-12-29T01:53:27.000Z",
+          "published": "2026-12-29T01:21:41.000Z",
           "score": 3,
           "level": null,
           "why": [
@@ -85,37 +101,13 @@
           ]
         },
         {
-          "title": "Valve Has Not Released a New CS2 Case in Nearly 21 Months, the Longest Wait Ever",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS2VsdE5zSlJLTjg4TG5MR2ZwVHRYbWJ0UW1EYVJGclhFYWJubk83QkgtdmFrbDhLdGdfcUcwbDZ0R3ZBZWVwcjk4UE9WOTVtWGNMb3hFRHd6cXF6U0w2MnFFZVo1dlRnN0IxVWh2YVBVQzE2dmpRUkVsN2lLUEtFZENZTQ?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-28T11:20:54.000Z",
-          "score": 3,
+          "title": "Former ENCE Counter-Strike Player Dies on Christmas",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbmJIczVyRHpKMkhvWUg2QWlRVnNXU1h4RHpfeGtfS19JUjVUUHktVkJTMUw0dFMtSUw0WTdZSjNjc3JDYUFUbW1ObmthRDVnbzBiVDRSQ1BiSUFBeE1FYV9EMHc0NnBuakZGN1VJeEVseWNvYWhEN25pRUZHc2h6SzdLTQ?oc=5",
+          "source": "Google News: CS2 (se7en.ws)",
+          "published": "2026-12-28T23:40:41.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "released"
-          ]
-        },
-        {
-          "title": "For a third June running, CS2 Major and VALORANT Masters finals land on the same day",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFh3Rlo4T0dIMGUtdUlhdWtVT05tVnd6cTJyMERPWWUxSU1xVG1JSVRjcG1GTnVuYkJNcUJoTUl2M1ZyM0Y0T1M3T04zZHJrRjhJZzdWOFlwOWR4Q0hHTTZQNkFfU1BrWXI0SHpuajhJaFdqbkxVNkRKN0hsTnlOUm5xUy05N1dTR3JOdXQxTGFpTUNmZmZOc0JVd0hTOXFRNS1XUndLV0FhVTA3QW5MVHdfMjZJSWJoTEE?oc=5",
-          "source": "Google News: CS2 (Esports Insider)",
-          "published": "2026-12-28T07:30:43.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "cs2 major"
-          ]
-        },
-        {
-          "title": "HLTV Prospects spotlight: syph0",
-          "url": "https://www.hltv.org/news/46317/hltv-prospects-spotlight-syph0",
-          "source": "HLTV news",
-          "published": "2026-12-28T11:01:00.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "spirit*"
-          ]
+          "why": []
         },
         {
           "title": "Counter-Strike 2 Pro FPS: 2026 LAN Events Ranked",
@@ -143,12 +135,36 @@
           "score": 1,
           "level": null,
           "why": []
+        }
+      ]
+    },
+    {
+      "scene": "Dota",
+      "storyCount": 3,
+      "stories": [
+        {
+          "title": "Whitemon Explains How to Break into the Dota 2 Pro Scene",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sTGxVSnZpWkQ5cHVpYzdObnUzTnhrMUo2Wi1LMkNnWnFoMlE4bV9PVC1ETTJNN3NEYzZLcm1aODBYaXQzTmtlaGc4RTdPQlltVWRGQ3hBUUVTTm5XYmhORTZDY2p5Q3gtME9GVkRyMzNRQQ?oc=5",
+          "source": "Google News: Dota (Hawk Live)",
+          "published": "2026-12-29T08:59:06.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
-          "title": "The Best Counter-Strike Moments of 2026",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RX0lQWkU5a25yQ3VLSDV6N3B2VEtRZVdrcVUtRWlLSVNfT2YwclV2Nzg1My05N3dvV1VxV19IZXN5djFHRHM4LUhvNHlqbzhOMUJZT2xHRDNEb1ozdmRoSGdKdloyaXk5aTducVFPbVJVVndaVkMyWkpR?oc=5",
-          "source": "Google News: CS2 (Insider Gaming)",
-          "published": "2026-12-28T12:00:00.000Z",
+          "title": "Polymarket Dota: how to trade Dota 2 on Polymarket",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUGJUazQ0MDhWNDNwMU9VOHFaN3MwaHFBYjhVdlpocTlILWFOLWwtYmlRNXFrdEpLSlI3S0xNb2NzbFNWWEViNmtvX19keWRtblFXdGpsb2hjaGdEMnhkd28wQW5ZRWVJT2VtLXIzRFlrVWpqV0VkZ3R2dktuc0xrT3FjbGpIT0MzZUsxNDVRenloLUZkcFFCX0Z3eWVaalJySVBn?oc=5",
+          "source": "Google News: Dota (CoinSpot.io)",
+          "published": "2026-12-29T04:48:51.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Dota 2: potn9ki vs Eclipse (BO3) - Esports Pro Circuit Decider stage A",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMVRzUjBWNG13SE9zS2ZDYV95dDZnZUpsNFVNM3l6QjlpUTdDQmIxTzVJb2dncFl2QWgta2daRmxfYWVVUzVGejVfd0JNeUJlNHFVYUlnd2JVWE1LelZTdW9Ed1lfOHktck54cUtWSHFyMzhyeXBNSnQ5djdiX041MDJBNEVLR3kxTVNraE9ZbVdUcjV0ekFSRmJpYTFHU3h6?oc=5",
+          "source": "Google News: Dota (Decrypt)",
+          "published": "2026-12-29T01:39:56.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -156,19 +172,17 @@
       ]
     },
     {
-      "scene": "Tekken",
+      "scene": "Legacy FGC",
       "storyCount": 1,
       "stories": [
         {
-          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
-          "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-28T07:40:06.000Z",
-          "score": 4,
+          "title": "Face-Off: Mortal Kombat 1's Best Character",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXZmT2FIc2dkUGg1TW1uVVh6WXdsTmowMFI5NzZCZjFNbXNMbzhIT3owd2tJNC1wZ0pKMG9VMGdlN0pMemN6ZXd4aXpNNjVMdjdYQV8tQ1AweTc5bTI4YVpuQmdycE9UMUhoZG5HaThicEgyanlHU1ZJdnlrTF9tU1E2QQ?oc=5",
+          "source": "Google News: Legacy FGC (IGN)",
+          "published": "2026-12-29T08:44:33.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "wins"
-          ]
+          "why": []
         }
       ]
     }
@@ -176,12 +190,12 @@
   "quiet": [
     "Melee",
     "AoE2",
-    "Dota",
     "Classic Tetris",
+    "Brood War",
     "Trackmania",
     "Warcraft III",
     "Street Fighter",
-    "Legacy FGC",
+    "Tekken",
     "CoD",
     "Quake",
     "Halo"

@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2026-12-29T04:45:53.638Z",
+  "generatedAt": "2026-12-29T13:09:17.758Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1777544",
+      "scene": "legacyfgc",
+      "game": "Guilty Gear -Strive-",
+      "tournament": "TNS Guilty Gear Strive #237",
+      "event": "Guilty Gear Strive (Crossplay)",
+      "entrants": 126,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-29T01:00:00.000Z",
+      "endAt": "2026-12-29T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/tns-guilty-gear-strive-237/event/guilty-gear-strive-crossplay",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Sweet | SkullDuggers"
+        },
+        {
+          "placement": 2,
+          "name": "Valiant | Magician Girl"
+        },
+        {
+          "placement": 3,
+          "name": "Classified"
+        },
+        {
+          "placement": 4,
+          "name": "Gamer Supps | FubukiVr"
+        },
+        {
+          "placement": 5,
+          "name": "FirstoFun | ThirstoFive"
+        },
+        {
+          "placement": 5,
+          "name": "AKU | Kaneda"
+        },
+        {
+          "placement": 7,
+          "name": "PAR | Jack"
+        },
+        {
+          "placement": 7,
+          "name": "iDom"
+        }
+      ]
+    },
     {
       "eventId": "1778873",
       "scene": "legacyfgc",
@@ -58,7 +105,7 @@
       "game": "Virtua Fighter 5",
       "tournament": "BREAKOUT Series: Virtua Fighter 5 R.E.V.O | Prelude",
       "event": "Virtua Fighter 5 R.E.V.O World Stage | Prelude",
-      "entrants": 27,
+      "entrants": 28,
       "online": true,
       "major": false,
       "startAt": "2026-12-30T01:00:00.000Z",
@@ -84,7 +131,7 @@
       "game": "Street Fighter 6",
       "tournament": "人鬼師徒 - 格鬥大祭",
       "event": "1/2《快打旋風 6》個人賽",
-      "entrants": 172,
+      "entrants": 173,
       "online": false,
       "major": false,
       "startAt": "2027-01-02T02:00:00.000Z",
@@ -97,7 +144,7 @@
       "game": "Tekken 8",
       "tournament": "HEATWAVE Tournament #5",
       "event": "Heatwave Tournament",
-      "entrants": 67,
+      "entrants": 69,
       "online": true,
       "major": false,
       "startAt": "2027-01-03T13:00:00.000Z",
