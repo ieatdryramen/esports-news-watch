@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T23:18:13.472Z",
+  "generatedAt": "2026-12-29T04:45:56.293Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Brood War",
-      "storyCount": 3,
+      "storyCount": 1,
       "stories": [
         {
           "title": "StarCraft legend Flash lost to Jaedong again, then told fans his comeback is getting close",
@@ -17,28 +17,6 @@
             "comeback",
             "flash",
             "jaedong"
-          ]
-        },
-        {
-          "title": "SOOP and Google Play expand esports partnership through brand building",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hRzh0R2lPdmZIM2FrRTExazVKZFk1NXk2Qk1jbTk3bUFDWkktVGh3cW9QQTNvTFhKZk81N3pITUxXNDkxeTlVNmNINy1FMmlteVpka1JrWm9jUQ?oc=5",
-          "source": "Google News: Brood War (게임메카)",
-          "published": "2026-12-28T03:51:52.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "soop"
-          ]
-        },
-        {
-          "title": "SOOP and Google Play Launch Starlight to Expand Esports Across Three Games",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pSkdUSmROZWdtQ2k0bzdTTXFEY0hNR05GY0FmSFhDVmFJbThXLUdGdGtJTzZuYjdwWVl6NHdQUEVYSmF0WGluekVMamVsdnExSEQ5ZmhtbWM?oc=5",
-          "source": "Google News: Brood War (파이낸셜뉴스)",
-          "published": "2026-12-28T01:37:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "soop"
           ]
         }
       ]
@@ -92,6 +70,17 @@
           "level": null,
           "why": [
             "spirit*",
+            "pgl"
+          ]
+        },
+        {
+          "title": "PGL Łódź Invite List Shows How Tight CS2’s 2027 Calendar Has Become",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc1VuUmRJTkhxU0xSWGV1UWV4RmpmM0I1bTdRc1J4Wng4Uk5QQ056MG0zWTYtemtaamxNMkxIdjk3LWlnU3NFbEJYVko2MDJQWDc4eDBRd1dweUhzekp1NTRIYmtpYUZLWGhQYkFVYTNON195VDd4emQ4dVhmVUtOUDJMbVh2WEQxMXNjcG1wbkdvWUVmU2RhLUN6VVpLbUdFeTJZ?oc=5",
+          "source": "Google News: CS2 (Spiel Times)",
+          "published": "2026-12-29T01:53:27.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
             "pgl"
           ]
         },
@@ -160,15 +149,6 @@
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RX0lQWkU5a25yQ3VLSDV6N3B2VEtRZVdrcVUtRWlLSVNfT2YwclV2Nzg1My05N3dvV1VxV19IZXN5djFHRHM4LUhvNHlqbzhOMUJZT2xHRDNEb1ozdmRoSGdKdloyaXk5aTducVFPbVJVVndaVkMyWkpR?oc=5",
           "source": "Google News: CS2 (Insider Gaming)",
           "published": "2026-12-28T12:00:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "No new Counter-Strike case in 2026, first time since 2013",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnJtY2JsME55MmVpVnRPQVZPV1Mta3B1NENOMm9CQjlyQ05iV2Ywc1MzcEdRbWVoQnNYMGY4MU5wQk53YjJza2hZbVVzNkpwTWZ5cWR5NllxRUtjdzhBRkFiVjRWaVNEajR6X1pmblpxWDB3R2hnUTRpbWtJcVk3cklNVV9iRVE?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-28T10:50:00.000Z",
           "score": 1,
           "level": null,
           "why": []
