@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:47:21.586Z",
+  "generatedAt": "2026-12-30T01:42:44.436Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 7,
+      "storyCount": 8,
       "stories": [
         {
           "title": "Marvel Rivals Ignite 2026: Grand Finals - MR - Schedule and Results",
@@ -19,10 +19,10 @@
           ]
         },
         {
-          "title": "MRC Season 11: Doomsday - Americas PC",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOWtvSmo3cVM3cGprcUlMbHpUVUl2b3o3RExTdHR4SXp1WjVFdWpuQUxPandvdF9IaVR1ZTJ4aHhGUjZSbVJrdWJiVW4yY3k2WDNpamI1X3BKU3F0blhYTkkyeFU5MUw4NGk2djVoWXM3VmdaUmlTRmstR3N3dWNyTksyRnpTRi1hOXhXMQ?oc=5",
+          "title": "MRC Season 11: Doomsday - EMEA PC",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNnBPaTFiS2FtMHZ4dkw0QUxKWjRwVnFuTUJJOEtQdDVlVzdQSWlTMjhlSDRnMTRGbUFjQ1hGT0V6UXB4Z1J6Qk5KZ2RtNk5VTVNmUmZyTUZmQnFaTmJYeTFnRERsTjFtVnoyWWhNbFdZNnZZc1lWY1JHZUktMXFVMmh1VkVDdWc?oc=5",
           "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
-          "published": "2026-12-29T19:55:05.000Z",
+          "published": "2026-12-29T22:54:00.000Z",
           "score": 4,
           "level": null,
           "why": [
@@ -54,6 +54,24 @@
           ]
         },
         {
+          "title": "Marvel Rivals January 1, 2027: Peni Parker Matsuri Mech, Iron Fist Paws of Iron and Phoenix Black Queen at 02:00 UTC, Plus the Times Square Ball Drop",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyaVoxbHZnbnVfVV9TTFEycWhKNm1udVVDZlU0NnduYThrZWZOOWtHbEdkWlZUWHEzdUJCQWpKUk43ZDBaMl9xOG9wLXZPZHN6ekY0VXVUbVJFc1ZWdkNSb3VTS3h4QmtUbHM5QmZpNC04NnItQkJOclR4Yw?oc=5",
+          "source": "Google News: Rivals patches (stupidDOPE)",
+          "published": "2026-12-29T22:22:46.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "LORD EMMA FROST.EXE | MARVEL RIVALS",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZUVM4MVgwQW5TTnBLRS1RLTczeWFOaTZ6a2U5NEdxZXExQzk2Rmx1NWJRM2xxNFlzTmF1Qi1aVHo1LVR4aEJ0aWtCanZaN2QycXBBU2NkYllfMnpk?oc=5",
+          "source": "Google News: Rivals patches (YouTube)",
+          "published": "2026-12-29T17:15:27.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
           "title": "How to Claim the Marvel Rivals Winter Gift Before December 31: The Daily Tree Route in Patch 20261224",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObXFvLUFWd3FPMzcxWE1xb0xYR0h5Y3VFY0JMcV9CZDBTY1pzbU9mVVNtT2MzVHVmN1hhNVZsTVZhUEYyQ2VXTmM1eXFYSDFuVmNTcDY4aVctcC1pSG9uS3ZvWjFhWGlWUWNXWjREUkNYX245Umk0X1hPTXQ5cFlmU1ZHcUpQRVBWMVppLWtDZ25iUEptNGVRX1dESnVZMkt0MXRCY3l5em95ZEJjMDhsZGhuSlVXSlV2TFdsbWdvVGlON2lsdC1vM1JwNkU?oc=5",
           "source": "Google News: Rivals patches (stupidDOPE)",
@@ -70,17 +88,6 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "Cosplayer Recreates Loki’s Envious Emerald Skin From Marvel Rivals",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcmRtT3RZNXRRNWhKOW8yZ253NTJNWVRZQi1PdXpiYUtaR294VW9NbHdPNUxiM1VzZ2ZNXzRsV2xhVWZlRkFzVlN4aktkZzV5WmYtNXFjWFpPWHYtQXFxRXZtdUV5OFpjUlppQUNzWk5DMVh2LUVJc09TRW9YRVY1RkNudFVzSzlkbHB4VjNYalRNajZmVmc?oc=5",
-          "source": "Google News: Rivals patches (se7en.ws)",
-          "published": "2026-12-29T00:28:39.000Z",
-          "score": 0,
-          "level": null,
-          "why": [
-            "-skin"
-          ]
         }
       ]
     }
