@@ -1,33 +1,21 @@
 {
-  "generatedAt": "2026-12-30T16:37:45.447Z",
+  "generatedAt": "2026-12-30T22:30:01.077Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 15,
+      "storyCount": 5,
       "stories": [
         {
-          "title": "Dawy leaves Inner Circle with Astralis move close",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wUl9yV0Q2WnZrNDBvT0ZXTHRZZEpER3g0Qk9BMDdha3A0dmRneXlZREh5d3E4ZF9tWXAyT0FmdTVJU1ByRlh1c29qVWtrSFRYV2ppQlB4M2lWbHcxVzBXZmtTQnA?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-30T11:15:00.000Z",
-          "score": 6,
+          "title": "B8 bench alex666",
+          "url": "https://www.hltv.org/news/46333/b8-bench-alex666",
+          "source": "HLTV news",
+          "published": "2026-12-30T19:47:00.000Z",
+          "score": 5,
           "level": "possible",
           "why": [
-            "leaves",
-            "astralis"
-          ]
-        },
-        {
-          "title": "donk: \"FACEIT is dead\", s1mple tired of lobbies",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EZDRLcVBUTG5FTnRuSkI3RDBGdTdmTXJmYjFacmdwS3REbjR6aWYyblFRNHBhZFQzSjJOeWVYcjBjY3BoSVFxUnc2TUhMQk9VcGZGMjZ0UjEzMnc?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-30T15:30:00.000Z",
-          "score": 5,
-          "level": null,
-          "why": [
-            "s1mple",
-            "donk"
+            "bench",
+            "roster*"
           ]
         },
         {
@@ -43,74 +31,19 @@
           ]
         },
         {
-          "title": "M80 CEO Confirms CS2 Major Sticker Revenue Drop of 90%",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFg4UktvUFNrYy1fdlptVkRwcUJpaTZ5X3pQQWo4SHhJQ3Q4dWUtOXQ2cnpWU1NSUlZObF9QV1JtVjdzcDZXLS1manlwdkttTG9jYzV3OUhNcXJSUFFYWFVZLWNoNkFxaXF3dVk2czBVU3BqTFltcFpINkNEeEhwOHk1dk5HT1dKcG9odWRwWQ?oc=5",
-          "source": "Google News: CS2 (RG.org)",
-          "published": "2026-12-30T12:03:01.000Z",
-          "score": 3,
+          "title": "Short news: Week 50",
+          "url": "https://www.hltv.org/news/46325/short-news-week-50",
+          "source": "HLTV news",
+          "published": "2026-12-30T22:17:00.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "cs2 major"
-          ]
-        },
-        {
-          "title": "MIBR's insani fuels speculation about potential move to Navi with cryptic social media post",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWF3SXgzZmIyazFQcFhSWnhBQVZGV3gySmtIQW5XbU10LURSWWZZOUdjQXl4dnZ2MFlEdUNQS0FwYi1wNTlYOWlhRHp6TzZYRkVkeDZpUUJwRTRfQmt1RnZ2cUl6LU1GTlFFaWw0VF9CSXRDMURqSlJtUEp0V1FmSGpwVWdKMU9lWnhWNTJwZzBwUDRvTXlKNDdfTGJGS3FZOGhRWV9FOFVTYkd5VTBxQmVzMVlfWVA4aUtzSThGd01LLWptelpTX2wyVkpDdDdGS1E?oc=5",
-          "source": "Google News: CS2 (Notebookcheck)",
-          "published": "2026-12-30T09:37:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "navi"
-          ]
-        },
-        {
-          "title": "ropz: Xbox ledge grab on Dust2 is \"seemingly random\" in CS2",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQkt5ZmFuRXYtWDV0WWw2QlNGYmJBNGRzRkNpMXlTN1QtUGhyelhUTVB0OVBzaFVUdUFVNGhrb2oxNjNwS2JKWHdGTXB4MF9CTVBVYzdjcVB1Y1IweXVLSkN2WEhReHRuVHlMMm1zWVR3anV0VmZjQkh3WW9tTjEzdlFEZw?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-29T20:05:34.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "ropz"
-          ]
-        },
-        {
-          "title": "FalleN ends 10-year wait as Furia win Counter-Strike 2 Major",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdEFTTGVLX2FHMEI0cnNLWlBjcHBJWjNRanYtbnl0VlRWYlZyOUw1T29xSUE0bl92VlI1RXhGSGNHNTVETTU4ZHF6MmE0NDVFbHpaaUlLa2hWY2dvWlI3cGZuNTFjUjk3SzkyclRvLWpoWFRBanBxcnBwSzNDbUpwMlBfTm02WTZpYlkzNzNmRmhUUHVlZHBzZHZrOG0?oc=5",
-          "source": "Google News: CS2 (Oyun Günlüğü)",
-          "published": "2026-12-29T19:01:17.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "furia"
-          ]
-        },
-        {
-          "title": "2026 Esports Recap: Victories for NAVI and Monte, and Achievements by Leo Team",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNFZIcFM2QlRabm9IOG9zeWRNaExwUzdSTG8yR01nb0d6WEFHbDNidUg3VkQyZ1dWYmFvMElYZXVrcWFIUHZTWDlTS3EwbzRxNDJuOFN6MURrcV9PT2FPQXRTOXczWVRBU0VPRkx6NHRlRmhiVEUwSkJzUzU0dnIzX0ZzdVlYbU92MnFhSk56b2g2Qklfa293WEZiY2tXa05zZ1Nxb2FRVDNqTzdJU21SSTBlbFJzWXI3M2pDZ2FlbWs4aXFvNUxIcHY2UUp4dUU4R0tLbFhPRW0tb1ZKdzYwQlBsWjgtWEU?oc=5",
-          "source": "Google News: CS2 (UA.NEWS)",
-          "published": "2026-12-29T18:39:47.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "navi"
-          ]
+          "why": []
         },
         {
           "title": "Top 20 players of 2026: makazze (13)",
           "url": "https://www.hltv.org/news/46332/top-20-players-of-2026-makazze-13",
           "source": "HLTV news",
           "published": "2026-12-30T16:00:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Short news: Week 50",
-          "url": "https://www.hltv.org/news/46325/short-news-week-50",
-          "source": "HLTV news",
-          "published": "2026-12-30T15:08:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -123,97 +56,6 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "CS2 XP exploit gives red Service Medals in days",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xekhYeWVRY2t5OEhhMnZUU04tRUg3UjNOOERqaTFUZWVEUElhUlRwRnZGZEZ5ZDBWX0ZDMzdBQTRaWF9TSVFsM0xrX1VORjl3WkNZSXhIbm42VlhTakZ0Q2FXTQ?oc=5",
-          "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-30T14:00:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Tekken",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
-          "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-30T09:05:35.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "wins"
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "Brood War",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "SOOP, Google Play to Co-Invest in StarCraft Team League",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rY19vRFJwcmYwUkJTWFZNd0VHbWpvNGN4Ym5LdVB6OWdTQVZPVzRqNkIxTUtqcEladE1lREtPNDltZDNsVWMybHNrWEtrWWUtanFfVDIybjA4RHhORTVVcUU0SURRa0U?oc=5",
-          "source": "Google News: Brood War (THE ELEC, Korea Electronics Industry Media)",
-          "published": "2026-12-29T23:21:12.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "soop"
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "Dota",
-      "storyCount": 3,
-      "stories": [
-        {
-          "title": "Two Dota 2 pro players received bans for the 322 incident",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FMTliN0MtYTdJX3R0aGFDUDJnT0Q2djBweWZRVmZzNWY3NEdzS1FpY3lRUGR2MFk1TlhWN3RBR0JQTDFSdjB6M29QUG9TS2k0d09JaGNLSWk4Rl9XTEYyNU4yX0VfSEVKSXJnaXhtdzkwQmZIaWRhZTZlQ2p5dw?oc=5",
-          "source": "Google News: Dota (Hawk Live)",
-          "published": "2026-12-30T08:33:06.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHV2NVpYdjlOYXlKUjZMa21McDhnRTVHRUFDVEhObkNwa1g5b05qMGJqcXUwMVUtMGFrcVQ5dm1zOWtJQW41eUxmTXlOUlAxOHZNMENjTjVkMUtrVGFlV240eTZhUGRCQkR3bzNkWlhsb2J5bnB4ZUtBS1BFTFBmOHlTbV9zOHdMSGV2YkJOa0FTZUNuTFZNNFFOdC0?oc=5",
-          "source": "Google News: Dota (Decrypt)",
-          "published": "2026-12-29T20:03:38.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "ESIC Bans Two Dota 2 Warriors Players",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRnZvbUJQdGxrTGNnTm5hWlo0YzVNNVdTY1NZMkpkN3N4b0hYMk9YUGQ2SjhudFg2ZUtNZVNBWDZWWVZPazhBczR6QnN0UkN0XzZxT0wxNHVTTVF3V2YzSzhWbEpqN3dGdzhEbGVsY215dHlHZ1hmd2xKVHdFdjI4eEQ0TXcxcHdDQXZtYk96RlBVNUg0SnlnOUlmakpvcUlMVGFaNw?oc=5",
-          "source": "Google News: Dota (EGamersWorld)",
-          "published": "2026-12-29T18:54:08.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
-    },
-    {
-      "scene": "Street Fighter",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Street Fighter's 40th anniversary party will last 607 days",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54TDFVUDZENlNacjhKNDdHdEI1QjRuVlN6VXpnUFdtaTFJZEI3TnhRbmhDWWFPQi1DbDVFbEtodWV4QWM0YnYwMWViY0tfRlppUkdnaFBZVVFsOV96eDlKSUtvTWVsS2xKSFdnY1VBemF6cEN0Qks1bGdyVQ?oc=5",
-          "source": "Google News: Street Fighter (GGRecon)",
-          "published": "2026-12-30T12:13:36.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     }
@@ -221,9 +63,13 @@
   "quiet": [
     "Melee",
     "AoE2",
+    "Dota",
     "Classic Tetris",
+    "Brood War",
     "Trackmania",
     "Warcraft III",
+    "Street Fighter",
+    "Tekken",
     "Legacy FGC",
     "CoD",
     "Quake",

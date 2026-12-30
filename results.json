@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:37:41.625Z",
+  "generatedAt": "2026-12-30T22:29:57.612Z",
   "source": "start.gg",
   "completed": [
     {
@@ -199,12 +199,25 @@
       "game": "Super Smash Bros. Melee",
       "tournament": "Vertex 1",
       "event": "Melee Singles",
-      "entrants": 74,
+      "entrants": 73,
       "online": false,
       "major": false,
       "startAt": "2027-01-02T01:00:00.000Z",
       "endAt": "2027-01-02T05:59:00.000Z",
       "url": "https://www.start.gg/tournament/vertex-1-1/event/melee-singles"
+    },
+    {
+      "eventId": "1757429",
+      "scene": "streetfighter",
+      "game": "Street Fighter 6",
+      "tournament": "人鬼師徒 - 格鬥大祭",
+      "event": "1/2《快打旋風 6》個人賽",
+      "entrants": 174,
+      "online": false,
+      "major": false,
+      "startAt": "2027-01-02T02:30:00.000Z",
+      "endAt": "2027-01-03T14:00:00.000Z",
+      "url": "https://www.start.gg/tournament/-3332/event/1-2-6"
     },
     {
       "eventId": "1763625",
