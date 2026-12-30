@@ -1,7 +1,101 @@
 {
-  "generatedAt": "2026-12-30T01:42:37.102Z",
+  "generatedAt": "2026-12-30T08:42:26.241Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1777987",
+      "scene": "legacyfgc",
+      "game": "Virtua Fighter 5",
+      "tournament": "BREAKOUT Series: Virtua Fighter 5 R.E.V.O | Prelude",
+      "event": "Virtua Fighter 5 R.E.V.O World Stage | Prelude",
+      "entrants": 35,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-30T01:00:00.000Z",
+      "endAt": "2026-12-30T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/breakout-series-virtua-fighter-5-r-e-v-o-prelude/event/virtua-fighter-5-r-e-v-o-world-stage-prelude",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "StrikeFirst | Crazydrunk"
+        },
+        {
+          "placement": 2,
+          "name": "VFNumbers"
+        },
+        {
+          "placement": 3,
+          "name": "SSE | COVF | n.Fang"
+        },
+        {
+          "placement": 4,
+          "name": "RentalAnimator"
+        },
+        {
+          "placement": 5,
+          "name": "RIZE | VolcanoShed"
+        },
+        {
+          "placement": 5,
+          "name": "JamieLee420"
+        },
+        {
+          "placement": 7,
+          "name": "Oojo | BLACKSTAR"
+        },
+        {
+          "placement": 7,
+          "name": "KDQ l COVF Bushido"
+        }
+      ]
+    },
+    {
+      "eventId": "1777550",
+      "scene": "tekken",
+      "game": "Tekken 8",
+      "tournament": "TNS TEKKEN 8 #148",
+      "event": "Tekken 8",
+      "entrants": 181,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-30T01:00:00.000Z",
+      "endAt": "2026-12-30T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/tns-tekken-8-148/event/tekken-8",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "PAR | JoeCrush"
+        },
+        {
+          "placement": 2,
+          "name": "Trojan"
+        },
+        {
+          "placement": 3,
+          "name": "DXCorp | PhiDX"
+        },
+        {
+          "placement": 4,
+          "name": "JJBREEZE"
+        },
+        {
+          "placement": 5,
+          "name": "BVC | f3arxgod"
+        },
+        {
+          "placement": 5,
+          "name": "Surge"
+        },
+        {
+          "placement": 7,
+          "name": "Shake"
+        },
+        {
+          "placement": 7,
+          "name": "Hidden_Main"
+        }
+      ]
+    },
     {
       "eventId": "1778892",
       "scene": "streetfighter",
@@ -131,7 +225,7 @@
       "game": "Tekken 8",
       "tournament": "HEATWAVE Tournament #5",
       "event": "Heatwave Tournament",
-      "entrants": 74,
+      "entrants": 75,
       "online": true,
       "major": false,
       "startAt": "2027-01-03T13:00:00.000Z",
