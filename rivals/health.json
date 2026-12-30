@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:42:36.013Z",
+  "generatedAt": "2026-12-30T16:37:50.431Z",
   "sources": [
     {
       "name": "Steam: Marvel Rivals (official news + patch notes)",
@@ -14,7 +14,7 @@
       "ok": true,
       "skipped": false,
       "items": 50,
-      "newest": "2026-12-29T21:24:35.000Z",
+      "newest": "2026-12-30T15:25:17.000Z",
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-29T18:00:00.000Z",
+      "newest": "2026-12-30T16:00:00.000Z",
       "error": null
     },
     {
@@ -54,14 +54,14 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-30T01:00:00.000Z",
+      "newest": "2026-12-31T00:00:00.000Z",
       "error": null
     },
     {
       "name": "Google News: Rivals esports",
       "ok": true,
       "skipped": false,
-      "items": 5,
+      "items": 4,
       "newest": "2026-12-30T07:34:38.000Z",
       "error": null
     },
@@ -69,16 +69,16 @@
       "name": "Google News: Rivals patches",
       "ok": true,
       "skipped": false,
-      "items": 15,
-      "newest": "2026-12-30T05:14:19.000Z",
+      "items": 12,
+      "newest": "2026-12-30T10:36:35.000Z",
       "error": null
     },
     {
       "name": "Google News: Rivals rosters",
       "ok": true,
       "skipped": false,
-      "items": 2,
-      "newest": "2026-12-29T14:41:07.000Z",
+      "items": 0,
+      "newest": null,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "skipped": false,
       "items": 100,
-      "newest": "2026-12-30T08:29:32.000Z",
+      "newest": "2026-12-30T16:28:24.000Z",
       "error": null
     },
     {
