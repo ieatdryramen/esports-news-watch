@@ -1,54 +1,8 @@
 {
-  "generatedAt": "2026-12-30T16:37:50.591Z",
+  "generatedAt": "2026-12-30T22:30:13.141Z",
   "windowHours": 24,
-  "scenes": [
-    {
-      "scene": "Marvel Rivals",
-      "storyCount": 4,
-      "stories": [
-        {
-          "title": "MRC Season 11: Doomsday - EMEA Console",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTDFLaFFudmRvbzg5ekJzaG9xVU9HLVI0dVpERDVaVEFTNTVQd3FSaHpYY1pJeXdDNXM2c1pRMEtzdURXdWx6S3MzM0FMTUxfemc3TWRlODFxNE1ULUR6WUZ4bVdBYkhHaEt1RVA4T3VBU3kzUUtKbU1iQ01FcHRfcloybUpsOVVNWmkyMVVB?oc=5",
-          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
-          "published": "2026-12-30T01:14:16.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "season",
-            "mrc"
-          ]
-        },
-        {
-          "title": "Marvel Rivals January 1, 2027: Peni Parker Matsuri Mech, Iron Fist Paws of Iron and Phoenix Black Queen at 02:00 UTC, Plus the Times Square Ball Drop",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyaVoxbHZnbnVfVV9TTFEycWhKNm1udVVDZlU0NnduYThrZWZOOWtHbEdkWlZUWHEzdUJCQWpKUk43ZDBaMl9xOG9wLXZPZHN6ekY0VXVUbVJFc1ZWdkNSb3VTS3h4QmtUbHM5QmZpNC04NnItQkJOclR4Yw?oc=5",
-          "source": "Google News: Rivals patches (stupidDOPE)",
-          "published": "2026-12-29T22:22:46.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "LORD EMMA FROST.EXE | MARVEL RIVALS",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZUVM4MVgwQW5TTnBLRS1RLTczeWFOaTZ6a2U5NEdxZXExQzk2Rmx1NWJRM2xxNFlzTmF1Qi1aVHo1LVR4aEJ0aWtCanZaN2QycXBBU2NkYllfMnpk?oc=5",
-          "source": "Google News: Rivals patches (YouTube)",
-          "published": "2026-12-29T17:15:27.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals Iron Fist Panda Skin Arrives December 31",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY21VNUJUeG15dDVYemhkTTRJRDF2YnFKVEF6d19zUzA0YjFNM2wzcF90eFN0OGZZZnBrZ3VUQm9jNlR3NWRXTlNOZHhfVzMtX2lIZmNEVkpEdU8tNkJjMlo0V3ZOaHZoMUpTU0lWWVBKSUxOODloU0hJeFRuS3pwTXZNTQ?oc=5",
-          "source": "Google News: Rivals patches (Happy Gamer)",
-          "published": "2026-12-30T02:55:56.000Z",
-          "score": 0,
-          "level": null,
-          "why": [
-            "-skin"
-          ]
-        }
-      ]
-    }
-  ],
-  "quiet": []
+  "scenes": [],
+  "quiet": [
+    "Marvel Rivals"
+  ]
 }
