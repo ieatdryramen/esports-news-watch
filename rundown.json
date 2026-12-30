@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:47:18.166Z",
+  "generatedAt": "2026-12-30T01:42:40.333Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 16,
+      "storyCount": 15,
       "stories": [
         {
           "title": "apEX on ZywOo: “We might expect to have an early retirement”",
@@ -68,6 +68,17 @@
           ]
         },
         {
+          "title": "FalleN ends 10-year wait as Furia win Counter-Strike 2 Major",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdEFTTGVLX2FHMEI0cnNLWlBjcHBJWjNRanYtbnl0VlRWYlZyOUw1T29xSUE0bl92VlI1RXhGSGNHNTVETTU4ZHF6MmE0NDVFbHpaaUlLa2hWY2dvWlI3cGZuNTFjUjk3SzkyclRvLWpoWFRBanBxcnBwSzNDbUpwMlBfTm02WTZpYlkzNzNmRmhUUHVlZHBzZHZrOG0?oc=5",
+          "source": "Google News: CS2 (Oyun Günlüğü)",
+          "published": "2026-12-29T19:01:17.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "furia"
+          ]
+        },
+        {
           "title": "2026 Esports Recap: Victories for NAVI and Monte, and Achievements by Leo Team",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNFZIcFM2QlRabm9IOG9zeWRNaExwUzdSTG8yR01nb0d6WEFHbDNidUg3VkQyZ1dWYmFvMElYZXVrcWFIUHZTWDlTS3EwbzRxNDJuOFN6MURrcV9PT2FPQXRTOXczWVRBU0VPRkx6NHRlRmhiVEUwSkJzUzU0dnIzX0ZzdVlYbU92MnFhSk56b2g2Qklfa293WEZiY2tXa05zZ1Nxb2FRVDNqTzdJU21SSTBlbFJzWXI3M2pDZ2FlbWs4aXFvNUxIcHY2UUp4dUU4R0tLbFhPRW0tb1ZKdzYwQlBsWjgtWEU?oc=5",
           "source": "Google News: CS2 (UA.NEWS)",
@@ -98,17 +109,6 @@
           "level": null,
           "why": [
             "spirit"
-          ]
-        },
-        {
-          "title": "PGL Łódź Invite List Shows How Tight CS2’s 2027 Calendar Has Become",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc1VuUmRJTkhxU0xSWGV1UWV4RmpmM0I1bTdRc1J4Wng4Uk5QQ056MG0zWTYtemtaamxNMkxIdjk3LWlnU3NFbEJYVko2MDJQWDc4eDBRd1dweUhzekp1NTRIYmtpYUZLWGhQYkFVYTNON195VDd4emQ4dVhmVUtOUDJMbVh2WEQxMXNjcG1wbkdvWUVmU2RhLUN6VVpLbUdFeTJZ?oc=5",
-          "source": "Google News: CS2 (Spiel Times)",
-          "published": "2026-12-29T01:21:41.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl"
           ]
         },
         {
@@ -144,7 +144,7 @@
     },
     {
       "scene": "Dota",
-      "storyCount": 5,
+      "storyCount": 6,
       "stories": [
         {
           "title": "NAVI became the champions of EPL Masters IV with Dota 2, winning their fourth cup in a row",
@@ -169,6 +169,24 @@
           ]
         },
         {
+          "title": "Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHV2NVpYdjlOYXlKUjZMa21McDhnRTVHRUFDVEhObkNwa1g5b05qMGJqcXUwMVUtMGFrcVQ5dm1zOWtJQW41eUxmTXlOUlAxOHZNMENjTjVkMUtrVGFlV240eTZhUGRCQkR3bzNkWlhsb2J5bnB4ZUtBS1BFTFBmOHlTbV9zOHdMSGV2YkJOa0FTZUNuTFZNNFFOdC0?oc=5",
+          "source": "Google News: Dota (Decrypt)",
+          "published": "2026-12-29T20:03:38.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "ESIC Bans Two Dota 2 Warriors Players",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRnZvbUJQdGxrTGNnTm5hWlo0YzVNNVdTY1NZMkpkN3N4b0hYMk9YUGQ2SjhudFg2ZUtNZVNBWDZWWVZPazhBczR6QnN0UkN0XzZxT0wxNHVTTVF3V2YzSzhWbEpqN3dGdzhEbGVsY215dHlHZ1hmd2xKVHdFdjI4eEQ0TXcxcHdDQXZtYk96RlBVNUg0SnlnOUlmakpvcUlMVGFaNw?oc=5",
+          "source": "Google News: Dota (EGamersWorld)",
+          "published": "2026-12-29T18:54:08.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
           "title": "Whitemon Explains How to Break into the Dota 2 Pro Scene",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sTGxVSnZpWkQ5cHVpYzdObnUzTnhrMUo2Wi1LMkNnWnFoMlE4bV9PVC1ETTJNN3NEYzZLcm1aODBYaXQzTmtlaGc4RTdPQlltVWRGQ3hBUUVTTm5XYmhORTZDY2p5Q3gtME9GVkRyMzNRQQ?oc=5",
           "source": "Google News: Dota (Hawk Live)",
@@ -182,15 +200,6 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUGJUazQ0MDhWNDNwMU9VOHFaN3MwaHFBYjhVdlpocTlILWFOLWwtYmlRNXFrdEpLSlI3S0xNb2NzbFNWWEViNmtvX19keWRtblFXdGpsb2hjaGdEMnhkd28wQW5ZRWVJT2VtLXIzRFlrVWpqV0VkZ3R2dktuc0xrT3FjbGpIT0MzZUsxNDVRenloLUZkcFFCX0Z3eWVaalJySVBn?oc=5",
           "source": "Google News: Dota (CoinSpot.io)",
           "published": "2026-12-29T04:48:51.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Dota 2: potn9ki vs Eclipse (BO3) - Esports Pro Circuit Decider stage A",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMVRzUjBWNG13SE9zS2ZDYV95dDZnZUpsNFVNM3l6QjlpUTdDQmIxTzVJb2dncFl2QWgta2daRmxfYWVVUzVGejVfd0JNeUJlNHFVYUlnd2JVWE1LelZTdW9Ed1lfOHktck54cUtWSHFyMzhyeXBNSnQ5djdiX041MDJBNEVLR3kxTVNraE9ZbVdUcjV0ekFSRmJpYTFHU3h6?oc=5",
-          "source": "Google News: Dota (Decrypt)",
-          "published": "2026-12-29T01:39:56.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -213,13 +222,29 @@
           ]
         }
       ]
+    },
+    {
+      "scene": "Brood War",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "SOOP, Google Play to Co-Invest in StarCraft Team League",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rY19vRFJwcmYwUkJTWFZNd0VHbWpvNGN4Ym5LdVB6OWdTQVZPVzRqNkIxTUtqcEladE1lREtPNDltZDNsVWMybHNrWEtrWWUtanFfVDIybjA4RHhORTVVcUU0SURRa0U?oc=5",
+          "source": "Google News: Brood War (THE ELEC, Korea Electronics Industry Media)",
+          "published": "2026-12-29T23:21:12.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "soop"
+          ]
+        }
+      ]
     }
   ],
   "quiet": [
     "Melee",
     "AoE2",
     "Classic Tetris",
-    "Brood War",
     "Trackmania",
     "Warcraft III",
     "Street Fighter",

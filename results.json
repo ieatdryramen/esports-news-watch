@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2026-12-29T20:47:15.301Z",
+  "generatedAt": "2026-12-30T01:42:37.102Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1778892",
+      "scene": "streetfighter",
+      "game": "Street Fighter 6",
+      "tournament": "MA: SF6 NA #174 (Crossplay) - THE PERFECT YEAR! 2026 FINALE!",
+      "event": "MA: SF6 NA #174 (Crossplay) - THE PERFECT YEAR! 2026 FINALE!",
+      "entrants": 148,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-29T01:00:00.000Z",
+      "endAt": "2026-12-30T01:00:00.000Z",
+      "url": "https://www.start.gg/tournament/ma-sf6-na-174-crossplay-the-perfect-year-2026-finale/event/ma-sf6-na-174-crossplay-the-perfect-year-2026-finale",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "NoahTheProdigy"
+        },
+        {
+          "placement": 2,
+          "name": "Azan"
+        },
+        {
+          "placement": 3,
+          "name": "SpaceBoy"
+        },
+        {
+          "placement": 4,
+          "name": "4TW | ChrisCCH"
+        },
+        {
+          "placement": 5,
+          "name": "FightRise | Lazyboredom"
+        },
+        {
+          "placement": 5,
+          "name": "Shine"
+        },
+        {
+          "placement": 7,
+          "name": "Elryonsof"
+        },
+        {
+          "placement": 7,
+          "name": "Jueks"
+        }
+      ]
+    },
     {
       "eventId": "1777544",
       "scene": "legacyfgc",
@@ -48,83 +95,10 @@
           "name": "iDom"
         }
       ]
-    },
-    {
-      "eventId": "1778873",
-      "scene": "legacyfgc",
-      "game": "The King of Fighters XV",
-      "tournament": "TORNEO DE LA HONESTIDAD 7",
-      "event": "The King of Fighters XV",
-      "entrants": 107,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-27T00:00:00.000Z",
-      "endAt": "2026-12-28T05:00:00.000Z",
-      "url": "https://www.start.gg/tournament/torneo-de-la-honestidad-7/event/the-king-of-fighters-xv",
-      "top8": [
-        {
-          "placement": 1,
-          "name": "LGD | Lokof"
-        },
-        {
-          "placement": 2,
-          "name": "UF | Dark_King"
-        },
-        {
-          "placement": 3,
-          "name": "[CDM-TCL]- | RINO"
-        },
-        {
-          "placement": 4,
-          "name": "Rico Taco-Levoyero"
-        },
-        {
-          "placement": 5,
-          "name": "LOA | LadyDaimon"
-        },
-        {
-          "placement": 5,
-          "name": "Luis Cha"
-        },
-        {
-          "placement": 7,
-          "name": "TxC | Thrashboy"
-        },
-        {
-          "placement": 7,
-          "name": "TMG | Sombra"
-        }
-      ]
     }
   ],
   "live": [],
   "upcoming": [
-    {
-      "eventId": "1777987",
-      "scene": "legacyfgc",
-      "game": "Virtua Fighter 5",
-      "tournament": "BREAKOUT Series: Virtua Fighter 5 R.E.V.O | Prelude",
-      "event": "Virtua Fighter 5 R.E.V.O World Stage | Prelude",
-      "entrants": 32,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-30T01:00:00.000Z",
-      "endAt": "2026-12-30T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/breakout-series-virtua-fighter-5-r-e-v-o-prelude/event/virtua-fighter-5-r-e-v-o-world-stage-prelude"
-    },
-    {
-      "eventId": "1777550",
-      "scene": "tekken",
-      "game": "Tekken 8",
-      "tournament": "TNS TEKKEN 8 #148",
-      "event": "Tekken 8",
-      "entrants": 71,
-      "online": true,
-      "major": false,
-      "startAt": "2026-12-30T01:00:00.000Z",
-      "endAt": "2026-12-30T04:59:00.000Z",
-      "url": "https://www.start.gg/tournament/tns-tekken-8-148/event/tekken-8"
-    },
     {
       "eventId": "1578567",
       "scene": "melee",
@@ -157,7 +131,7 @@
       "game": "Tekken 8",
       "tournament": "HEATWAVE Tournament #5",
       "event": "Heatwave Tournament",
-      "entrants": 73,
+      "entrants": 74,
       "online": true,
       "major": false,
       "startAt": "2027-01-03T13:00:00.000Z",
