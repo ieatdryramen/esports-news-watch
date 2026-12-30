@@ -1,58 +1,67 @@
 {
-  "generatedAt": "2026-12-30T08:42:30.758Z",
+  "generatedAt": "2026-12-30T16:37:45.447Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 14,
+      "storyCount": 15,
       "stories": [
         {
-          "title": "Spirit, Aurora and The MongolZ decline PGL Łódź 2027 invites as BIG takes the last direct place",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZlR4MTBSZm5paG9PV2VpWVYwUU91YUFRT2JEd3F4NkpZU1FodHRYLWpQV2pCMThqVUp1WjR2Q1AyUzB0SjJIaW5qUTQwM2lpZW9BOGV2WDh0REVBajhrX2ZUWURMT2JpNWVNd2pDekRJaFJFWnN2TUV4YmVGWnhCV242aExRTVNUaG5MVTRhdG5OaWM1QTI2SGVGaUxMSHRYelVYbzhwX3o2WGFLUXJaYjdBUlFrX0FUT0VPVXdDVUZZU3hRQkQxbw?oc=5",
-          "source": "Google News: CS2 (Esports Insider)",
-          "published": "2026-12-30T07:23:10.000Z",
-          "score": 7,
-          "level": "breaking",
-          "why": [
-            "the last",
-            "spirit",
-            "pgl"
-          ]
-        },
-        {
-          "title": "apEX on ZywOo: “We might expect to have an early retirement”",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02SEpGMGpYdVRYQnVIZVlVTTZRbVVrdHdFZG1UcklSWXpxa2RqZ3F3emQyZGh3dzM5MUF5MWtiUzdJTi13MUVOcHptbHBzRUxuYVY1c2FYR2hObDJxSjl4TjVVdzdjNW8?oc=5",
+          "title": "Dawy leaves Inner Circle with Astralis move close",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wUl9yV0Q2WnZrNDBvT0ZXTHRZZEpER3g0Qk9BMDdha3A0dmRneXlZREh5d3E4ZF9tWXAyT0FmdTVJU1ByRlh1c29qVWtrSFRYV2ppQlB4M2lWbHcxVzBXZmtTQnA?oc=5",
           "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-29T10:35:00.000Z",
-          "score": 7,
-          "level": "breaking",
+          "published": "2026-12-30T11:15:00.000Z",
+          "score": 6,
+          "level": "possible",
           "why": [
-            "retirement",
-            "zywoo"
+            "leaves",
+            "astralis"
           ]
         },
         {
-          "title": "Spirit, Aurora and The MongolZ missing as PGL names 14 teams for Łódź CS2 event",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRXhGeXdubklxdENDV3BjRGxYcHI2d3RyNUtaVlZIWEN4SlVSNnVra1NLSTcyZXRXQVZaeUstenlwY3RpWlZHeWRTRngyczFhZVVNdFhOekg3TkdFS0pxMnpvZzJSc2w4Z28tUEpFWXFlUmplNVNVT3dqN3F4OFplRjgxSndpTFNKaU9ibGJOTGtFWEt1?oc=5",
-          "source": "Google News: CS2 (Esports News UK)",
-          "published": "2026-12-29T10:31:55.000Z",
+          "title": "donk: \"FACEIT is dead\", s1mple tired of lobbies",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EZDRLcVBUTG5FTnRuSkI3RDBGdTdmTXJmYjFacmdwS3REbjR6aWYyblFRNHBhZFQzSjJOeWVYcjBjY3BoSVFxUnc2TUhMQk9VcGZGMjZ0UjEzMnc?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-30T15:30:00.000Z",
           "score": 5,
           "level": null,
           "why": [
-            "spirit",
-            "pgl"
+            "s1mple",
+            "donk"
           ]
         },
         {
-          "title": "Dawy departs Inner Circle",
-          "url": "https://www.hltv.org/news/46327/dawy-departs-inner-circle",
+          "title": "n1ssim returns to paiN as IGL as biguzera takes up AWP",
+          "url": "https://www.hltv.org/news/46331/n1ssim-returns-to-pain-as-igl-as-biguzera-takes-up-awp",
           "source": "HLTV news",
-          "published": "2026-12-29T14:25:00.000Z",
-          "score": 3.5,
+          "published": "2026-12-30T15:00:00.000Z",
+          "score": 4,
           "level": null,
           "why": [
-            "leaves*",
-            "astralis*"
+            "returns",
+            "roster*"
+          ]
+        },
+        {
+          "title": "M80 CEO Confirms CS2 Major Sticker Revenue Drop of 90%",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFg4UktvUFNrYy1fdlptVkRwcUJpaTZ5X3pQQWo4SHhJQ3Q4dWUtOXQ2cnpWU1NSUlZObF9QV1JtVjdzcDZXLS1manlwdkttTG9jYzV3OUhNcXJSUFFYWFVZLWNoNkFxaXF3dVk2czBVU3BqTFltcFpINkNEeEhwOHk1dk5HT1dKcG9odWRwWQ?oc=5",
+          "source": "Google News: CS2 (RG.org)",
+          "published": "2026-12-30T12:03:01.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "cs2 major"
+          ]
+        },
+        {
+          "title": "MIBR's insani fuels speculation about potential move to Navi with cryptic social media post",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWF3SXgzZmIyazFQcFhSWnhBQVZGV3gySmtIQW5XbU10LURSWWZZOUdjQXl4dnZ2MFlEdUNQS0FwYi1wNTlYOWlhRHp6TzZYRkVkeDZpUUJwRTRfQmt1RnZ2cUl6LU1GTlFFaWw0VF9CSXRDMURqSlJtUEp0V1FmSGpwVWdKMU9lWnhWNTJwZzBwUDRvTXlKNDdfTGJGS3FZOGhRWV9FOFVTYkd5VTBxQmVzMVlfWVA4aUtzSThGd01LLWptelpTX2wyVkpDdDdGS1E?oc=5",
+          "source": "Google News: CS2 (Notebookcheck)",
+          "published": "2026-12-30T09:37:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "navi"
           ]
         },
         {
@@ -89,50 +98,37 @@
           ]
         },
         {
-          "title": "Spirit fall to fifth in HLTV's final 2026 ranking",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VQ2dtNVBLMmhUMWhrTFpQQU9najdNTkJGbm9kbjJHR09ES08xMFRXeGJRQm1kREw4QUx4TVJRdi1vLVl2UWdRRUs0ZGpjeXczeW0tdmFMb3ExVW1nNlFONzJ4T1NXcDZv?oc=5",
+          "title": "Top 20 players of 2026: makazze (13)",
+          "url": "https://www.hltv.org/news/46332/top-20-players-of-2026-makazze-13",
+          "source": "HLTV news",
+          "published": "2026-12-30T16:00:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Short news: Week 50",
+          "url": "https://www.hltv.org/news/46325/short-news-week-50",
+          "source": "HLTV news",
+          "published": "2026-12-30T15:08:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "GamerLegion bid REZ farewell",
+          "url": "https://www.hltv.org/news/46330/gamerlegion-bid-rez-farewell",
+          "source": "HLTV news",
+          "published": "2026-12-30T14:33:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "CS2 XP exploit gives red Service Medals in days",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xekhYeWVRY2t5OEhhMnZUU04tRUg3UjNOOERqaTFUZWVEUElhUlRwRnZGZEZ5ZDBWX0ZDMzdBQTRaWF9TSVFsM0xrX1VORjl3WkNZSXhIbm42VlhTakZ0Q2FXTQ?oc=5",
           "source": "Google News: CS2 (Pley.gg)",
-          "published": "2026-12-29T09:18:09.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "spirit"
-          ]
-        },
-        {
-          "title": "Top 20 players of 2026: HeavyGod (14)",
-          "url": "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
-          "source": "HLTV news",
-          "published": "2026-12-29T16:00:00.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "g2*"
-          ]
-        },
-        {
-          "title": "They sorted through 58,000 clips to make 96 episodes. Now this German CS2 show is over",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObE5oNHJmRzEwZjFjQ25LUmlNVXVNdmZUeVowTkZ3UzZEWExMbDVKTHh2MTBfbGVFMTBNOEpSWHJ0OXk1RERUZEJPRnFHOHdtUGIzSFZfMmZ6TzRhVHFTTndUMkg1djY3ODA4dE1MbUtVUVBpQ2lzYVJJVnpkVGlSZVk4Zzc2SWs?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-30T03:28:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Media: Imperial to sign felps and tomate to replace noway and chelo",
-          "url": "https://www.hltv.org/news/46329/media-imperial-to-sign-felps-and-tomate-to-replace-noway-and-chelo",
-          "source": "HLTV news",
-          "published": "2026-12-29T20:45:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Can Indian CS2 Players Compete in Asia Without a Team? We Tested the Ping From 19 Cities",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRTdjUzJEMXZRcHVMWUZPTF9MWDR6cWdkWWdDQVBSU2ROb24xU25HdWY1MUpPbVZPZ3NUTktqUHFPQjRSM2JacnU3eDZ3NEk3Z1BwazN4YmtZVlFleVZWWm5TSXRNdXZiNS1EUXpsaXJiQ1I5dlpNM0FKMExjMjFCeElZcUhyZU5OVW5KVw?oc=5",
-          "source": "Google News: CS2 (TalkEsport)",
-          "published": "2026-12-29T15:17:25.000Z",
+          "published": "2026-12-30T14:00:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -147,7 +143,7 @@
           "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
           "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-29T14:05:51.000Z",
+          "published": "2026-12-30T09:05:35.000Z",
           "score": 4,
           "level": null,
           "why": [
@@ -175,7 +171,7 @@
     },
     {
       "scene": "Dota",
-      "storyCount": 4,
+      "storyCount": 3,
       "stories": [
         {
           "title": "Two Dota 2 pro players received bans for the 322 incident",
@@ -203,12 +199,18 @@
           "score": 1,
           "level": null,
           "why": []
-        },
+        }
+      ]
+    },
+    {
+      "scene": "Street Fighter",
+      "storyCount": 1,
+      "stories": [
         {
-          "title": "Whitemon Explains How to Break into the Dota 2 Pro Scene",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sTGxVSnZpWkQ5cHVpYzdObnUzTnhrMUo2Wi1LMkNnWnFoMlE4bV9PVC1ETTJNN3NEYzZLcm1aODBYaXQzTmtlaGc4RTdPQlltVWRGQ3hBUUVTTm5XYmhORTZDY2p5Q3gtME9GVkRyMzNRQQ?oc=5",
-          "source": "Google News: Dota (Hawk Live)",
-          "published": "2026-12-29T08:59:06.000Z",
+          "title": "Street Fighter's 40th anniversary party will last 607 days",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54TDFVUDZENlNacjhKNDdHdEI1QjRuVlN6VXpnUFdtaTFJZEI3TnhRbmhDWWFPQi1DbDVFbEtodWV4QWM0YnYwMWViY0tfRlppUkdnaFBZVVFsOV96eDlKSUtvTWVsS2xKSFdnY1VBemF6cEN0Qks1bGdyVQ?oc=5",
+          "source": "Google News: Street Fighter (GGRecon)",
+          "published": "2026-12-30T12:13:36.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -222,7 +224,6 @@
     "Classic Tetris",
     "Trackmania",
     "Warcraft III",
-    "Street Fighter",
     "Legacy FGC",
     "CoD",
     "Quake",

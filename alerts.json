@@ -1,6 +1,24 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-30T16:37:41.625Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "Dawy leaves Inner Circle with Astralis move close",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wUl9yV0Q2WnZrNDBvT0ZXTHRZZEpER3g0Qk9BMDdha3A0dmRneXlZREh5d3E4ZF9tWXAyT0FmdTVJU1ByRlh1c29qVWtrSFRYV2ppQlB4M2lWbHcxVzBXZmtTQnA?oc=5",
+      "source": "Google News: CS2 (Pley.gg)",
+      "outlets": [
+        "Pley.gg"
+      ],
+      "score": 6,
+      "why": [
+        "leaves",
+        "astralis"
+      ],
+      "summary": "",
+      "published": "2026-12-30T11:15:00.000Z"
+    },
+    {
       "alertedAt": "2026-12-30T08:42:26.241Z",
       "level": "breaking",
       "scene": "CS2",
@@ -36,25 +54,6 @@
       ],
       "summary": "",
       "published": "2026-12-29T10:35:00.000Z"
-    },
-    {
-      "alertedAt": "2026-12-28T12:58:39.180Z",
-      "level": "breaking",
-      "scene": "Brood War",
-      "title": "StarCraft legend Flash lost to Jaedong again, then told fans his comeback is getting close",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNTgyYUdiYVk5RzBMSXlaN0Jkc0dJZkY0WDF3ZkktWXgzcnVPc3VXMEk0Q3p2WXZwQjA0MUdFbzRyalc0aFBtenF5VGFEYmtYRXRHUU44R3lsZU9QRU1ZRi1XSXROSkV2ekFYd2VidE9fQ2dkOFpneEZWb3hhZXRCLXNEOXQ3NWRveVYzWldzQjlmQVVDUGV0QTd6MFNIMjFRcC1XNg?oc=5",
-      "source": "Google News: Brood War (TalkEsport)",
-      "outlets": [
-        "TalkEsport"
-      ],
-      "score": 8,
-      "why": [
-        "comeback",
-        "flash",
-        "jaedong"
-      ],
-      "summary": "",
-      "published": "2026-12-28T10:38:32.000Z"
     }
   ]
 }
