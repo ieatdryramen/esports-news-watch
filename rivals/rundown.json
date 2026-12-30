@@ -1,40 +1,16 @@
 {
-  "generatedAt": "2026-12-30T01:42:44.436Z",
+  "generatedAt": "2026-12-30T08:42:36.185Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 8,
+      "storyCount": 6,
       "stories": [
         {
-          "title": "Marvel Rivals Ignite 2026: Grand Finals - MR - Schedule and Results",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN0NlUWlibDdSTDJHWnRDa2tuc2lfMkpUbmpGRlFlbEU0UlpDMVFWaU50d2hsSmtLRzJEQVFLMlFBZHRDU2JMUHpSXzlTY0h0ZWZwWjE3am5ONG5scUttclc5SDR1alNOWVdibmE4TGQwX3VmZy1qWFNYQmMzUjJWQjAyaFlIa2dsT0I0?oc=5",
-          "source": "Google News: Rivals esports (Esports Charts)",
-          "published": "2026-12-29T05:48:58.000Z",
-          "score": 6,
-          "level": "possible",
-          "why": [
-            "grand finals",
-            "grand finals"
-          ]
-        },
-        {
-          "title": "MRC Season 11: Doomsday - EMEA PC",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNnBPaTFiS2FtMHZ4dkw0QUxKWjRwVnFuTUJJOEtQdDVlVzdQSWlTMjhlSDRnMTRGbUFjQ1hGT0V6UXB4Z1J6Qk5KZ2RtNk5VTVNmUmZyTUZmQnFaTmJYeTFnRERsTjFtVnoyWWhNbFdZNnZZc1lWY1JHZUktMXFVMmh1VkVDdWc?oc=5",
+          "title": "MRC Season 11: Doomsday - EMEA Console",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTDFLaFFudmRvbzg5ekJzaG9xVU9HLVI0dVpERDVaVEFTNTVQd3FSaHpYY1pJeXdDNXM2c1pRMEtzdURXdWx6S3MzM0FMTUxfemc3TWRlODFxNE1ULUR6WUZ4bVdBYkhHaEt1RVA4T3VBU3kzUUtKbU1iQ01FcHRfcloybUpsOVVNWmkyMVVB?oc=5",
           "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
-          "published": "2026-12-29T22:54:00.000Z",
-          "score": 4,
-          "level": null,
-          "why": [
-            "season",
-            "mrc"
-          ]
-        },
-        {
-          "title": "MRC Season 10: Butcher's Blasphemy - Pacific Console",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3FSRTRvNEhzT2p3cDNwdFZUR3VSc0hQVEJoOFdPMzJPVmhGUzRkQmJlWE9xQmM5cDRMaHdZclhjeGgyQXdxVzk4N2NqNFlicnFLckZKa1FWLTJpSkxoeF9pd3FoYU12enIyR0cxU09YZjV3UWoxWEFab05WUVZNU1B5eFRia056WEk3TGo5ZlJqdw?oc=5",
-          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
-          "published": "2026-12-29T05:24:07.000Z",
+          "published": "2026-12-30T01:14:16.000Z",
           "score": 4,
           "level": null,
           "why": [
@@ -81,13 +57,15 @@
           "why": []
         },
         {
-          "title": "Marvel Rivals’ UK Publisher Made $402 Million From Game Sales in 2025, and $182 Million Went on Royalties",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmdfZXhTdUkxYW5nbnkyanhJRXJvWjlYck5DZUtXUW01VlhOOGRYeFRlYjhRS0lWcURXXzUxUzNTTG9FVDV1YnYzUmxqNzUtMXpoeHltUjB2a29BSUl5b2JCTFJ1NkNldUZnWEFZa0ptUDNXUTBGdVYxY3hELTJSaEdCQkN3c25mVEU5Rjc0bE9VZTJlcmc?oc=5",
-          "source": "Google News: Rivals esports (TalkEsport)",
-          "published": "2026-12-29T06:40:54.000Z",
-          "score": 1,
+          "title": "Marvel Rivals Iron Fist Panda Skin Arrives December 31",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY21VNUJUeG15dDVYemhkTTRJRDF2YnFKVEF6d19zUzA0YjFNM2wzcF90eFN0OGZZZnBrZ3VUQm9jNlR3NWRXTlNOZHhfVzMtX2lIZmNEVkpEdU8tNkJjMlo0V3ZOaHZoMUpTU0lWWVBKSUxOODloU0hJeFRuS3pwTXZNTQ?oc=5",
+          "source": "Google News: Rivals patches (Happy Gamer)",
+          "published": "2026-12-30T02:55:56.000Z",
+          "score": 0,
           "level": null,
-          "why": []
+          "why": [
+            "-skin"
+          ]
         }
       ]
     }
