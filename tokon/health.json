@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:35:43.524Z",
+  "generatedAt": "2026-12-31T18:10:22.587Z",
   "sources": [
     {
       "name": "Steam: Marvel Tokon (official news + patch notes)",
@@ -14,7 +14,7 @@
       "ok": true,
       "skipped": false,
       "items": 50,
-      "newest": "2026-12-31T09:58:59.000Z",
+      "newest": "2026-12-31T15:14:56.000Z",
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "skipped": false,
       "items": 15,
-      "newest": "2026-12-29T10:12:00.000Z",
+      "newest": "2026-12-31T12:35:00.000Z",
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-31T10:00:00.000Z",
+      "newest": "2026-12-31T18:00:00.000Z",
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-31T01:00:00.000Z",
+      "newest": "2026-12-31T23:05:00.000Z",
       "error": null
     },
     {
@@ -62,23 +62,23 @@
       "ok": true,
       "skipped": false,
       "items": 25,
-      "newest": "2026-12-31T00:00:00.000Z",
+      "newest": "2026-12-31T16:00:00.000Z",
       "error": null
     },
     {
       "name": "Google News: Tokon",
       "ok": true,
       "skipped": false,
-      "items": 5,
-      "newest": "2026-12-31T07:50:10.000Z",
+      "items": 4,
+      "newest": "2026-12-31T14:04:48.000Z",
       "error": null
     },
     {
       "name": "Google News: Tokon competitive",
       "ok": true,
       "skipped": false,
-      "items": 0,
-      "newest": null,
+      "items": 1,
+      "newest": "2026-12-31T14:04:48.000Z",
       "error": null
     },
     {
@@ -86,15 +86,15 @@
       "ok": true,
       "skipped": false,
       "items": 1,
-      "newest": "2026-12-30T14:00:00.000Z",
+      "newest": "2026-12-31T14:04:48.000Z",
       "error": null
     },
     {
       "name": "Google News: EventHubs/Dot/Dashfight",
       "ok": true,
       "skipped": false,
-      "items": 0,
-      "newest": null,
+      "items": 1,
+      "newest": "2026-12-31T14:04:48.000Z",
       "error": null
     },
     {

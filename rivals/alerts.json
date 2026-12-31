@@ -1,6 +1,44 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-31T18:10:22.039Z",
+      "level": "possible",
+      "scene": "Marvel Rivals",
+      "title": "Marvel Rivals Releases December 31st Update With Patch Notes",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2VFamxPU2M4Z2xyYVctbk5KMTZ2Qk5hcG5ZLUFsc3EzQ0dRTnBLeldWUmlOWDJlZVFXVmlidV9EblEzVkRKOEZDcEVhUFJpblY4cDVHYkpCWENZQXdncVY3bFQ3Nkd5SnRlWHk1ejg1dVhkWEZaVUp0MGZDWjJpckNnbWE0dw?oc=5",
+      "source": "Google News: Rivals patches (ComicBook.com)",
+      "outlets": [
+        "ComicBook.com",
+        "UpdateCrazy"
+      ],
+      "score": 5,
+      "why": [
+        "update",
+        "patch notes"
+      ],
+      "summary": "",
+      "published": "2026-12-31T16:00:54.000Z"
+    },
+    {
+      "alertedAt": "2026-12-31T18:10:22.039Z",
+      "level": "possible",
+      "scene": "Marvel Rivals",
+      "title": "Marvel Rivals Update 1.91 and Version 1.000.126 Patch Notes – December 30, 2027",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VR2VCVzNJdnpxOXctU0JoMzhYOUV5VDdYS2pwRHBwVXFmaGNMWEhCRVlndkx2TnlEYTZaWXBldWVCdHg2bWw2djBKMkNtajZuVXQ0YnI2S3RrekJkRjA5Um5WVU04NnZQSTRLM1ZPdGdhTXc2YXc?oc=5",
+      "source": "Google News: Rivals patches (UpdateCrazy)",
+      "outlets": [
+        "ComicBook.com",
+        "UpdateCrazy"
+      ],
+      "score": 5,
+      "why": [
+        "update",
+        "patch notes"
+      ],
+      "summary": "",
+      "published": "2026-12-31T14:54:41.000Z"
+    },
+    {
       "alertedAt": "2026-12-31T10:35:42.392Z",
       "level": "possible",
       "scene": "Marvel Rivals",
