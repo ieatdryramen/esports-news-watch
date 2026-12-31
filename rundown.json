@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-30T22:30:01.077Z",
+  "generatedAt": "2026-12-31T02:59:39.688Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 5,
+      "storyCount": 13,
       "stories": [
+        {
+          "title": "Dawy leaves Inner Circle with Astralis move close",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wUl9yV0Q2WnZrNDBvT0ZXTHRZZEpER3g0Qk9BMDdha3A0dmRneXlZREh5d3E4ZF9tWXAyT0FmdTVJU1ByRlh1c29qVWtrSFRYV2ppQlB4M2lWbHcxVzBXZmtTQnA?oc=5",
+          "source": "Google News: CS2 (Pley.gg)",
+          "published": "2026-12-30T11:15:00.000Z",
+          "score": 6,
+          "level": "possible",
+          "why": [
+            "leaves",
+            "astralis"
+          ]
+        },
         {
           "title": "B8 bench alex666",
           "url": "https://www.hltv.org/news/46333/b8-bench-alex666",
@@ -31,10 +43,61 @@
           ]
         },
         {
+          "title": "DKR Esports CS2 Team | DKR Esports Matches, Roster, & Statistics",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QUG02QlFFT01NNHFidHdZcTJPbWs1VmtFVWJjdWR1SVZjalRrbTdnUUFKUkF2WkJkMHlxa3pYVHBjc2RRaTFtS0ZnWkFXTzJRRG16U3BCaUREcjJldFVR?oc=5",
+          "source": "Google News: CS2 (GosuGamers)",
+          "published": "2026-12-30T18:24:32.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "roster"
+          ]
+        },
+        {
+          "title": "M80 CEO Confirms CS2 Major Sticker Revenue Drop of 90%",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFg4UktvUFNrYy1fdlptVkRwcUJpaTZ5X3pQQWo4SHhJQ3Q4dWUtOXQ2cnpWU1NSUlZObF9QV1JtVjdzcDZXLS1manlwdkttTG9jYzV3OUhNcXJSUFFYWFVZLWNoNkFxaXF3dVk2czBVU3BqTFltcFpINkNEeEhwOHk1dk5HT1dKcG9odWRwWQ?oc=5",
+          "source": "Google News: CS2 (RG.org)",
+          "published": "2026-12-30T12:03:01.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "cs2 major"
+          ]
+        },
+        {
+          "title": "MIBR's insani fuels speculation about potential move to Navi with cryptic social media post",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWF3SXgzZmIyazFQcFhSWnhBQVZGV3gySmtIQW5XbU10LURSWWZZOUdjQXl4dnZ2MFlEdUNQS0FwYi1wNTlYOWlhRHp6TzZYRkVkeDZpUUJwRTRfQmt1RnZ2cUl6LU1GTlFFaWw0VF9CSXRDMURqSlJtUEp0V1FmSGpwVWdKMU9lWnhWNTJwZzBwUDRvTXlKNDdfTGJGS3FZOGhRWV9FOFVTYkd5VTBxQmVzMVlfWVA4aUtzSThGd01LLWptelpTX2wyVkpDdDdGS1E?oc=5",
+          "source": "Google News: CS2 (Notebookcheck)",
+          "published": "2026-12-30T09:37:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "navi"
+          ]
+        },
+        {
           "title": "Short news: Week 50",
           "url": "https://www.hltv.org/news/46325/short-news-week-50",
           "source": "HLTV news",
           "published": "2026-12-30T22:17:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Top Esports Earners of 2026: CS2, Dota 2, LoL & Valorant",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamxYY3ZPUTVBQ3pjOUJEM29hZGRNSE9tZ1lsSUFDOFJQR3JzV2N4NUZRLVNHZlNDQXROSlNhWUxOZUwwYTdlUDFhYlNIelNCYmpRMEtvNTJqcVBKN1hSdm1UTzliSzktek5CTG4wVUk0SGI2VjdveXpoSEdSWjI1NkRRZWpqbXQtMnNqRFdCRDRhLWk5?oc=5",
+          "source": "Google News: CS2 (EGamersWorld)",
+          "published": "2026-12-30T18:47:22.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "CS2 XP Exploit Reportedly Gets Red Service Medals in Days",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUk1Vc1pFZm5MVlVuVWFBXzByT2thclpidm52SEQ4YUhmZWRuMzZNU3hzbkZIdHNHREI0VTJDbXNsR1ZBSHpGaDJaeWYzMVF2S09lS2pCU21oNFFxMU1ZSGpsSnF0REgzc1RjbXFpMi1xSUpablZVWkh4b2c4QzFnT3REZ0VUN0owOTdCd2pzNldMTnlZUENZS1ln?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2026-12-30T17:42:53.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -56,6 +119,93 @@
           "score": 1,
           "level": null,
           "why": []
+        },
+        {
+          "title": "CS2 Prize Money 2026: $34.4M Total and Richest Events",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXdES2ttMFkwZUNCelBkVF85dVpscDUwazdpYTVGYnNEZm9ad0lSNFU1eHZkMk81ZERoUXpabkVPQzdybmMzclRicjNJaUdMT0kxS2pUeXkwektGN01KXzVRY2hMQUxXM3NOQ21UZjFNekV2ZlZ1WkdCZkE4cGxETmdaZHdPMnBxOV9tb3VNb3k4Ym9Wcmc?oc=5",
+          "source": "Google News: CS2 (EGamersWorld)",
+          "published": "2026-12-30T13:38:23.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
+    },
+    {
+      "scene": "Tekken",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
+          "source": "Google News: Tekken (TechJuice)",
+          "published": "2026-12-30T09:05:35.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "wins"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Dota",
+      "storyCount": 3,
+      "stories": [
+        {
+          "title": "Top Esports Earners of 2026: CS2, Dota 2, LoL & Valorant",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamxYY3ZPUTVBQ3pjOUJEM29hZGRNSE9tZ1lsSUFDOFJQR3JzV2N4NUZRLVNHZlNDQXROSlNhWUxOZUwwYTdlUDFhYlNIelNCYmpRMEtvNTJqcVBKN1hSdm1UTzliSzktek5CTG4wVUk0SGI2VjdveXpoSEdSWjI1NkRRZWpqbXQtMnNqRFdCRDRhLWk5?oc=5",
+          "source": "Google News: Dota (EGamersWorld)",
+          "published": "2026-12-30T18:47:22.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Two Dota 2 pro players received bans for the 322 incident",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FMTliN0MtYTdJX3R0aGFDUDJnT0Q2djBweWZRVmZzNWY3NEdzS1FpY3lRUGR2MFk1TlhWN3RBR0JQTDFSdjB6M29QUG9TS2k0d09JaGNLSWk4Rl9XTEYyNU4yX0VfSEVKSXJnaXhtdzkwQmZIaWRhZTZlQ2p5dw?oc=5",
+          "source": "Google News: Dota (Hawk Live)",
+          "published": "2026-12-30T08:33:06.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aaTg4TlRheVFtTkFCS091N0pqQVlBUUx3NkhPVEYtbHdLcjFRcDQxY09BWUczazUxX2lyMGgtV2w3NGE3SENkR3FXYllpeWQxUUNINko2RUVXNGxvaUYyWXl1MlpjV05JV2RwUg?oc=5",
+          "source": "Google News: Dota (Esports Charts)",
+          "published": "2026-12-30T04:45:55.000Z",
+          "score": 0,
+          "level": null,
+          "why": [
+            "prize pool",
+            "dreamleague",
+            "-viewership, overview"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Street Fighter",
+      "storyCount": 2,
+      "stories": [
+        {
+          "title": "Capcom Cup 13 Reveals All 48 Players Ahead of January 5 Ticket Deadline",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pNUtIbV9PNGFGcWNpSnBwcDktR29sWUh6d1BwN29DY28yZlFmRFFodDlzV2Nzd3E5cnpWMHd3M3hwYWJhaUtWOWJzdHdndm00d3RLcjl0VU9WdmdvbEVnWXgzYkR5dV8waHJUOWRvMWxQLUg4WnAzQUE5MkRDdUk?oc=5",
+          "source": "Google News: Street Fighter (Happy Gamer)",
+          "published": "2026-12-30T19:32:05.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Street Fighter's 40th anniversary party will last 607 days",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54TDFVUDZENlNacjhKNDdHdEI1QjRuVlN6VXpnUFdtaTFJZEI3TnhRbmhDWWFPQi1DbDVFbEtodWV4QWM0YnYwMWViY0tfRlppUkdnaFBZVVFsOV96eDlKSUtvTWVsS2xKSFdnY1VBemF6cEN0Qks1bGdyVQ?oc=5",
+          "source": "Google News: Street Fighter (GGRecon)",
+          "published": "2026-12-30T12:13:36.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     }
@@ -63,13 +213,10 @@
   "quiet": [
     "Melee",
     "AoE2",
-    "Dota",
     "Classic Tetris",
     "Brood War",
     "Trackmania",
     "Warcraft III",
-    "Street Fighter",
-    "Tekken",
     "Legacy FGC",
     "CoD",
     "Quake",
