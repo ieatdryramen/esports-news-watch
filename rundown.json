@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T18:10:19.162Z",
+  "generatedAt": "2026-12-31T23:38:51.310Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 11,
+      "storyCount": 7,
       "stories": [
         {
           "title": "dexter announces retirement",
@@ -16,29 +16,6 @@
           "why": [
             "retirement",
             "announces"
-          ]
-        },
-        {
-          "title": "B8 bench alex666",
-          "url": "https://www.hltv.org/news/46333/b8-bench-alex666",
-          "source": "HLTV news",
-          "published": "2026-12-30T19:47:00.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "bench",
-            "roster*"
-          ]
-        },
-        {
-          "title": "DKR Esports CS2 Team | DKR Esports Matches, Roster, & Statistics",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QUG02QlFFT01NNHFidHdZcTJPbWs1VmtFVWJjdWR1SVZjalRrbTdnUUFKUkF2WkJkMHlxa3pYVHBjc2RRaTFtS0ZnWkFXTzJRRG16U3BCaUREcjJldFVR?oc=5",
-          "source": "Google News: CS2 (GosuGamers)",
-          "published": "2026-12-30T18:24:32.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "roster"
           ]
         },
         {
@@ -94,36 +71,18 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "YeRekK CS2 Player Stats, Matches, News & Teams",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0TDc0X0RObU00M0hRSVd3Qkt5ZnRXVXloWVFReUpNdlAyUXgwMzIza1FOX2t4LTdLY0NkekhJTW5zaFdnaWg0WlR6VHByZ2N4UHpuVDhJMzlDV092YW1ITmd5azJSZElxX0c2cV91WQ?oc=5",
-          "source": "Google News: CS2 (GosuGamers)",
-          "published": "2026-12-30T20:45:25.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Top Esports Earners of 2026: CS2, Dota 2, LoL & Valorant",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamxYY3ZPUTVBQ3pjOUJEM29hZGRNSE9tZ1lsSUFDOFJQR3JzV2N4NUZRLVNHZlNDQXROSlNhWUxOZUwwYTdlUDFhYlNIelNCYmpRMEtvNTJqcVBKN1hSdm1UTzliSzktek5CTG4wVUk0SGI2VjdveXpoSEdSWjI1NkRRZWpqbXQtMnNqRFdCRDRhLWk5?oc=5",
-          "source": "Google News: CS2 (EGamersWorld)",
-          "published": "2026-12-30T18:47:22.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
     {
       "scene": "Dota",
-      "storyCount": 4,
+      "storyCount": 3,
       "stories": [
         {
           "title": "ESIC Bans Dota 2 Players dream and ICQ Over Match-Fixing",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONXRxVTRRQzFYaTE5Z3ZGeUF1TUFwdVEyZk5TemcteHRfODlvNS1EU3RWYXViWGdjeUNzU0lWX1J6U3JEU2E3QkZCaG9jaU9XT1ZBcnFyaEZSOTdVbmtmWnhzTnNOZENRYUpGbGpWZXNZWGFUTmNLWDlJejRjblZZOHp3Nzh1RzVvLWNRTFExRkxaQQ?oc=5",
           "source": "Google News: Dota (RG.org)",
-          "published": "2026-12-31T17:37:30.000Z",
+          "published": "2026-12-31T17:37:56.000Z",
           "score": 6,
           "level": "possible",
           "why": [
@@ -149,15 +108,6 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "Top Esports Earners of 2026: CS2, Dota 2, LoL & Valorant",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamxYY3ZPUTVBQ3pjOUJEM29hZGRNSE9tZ1lsSUFDOFJQR3JzV2N4NUZRLVNHZlNDQXROSlNhWUxOZUwwYTdlUDFhYlNIelNCYmpRMEtvNTJqcVBKN1hSdm1UTzliSzktek5CTG4wVUk0SGI2VjdveXpoSEdSWjI1NkRRZWpqbXQtMnNqRFdCRDRhLWk5?oc=5",
-          "source": "Google News: Dota (EGamersWorld)",
-          "published": "2026-12-30T18:47:22.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
@@ -177,21 +127,6 @@
           ]
         }
       ]
-    },
-    {
-      "scene": "Street Fighter",
-      "storyCount": 1,
-      "stories": [
-        {
-          "title": "Capcom Cup 13 Reveals All 48 Players Ahead of January 5 Ticket Deadline",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pNUtIbV9PNGFGcWNpSnBwcDktR29sWUh6d1BwN29DY28yZlFmRFFodDlzV2Nzd3E5cnpWMHd3M3hwYWJhaUtWOWJzdHdndm00d3RLcjl0VU9WdmdvbEVnWXgzYkR5dV8waHJUOWRvMWxQLUg4WnAzQUE5MkRDdUk?oc=5",
-          "source": "Google News: Street Fighter (Happy Gamer)",
-          "published": "2026-12-30T19:32:05.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        }
-      ]
     }
   ],
   "quiet": [
@@ -201,6 +136,7 @@
     "Brood War",
     "Trackmania",
     "Warcraft III",
+    "Street Fighter",
     "Legacy FGC",
     "CoD",
     "Quake",
