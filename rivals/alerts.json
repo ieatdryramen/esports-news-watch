@@ -1,3 +1,22 @@
 {
-  "alerts": []
+  "alerts": [
+    {
+      "alertedAt": "2026-12-31T10:35:42.392Z",
+      "level": "possible",
+      "scene": "Marvel Rivals",
+      "title": "Marvel Rivals Version 20261231 Patch Notes",
+      "url": "https://store.steampowered.com/news/app/2767030/view/204514440888979069",
+      "source": "Steam: Marvel Rivals (official news + patch notes)",
+      "outlets": [
+        "Steam: Marvel Rivals (official news + patch notes)"
+      ],
+      "score": 5,
+      "why": [
+        "returns*",
+        "patch notes"
+      ],
+      "summary": "Greetings, Rivals! We're thrilled to announce the upcoming patch drops on December 31st, 2026, at 09 : 00 : 00 (UTC)! No server downtime; just patch and play! Here's what's coming your way: All-New Content New In Store - Peni Parker - Matsuri Mech Bundle - Iron Fist - Paws of Iron Bundle Availability: January 1st, 2027, 02 : 00 : 00 to January 29th, 2027, 02 : 00 : 00 (UTC) - Phoenix - Black Queen Bundle - Phoenix - Black Queen Emoji Bundle - Jeff the Land Shark - New Incognito Dolphin Chroma Incognito Blue Available From: January 1st, 2027, at 02 : 00 : 00 (UTC) Anniversary · Festive Throwback Extended! The New Year festivities aren't slowing down! To give more Rivals plenty of time to join the fun and snag their favorite classic items during the holidays, the Festive Throwback returning events and limited-time store items have been extended! Event Period: December 4th, 2026, 02 : 00 : 00 to January 15th, 2027, 02 : 00 : 00 (UTC) Times Square New Year's Ball Drop Ceremony As the final chimes of the year draw near, the Times Square New Year's Ball Drop ceremony returns right on schedule! We invite all heroes to gather once again in Times Square to ring in the new year amid dazzling fireworks and a grand countdown. Wishing everyone a Happy 2027! Ceremony Period: December 31st, 2026, 20 : 00 to January 1st, 2027, 01 : 00 EST (New York Local Time) Title Reward: Enter Times Square between January 1st, 2027, 00 : 00 and January 3rd, 2027, 00 : 00 EST to claim the New Year 2027 Tit",
+      "published": "2026-12-31T06:09:00.000Z"
+    }
+  ]
 }

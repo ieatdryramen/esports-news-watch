@@ -1,11 +1,47 @@
 {
-  "generatedAt": "2026-12-31T02:59:44.471Z",
+  "generatedAt": "2026-12-31T10:35:42.630Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 3,
+      "storyCount": 12,
       "stories": [
+        {
+          "title": "Marvel Rivals Ignite 2026: Grand Finals - MR - Schedule and Results",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN0NlUWlibDdSTDJHWnRDa2tuc2lfMkpUbmpGRlFlbEU0UlpDMVFWaU50d2hsSmtLRzJEQVFLMlFBZHRDU2JMUHpSXzlTY0h0ZWZwWjE3am5ONG5scUttclc5SDR1alNOWVdibmE4TGQwX3VmZy1qWFNYQmMzUjJWQjAyaFlIa2dsT0I0?oc=5",
+          "source": "Google News: Rivals esports (Esports Charts)",
+          "published": "2026-12-31T06:00:55.000Z",
+          "score": 6,
+          "level": "possible",
+          "why": [
+            "grand finals",
+            "grand finals"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Version 20261231 Patch Notes",
+          "url": "https://store.steampowered.com/news/app/2767030/view/204514440888979069",
+          "source": "Steam: Marvel Rivals (official news + patch notes)",
+          "published": "2026-12-31T06:09:00.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "returns*",
+            "patch notes"
+          ]
+        },
+        {
+          "title": "Marvel Rivals patch notes: December 31, 2026",
+          "url": "https://esports.gg/news/marvel-rivals/marvel-rivals-patch-notes-december-31-2026/",
+          "source": "esports.gg",
+          "published": "2026-12-31T03:48:24.000Z",
+          "score": 4.5,
+          "level": null,
+          "why": [
+            "update*",
+            "patch notes"
+          ]
+        },
         {
           "title": "Marvel Rivals December 31 Patch Notes: Times Square New Year Event, Festive Throwback, and More",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBza2s5UUlrUmw4Z0Znejlmcnhra3JZSF9FMnc0RGZUUVRwRFM1MXhUdnJDWXNvMkFidlhNaFAydTNXbTRRaGlFb1VLRWhMdC12NHhpaWpPZS1qX0hUem9yanQ0T0s5Y19h0gFuQVVfeXFMUEpqRThGbDhHQTdXQkhZN1oydEZOcEJ1TjhZS2lza1JJa0oxamFuM1NiYXhLS0ZEZkp4YkRsT2w0LUhXczFXYTNBNkY2Q1FodElXUTN5SDFYSGtidFMtanNUVHFTSUxPRW9GV0puS1E?oc=5",
@@ -15,6 +51,18 @@
           "level": null,
           "why": [
             "patch notes"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Doctor Doom release date confirmed for Season 12",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYVFydERsR3oyZGJRYjZ6TXJxMHhzZ2E0OGxGRkl3c2tfVTRhME9sOTJiSjQ1b3ZlYldOZVpCRE5vVGUxSTdaQnpFMWhYdUlfQzA1cnFZZmJGMVJpTG1qVXVScVpxaXJPS0lfd1Exb3Z4Njh0RVNSMjN2UGRDTGJqd3BTTQ?oc=5",
+          "source": "Google News: Rivals esports (Esports.gg)",
+          "published": "2026-12-31T05:42:46.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "confirmed",
+            "season"
           ]
         },
         {
@@ -39,6 +87,55 @@
             "patch notes",
             "-skin"
           ]
+        },
+        {
+          "title": "NetEase releases Marvel Rivals update 20261231 on December 31",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU1gwYlJZVlVwWjMyVTZsaXEyRTEtZ1NRZGJwblF0blJYRjR2RFVGdHp2ZkNsc2swT3U4QjBzUnVpYnVOSTJmRk12enEzWDFXekRHZkxzX3RadHhTLVBsZ2VXY0ZJMW9Bbmp0QVVNNjlPTzBPSG5KMzhwc05POW42RXFSVEZzS3lUT3VSRFdpMENPcDhtNXplb3JyNjBCay1rcWc?oc=5",
+          "source": "Google News: Rivals patches (Mix Vale)",
+          "published": "2026-12-31T10:25:02.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "update"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Launches New Year Update With Phoenix Skins",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wV3d3dUdqTkdVMHVrdWRQVVhJbFRhZlkxZlRpa0x2eXBBNk9LNmV2bS1lZkN2MHBXZUd3aFh3YXRfRmU2V0M2Z2M0Q09wNTFMWmtkZHB1eW4wc2xZRkgtQ21R?oc=5",
+          "source": "Google News: Rivals esports (cwibc.co.id)",
+          "published": "2026-12-31T10:13:21.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "update"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Adds New Year Event as Colorado Names All State Teams",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xWXV2TldLZUV1S3ZTUkxLS19hRlJFYTdMY1BGX1BPSWZYRDNoOG5tdjd2S19vZ2V5UFlDaXJQRHBsRTZFYUdQNGdjaE94dnZEUmdVYXJSM3BEaV9PQktpeUFjNVM2Yy1UYkJQeml0MEtoR0t6ak1rQmM0dw?oc=5",
+          "source": "Google News: Rivals esports (BeritaJejaring.co.id)",
+          "published": "2026-12-31T10:13:27.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals rolls out Robert Downey Jr. for Doctor Doom’s royal entrance",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16aUZzWVh1SVJlcl8wMlRHQUNvTXNpWGkwWFlfOGlDMTliWG1XbnYtWmliSmM4TGowUWpwd1d1dGRxUnpWVl9vWmhTN25EakRu?oc=5",
+          "source": "Google News: Rivals rosters (Digg)",
+          "published": "2026-12-31T07:55:28.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals ranks explained: All ranks, tiers, and progression details",
+          "url": "https://esports.gg/news/marvel-rivals/marvel-rivals-ranks/",
+          "source": "esports.gg",
+          "published": "2026-12-31T03:04:13.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         }
       ]
     }
