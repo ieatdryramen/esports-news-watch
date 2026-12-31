@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2026-12-31T02:59:36.449Z",
+  "generatedAt": "2026-12-31T10:35:32.622Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1777560",
+      "scene": "streetfighter",
+      "game": "Street Fighter 6",
+      "tournament": "TNS Street Fighter 6 #178",
+      "event": "Street Fighter 6",
+      "entrants": 171,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-31T01:00:00.000Z",
+      "endAt": "2026-12-31T04:59:00.000Z",
+      "url": "https://www.start.gg/tournament/tns-street-fighter-6-178/event/street-fighter-6",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "Punk"
+        },
+        {
+          "placement": 2,
+          "name": "CR | Dual Kevin"
+        },
+        {
+          "placement": 3,
+          "name": "ILLICIT | Uriel Velorio"
+        },
+        {
+          "placement": 4,
+          "name": "Mira"
+        },
+        {
+          "placement": 5,
+          "name": "Shine"
+        },
+        {
+          "placement": 5,
+          "name": "SR NuckleDu"
+        },
+        {
+          "placement": 7,
+          "name": "FightRise | Lazyboredom"
+        },
+        {
+          "placement": 7,
+          "name": "JAK"
+        }
+      ]
+    },
     {
       "eventId": "1777987",
       "scene": "legacyfgc",
@@ -191,7 +238,21 @@
       ]
     }
   ],
-  "live": [],
+  "live": [
+    {
+      "eventId": "1779803",
+      "scene": "legacyfgc",
+      "game": "Guilty Gear -Strive-",
+      "tournament": "ParagOnline Guilty Gear Strive 114",
+      "event": "Guilty Gear Strive (Crossplay)",
+      "entrants": 76,
+      "online": true,
+      "major": false,
+      "startAt": "2026-12-31T00:00:00.000Z",
+      "endAt": "2026-12-31T04:00:00.000Z",
+      "url": "https://www.start.gg/tournament/paragonline-guilty-gear-strive-114/event/guilty-gear-strive-crossplay"
+    }
+  ],
   "upcoming": [
     {
       "eventId": "1578567",

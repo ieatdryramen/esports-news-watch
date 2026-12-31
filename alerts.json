@@ -1,6 +1,23 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-31T10:35:32.622Z",
+      "level": "possible",
+      "scene": "Dota",
+      "title": "Kyrgyzstani Dota 2 players disqualified for match-fixing » News of Kyrgyzstan, Bishkek and Osh - latest events today",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQXFPN0YzcWhVc0JNYVdKUnlNUGVRZFl0aFk0LXlidzFvLWR6Y0VOR0NCazZSNkhueGtVUW4zYzZIMlo1VEplRUUyWm5ZVmtqUENxNG9WUUFYMjZMdEZNZ3NybG92Vzc3UnhtejNCVFNzN0lvdmZaSy1BUmFXVDhpZjJhTFVmTkx0SklGeTNyTUppUnZPTGV0V25oME1yWDdqM25TUUlaeDNCcWhpWWVPNER2QTVxbkpVVGc?oc=5",
+      "source": "Google News: Dota (open.kg)",
+      "outlets": [
+        "open.kg"
+      ],
+      "score": 6,
+      "why": [
+        "match-fixing"
+      ],
+      "summary": "",
+      "published": "2026-12-31T05:52:17.000Z"
+    },
+    {
       "alertedAt": "2026-12-30T22:29:57.612Z",
       "level": "possible",
       "scene": "CS2",
