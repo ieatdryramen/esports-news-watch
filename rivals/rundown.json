@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T18:10:22.208Z",
+  "generatedAt": "2026-12-31T23:38:54.796Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 14,
+      "storyCount": 13,
       "stories": [
         {
           "title": "Marvel Rivals Ignite 2026: Grand Finals - MR - Schedule and Results",
@@ -78,17 +78,6 @@
           ]
         },
         {
-          "title": "Esports: All-State Teams Released for Marvel Rivals, Rocket League, Splatoon",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wUlJ5akF2TElRRk51cEdtWHRVTzc2dXZURWhBdEFwQjNmaVJqSmRkYjJtLTlPb1RhQ0puR1otNE9VY3pRakVsQnhib1ZvQWx2TmZoYXdxTkZSVU5jdkhodUF3UjdhcV9fSTBuekpfeWd6UWoxMEdVeThR?oc=5",
-          "source": "Google News: Rivals esports (CHSAA)",
-          "published": "2026-12-30T23:05:39.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "released"
-          ]
-        },
-        {
           "title": "Marvel Rivals December 31 Update: New Skins, Times Square",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LcEZLaTZtVkE4Vm5vWHp2Q00xbEJUN2I0SG5Fc0h2MlBob1NKWG5SZmwtTlFGSmlhZmVPRkNvYTBKdXNtcXNfM0RWSnBhWndJeDluMlFmRTlwbF9aZzdZRHFCWm1GSnAwb1dlbg?oc=5",
           "source": "Google News: Rivals patches (TechnoSports Media Group)",
@@ -137,6 +126,15 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3dueVFCLUllbFRJNlZ4WlFrRXIyQWk0RUlLVmVQQk84aHNJSlpCTTByZS1OUm5FYXh0NWNhQTJCc1dUOW5rcC1GbW84MGltLW04RTNJVzlqRGxMNGllSmZjLU03MEI1Mm9Kb3lMNXpmRk5FWW9yUXctbTBRRmJtamMwa1RUeEozRmVfcWgwZkhqSDhkU2xyYkdwVUNaRkxTT3RwSnB4bw?oc=5",
           "source": "Google News: Rivals patches (Dosya Haber)",
           "published": "2026-12-31T10:29:31.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Marvel Rivals rolls out Robert Downey Jr. for Doctor Doom’s royal entrance",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16aUZzWVh1SVJlcl8wMlRHQUNvTXNpWGkwWFlfOGlDMTliWG1XbnYtWmliSmM4TGowUWpwd1d1dGRxUnpWVl9vWmhTN25EakRu?oc=5",
+          "source": "Google News: Rivals rosters (Digg)",
+          "published": "2026-12-31T07:55:28.000Z",
           "score": 1,
           "level": null,
           "why": []
