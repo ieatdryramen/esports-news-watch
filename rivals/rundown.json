@@ -1,8 +1,47 @@
 {
-  "generatedAt": "2026-12-30T22:30:13.141Z",
+  "generatedAt": "2026-12-31T02:59:44.471Z",
   "windowHours": 24,
-  "scenes": [],
-  "quiet": [
-    "Marvel Rivals"
-  ]
+  "scenes": [
+    {
+      "scene": "Marvel Rivals",
+      "storyCount": 3,
+      "stories": [
+        {
+          "title": "Marvel Rivals December 31 Patch Notes: Times Square New Year Event, Festive Throwback, and More",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBza2s5UUlrUmw4Z0Znejlmcnhra3JZSF9FMnc0RGZUUVRwRFM1MXhUdnJDWXNvMkFidlhNaFAydTNXbTRRaGlFb1VLRWhMdC12NHhpaWpPZS1qX0hUem9yanQ0T0s5Y19h0gFuQVVfeXFMUEpqRThGbDhHQTdXQkhZN1oydEZOcEJ1TjhZS2lza1JJa0oxamFuM1NiYXhLS0ZEZkp4YkRsT2w0LUhXczFXYTNBNkY2Q1FodElXUTN5SDFYSGtidFMtanNUVHFTSUxPRW9GV0puS1E?oc=5",
+          "source": "Google News: Rivals patches (Beebom)",
+          "published": "2026-12-30T17:52:43.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "patch notes"
+          ]
+        },
+        {
+          "title": "Esports: All-State Teams Released for Marvel Rivals, Rocket League, Splatoon",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wUlJ5akF2TElRRk51cEdtWHRVTzc2dXZURWhBdEFwQjNmaVJqSmRkYjJtLTlPb1RhQ0puR1otNE9VY3pRakVsQnhib1ZvQWx2TmZoYXdxTkZSVU5jdkhodUF3UjdhcV9fSTBuekpfeWd6UWoxMEdVeThR?oc=5",
+          "source": "Google News: Rivals esports (CHSAA)",
+          "published": "2026-12-30T23:05:39.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "released"
+          ]
+        },
+        {
+          "title": "Marvel Rivals December 31 Patch Notes: New Year Ball Drop, Free Title and Phoenix Skin",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRHhXU3JJUGw4aXliRVZaZThJdlNENzI5M3JTdDFfOVBRblZqWXFFSEVDLVlZSzAtWVlnNTBLTG4xNktXckZXQ1htVnNfSVE0aHBvcFVvNXhQMEdQTjZLT0xRVzl1WDJpYVloeXFJSmticFYyUmluR2ZYX2pDSndzUXpYdkRNUQ?oc=5",
+          "source": "Google News: Rivals esports (TalkEsport)",
+          "published": "2026-12-30T18:00:27.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "patch notes",
+            "-skin"
+          ]
+        }
+      ]
+    }
+  ],
+  "quiet": []
 }

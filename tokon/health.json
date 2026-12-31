@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:30:22.258Z",
+  "generatedAt": "2026-12-31T02:59:45.239Z",
   "sources": [
     {
       "name": "Steam: Marvel Tokon (official news + patch notes)",
@@ -22,7 +22,7 @@
       "ok": true,
       "skipped": false,
       "items": 10,
-      "newest": "2026-12-29T22:58:47.000Z",
+      "newest": "2026-12-31T02:24:19.000Z",
       "error": null
     },
     {
@@ -62,40 +62,40 @@
       "ok": true,
       "skipped": false,
       "items": 25,
-      "newest": "2026-12-30T20:00:00.000Z",
+      "newest": "2026-12-31T00:00:00.000Z",
       "error": null
     },
     {
       "name": "Google News: Tokon",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "items": 0,
-      "newest": null,
-      "error": "HTTP 503"
+      "items": 2,
+      "newest": "2026-12-30T17:04:27.000Z",
+      "error": null
     },
     {
       "name": "Google News: Tokon competitive",
-      "ok": false,
+      "ok": true,
       "skipped": false,
       "items": 0,
       "newest": null,
-      "error": "HTTP 503"
+      "error": null
     },
     {
       "name": "Google News: Tokon patches + DLC",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "items": 0,
-      "newest": null,
-      "error": "HTTP 503"
+      "items": 1,
+      "newest": "2026-12-30T14:00:00.000Z",
+      "error": null
     },
     {
       "name": "Google News: EventHubs/Dot/Dashfight",
-      "ok": false,
+      "ok": true,
       "skipped": false,
       "items": 0,
       "newest": null,
-      "error": "HTTP 503"
+      "error": null
     },
     {
       "name": "Reddit (2 subs, public feed)",
