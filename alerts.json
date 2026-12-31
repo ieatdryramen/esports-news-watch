@@ -1,6 +1,41 @@
 {
   "alerts": [
     {
+      "alertedAt": "2026-12-31T18:10:15.808Z",
+      "level": "breaking",
+      "scene": "CS2",
+      "title": "dexter announces retirement",
+      "url": "https://www.hltv.org/news/46335/dexter-announces-retirement",
+      "source": "HLTV news",
+      "outlets": [
+        "HLTV news"
+      ],
+      "score": 7,
+      "why": [
+        "retirement",
+        "announces"
+      ],
+      "summary": "The Australian has decided to hang up his mouse and keyboard heading into 2027.",
+      "published": "2026-12-31T12:42:00.000Z"
+    },
+    {
+      "alertedAt": "2026-12-31T18:10:15.808Z",
+      "level": "possible",
+      "scene": "Dota",
+      "title": "ESIC Bans Dota 2 Players dream and ICQ Over Match-Fixing",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONXRxVTRRQzFYaTE5Z3ZGeUF1TUFwdVEyZk5TemcteHRfODlvNS1EU3RWYXViWGdjeUNzU0lWX1J6U3JEU2E3QkZCaG9jaU9XT1ZBcnFyaEZSOTdVbmtmWnhzTnNOZENRYUpGbGpWZXNZWGFUTmNLWDlJejRjblZZOHp3Nzh1RzVvLWNRTFExRkxaQQ?oc=5",
+      "source": "Google News: Dota (RG.org)",
+      "outlets": [
+        "RG.org"
+      ],
+      "score": 6,
+      "why": [
+        "match-fixing"
+      ],
+      "summary": "",
+      "published": "2026-12-31T17:37:30.000Z"
+    },
+    {
       "alertedAt": "2026-12-31T10:35:32.622Z",
       "level": "possible",
       "scene": "Dota",
@@ -71,24 +106,6 @@
       ],
       "summary": "",
       "published": "2026-12-30T07:23:10.000Z"
-    },
-    {
-      "alertedAt": "2026-12-29T13:09:17.758Z",
-      "level": "breaking",
-      "scene": "CS2",
-      "title": "apEX on ZywOo: “We might expect to have an early retirement”",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02SEpGMGpYdVRYQnVIZVlVTTZRbVVrdHdFZG1UcklSWXpxa2RqZ3F3emQyZGh3dzM5MUF5MWtiUzdJTi13MUVOcHptbHBzRUxuYVY1c2FYR2hObDJxSjl4TjVVdzdjNW8?oc=5",
-      "source": "Google News: CS2 (Pley.gg)",
-      "outlets": [
-        "Pley.gg"
-      ],
-      "score": 7,
-      "why": [
-        "retirement",
-        "zywoo"
-      ],
-      "summary": "",
-      "published": "2026-12-29T10:35:00.000Z"
     }
   ]
 }
