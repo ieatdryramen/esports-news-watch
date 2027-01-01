@@ -1,40 +1,16 @@
 {
-  "generatedAt": "2027-01-01T12:40:58.645Z",
+  "generatedAt": "2027-01-01T20:32:30.866Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 8,
+      "storyCount": 6,
       "stories": [
-        {
-          "title": "Marvel Rivals Releases December 31st Update With Patch Notes",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2VFamxPU2M4Z2xyYVctbk5KMTZ2Qk5hcG5ZLUFsc3EzQ0dRTnBLeldWUmlOWDJlZVFXVmlidV9EblEzVkRKOEZDcEVhUFJpblY4cDVHYkpCWENZQXdncVY3bFQ3Nkd5SnRlWHk1ejg1dVhkWEZaVUp0MGZDWjJpckNnbWE0dw?oc=5",
-          "source": "Google News: Rivals patches (ComicBook.com)",
-          "published": "2026-12-31T16:00:54.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "update",
-            "patch notes"
-          ]
-        },
-        {
-          "title": "Marvel Rivals Update 1.91 and Version 1.000.126 Patch Notes – December 30, 2027",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VR2VCVzNJdnpxOXctU0JoMzhYOUV5VDdYS2pwRHBwVXFmaGNMWEhCRVlndkx2TnlEYTZaWXBldWVCdHg2bWw2djBKMkNtajZuVXQ0YnI2S3RrekJkRjA5Um5WVU04NnZQSTRLM1ZPdGdhTXc2YXc?oc=5",
-          "source": "Google News: Rivals patches (UpdateCrazy)",
-          "published": "2026-12-31T14:54:41.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "update",
-            "patch notes"
-          ]
-        },
         {
           "title": "Marvel Rivals 20261231 Patch Notes: December 31 at 09:00 UTC With No Downtime, the Phoenix Black Queen Bundle, and 7 Hero Fixes",
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeW1leHVCREM5ZExWQWVsLWZLY1JoakU4UDljNmd1U0tEczFQYXROOXNIajRSUWZFclVYZG1yc1lZdjZxZ1BMWk9fWHdvNEVmQVU3bjB0THJ2MDJVVmZhTVdKaDlRM2hXZWtXY19RN3VoZ2Z3TTlQelNBYTBaOG9ubXhMVE53X3NtVUc1c181cGFTa0VOdElqa3ZTbzMyYm5vYjNrNjV0cDRFRmtGMFR4V0ZPeDB3OWRXT2ZEcURDNURxNGUtb1RHbDhpdWpqdWhWWl9iRFRWRXJORnhSSEtCUnNjT19IcXgwaVQ3Z3hud1N1WC1PWlE?oc=5",
           "source": "Google News: Rivals patches (stupidDOPE)",
-          "published": "2027-01-01T10:00:18.000Z",
+          "published": "2027-01-01T10:43:20.000Z",
           "score": 2,
           "level": null,
           "why": [
@@ -43,15 +19,13 @@
           ]
         },
         {
-          "title": "Marvel Rivals December 31 Update: New Skins, Times Square",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LcEZLaTZtVkE4Vm5vWHp2Q00xbEJUN2I0SG5Fc0h2MlBob1NKWG5SZmwtTlFGSmlhZmVPRkNvYTBKdXNtcXNfM0RWSnBhWndJeDluMlFmRTlwbF9aZzdZRHFCWm1GSnAwb1dlbg?oc=5",
-          "source": "Google News: Rivals esports (TechnoSports Media Group)",
-          "published": "2026-12-31T12:43:56.000Z",
-          "score": 2,
+          "title": "Marvel Rivals New Year 2027 Skins: Peni Parker, Iron Fist and Phoenix",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeTNpRDNMdnRSc0t4VWpqOFlEazVrQmUwVTVhT0ZvSUxDbTExRWt6RGN3aGIxSi03YWVaMm9fM2xEYzU0RVRKVGRVNVVBd09TV2RpR1A3ZmowS3NTdXhXTTMwYllJaUJXREpnNXZ1UGxfeTNYa2xBYm5aN185UWlPQUJOLUE?oc=5",
+          "source": "Google News: Rivals esports (Chase Your Sport)",
+          "published": "2027-01-01T17:15:29.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "update"
-          ]
+          "why": []
         },
         {
           "title": "Marvel Rivals Version 20261231 Adds Free New Year 2027 Title, Bundles, and PC Shader Fix",
@@ -66,7 +40,7 @@
           "title": "How to Claim the Marvel Rivals New Year 2027 Title: The January 1-3 EST Times Square Window, the Ball Drop Ceremony Times, and Delivery by In-Game Mail",
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWGtrWkdIMnYxQ1JxTjBjX1NLak9GbkV1M0FvSXRRRC1TSWdsb1VOUVV6SGZIM2lIeGpfWWdVemNSdmR3TDFSUGRhZ2daLU1GY0ZSV1Jvbnp2VHJaUEduOG5rYWlIMk9XWDMyUDNwQWRrTVhRcVNZZjViS1hWd3RKbjE3M0hfR0kxcV8tVUc5TFJfWHFHcnc2R2NObHZtalplZGJUS1Vmc0JxYktSUHVJbmkzN3MyNng5T1VRenNhWXBBOEhxQXJOQlVlYTFrMHo5TnRCTll0eTBlcEVrRGEzall4REJ2N21lSlJJa2F3?oc=5",
           "source": "Google News: Rivals patches (stupidDOPE)",
-          "published": "2027-01-01T07:41:15.000Z",
+          "published": "2027-01-01T07:43:09.000Z",
           "score": 1,
           "level": null,
           "why": []
