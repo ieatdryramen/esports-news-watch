@@ -1,23 +1,11 @@
 {
-  "generatedAt": "2027-01-01T04:03:13.634Z",
+  "generatedAt": "2027-01-01T12:40:58.645Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 14,
+      "storyCount": 8,
       "stories": [
-        {
-          "title": "Marvel Rivals Ignite 2026: Grand Finals - MR - Schedule and Results",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN0NlUWlibDdSTDJHWnRDa2tuc2lfMkpUbmpGRlFlbEU0UlpDMVFWaU50d2hsSmtLRzJEQVFLMlFBZHRDU2JMUHpSXzlTY0h0ZWZwWjE3am5ONG5scUttclc5SDR1alNOWVdibmE4TGQwX3VmZy1qWFNYQmMzUjJWQjAyaFlIa2dsT0I0?oc=5",
-          "source": "Google News: Rivals esports (Esports Charts)",
-          "published": "2026-12-31T06:00:55.000Z",
-          "score": 6,
-          "level": "possible",
-          "why": [
-            "grand finals",
-            "grand finals"
-          ]
-        },
         {
           "title": "Marvel Rivals Releases December 31st Update With Patch Notes",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2VFamxPU2M4Z2xyYVctbk5KMTZ2Qk5hcG5ZLUFsc3EzQ0dRTnBLeldWUmlOWDJlZVFXVmlidV9EblEzVkRKOEZDcEVhUFJpblY4cDVHYkpCWENZQXdncVY3bFQ3Nkd5SnRlWHk1ejg1dVhkWEZaVUp0MGZDWjJpckNnbWE0dw?oc=5",
@@ -43,44 +31,21 @@
           ]
         },
         {
-          "title": "Marvel Rivals Version 20261231 Patch Notes",
-          "url": "https://store.steampowered.com/news/app/2767030/view/204514440888979069",
-          "source": "Steam: Marvel Rivals (official news + patch notes)",
-          "published": "2026-12-31T06:09:00.000Z",
-          "score": 5,
-          "level": "possible",
-          "why": [
-            "returns*",
-            "patch notes"
-          ]
-        },
-        {
-          "title": "Marvel Rivals Adds New Year Event and Announces Esports All-State Teams",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oVEpaSjZzNS1lTFdEdEZrbXoya2g2VE9ia29VSXhPak5adVdWUGZvR0NBWjdhaGZHSWJxT0p3NXcyY1RyWGdJY0F6UjRYVk9fM1dsTlU1ZTZUd09TS3JiX0ZJTXFaUTg?oc=5",
-          "source": "Google News: Rivals esports (Limapagi)",
-          "published": "2026-12-31T10:13:06.000Z",
-          "score": 3,
+          "title": "Marvel Rivals 20261231 Patch Notes: December 31 at 09:00 UTC With No Downtime, the Phoenix Black Queen Bundle, and 7 Hero Fixes",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeW1leHVCREM5ZExWQWVsLWZLY1JoakU4UDljNmd1U0tEczFQYXROOXNIajRSUWZFclVYZG1yc1lZdjZxZ1BMWk9fWHdvNEVmQVU3bjB0THJ2MDJVVmZhTVdKaDlRM2hXZWtXY19RN3VoZ2Z3TTlQelNBYTBaOG9ubXhMVE53X3NtVUc1c181cGFTa0VOdElqa3ZTbzMyYm5vYjNrNjV0cDRFRmtGMFR4V0ZPeDB3OWRXT2ZEcURDNURxNGUtb1RHbDhpdWpqdWhWWl9iRFRWRXJORnhSSEtCUnNjT19IcXgwaVQ3Z3hud1N1WC1PWlE?oc=5",
+          "source": "Google News: Rivals patches (stupidDOPE)",
+          "published": "2027-01-01T10:00:18.000Z",
+          "score": 2,
           "level": null,
           "why": [
-            "announces"
-          ]
-        },
-        {
-          "title": "Marvel Rivals Doctor Doom release date confirmed for Season 12",
-          "url": "https://esports.gg/news/marvel-rivals/marvel-rivals-doctor-doom-release-date/",
-          "source": "esports.gg",
-          "published": "2026-12-31T04:42:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "confirmed",
-            "season"
+            "patch notes",
+            "-bundle"
           ]
         },
         {
           "title": "Marvel Rivals December 31 Update: New Skins, Times Square",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LcEZLaTZtVkE4Vm5vWHp2Q00xbEJUN2I0SG5Fc0h2MlBob1NKWG5SZmwtTlFGSmlhZmVPRkNvYTBKdXNtcXNfM0RWSnBhWndJeDluMlFmRTlwbF9aZzdZRHFCWm1GSnAwb1dlbg?oc=5",
-          "source": "Google News: Rivals patches (TechnoSports Media Group)",
+          "source": "Google News: Rivals esports (TechnoSports Media Group)",
           "published": "2026-12-31T12:43:56.000Z",
           "score": 2,
           "level": null,
@@ -89,43 +54,28 @@
           ]
         },
         {
-          "title": "Marvel Rivals December 31 Update Adds New Costumes, Hero Fixes, and New Year Rewards",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhekMxY2lKR1dZOGhKMG0tdG5kX0JGMWF2eXdQdEVrclNTNmoya3Q3VUotSnRoWTdFN0trTklja2JXUlRvWWx5dHpSdVpmSnQyV0JzWEpOZzEwenBDajhPZzB4TlJiVERUay1WOXBTZ2M3VklCOUhaWHBB?oc=5",
-          "source": "Google News: Rivals patches (TwistedVoxel)",
-          "published": "2026-12-31T11:07:33.000Z",
-          "score": 2,
+          "title": "Marvel Rivals Version 20261231 Adds Free New Year 2027 Title, Bundles, and PC Shader Fix",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcl8taVNPNFZIZXAtcmJGQzdMajliNVZmTnpuQzEzWm1tZkZiUE9VLUN3ZHdlempPT3BOOVl1b0h5eWJZVV9pbTJIbDJvdWkzXzBGNUg3NEtMcHJXcFRVRTVzM0RQeEV5a2s3UmNyUThENXY0Z3hOTHlWRk4wSVBqOWFxRjNieXZ4dTJJSG9uYm9xUk5kSFNSRlJvQ09Ra0REbWFRZm9CMEJpY0VGZTJVaFFxTEZRRVpPc0stRUowUG9ndVlZWlE?oc=5",
+          "source": "Google News: Rivals patches (KeenGamer)",
+          "published": "2027-01-01T08:28:36.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "update"
-          ]
+          "why": []
         },
         {
-          "title": "NetEase releases Marvel Rivals update 20261231 on December 31",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU1gwYlJZVlVwWjMyVTZsaXEyRTEtZ1NRZGJwblF0blJYRjR2RFVGdHp2ZkNsc2swT3U4QjBzUnVpYnVOSTJmRk12enEzWDFXekRHZkxzX3RadHhTLVBsZ2VXY0ZJMW9Bbmp0QVVNNjlPTzBPSG5KMzhwc05POW42RXFSVEZzS3lUT3VSRFdpMENPcDhtNXplb3JyNjBCay1rcWc?oc=5",
-          "source": "Google News: Rivals patches (Mix Vale)",
-          "published": "2026-12-31T10:25:02.000Z",
-          "score": 2,
+          "title": "How to Claim the Marvel Rivals New Year 2027 Title: The January 1-3 EST Times Square Window, the Ball Drop Ceremony Times, and Delivery by In-Game Mail",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWGtrWkdIMnYxQ1JxTjBjX1NLak9GbkV1M0FvSXRRRC1TSWdsb1VOUVV6SGZIM2lIeGpfWWdVemNSdmR3TDFSUGRhZ2daLU1GY0ZSV1Jvbnp2VHJaUEduOG5rYWlIMk9XWDMyUDNwQWRrTVhRcVNZZjViS1hWd3RKbjE3M0hfR0kxcV8tVUc5TFJfWHFHcnc2R2NObHZtalplZGJUS1Vmc0JxYktSUHVJbmkzN3MyNng5T1VRenNhWXBBOEhxQXJOQlVlYTFrMHo5TnRCTll0eTBlcEVrRGEzall4REJ2N21lSlJJa2F3?oc=5",
+          "source": "Google News: Rivals patches (stupidDOPE)",
+          "published": "2027-01-01T07:41:15.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "update"
-          ]
-        },
-        {
-          "title": "Marvel Rivals Launches New Year Update With Phoenix Skins",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wV3d3dUdqTkdVMHVrdWRQVVhJbFRhZlkxZlRpa0x2eXBBNk9LNmV2bS1lZkN2MHBXZUd3aFh3YXRfRmU2V0M2Z2M0Q09wNTFMWmtkZHB1eW4wc2xZRkgtQ21R?oc=5",
-          "source": "Google News: Rivals esports (cwibc.co.id)",
-          "published": "2026-12-31T10:13:21.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "update"
-          ]
+          "why": []
         },
         {
           "title": "Marvel Rivals kicks off 2027 with free reward, fireworks, and new skins",
-          "url": "https://esports.gg/news/marvel-rivals/marvel-rivals-times-square-new-years-ball-drop-ceremony/",
-          "source": "esports.gg",
-          "published": "2027-01-01T01:15:09.000Z",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMTZzRVhnNmJaUGN0YmlKdjVyNFJXNzRneEFreHRDY0tUcGkyREt2N3RSbFFPcVdHMG9Nb3I5aG5lNEY2bC1MSFN0ZjNBUUxkTDNXTTNWY3B6UEk5M0dOSklxODc4UWNHSk4xandYd0pmY3puQjBMWVhna1ZoZmNxc2ZZaEd0TXRhZXh4S3NnX1BwQ3BydjFaNEtn?oc=5",
+          "source": "Google News: Rivals esports (Esports.gg)",
+          "published": "2027-01-01T01:16:41.000Z",
           "score": 1,
           "level": null,
           "why": []
