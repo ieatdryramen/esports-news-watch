@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T04:03:10.585Z",
+  "generatedAt": "2027-01-01T12:40:53.681Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 7,
+      "storyCount": 6,
       "stories": [
         {
           "title": "dexter announces retirement",
@@ -22,7 +22,16 @@
           "title": "Short news: Week 50",
           "url": "https://www.hltv.org/news/46325/short-news-week-50",
           "source": "HLTV news",
-          "published": "2026-12-31T17:56:00.000Z",
+          "published": "2027-01-01T10:20:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "Lynn Vision shuts after five CS2 Majors as owner says it never made a profit on his watch",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaXJhR21iNEZHekg0Z1dLbXN3bmtGY2lyREFGR0tlajNESmNNTjUxTlh5am5JTXNqSlBvQ2tNTXdCMmlWOURacUg2U0ZVMDBIVmRuSkpnanVJUUk5bTh5aUlkR3lYQkpFd3F2ZlRTWElfYUlxbWNDOEpIVlJKc2lTVUZBdjFLNWUzekpQblJYSlJOTE5DQ0F3VjFvV2Fkb1BtT19KRjdoSVBrZnBvcEt1Yjc5UEJhMnBXOFBFOVE4Yk1JZw?oc=5",
+          "source": "Google News: CS2 (Esports Insider)",
+          "published": "2027-01-01T07:33:37.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -53,24 +62,6 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "TYLOO confirm z4KR signing",
-          "url": "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
-          "source": "HLTV news",
-          "published": "2026-12-31T09:04:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "FACEIT permanently bans father of Aurora’s nine-year-old CS2 prospect ShaLun",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbzFBMF8yXy00VFNZMlBGMjRfaU9HTXBMN0ZpSEZMaGhibEk5djU2VmdKWmwwVzBoWDdTdFZoMGRXLXUyWW4wVTlDdFRhUUZFdDVKaHpDMGFLeHZ6b2d6ZzItTVp5M01PYjN2c21VMGhmVXNEcGZoQ2d5aHFrU0JBdEViWFJwZW15UzdFZEpibFlCOFBld3JmM2N1QlhJX21WTmVwemVMZGt0dGc3RnFBd0hB?oc=5",
-          "source": "Google News: CS2 (Esports.net)",
-          "published": "2026-12-31T06:14:58.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
@@ -90,21 +81,19 @@
           ]
         },
         {
-          "title": "Kyrgyzstani Dota 2 players disqualified for match-fixing » News of Kyrgyzstan, Bishkek and Osh - latest events today",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQXFPN0YzcWhVc0JNYVdKUnlNUGVRZFl0aFk0LXlidzFvLWR6Y0VOR0NCazZSNkhueGtVUW4zYzZIMlo1VEplRUUyWm5ZVmtqUENxNG9WUUFYMjZMdEZNZ3NybG92Vzc3UnhtejNCVFNzN0lvdmZaSy1BUmFXVDhpZjJhTFVmTkx0SklGeTNyTUppUnZPTGV0V25oME1yWDdqM25TUUlaeDNCcWhpWWVPNER2QTVxbkpVVGc?oc=5",
-          "source": "Google News: Dota (open.kg)",
-          "published": "2026-12-31T05:52:17.000Z",
-          "score": 6,
-          "level": "possible",
-          "why": [
-            "match-fixing"
-          ]
+          "title": "Dota 2: potn9ki vs Eclipse (BO3) - Esports Pro Circuit Last Chance Qualifier",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT0Zrb29KTGdqNkFhZTlsTVJDZWllem9oUUw2bDYzVmU1di0yNk1wMXotT1gwSXh4QUNvbVhYdEtzOWV5d2MxbWs2Rk91U0xjWGRJQk1tWVUxaEpydi1rMzNXU3dfd0RTd19tRFJzVEctRHJnNmxrRUFaRU9CQkZyU0dPRXE0SUZHU2FwU0xiWExjc0V1dXNoQ2c1QjNPWTIxM2hhUDVXZkk?oc=5",
+          "source": "Google News: Dota (Decrypt)",
+          "published": "2026-12-31T15:09:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
         },
         {
-          "title": "PGL unveils updated 2027 Dota 2 Season with $3.4 million on the line",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNTVaMktvVk52YjJYb0JUX3laWVd5eWZvRXVzSURnVkw1NTB4Z1FBTFhOX3ZjSHJ0bWkzaXlYY2sydVlXaWdGMGdtTDZwTU11dHpFQmp3OXkzbGFFME80a3l3a0JoVUhhZktmS0FNS2RyS05SVVVxcVN4WXpjUDdlMFRpU0pROFFmV3VEeg?oc=5",
-          "source": "Google News: Dota (Dot Esports)",
-          "published": "2026-12-31T11:17:00.000Z",
+          "title": "Dota 2 Prize Pools 2026: TI, Biggest Events & Organizers",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFJaSElrOUlIanNoRUFRekRNVGRINjYwRF9vLWJMdmNTTE91NkVrb3l6VHNtbVNoTEVVWU55NFV3b1ZudnBOVlpKYVhhck5uVzdNYzgwT0xOQUlNWDJxZlFzdTByZUhkM0JZbVFUOFpIV1BJV0J1T0luU3gxc1ViMTBsLTZtWHM2b2FjVHdfWTU2S3ZyZFE?oc=5",
+          "source": "Google News: Dota (EGamersWorld)",
+          "published": "2026-12-31T14:51:35.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -112,19 +101,17 @@
       ]
     },
     {
-      "scene": "Tekken",
+      "scene": "Street Fighter",
       "storyCount": 1,
       "stories": [
         {
-          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
-          "source": "Google News: Tekken (TechJuice)",
-          "published": "2026-12-31T09:48:26.000Z",
-          "score": 4,
+          "title": "Sahara and Team Reject win big at Capcom Cup 12 and Street Fighter League: World Championship 2025",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdXlncVBZUjA5RTY4RlVCRUFpeU44VVlJaUlVSHMyc2pjRUMzT2RNam1vLTk3Y2RrOGhDYThCaXNFSjBOa1hXZ011V19YbktvcmtoaUxhcTZXRFZJdUQzT3U5VnlKZER0ekFJQWJ5aGdZRG9hN2REZ1k0VlJBZjAycGlTX25yWk5qSXR6Tk5wQVlmWW1scDZPWkYtdS1vVmpoUTVLU1lDenI1cHNMcVdRSWhsSVQ5bkpJWFVNSmdJcU8zOUEtVWNLbtIByAFBVV95cUxPdXlncVBZUjA5RTY4RlVCRUFpeU44VVlJaUlVSHMyc2pjRUMzT2RNam1vLTk3Y2RrOGhDYThCaXNFSjBOa1hXZ011V19YbktvcmtoaUxhcTZXRFZJdUQzT3U5VnlKZER0ekFJQWJ5aGdZRG9hN2REZ1k0VlJBZjAycGlTX25yWk5qSXR6Tk5wQVlmWW1scDZPWkYtdS1vVmpoUTVLU1lDenI1cHNMcVdRSWhsSVQ5bkpJWFVNSmdJcU8zOUEtVWNLbg?oc=5",
+          "source": "Google News: Street Fighter (Gaming Age)",
+          "published": "2026-12-31T15:05:13.000Z",
+          "score": 1,
           "level": null,
-          "why": [
-            "wins"
-          ]
+          "why": []
         }
       ]
     }
@@ -136,7 +123,7 @@
     "Brood War",
     "Trackmania",
     "Warcraft III",
-    "Street Fighter",
+    "Tekken",
     "Legacy FGC",
     "CoD",
     "Quake",
