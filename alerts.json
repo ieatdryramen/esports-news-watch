@@ -1,6 +1,25 @@
 {
   "alerts": [
     {
+      "alertedAt": "2027-01-01T20:32:23.495Z",
+      "level": "possible",
+      "scene": "CS2",
+      "title": "JBOEN returns to BIG to replace gr1ks*",
+      "url": "https://www.hltv.org/news/46340/jboen-returns-to-big-to-replace-gr1ks",
+      "source": "HLTV news",
+      "outlets": [
+        "HLTV news"
+      ],
+      "score": 5,
+      "why": [
+        "returns",
+        "roster*",
+        "faze*"
+      ],
+      "summary": "The Dane has been promoted to the main roster after a successful stint at FaZe.",
+      "published": "2027-01-01T14:35:00.000Z"
+    },
+    {
       "alertedAt": "2026-12-31T18:10:15.808Z",
       "level": "breaking",
       "scene": "CS2",
@@ -69,24 +88,6 @@
       ],
       "summary": "The team's captain is out of the roster after taking over leadership duties last year.",
       "published": "2026-12-30T19:47:00.000Z"
-    },
-    {
-      "alertedAt": "2026-12-30T16:37:41.625Z",
-      "level": "possible",
-      "scene": "CS2",
-      "title": "Dawy leaves Inner Circle with Astralis move close",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wUl9yV0Q2WnZrNDBvT0ZXTHRZZEpER3g0Qk9BMDdha3A0dmRneXlZREh5d3E4ZF9tWXAyT0FmdTVJU1ByRlh1c29qVWtrSFRYV2ppQlB4M2lWbHcxVzBXZmtTQnA?oc=5",
-      "source": "Google News: CS2 (Pley.gg)",
-      "outlets": [
-        "Pley.gg"
-      ],
-      "score": 6,
-      "why": [
-        "leaves",
-        "astralis"
-      ],
-      "summary": "",
-      "published": "2026-12-30T11:15:00.000Z"
     }
   ]
 }

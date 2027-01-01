@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:40:53.681Z",
+  "generatedAt": "2027-01-01T20:32:27.654Z",
   "windowHours": 24,
   "scenes": [
     {
@@ -7,22 +7,55 @@
       "storyCount": 6,
       "stories": [
         {
-          "title": "dexter announces retirement",
-          "url": "https://www.hltv.org/news/46335/dexter-announces-retirement",
+          "title": "JBOEN returns to BIG to replace gr1ks*",
+          "url": "https://www.hltv.org/news/46340/jboen-returns-to-big-to-replace-gr1ks",
           "source": "HLTV news",
-          "published": "2026-12-31T12:42:00.000Z",
-          "score": 7,
-          "level": "breaking",
+          "published": "2027-01-01T14:35:00.000Z",
+          "score": 5,
+          "level": "possible",
           "why": [
-            "retirement",
-            "announces"
+            "returns",
+            "roster*",
+            "faze*"
+          ]
+        },
+        {
+          "title": "BC.Game Reportedly Plans CS2 Roster Changes and Return to European Region",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15NXRjWjJnVXRSQVkwaDBMSl9ITEJmV0Rla3AxUmQzV0gyLWxHbXNHdm9SZXgyblZBVFZkbkNFSmZqb3loUU5RaG1CSm9aZ2tld1pEOGRKcEstUzl3U2pXM3VkaXhwWVhtbVdrTGRHTVhWQQ?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2027-01-01T17:24:13.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "return",
+            "roster"
+          ]
+        },
+        {
+          "title": "Top 20 players of 2026: b1t (11)",
+          "url": "https://www.hltv.org/news/46341/top-20-players-of-2026-b1t-11",
+          "source": "HLTV news",
+          "published": "2027-01-01T16:00:00.000Z",
+          "score": 3,
+          "level": null,
+          "why": [
+            "b1t"
           ]
         },
         {
           "title": "Short news: Week 50",
           "url": "https://www.hltv.org/news/46325/short-news-week-50",
           "source": "HLTV news",
-          "published": "2027-01-01T10:20:00.000Z",
+          "published": "2027-01-01T17:50:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "fear renews deal at fnatic",
+          "url": "https://www.hltv.org/news/46339/fear-renews-deal-at-fnatic",
+          "source": "HLTV news",
+          "published": "2027-01-01T13:40:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -35,80 +68,47 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "Top 20 players of 2026: Spinx (12)",
-          "url": "https://www.hltv.org/news/46338/top-20-players-of-2026-spinx-12",
-          "source": "HLTV news",
-          "published": "2026-12-31T16:00:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "MIBR bid farewell to insani",
-          "url": "https://www.hltv.org/news/46337/mibr-bid-farewell-to-insani",
-          "source": "HLTV news",
-          "published": "2026-12-31T15:34:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Lynn Vision cease operations",
-          "url": "https://www.hltv.org/news/46336/lynn-vision-cease-operations",
-          "source": "HLTV news",
-          "published": "2026-12-31T13:45:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
     {
       "scene": "Dota",
-      "storyCount": 3,
+      "storyCount": 2,
       "stories": [
         {
-          "title": "ESIC Bans Dota 2 Players dream and ICQ Over Match-Fixing",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONXRxVTRRQzFYaTE5Z3ZGeUF1TUFwdVEyZk5TemcteHRfODlvNS1EU3RWYXViWGdjeUNzU0lWX1J6U3JEU2E3QkZCaG9jaU9XT1ZBcnFyaEZSOTdVbmtmWnhzTnNOZENRYUpGbGpWZXNZWGFUTmNLWDlJejRjblZZOHp3Nzh1RzVvLWNRTFExRkxaQQ?oc=5",
-          "source": "Google News: Dota (RG.org)",
-          "published": "2026-12-31T17:37:56.000Z",
-          "score": 6,
-          "level": "possible",
+          "title": "PGL Announces Three Online Dota 2 Tournaments for 2027 With a Total Prize Pool of $3.4 Million, Diablo — The Story of Blizzard’s Legendary Game That Changed the Action RPG Genre — December 31 News Digest",
+          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPdzVLMnpOWjVLcExWcjZSZFI2NU9nNm1BQW05NzBkQ3hPYlkwdGVFZU1vMnQ4SFJ5cEhmZlA1ZnlCd0YtZndtVmFvNUNhWW5QbGpzN2xha2xJU1JSZHA0MEFzQ184ZGdIVnY1Z2pKMXJlWm1LT2d0Wlo4ckU0TndmVUx3R3FEazlkVG5HTzE2VDM5bXhvbHhKRFJ1dXJkLXZPQU52UVFyWkgxV0RkelNsa3ZIbWszMEZNQzFmaEQ3dTdMYTM0YzY0Z19KdGo2NlZVenBNdVNobVBKeGVBS0t4ZjFVVDlzcU94bWpVZFd5OG5kSzZINXJ0M3M1SV9DWHY0RzVSUXA4MG8tSTZ4ZXlJVVJGSjlnUG4wVDg1LXJBcUVKbWtxZkJYcXVXeWtMS25zWUJ1cndPWjRvSWprZ1FIcnNvZVpDbVBpQ2hxYVBR0gHWAkFVX3lxTE1HUThvcHZlamVMY3RHOUlaTGllY3hVVE81YnU5U2FhQjNrYWlRcVJtZlEzd29xLTFPNkV5dERxcU5FUzJ6VHdOeFhCNHBnV3I5SVNoWDZCLVkyMmlBdHNkRWxtVG5pZm1HWXpSMlJPdkh2V3lsWENGSDhIQkJWMWMxeDhibDBPT016UHBIQ2dPZHVwdTN1SnI3dUh4OFBLZEx6bTA5dHFFRUN4Y3ZFSmVYUGJyTjJhZjJoYy1mb0pNRFhzOVVlek1OdjZGUTBmUGRjSWdPbFFTQTdPaXhZNkc5TTI5blVaYTVySmdPOEs4Vy1ZVG0xanJETnRjOEVYdnJMMFZrUDZoTElmT29wSmxNUzQzTFF0SG1CR1VGYmxGRGhYTEJCUUNwU2lvMkxBUmxoUExJajJzSk9VcV9aQjJLblhJcnV1WVNFNnBRbmpSdzN1ZllIdw?oc=5",
+          "source": "Google News: Dota (Players)",
+          "published": "2027-01-01T04:00:00.000Z",
+          "score": 4,
+          "level": null,
           "why": [
-            "match-fixing"
+            "announces",
+            "prize pool"
           ]
         },
         {
-          "title": "Dota 2: potn9ki vs Eclipse (BO3) - Esports Pro Circuit Last Chance Qualifier",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT0Zrb29KTGdqNkFhZTlsTVJDZWllem9oUUw2bDYzVmU1di0yNk1wMXotT1gwSXh4QUNvbVhYdEtzOWV5d2MxbWs2Rk91U0xjWGRJQk1tWVUxaEpydi1rMzNXU3dfd0RTd19tRFJzVEctRHJnNmxrRUFaRU9CQkZyU0dPRXE0SUZHU2FwU0xiWExjc0V1dXNoQ2c1QjNPWTIxM2hhUDVXZkk?oc=5",
-          "source": "Google News: Dota (Decrypt)",
-          "published": "2026-12-31T15:09:00.000Z",
-          "score": 1,
+          "title": "PGL Wallachia 2027 Dates Set for Dota 2 With $3.4 Million on the Line",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HNEJHVE45TjdsVTVlQ1FSUEdkM3BmMnFoTTFwSEE1czZXSnE0Rjk0TnpYMkFHT295WXlCV01NRU9QN3VvM0JWb1llOTctdDROTnlTWW9WcE9BUGpxUVB6YThUYWJ5eGpiNndNUHA3dw?oc=5",
+          "source": "Google News: Dota (Happy Gamer)",
+          "published": "2026-12-31T21:36:49.000Z",
+          "score": 3,
           "level": null,
-          "why": []
-        },
-        {
-          "title": "Dota 2 Prize Pools 2026: TI, Biggest Events & Organizers",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFJaSElrOUlIanNoRUFRekRNVGRINjYwRF9vLWJMdmNTTE91NkVrb3l6VHNtbVNoTEVVWU55NFV3b1ZudnBOVlpKYVhhck5uVzdNYzgwT0xOQUlNWDJxZlFzdTByZUhkM0JZbVFUOFpIV1BJV0J1T0luU3gxc1ViMTBsLTZtWHM2b2FjVHdfWTU2S3ZyZFE?oc=5",
-          "source": "Google News: Dota (EGamersWorld)",
-          "published": "2026-12-31T14:51:35.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
+          "why": [
+            "pgl wallachia"
+          ]
         }
       ]
     },
     {
-      "scene": "Street Fighter",
+      "scene": "Trackmania",
       "storyCount": 1,
       "stories": [
         {
-          "title": "Sahara and Team Reject win big at Capcom Cup 12 and Street Fighter League: World Championship 2025",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdXlncVBZUjA5RTY4RlVCRUFpeU44VVlJaUlVSHMyc2pjRUMzT2RNam1vLTk3Y2RrOGhDYThCaXNFSjBOa1hXZ011V19YbktvcmtoaUxhcTZXRFZJdUQzT3U5VnlKZER0ekFJQWJ5aGdZRG9hN2REZ1k0VlJBZjAycGlTX25yWk5qSXR6Tk5wQVlmWW1scDZPWkYtdS1vVmpoUTVLU1lDenI1cHNMcVdRSWhsSVQ5bkpJWFVNSmdJcU8zOUEtVWNLbtIByAFBVV95cUxPdXlncVBZUjA5RTY4RlVCRUFpeU44VVlJaUlVSHMyc2pjRUMzT2RNam1vLTk3Y2RrOGhDYThCaXNFSjBOa1hXZ011V19YbktvcmtoaUxhcTZXRFZJdUQzT3U5VnlKZER0ekFJQWJ5aGdZRG9hN2REZ1k0VlJBZjAycGlTX25yWk5qSXR6Tk5wQVlmWW1scDZPWkYtdS1vVmpoUTVLU1lDenI1cHNMcVdRSWhsSVQ5bkpJWFVNSmdJcU8zOUEtVWNLbg?oc=5",
-          "source": "Google News: Street Fighter (Gaming Age)",
-          "published": "2026-12-31T15:05:13.000Z",
+          "title": "Winter 2027: a new season begins in Trackmania!",
+          "url": "https://blog.trackmania.com/2027/01/01/winter-2027-a-new-season-begins-in-trackmania/",
+          "source": "Trackmania blog",
+          "published": "2027-01-01T15:50:41.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -121,8 +121,8 @@
     "AoE2",
     "Classic Tetris",
     "Brood War",
-    "Trackmania",
     "Warcraft III",
+    "Street Fighter",
     "Tekken",
     "Legacy FGC",
     "CoD",

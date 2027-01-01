@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:40:49.470Z",
+  "generatedAt": "2027-01-01T20:32:23.495Z",
   "source": "start.gg",
   "completed": [
     {
@@ -199,7 +199,7 @@
       "game": "Super Smash Bros. Melee",
       "tournament": "Vertex 1",
       "event": "Melee Singles",
-      "entrants": 72,
+      "entrants": 75,
       "online": false,
       "major": false,
       "startAt": "2027-01-02T01:00:00.000Z",
@@ -225,7 +225,7 @@
       "game": "Tekken 8",
       "tournament": "HEATWAVE Tournament #5",
       "event": "Heatwave Tournament",
-      "entrants": 96,
+      "entrants": 107,
       "online": true,
       "major": false,
       "startAt": "2027-01-03T13:00:00.000Z",
