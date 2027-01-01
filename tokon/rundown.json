@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T23:38:56.395Z",
+  "generatedAt": "2027-01-01T04:03:14.924Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Tokon",
-      "storyCount": 2,
+      "storyCount": 1,
       "stories": [
         {
           "title": "Guilty Gear Strive competitor releases new tier list for Marvel Tokon: Fighting Souls after the major balance patch",
@@ -17,15 +17,6 @@
             "balance",
             "tier list"
           ]
-        },
-        {
-          "title": "MARVEL Tōkon: Super Heroes Forged by a Fighting Game Giant",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XdGhpNll0LVZyTXN2UG1BMjF4Rk01U1dqMjZ3T0tRRzl5U3ZzclV1SHpHRE96Wi00SHRTRF9hbXlTZUEzTzhhOHZSMzhjYXJ5R3JPSWZTaGhBVU00SWFaQjA5dG5UVGMzSVE?oc=5",
-          "source": "Google News: Tokon (게임뷰)",
-          "published": "2026-12-31T02:20:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     }
