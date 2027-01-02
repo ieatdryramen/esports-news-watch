@@ -70,24 +70,6 @@
       ],
       "summary": "",
       "published": "2026-12-31T05:52:17.000Z"
-    },
-    {
-      "alertedAt": "2026-12-30T22:29:57.612Z",
-      "level": "possible",
-      "scene": "CS2",
-      "title": "B8 bench alex666",
-      "url": "https://www.hltv.org/news/46333/b8-bench-alex666",
-      "source": "HLTV news",
-      "outlets": [
-        "HLTV news"
-      ],
-      "score": 5,
-      "why": [
-        "bench",
-        "roster*"
-      ],
-      "summary": "The team's captain is out of the roster after taking over leadership duties last year.",
-      "published": "2026-12-30T19:47:00.000Z"
     }
   ]
 }

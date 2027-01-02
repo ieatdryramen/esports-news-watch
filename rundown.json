@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T20:32:27.654Z",
+  "generatedAt": "2027-01-02T01:36:38.005Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 6,
+      "storyCount": 8,
       "stories": [
         {
           "title": "JBOEN returns to BIG to replace gr1ks*",
@@ -43,10 +43,30 @@
           ]
         },
         {
+          "title": "splawik departs Wildcard",
+          "url": "https://www.hltv.org/news/46342/splawik-departs-wildcard",
+          "source": "HLTV news",
+          "published": "2027-01-01T21:04:00.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "roster*"
+          ]
+        },
+        {
           "title": "Short news: Week 50",
           "url": "https://www.hltv.org/news/46325/short-news-week-50",
           "source": "HLTV news",
-          "published": "2027-01-01T17:50:00.000Z",
+          "published": "2027-01-01T21:33:00.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        },
+        {
+          "title": "CS2 Premier Season 6 Start Date: When Season 5 Ends and the 2027 Ranked Calendar",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QaVNRZ3NOek5IaV9EdG5oSl82M0lpdDBPQmI5T0RrSDZjTV9uNWxuTVM3bDVOa2xKWVB1a3NEcGFTNWR6WDlZME51RzBkVkZVNXpJalVjcjJBQU5URXlJQnBmTml2bjZGNU52dmhFYW5aemk1?oc=5",
+          "source": "Google News: CS2 (TalkEsport)",
+          "published": "2027-01-01T16:14:39.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -73,7 +93,7 @@
     },
     {
       "scene": "Dota",
-      "storyCount": 2,
+      "storyCount": 1,
       "stories": [
         {
           "title": "PGL Announces Three Online Dota 2 Tournaments for 2027 With a Total Prize Pool of $3.4 Million, Diablo — The Story of Blizzard’s Legendary Game That Changed the Action RPG Genre — December 31 News Digest",
@@ -85,17 +105,6 @@
           "why": [
             "announces",
             "prize pool"
-          ]
-        },
-        {
-          "title": "PGL Wallachia 2027 Dates Set for Dota 2 With $3.4 Million on the Line",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HNEJHVE45TjdsVTVlQ1FSUEdkM3BmMnFoTTFwSEE1czZXSnE0Rjk0TnpYMkFHT295WXlCV01NRU9QN3VvM0JWb1llOTctdDROTnlTWW9WcE9BUGpxUVB6YThUYWJ5eGpiNndNUHA3dw?oc=5",
-          "source": "Google News: Dota (Happy Gamer)",
-          "published": "2026-12-31T21:36:49.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "pgl wallachia"
           ]
         }
       ]
@@ -114,10 +123,24 @@
           "why": []
         }
       ]
+    },
+    {
+      "scene": "Melee",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Rumor claims Super Smash Bros Ultimate and Melee will be ported to PlayStation 5 in 4K and 120 FPS",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVFMZU03RkRKc3huaE5fMkVkcUpNbXBUUktmckpCSnlfUkhqVkRwaEFNM05ELTdYeVBZWWd3WkMtQ2RNZERnblhiNGVFNGplaTRwRVhRYklfR0xHVnRSR2w1bHlWbUpYdlQxX3R0X1pTTlVsdVZJdWJnOG1kUHRWUjBkMG11Si1KUWtLMGM0SlNqSGZwNTcyNllvZjZ6XzBnVjRTWE1mekRqeWlEWEdNajRRSFJCMENlYVdfUXNITTBTdw?oc=5",
+          "source": "Google News: Melee (GameGPU)",
+          "published": "2027-01-01T22:11:23.000Z",
+          "score": 1,
+          "level": null,
+          "why": []
+        }
+      ]
     }
   ],
   "quiet": [
-    "Melee",
     "AoE2",
     "Classic Tetris",
     "Brood War",
