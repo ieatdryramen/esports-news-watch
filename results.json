@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2027-01-02T01:36:34.908Z",
+  "generatedAt": "2027-01-02T08:30:01.360Z",
   "source": "start.gg",
   "completed": [
+    {
+      "eventId": "1578567",
+      "scene": "melee",
+      "game": "Super Smash Bros. Melee",
+      "tournament": "Vertex 1",
+      "event": "Melee Singles",
+      "entrants": 75,
+      "online": false,
+      "major": false,
+      "startAt": "2027-01-02T01:00:00.000Z",
+      "endAt": "2027-01-02T05:59:00.000Z",
+      "url": "https://www.start.gg/tournament/vertex-1-1/event/melee-singles",
+      "top8": [
+        {
+          "placement": 1,
+          "name": "BLZE | Grab2Win"
+        },
+        {
+          "placement": 2,
+          "name": "Frost"
+        },
+        {
+          "placement": 3,
+          "name": "CSC | ORLY"
+        },
+        {
+          "placement": 4,
+          "name": "UGS | Michael"
+        },
+        {
+          "placement": 5,
+          "name": "Arpy"
+        },
+        {
+          "placement": 5,
+          "name": "Ruben"
+        },
+        {
+          "placement": 7,
+          "name": "Fry"
+        },
+        {
+          "placement": 7,
+          "name": "Rubin Law | Ryse"
+        }
+      ]
+    },
     {
       "eventId": "1777560",
       "scene": "streetfighter",
@@ -99,19 +146,6 @@
   ],
   "live": [],
   "upcoming": [
-    {
-      "eventId": "1757429",
-      "scene": "streetfighter",
-      "game": "Street Fighter 6",
-      "tournament": "人鬼師徒 - 格鬥大祭",
-      "event": "1/2《快打旋風 6》個人賽",
-      "entrants": 176,
-      "online": false,
-      "major": false,
-      "startAt": "2027-01-02T02:30:00.000Z",
-      "endAt": "2027-01-03T14:00:00.000Z",
-      "url": "https://www.start.gg/tournament/-3332/event/1-2-6"
-    },
     {
       "eventId": "1763625",
       "scene": "tekken",

@@ -1,6 +1,24 @@
 {
   "alerts": [
     {
+      "alertedAt": "2027-01-02T08:30:01.360Z",
+      "level": "possible",
+      "scene": "Dota",
+      "title": "Legendary soccer club announces its Dota 2 roster",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QTFpxZWV5TlJuemxZcTdLNTBWWFB4dGl6aGR5MktwVEkwNGg3YW4wSVlOTkt1aUVDNG9TT1IxZXlla0t0SFdoc2RRbWI5V2hiVWxWQldJTGNzMlg0bHN6bDAyMU5iSmVIZ2RPMS1LTEEzLWRuRGE1WA?oc=5",
+      "source": "Google News: Dota (Hawk Live)",
+      "outlets": [
+        "Hawk Live"
+      ],
+      "score": 5,
+      "why": [
+        "roster",
+        "announces"
+      ],
+      "summary": "",
+      "published": "2027-01-02T08:25:00.000Z"
+    },
+    {
       "alertedAt": "2027-01-01T20:32:23.495Z",
       "level": "possible",
       "scene": "CS2",

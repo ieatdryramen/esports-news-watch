@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-02T01:36:38.005Z",
+  "generatedAt": "2027-01-02T08:30:06.433Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 8,
+      "storyCount": 7,
       "stories": [
         {
           "title": "JBOEN returns to BIG to replace gr1ks*",
@@ -79,15 +79,6 @@
           "score": 1,
           "level": null,
           "why": []
-        },
-        {
-          "title": "Lynn Vision shuts after five CS2 Majors as owner says it never made a profit on his watch",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaXJhR21iNEZHekg0Z1dLbXN3bmtGY2lyREFGR0tlajNESmNNTjUxTlh5am5JTXNqSlBvQ2tNTXdCMmlWOURacUg2U0ZVMDBIVmRuSkpnanVJUUk5bTh5aUlkR3lYQkpFd3F2ZlRTWElfYUlxbWNDOEpIVlJKc2lTVUZBdjFLNWUzekpQblJYSlJOTE5DQ0F3VjFvV2Fkb1BtT19KRjdoSVBrZnBvcEt1Yjc5UEJhMnBXOFBFOVE4Yk1JZw?oc=5",
-          "source": "Google News: CS2 (Esports Insider)",
-          "published": "2027-01-01T07:33:37.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
         }
       ]
     },
@@ -96,15 +87,15 @@
       "storyCount": 1,
       "stories": [
         {
-          "title": "PGL Announces Three Online Dota 2 Tournaments for 2027 With a Total Prize Pool of $3.4 Million, Diablo — The Story of Blizzard’s Legendary Game That Changed the Action RPG Genre — December 31 News Digest",
-          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPdzVLMnpOWjVLcExWcjZSZFI2NU9nNm1BQW05NzBkQ3hPYlkwdGVFZU1vMnQ4SFJ5cEhmZlA1ZnlCd0YtZndtVmFvNUNhWW5QbGpzN2xha2xJU1JSZHA0MEFzQ184ZGdIVnY1Z2pKMXJlWm1LT2d0Wlo4ckU0TndmVUx3R3FEazlkVG5HTzE2VDM5bXhvbHhKRFJ1dXJkLXZPQU52UVFyWkgxV0RkelNsa3ZIbWszMEZNQzFmaEQ3dTdMYTM0YzY0Z19KdGo2NlZVenBNdVNobVBKeGVBS0t4ZjFVVDlzcU94bWpVZFd5OG5kSzZINXJ0M3M1SV9DWHY0RzVSUXA4MG8tSTZ4ZXlJVVJGSjlnUG4wVDg1LXJBcUVKbWtxZkJYcXVXeWtMS25zWUJ1cndPWjRvSWprZ1FIcnNvZVpDbVBpQ2hxYVBR0gHWAkFVX3lxTE1HUThvcHZlamVMY3RHOUlaTGllY3hVVE81YnU5U2FhQjNrYWlRcVJtZlEzd29xLTFPNkV5dERxcU5FUzJ6VHdOeFhCNHBnV3I5SVNoWDZCLVkyMmlBdHNkRWxtVG5pZm1HWXpSMlJPdkh2V3lsWENGSDhIQkJWMWMxeDhibDBPT016UHBIQ2dPZHVwdTN1SnI3dUh4OFBLZEx6bTA5dHFFRUN4Y3ZFSmVYUGJyTjJhZjJoYy1mb0pNRFhzOVVlek1OdjZGUTBmUGRjSWdPbFFTQTdPaXhZNkc5TTI5blVaYTVySmdPOEs4Vy1ZVG0xanJETnRjOEVYdnJMMFZrUDZoTElmT29wSmxNUzQzTFF0SG1CR1VGYmxGRGhYTEJCUUNwU2lvMkxBUmxoUExJajJzSk9VcV9aQjJLblhJcnV1WVNFNnBRbmpSdzN1ZllIdw?oc=5",
-          "source": "Google News: Dota (Players)",
-          "published": "2027-01-01T04:00:00.000Z",
-          "score": 4,
-          "level": null,
+          "title": "Legendary soccer club announces its Dota 2 roster",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QTFpxZWV5TlJuemxZcTdLNTBWWFB4dGl6aGR5MktwVEkwNGg3YW4wSVlOTkt1aUVDNG9TT1IxZXlla0t0SFdoc2RRbWI5V2hiVWxWQldJTGNzMlg0bHN6bDAyMU5iSmVIZ2RPMS1LTEEzLWRuRGE1WA?oc=5",
+          "source": "Google News: Dota (Hawk Live)",
+          "published": "2027-01-02T08:25:00.000Z",
+          "score": 5,
+          "level": "possible",
           "why": [
-            "announces",
-            "prize pool"
+            "roster",
+            "announces"
           ]
         }
       ]
