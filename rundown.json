@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2027-01-02T08:30:06.433Z",
+  "generatedAt": "2027-01-02T15:46:05.049Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "CS2",
-      "storyCount": 7,
+      "storyCount": 4,
       "stories": [
         {
-          "title": "JBOEN returns to BIG to replace gr1ks*",
-          "url": "https://www.hltv.org/news/46340/jboen-returns-to-big-to-replace-gr1ks",
-          "source": "HLTV news",
-          "published": "2027-01-01T14:35:00.000Z",
+          "title": "CS2 Rifler reck Retires at 23 After M80 and Wildcard Career",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdW52Nk02Z0tiU2tBZlU2a2NNWjhoTm1Hb2dxR25Qdlc3QVJxYjBySVB2eTZ1QWh0YVM1NXhtZ0MybWR6azRfVk1seHlVNUN0aUItc0FhVDFXVzUyRGNXcXJnNUhXcWdTYTMxQk9jbjE1WUZNMlBqdk5QVlNyUGIzX1RGVWpJTktSSXh5R3ZxVzJodWV3UEJqM3Y5dmpXUnpTVjBjd3VVcVVsemptUE9Z?oc=5",
+          "source": "Google News: CS2 (EGamersWorld)",
+          "published": "2027-01-02T10:50:44.000Z",
           "score": 5,
           "level": "possible",
           "why": [
-            "returns",
-            "roster*",
-            "faze*"
+            "retires"
+          ]
+        },
+        {
+          "title": "dexter retires from Counter-Strike after seven Majors, a Rio semi-final and a Fnatic spell",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQemNwWWJ0bmd2OXNCSTJXQWhXVS1nbWdrTURTNnVpODlPakJYR2g5ODBKdmVIV1ZjcGtwb1A1UGhDcF9Fb2t1ZFdiZWhLUU16b2lNOXM3NGpUaGg5Uzc0THI4T21lMGpRTDZIWUcycEdXOHpMbEQ4WDVPZDl2d1h4NVpqSkV4dmdGclR6V1N3Ty1HZGpCbDlxTWF3N2xuUTVYRlZkZ3RpYW5qT1B6aU5kTFR2ZGhaSWNqekl0d3N4OGt6Zw?oc=5",
+          "source": "Google News: CS2 (Esports Insider)",
+          "published": "2027-01-02T09:38:38.000Z",
+          "score": 5,
+          "level": "possible",
+          "why": [
+            "retires"
           ]
         },
         {
@@ -32,50 +41,10 @@
           ]
         },
         {
-          "title": "Top 20 players of 2026: b1t (11)",
-          "url": "https://www.hltv.org/news/46341/top-20-players-of-2026-b1t-11",
-          "source": "HLTV news",
-          "published": "2027-01-01T16:00:00.000Z",
-          "score": 3,
-          "level": null,
-          "why": [
-            "b1t"
-          ]
-        },
-        {
-          "title": "splawik departs Wildcard",
-          "url": "https://www.hltv.org/news/46342/splawik-departs-wildcard",
-          "source": "HLTV news",
-          "published": "2027-01-01T21:04:00.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "roster*"
-          ]
-        },
-        {
-          "title": "Short news: Week 50",
-          "url": "https://www.hltv.org/news/46325/short-news-week-50",
-          "source": "HLTV news",
-          "published": "2027-01-01T21:33:00.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
           "title": "CS2 Premier Season 6 Start Date: When Season 5 Ends and the 2027 Ranked Calendar",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QaVNRZ3NOek5IaV9EdG5oSl82M0lpdDBPQmI5T0RrSDZjTV9uNWxuTVM3bDVOa2xKWVB1a3NEcGFTNWR6WDlZME51RzBkVkZVNXpJalVjcjJBQU5URXlJQnBmTml2bjZGNU52dmhFYW5aemk1?oc=5",
           "source": "Google News: CS2 (TalkEsport)",
           "published": "2027-01-01T16:14:39.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "fear renews deal at fnatic",
-          "url": "https://www.hltv.org/news/46339/fear-renews-deal-at-fnatic",
-          "source": "HLTV news",
-          "published": "2027-01-01T13:40:00.000Z",
           "score": 1,
           "level": null,
           "why": []
@@ -96,6 +65,23 @@
           "why": [
             "roster",
             "announces"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Tekken",
+      "storyCount": 1,
+      "stories": [
+        {
+          "title": "Pakistani Prodigy M. Zubair Wins Tekken 8 at EWC 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9PSk4xbXZSdkR2YXpDeGozaXZBbHJmczI3TFpUa0hqckd1ZklBb1oxNmJnQkN6MndiTHRlQWlFSXpuOE56NUZVYU5rYl96ZEFtamNYVkY1YXM4WWk1V1B2NWdrWG1IOHRLWUkwT0JTSUhLN3k4QVdTYzIyUTB5MUZUU0Q?oc=5",
+          "source": "Google News: Tekken (TechJuice)",
+          "published": "2027-01-02T09:01:48.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "wins"
           ]
         }
       ]
@@ -137,7 +123,6 @@
     "Brood War",
     "Warcraft III",
     "Street Fighter",
-    "Tekken",
     "Legacy FGC",
     "CoD",
     "Quake",
