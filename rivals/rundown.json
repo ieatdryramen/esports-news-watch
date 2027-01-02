@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:30:10.696Z",
+  "generatedAt": "2027-01-02T15:46:10.531Z",
   "windowHours": 24,
   "scenes": [
     {
@@ -7,15 +7,26 @@
       "storyCount": 5,
       "stories": [
         {
-          "title": "MRC Season 11: Doomsday - Americas Console",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU2tyRjFmQUZaSkpEWmZEXzR5NUlldDFqVWJSX25mTm94QVpleVA5UWhSZXFnYndORDJYSFM4b3R2OV9rQmUxc3JjNmcxVXlXaVV5QzNGaFp3MzVmT0VhRmVyMUI3MlE2bDNYM01lc1JvMmJCZklQaHFzTFllN1RKU1c2eTFzbTZ6cnFsd29sVzctZFU?oc=5",
+          "title": "MRC Season 11: Doomsday - Pacific PC",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWDgzWUN4Z2xsWG5CRjhTaTdQalpVZk4yZW1fc0ZJaWtaMTRoQUNucE5ieFUzT1BoZnF3RS1vVEtGUTMtX3E4ZDlBS2VJSEhEaW1oeDc5cGFuSmFocXRxbGxoaWtFcWxxZnNuZGVjVWdYRl83RlEzU2l0UzRQMnhMeUx3cUpjWjJ0TlJF?oc=5",
           "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
-          "published": "2027-01-01T21:32:27.000Z",
+          "published": "2027-01-02T07:59:17.000Z",
           "score": 4,
           "level": null,
           "why": [
             "season",
             "mrc"
+          ]
+        },
+        {
+          "title": "Marvel Rivals Season 12 Release Date, Start Time and Doctor Doom",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQTRQSzAyZGpMeU04TzUxcTBOaU96aVhzblFTUEZpVzlvMExkY05LOUVZRnNZM191d1VZRlR4NjB1VmdpN3ZCNkp1U2tYTDc0MTBNQTZZenFaczNSaThROGtQYnJfdW1SYW1MdzZfdWVMRGloeWpOM0FadWVaSVBpWHBIcnhtVjBwaUtlaWppYWdJRGlVX2dpNnJLQ0xXZDJyeXk4?oc=5",
+          "source": "Google News: Rivals esports (TalkEsport)",
+          "published": "2027-01-02T11:44:35.000Z",
+          "score": 2,
+          "level": null,
+          "why": [
+            "season"
           ]
         },
         {
@@ -27,18 +38,6 @@
           "level": null,
           "why": [
             "official"
-          ]
-        },
-        {
-          "title": "Marvel Rivals 20261231 Patch Notes: December 31 at 09:00 UTC With No Downtime, the Phoenix Black Queen Bundle, and 7 Hero Fixes",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeW1leHVCREM5ZExWQWVsLWZLY1JoakU4UDljNmd1U0tEczFQYXROOXNIajRSUWZFclVYZG1yc1lZdjZxZ1BMWk9fWHdvNEVmQVU3bjB0THJ2MDJVVmZhTVdKaDlRM2hXZWtXY19RN3VoZ2Z3TTlQelNBYTBaOG9ubXhMVE53X3NtVUc1c181cGFTa0VOdElqa3ZTbzMyYm5vYjNrNjV0cDRFRmtGMFR4V0ZPeDB3OWRXT2ZEcURDNURxNGUtb1RHbDhpdWpqdWhWWl9iRFRWRXJORnhSSEtCUnNjT19IcXgwaVQ3Z3hud1N1WC1PWlE?oc=5",
-          "source": "Google News: Rivals patches (stupidDOPE)",
-          "published": "2027-01-01T10:43:20.000Z",
-          "score": 2,
-          "level": null,
-          "why": [
-            "patch notes",
-            "-bundle"
           ]
         },
         {
