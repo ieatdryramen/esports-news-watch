@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2027-01-01T20:32:30.866Z",
+  "generatedAt": "2027-01-02T01:36:41.062Z",
   "windowHours": 24,
   "scenes": [
     {
       "scene": "Marvel Rivals",
-      "storyCount": 6,
+      "storyCount": 5,
       "stories": [
+        {
+          "title": "MRC Season 11: Doomsday - Americas Console",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU2tyRjFmQUZaSkpEWmZEXzR5NUlldDFqVWJSX25mTm94QVpleVA5UWhSZXFnYndORDJYSFM4b3R2OV9rQmUxc3JjNmcxVXlXaVV5QzNGaFp3MzVmT0VhRmVyMUI3MlE2bDNYM01lc1JvMmJCZklQaHFzTFllN1RKU1c2eTFzbTZ6cnFsd29sVzctZFU?oc=5",
+          "source": "Google News: Sheep/Dot/Liquipedia (Liquipedia)",
+          "published": "2027-01-01T21:32:27.000Z",
+          "score": 4,
+          "level": null,
+          "why": [
+            "season",
+            "mrc"
+          ]
+        },
         {
           "title": "Marvel Rivals 20261231 Patch Notes: December 31 at 09:00 UTC With No Downtime, the Phoenix Black Queen Bundle, and 7 Hero Fixes",
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeW1leHVCREM5ZExWQWVsLWZLY1JoakU4UDljNmd1U0tEczFQYXROOXNIajRSUWZFclVYZG1yc1lZdjZxZ1BMWk9fWHdvNEVmQVU3bjB0THJ2MDJVVmZhTVdKaDlRM2hXZWtXY19RN3VoZ2Z3TTlQelNBYTBaOG9ubXhMVE53X3NtVUc1c181cGFTa0VOdElqa3ZTbzMyYm5vYjNrNjV0cDRFRmtGMFR4V0ZPeDB3OWRXT2ZEcURDNURxNGUtb1RHbDhpdWpqdWhWWl9iRFRWRXJORnhSSEtCUnNjT19IcXgwaVQ3Z3hud1N1WC1PWlE?oc=5",
@@ -41,24 +53,6 @@
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWGtrWkdIMnYxQ1JxTjBjX1NLak9GbkV1M0FvSXRRRC1TSWdsb1VOUVV6SGZIM2lIeGpfWWdVemNSdmR3TDFSUGRhZ2daLU1GY0ZSV1Jvbnp2VHJaUEduOG5rYWlIMk9XWDMyUDNwQWRrTVhRcVNZZjViS1hWd3RKbjE3M0hfR0kxcV8tVUc5TFJfWHFHcnc2R2NObHZtalplZGJUS1Vmc0JxYktSUHVJbmkzN3MyNng5T1VRenNhWXBBOEhxQXJOQlVlYTFrMHo5TnRCTll0eTBlcEVrRGEzall4REJ2N21lSlJJa2F3?oc=5",
           "source": "Google News: Rivals patches (stupidDOPE)",
           "published": "2027-01-01T07:43:09.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals kicks off 2027 with free reward, fireworks, and new skins",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMTZzRVhnNmJaUGN0YmlKdjVyNFJXNzRneEFreHRDY0tUcGkyREt2N3RSbFFPcVdHMG9Nb3I5aG5lNEY2bC1MSFN0ZjNBUUxkTDNXTTNWY3B6UEk5M0dOSklxODc4UWNHSk4xandYd0pmY3puQjBMWVhna1ZoZmNxc2ZZaEd0TXRhZXh4S3NnX1BwQ3BydjFaNEtn?oc=5",
-          "source": "Google News: Rivals esports (Esports.gg)",
-          "published": "2027-01-01T01:16:41.000Z",
-          "score": 1,
-          "level": null,
-          "why": []
-        },
-        {
-          "title": "Marvel Rivals Lets Storm Players Mix and Match Sacred Skies Accessories",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb2VyQlVOY0pYdXc4WW9rV2wyb0FkQVdrNVJrTDMwTUVNRkRNLUxuX2lmaGdIYm9QdFJPaHFiY05WNjZDUmlpYlk3T0ZDVlk0RHZVSVhTemh5WEtvYkV0SU9tWkNzQ2NzMHBqQmJHWFhxVTV3NnlsaUZvYVhUY25BOEYwMXpCdHJLRmNidXRn?oc=5",
-          "source": "Google News: Rivals patches (Happy Gamer)",
-          "published": "2027-01-01T01:10:47.000Z",
           "score": 1,
           "level": null,
           "why": []
